@@ -25,7 +25,7 @@ main:focus, h1:focus { outline: none; }
 h1[tabindex="-1"]:focus, h1[tabindex="-1"]:focus-visible { outline: none; }
 .skip-link { position: absolute; inset-inline-start: .5rem; inset-block-start: -12rem; background: var(--accent); color: var(--accent-fg); padding: .75rem 1rem; z-index: 100; border-radius: 8px; }
 .skip-link:focus { position: fixed; inset-block-start: .5rem; } /* fixed while focused, so it shows even when the page is scrolled */
-.visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; inset-inline-start: 0; } /* start edge: left where it fell, a hidden input past the screen edge made the Move page scroll sideways (28 Nov 2026) */
 .site-header { padding: 0 1rem; padding-inline: max(1rem, env(safe-area-inset-left)); display: flex; align-items: center; }
 .brand { font-weight: 700; font-size: 1.25rem; text-decoration: none; color: var(--fg); display: inline-flex; gap: .5rem; min-block-size: 44px; align-items: center; }
 .site-nav { border-block: 1px solid var(--border); background: var(--card); overflow-x: auto; }
@@ -573,3 +573,18 @@ details.draft-flag { background: none; border: 0; padding: 0; font-weight: inher
 /* Dictionary: search first, filters in a drawer under it. */
 .vc-filters { margin-block: .5rem; }
 .vc-filters > summary { cursor: pointer; min-block-size: 44px; display: flex; align-items: center; }
+
+/* Help answers (28 Nov 2026): one question per row, the answer folded under it. */
+.help-a { border-block-start: 1px solid var(--line, rgba(128,128,128,.35)); padding-block: .55rem; }
+.help-a:first-of-type { border-block-start: 0; }
+.help-a > summary { cursor: pointer; font-weight: 600; min-block-size: 2.75rem; display: flex; align-items: center; gap: .5rem; }
+.help-a > summary::before { content: '+'; inline-size: 1.2rem; text-align: center; flex: none; }
+.help-a[open] > summary::before { content: '−'; }
+.help-a > summary::-webkit-details-marker { display: none; }
+.help-a > summary { list-style: none; }
+.help-go { display: flex; flex-wrap: wrap; gap: .5rem; }
+#help-q { inline-size: 100%; }
+
+/* Tick boxes and round options: big enough to see at a glance on a phone (they were the browser's 13px). The label is the tap area. */
+main input[type="radio"], main input[type="checkbox"] { inline-size: 1.25rem; block-size: 1.25rem; flex: none; }
+.help-a-here { outline: 2px solid var(--accent, #d4a647); outline-offset: 4px; border-radius: 8px; }

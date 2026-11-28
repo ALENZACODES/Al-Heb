@@ -5,6 +5,7 @@ import { store } from './store.js';
 import { createSettings } from './shell/settings.js';
 import { applyComfort, COMFORT_KEYS } from './shell/comfort.js';
 import { createRouter, ROUTES, loadRouteModule, availableRoutes, clearView, announceTitle } from './shell/router.js';
+import { helpHref } from './shell/help.route.js';
 import { clearTransient } from './shell/transient.js';
 import { watchOnline } from './shell/offline-badge.js';
 import { VIEW_FILES } from './shell/views.generated.js';
@@ -258,6 +259,8 @@ async function show(match, ctxBase, { quiet = false } = {}) {
   renderNav(route.name);
   try { statbar?.refresh(); } catch { /* the bar is decoration */ }
   document.title = route.name === 'home' ? 'Aleph' : `${titleCase(route.title)} - Aleph`;
+  // The header's Help link opens on this page's own answer when Help has one (28 Nov 2026).
+  try { const hl = document.querySelector('.hdr-help'); if (hl) hl.setAttribute('href', helpHref(route.name, location.hash)); } catch { /* the link keeps #/help */ }
   const ctx = { ...ctxBase, params, query, path, routeName: route.name };
   // A page opened before the picture list has loaded draws without pictures. Note which page asked for one, so boot can
   // redraw it once (quietly, and only if the learner has not touched it) when the list arrives.

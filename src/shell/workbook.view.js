@@ -3,7 +3,7 @@
 // letter-tracing PDFs in assets/workbook/ (manifest.json lists them).
 import { count } from './plural.js';
 import { h } from './ui.js';
-import { BELTS, CHAPTERS, buildWorkbook, describe } from '../workbook/model.js';
+import { BELTS, CHAPTERS, KINDS, WORD_CHAPTERS, buildWorkbook, buildPackWorkbook, buildVerbWorkbook, buildSpeakingWorkbook, packTopics, exerciseCount, describe } from '../workbook/model.js';
 import { renderWorkbook, workbookCss, PAPER } from '../workbook/render.js';
 import { transliterate } from '../pronunciation/transliterate.js';
 import { congregationOf } from '../pronunciation/forTradition.js';
@@ -35,7 +35,7 @@ export async function mount(root, ctx) {
   root.replaceChildren(h('article', { class: 'stack' },
     h('section', { class: 'card wb-noprint' },
       h('h1', { id: 'view-title', tabindex: '-1' }, 'Printable workbooks'),
-      h('p', {}, 'Make a workbook for any belt: stroke order and tracing for its letters, vowel drills, word building, word meanings, prayer practice in your pronunciation style, and companion pages for the story books. It is built from the same lessons you study here, so it always matches them.'),
+      h('p', {}, 'Make a workbook to print: one for any belt of the course (letters, vowel drills, every word of the belt five ways, prayer practice, story-book companions), one for any of the 146 dictionary word packs, verb tables to fill in, or the conversations of the Israel course. Each has its answers at the back. They are built from the same lessons and word lists you study here, so they always match them.'),
       h('p', { class: 'draft-flag', role: 'note' }, 'DRAFT: stroke order and transliteration are made by the app and not yet reviewed by a native teacher.')),
     h('section', { class: 'card wb-noprint', 'aria-labelledby': 'wb-make' }, h('h2', { id: 'wb-make' }, 'Make a workbook'), status, builder),
     preview,
@@ -77,50 +77,117 @@ export async function mount(root, ctx) {
 
   let completed = {}; try { completed = ctx?.store?.get?.('curriculum.progress', {})?.completed || {}; } catch { completed = {}; }
   const goal = ctx?.settings?.goal === 'israel' ? 'israel' : 'read';
+  // Chapters added on 28 Nov 2026 are switched on for a learner whose saved choice predates them.
+  const savedChapters = Array.isArray(prefs.chapters) && prefs.chapters.length ? (prefs.v >= 2 ? prefs.chapters : [...new Set([...prefs.chapters, 'missing', 'recall', 'copy'])]) : null;
   const sel = {
+    kind: KINDS.some((k) => k.id === prefs.kind) ? prefs.kind : 'belt',
     belt: BELTS.some((b) => b.id === prefs.belt) ? prefs.belt : currentBelt(data.lessons, completed, goal),
     tradition: STYLE_LABEL[prefs.tradition] ? prefs.tradition : congregationOf(ctx?.settings),
     paper: PAPER[prefs.paper] ? prefs.paper : (/^en-(US|CA)\b/.test(globalThis.navigator?.language || '') ? 'letter' : 'a4'),
-    chapters: Array.isArray(prefs.chapters) && prefs.chapters.length ? prefs.chapters : CHAPTERS.map((c) => c.id),
+    chapters: savedChapters || CHAPTERS.map((c) => c.id),
     books: ['belt', 'all', 'none'].includes(prefs.books) ? prefs.books : 'belt',
+    topic: typeof prefs.topic === 'string' ? prefs.topic : '', pack: typeof prefs.pack === 'string' ? prefs.pack : '',
+    verbs: typeof prefs.verbs === 'string' ? prefs.verbs : 'all',
   };
-  const bookCache = {};
+  const bookCache = {}, packCache = {};
+  let extra = null; // { packs, topics, conj, dialogues, pairs }: loaded the first time a kind other than "belt" is chosen
   const summary = h('p', { class: 'muted', 'aria-live': 'polite' });
   const printBtn = h('button', { type: 'button', class: 'btn', id: 'wb-print-btn', onclick: () => { try { globalThis.print?.(); } catch { summary.textContent = 'This browser cannot print from here. Use its own menu: File, Print.'; } } }, 'Print workbook');
 
   const select = (id, label, options, value, on) => h('p', {}, h('label', { for: id }, label + ' '),
     h('select', { id, onchange: (e) => on(e.target.value) }, ...options.map(([v, t]) => h('option', { value: v, selected: v === value ? '' : null }, t))));
-  const chapterBoxes = h('fieldset', {}, h('legend', {}, 'Chapters'), ...CHAPTERS.map((c) => h('label', { class: 'block' },
+  const chapterBoxes = (list) => h('fieldset', {}, h('legend', {}, 'Chapters'), ...list.map((c) => h('label', { class: 'block' },
     h('input', { type: 'checkbox', value: c.id, checked: sel.chapters.includes(c.id) ? '' : null, onchange: (e) => { sel.chapters = e.target.checked ? [...new Set([...sel.chapters, c.id])] : sel.chapters.filter((x) => x !== c.id); draw(); } }), ' ', c.label)));
+  const options = h('div', { id: 'wb-options' });
+  const VERB_SET = 6;
+
+  function drawOptions() {
+    const common = [select('wb-paper', 'Paper', Object.entries(PAPER).map(([k, p]) => [k, p.label]), sel.paper, (v) => { sel.paper = v; draw(); })];
+    if (sel.kind === 'belt') {
+      options.replaceChildren(
+        select('wb-belt', 'Belt', BELTS.map((b) => [b.id, b.label + (b.id === currentBelt(data.lessons, completed, b.track) ? ' (where you are)' : '')]), sel.belt, (v) => { sel.belt = v; draw(); }),
+        select('wb-style-pick', 'Pronunciation style for transliteration', Object.entries(STYLE_LABEL), sel.tradition, (v) => { sel.tradition = v; draw(); }),
+        ...common, chapterBoxes(CHAPTERS),
+        select('wb-books', 'Story-book companions', [['belt', 'Books for this belt'], ['all', 'All 63 books (a long workbook)'], ['none', 'No books']], sel.books, (v) => { sel.books = v; draw(); }));
+    } else if (sel.kind === 'words' && extra) {
+      const topic = extra.topics.find((t) => t.id === sel.topic) || extra.topics[0];
+      sel.topic = topic.id;
+      if (!topic.packs.some((p) => p.id === sel.pack)) sel.pack = topic.packs[0].id;
+      options.replaceChildren(
+        select('wb-topic', 'Topic', extra.topics.map((t) => [t.id, `${t.label} (${count(t.packs.length, 'pack')}, ${t.words.toLocaleString('en')} words)`]), sel.topic, (v) => { sel.topic = v; sel.pack = ''; drawOptions(); draw(); }),
+        select('wb-pack', 'Word pack', topic.packs.map((p) => [p.id, `${p.title} (${count(p.size, 'word')}${p.level ? ', ' + p.level : ''})`]), sel.pack, (v) => { sel.pack = v; draw(); }),
+        ...common, chapterBoxes(CHAPTERS.filter((c) => WORD_CHAPTERS.includes(c.id))));
+    } else if (sel.kind === 'verbs' && extra) {
+      const ids = Object.keys(extra.conj.verbs || {});
+      const sets = [['all', `All ${ids.length} core verbs (a long workbook)`]];
+      for (let i = 0; i < ids.length; i += VERB_SET) sets.push([String(i), ids.slice(i, i + VERB_SET).map((id) => String(extra.conj.verbs[id].en).replace(/^to /, '')).join(', ')]);
+      if (!sets.some(([v]) => v === sel.verbs)) sel.verbs = 'all';
+      options.replaceChildren(select('wb-verbs', 'Verbs', sets, sel.verbs, (v) => { sel.verbs = v; draw(); }), ...common);
+    } else options.replaceChildren(...common);
+  }
 
   builder.replaceChildren(
-    select('wb-belt', 'Belt', BELTS.map((b) => [b.id, b.label + (b.id === currentBelt(data.lessons, completed, b.track) ? ' (where you are)' : '')]), sel.belt, (v) => { sel.belt = v; draw(); }),
-    select('wb-style-pick', 'Pronunciation style for transliteration', Object.entries(STYLE_LABEL), sel.tradition, (v) => { sel.tradition = v; draw(); }),
-    select('wb-paper', 'Paper', Object.entries(PAPER).map(([k, p]) => [k, p.label]), sel.paper, (v) => { sel.paper = v; draw(); }),
-    chapterBoxes,
-    select('wb-books', 'Story-book companions', [['belt', 'Books for this belt'], ['all', 'All 63 books (a long workbook)'], ['none', 'No books']], sel.books, (v) => { sel.books = v; draw(); }),
-    summary, h('p', {}, printBtn));
+    select('wb-kind', 'Workbook', KINDS.map((k) => [k.id, k.label]), sel.kind, (v) => { sel.kind = v; drawOptions(); draw(); }),
+    options, summary, h('p', {}, printBtn));
   status.textContent = '';
+
+  async function loadExtra() {
+    if (extra) return true;
+    try {
+      const [packs, conj, dialogues, pairs] = await Promise.all([getJSON(ctx, '../../data/vocab/packs.json'), getJSON(ctx, '../../data/roots/conjugations.json'),
+        getJSON(ctx, '../../data/curriculum/dialogues.json'), getJSON(ctx, '../../data/curriculum/gender-pairs.json')]);
+      extra = { packs, topics: packTopics(packs), conj, dialogues, pairs };
+      return true;
+    } catch { return false; }
+  }
 
   let seq = 0;
   async function draw() {
     const my = ++seq;
-    prefs = { belt: sel.belt, tradition: sel.tradition, paper: sel.paper, chapters: sel.chapters, books: sel.books }; savePrefs();
+    prefs = { v: 2, kind: sel.kind, belt: sel.belt, tradition: sel.tradition, paper: sel.paper, chapters: sel.chapters, books: sel.books, topic: sel.topic, pack: sel.pack, verbs: sel.verbs }; savePrefs();
     style.textContent = workbookCss(sel.paper);
-    const belt = BELTS.find((b) => b.id === sel.belt);
-    const chapters = sel.books === 'none' ? sel.chapters.filter((c) => c !== 'books') : sel.chapters;
-    const ids = !chapters.includes('books') ? [] : sel.books === 'all' ? data.books.map((b) => b.id) : data.books.filter((b) => belt.books.includes(b.level)).map((b) => b.id);
-    const missing = ids.filter((id) => !(id in bookCache));
-    if (missing.length) {
-      summary.textContent = `Loading ${count(missing.length, 'book')}...`; printBtn.disabled = true;
-      await Promise.all(missing.map((id) => getJSON(ctx, `../../data/books/${id}.json`).then((b) => { bookCache[id] = b; }).catch(() => { bookCache[id] = null; })));
-      if (!alive || my !== seq) return;
+    let wb, name;
+    if (sel.kind === 'belt') {
+      const belt = BELTS.find((b) => b.id === sel.belt);
+      const chapters = sel.books === 'none' ? sel.chapters.filter((c) => c !== 'books') : sel.chapters;
+      const ids = !chapters.includes('books') ? [] : sel.books === 'all' ? data.books.map((b) => b.id) : data.books.filter((b) => belt.books.includes(b.level)).map((b) => b.id);
+      const missing = ids.filter((id) => !(id in bookCache));
+      if (missing.length) {
+        summary.textContent = `Loading ${count(missing.length, 'book')}...`; printBtn.disabled = true;
+        await Promise.all(missing.map((id) => getJSON(ctx, `../../data/books/${id}.json`).then((b) => { bookCache[id] = b; }).catch(() => { bookCache[id] = null; })));
+        if (!alive || my !== seq) return;
+      }
+      wb = buildWorkbook(sel.belt, { ...data, bookData: bookCache, bookIds: ids, tradition: sel.tradition, transliterate, chapters });
+      name = belt.label;
+    } else {
+      if (!extra) {
+        summary.textContent = 'Loading the word lists...'; printBtn.disabled = true;
+        const ok = await loadExtra();
+        if (!alive || my !== seq) return;
+        if (!ok) { summary.textContent = 'This workbook did not load. Open this page again while online.'; preview.replaceChildren(); return; }
+        drawOptions();
+      }
+      if (sel.kind === 'words') {
+        const pack = extra.packs.packs.find((p) => p.id === sel.pack) || extra.packs.packs[0];
+        if (!(pack.id in packCache)) {
+          summary.textContent = 'Loading the words...'; printBtn.disabled = true;
+          packCache[pack.id] = await getJSON(ctx, `../../data/vocab/packs/${pack.id}.json`).catch(() => null);
+          if (!alive || my !== seq) return;
+        }
+        if (!packCache[pack.id]) { summary.textContent = 'This word pack did not load. Open this page again while online.'; preview.replaceChildren(); return; }
+        wb = buildPackWorkbook(pack, packCache[pack.id].words, { chapters: sel.chapters.filter((c) => WORD_CHAPTERS.includes(c)), tradition: sel.tradition });
+      } else if (sel.kind === 'verbs') {
+        const ids = Object.keys(extra.conj.verbs || {});
+        wb = buildVerbWorkbook(extra.conj, { ids: sel.verbs === 'all' ? [] : ids.slice(+sel.verbs, +sel.verbs + VERB_SET), tradition: sel.tradition });
+      } else wb = buildSpeakingWorkbook(extra.dialogues, extra.pairs, { tradition: sel.tradition });
+      name = wb.belt.label;
     }
-    const wb = buildWorkbook(sel.belt, { ...data, bookData: bookCache, bookIds: ids, tradition: sel.tradition, transliterate, chapters });
-    summary.textContent = `${belt.label}: ${describe(wb)}.`;
+    const n = exerciseCount(wb);
+    summary.textContent = `${name}: ${describe(wb)}.${n ? ` ${n.toLocaleString('en')} answers to write in all, with the answers at the back.` : ''}`;
     printBtn.disabled = !wb.chapters.length;
-    preview.replaceChildren(wb.chapters.length ? renderWorkbook(wb, { styleLabel: STYLE_LABEL[sel.tradition] }) : h('p', { class: 'card muted wb-noprint' }, 'Nothing to print for this belt with these chapters. Pick another belt or more chapters.'));
+    preview.replaceChildren(wb.chapters.length ? renderWorkbook(wb, { styleLabel: STYLE_LABEL[sel.tradition] }) : h('p', { class: 'card muted wb-noprint' }, 'Nothing to print with these choices. Pick another workbook or more chapters.'));
   }
+  drawOptions();
   draw();
   return () => { alive = false; try { style.remove(); } catch { /* gone */ } };
 }

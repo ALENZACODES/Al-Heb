@@ -38,6 +38,9 @@ export function workbookCss(paper = 'a4') {
 .wb-tile{border:1px solid #999;border-radius:5px;padding:.05rem .45rem;font-size:1.8rem}
 .wb-item{break-inside:avoid;margin-block:.5rem .9rem}
 .wb-build{display:grid;grid-template-columns:1fr 1fr;gap:.2rem 1.4rem}
+.wb-build .wb-box,.wb-miss .wb-box{inline-size:2.6rem;block-size:3.2rem}
+.wb-build .wb-row,.wb-miss .wb-row{gap:.25rem;flex-wrap:nowrap}
+.wb-book .wb-miss .wb-box.wb-he{font-size:2.3rem}
 .wb-book .wb-tile.wb-he{font-size:2.4rem}
 .wb-book .wb-cell .wb-he{font-size:2.6rem}
 .wb-match{inline-size:100%;border-collapse:collapse}
@@ -47,6 +50,27 @@ export function workbookCss(paper = 'a4') {
 .wb-prayer .wb-he{font-size:1.8rem;line-height:1.7;display:block}
 .wb-translit{font-style:italic}
 .wb-draw{block-size:9rem;border:1px dashed #999;border-radius:8px;margin-block:.4rem}
+.wb-miss{display:grid;grid-template-columns:1fr 1fr;gap:.2rem 1.4rem}
+.wb-box.wb-gap{border:2px solid #555;background:#fff}
+.wb-bank{border:1px solid #999;border-radius:8px;padding:.4rem .6rem;display:flex;flex-wrap:wrap;gap:.3rem 1rem;direction:rtl;margin-block:.4rem}
+.wb-book .wb-bank .wb-he{font-size:1.6rem}
+.wb-recall{display:grid;grid-template-columns:1fr 1fr;gap:0 1.4rem}
+.wb-recall p{margin:.2rem 0;border-block-end:1px solid #999;padding-block-end:1.3rem;break-inside:avoid}
+.wb-copy{display:grid;grid-template-columns:auto auto 1fr;gap:.2rem .8rem;align-items:end;break-inside:avoid;margin-block:.3rem}
+.wb-book .wb-copy .wb-he{font-size:2rem;line-height:1.5}
+.wb-copy .wb-rule{border-block-end:1px solid #999;block-size:2.2rem}
+.wb-verb{break-inside:avoid;border:1px solid #bbb;border-radius:8px;padding:.5rem .8rem;margin-block:.6rem}
+.wb-book .wb-verb h3 .wb-he{font-size:1.9rem}
+.wb-tenses{display:grid;grid-template-columns:1fr 1fr;gap:.2rem 1.4rem;align-items:start}
+.wb-tense{inline-size:100%;border-collapse:collapse;margin-block:.3rem;break-inside:avoid}
+.wb-tense td{border-block-end:1px solid #999;padding:.45rem .2rem .1rem;font-size:.9rem;block-size:2rem}
+.wb-tense td:last-child{inline-size:55%}
+.wb-order{list-style:none;padding:0;margin:.3rem 0}
+.wb-order li{display:flex;gap:.6rem;align-items:baseline;padding-block:.2rem;break-inside:avoid}
+.wb-order .wb-num{inline-size:2rem;block-size:1.6rem;border:1px solid #777;border-radius:4px;flex:none}
+.wb-book .wb-order .wb-he{font-size:1.5rem}
+.wb-pair{break-inside:avoid;border-block-end:1px solid #ddd;padding-block:.4rem}
+.wb-book .wb-pair .wb-he{font-size:1.7rem}
 .wb-note{font-size:.85rem;opacity:.85}
 .wb-key{font-size:.9rem}
 .wb-key .wb-he{font-size:1.2rem}
@@ -57,7 +81,9 @@ export function workbookCss(paper = 'a4') {
   .wb-book{position:absolute;inset-inline-start:0;inset-block-start:0;inline-size:100%;max-inline-size:none;color:#000;background:#fff}
   .wb-noprint{display:none!important}
   .wb-page{break-before:page;padding:0}
-  .wb-cover{break-before:auto}
+  .wb-cover{break-before:auto;break-inside:avoid;padding-block:.5rem}
+  .wb-cover-art{max-block-size:30vh}
+  .wb-cover .wb-big{font-size:3.4rem}
   .wb-book h2,.wb-book h3{break-after:avoid}
 }`;
 }
@@ -119,7 +145,42 @@ function booksChapter(c) {
     b.hunt ? h('p', {}, h('strong', {}, '4. Word hunt. '), 'How many times is ', he(b.hunt.he), ' in the book? ____') : null,
     b.draw ? h('div', { class: 'wb-item' }, h('p', {}, h('strong', {}, `${b.hunt ? 5 : 4}. Draw it. `), `Read page ${b.draw.n} and draw what it says: `, he(b.draw.he)), h('div', { class: 'wb-draw', 'aria-hidden': 'true' })) : null))];
 }
-const BODY = { letters: lettersChapter, vowels: vowelsChapter, build: buildChapter, match: matchChapter, prayers: prayersChapter, books: booksChapter };
+function missingChapter(c) {
+  return [h('p', {}, c.intro), h('div', { class: 'wb-miss' }, ...c.items.map((x, i) => h('div', { class: 'wb-item' },
+    h('p', {}, h('strong', {}, `${i + 1}. ${x.en}`)),
+    h('div', { class: 'wb-row', 'aria-label': `The word for ${x.en}, with one letter missing` }, ...x.cells.map((cl) => (cl == null
+      ? h('span', { class: 'wb-box wb-gap', 'aria-label': 'missing letter' })
+      : h('span', { class: 'wb-box wb-he', lang: 'he' }, cl)))))))];
+}
+function recallChapter(c) {
+  return [h('p', {}, c.intro), ...c.sets.flatMap((st, i) => [h('h3', {}, `Set ${i + 1}`),
+    h('div', { class: 'wb-bank', 'aria-label': 'Word box' }, ...st.bank.map((w) => he(w))),
+    h('div', { class: 'wb-recall' }, ...st.items.map((x) => h('p', {}, `${x.n}. ${x.en}`)))])];
+}
+function copyChapter(c) {
+  return [h('p', {}, c.intro), ...c.items.map((x) => h('div', { class: 'wb-copy' }, he(x.he), he(x.he, 'wb-trace'), h('span', { class: 'wb-rule', 'aria-hidden': 'true' }),
+    h('span', { class: 'wb-note', style: 'grid-column:1/-1' }, x.en)))];
+}
+function verbsChapter(c) {
+  return [h('p', {}, c.intro), ...c.verbs.map((v) => h('div', { class: 'wb-verb' },
+    h('h3', {}, he(v.he), `  ${v.en}`), v.infinitive ? h('p', { class: 'wb-note' }, 'To do it: ', he(v.infinitive)) : null,
+    h('div', { class: 'wb-tenses' }, ...v.tenses.map((t) => h('table', { class: 'wb-tense' }, h('caption', {}, h('strong', {}, t.label)),
+      h('tbody', {}, ...t.rows.map((r) => h('tr', {}, h('td', {}, r.who), h('td', { 'aria-label': 'write the form' }, ''))))))))) ];
+}
+function linesChapter(c) {
+  return [h('p', {}, c.intro), ...c.dialogues.map((d, di) => h('section', { class: di ? 'wb-page' : '' },
+    h('h3', {}, d.title), d.setting ? h('p', { class: 'wb-note' }, d.setting) : null,
+    h('p', {}, h('strong', {}, '1. Number the lines in the order they are said.')),
+    h('ul', { class: 'wb-order' }, ...d.order.map((o) => h('li', {}, h('span', { class: 'wb-num', 'aria-label': 'write the number' }), h('span', {}, `${o.key}. `), he(o.he)))),
+    h('p', {}, h('strong', {}, '2. Match each line to its meaning.')), matchTable(d.match, 'Lines from the conversation'),
+    h('p', {}, h('strong', {}, '3. Copy these lines.')), ...d.copy.flatMap((l) => [h('p', {}, he(l.he), `  (${l.en})`), ...lines(1)])))];
+}
+function pairsChapter(c) {
+  return [h('p', {}, c.intro), ...c.items.map((x, i) => h('div', { class: 'wb-pair' },
+    h('p', {}, h('strong', {}, `${i + 1}. ${x.en}`)), h('p', {}, he(x.given), `  (${x.givenWho})`),
+    h('p', { class: 'wb-note' }, `Now write it for ${x.askWho}:`), ...lines(1)))];
+}
+const BODY = { missing: missingChapter, recall: recallChapter, copy: copyChapter, verbs: verbsChapter, lines: linesChapter, pairs: pairsChapter, letters: lettersChapter, vowels: vowelsChapter, build: buildChapter, match: matchChapter, prayers: prayersChapter, books: booksChapter };
 
 /**
  * The whole workbook: cover, chapters, answer key.
@@ -134,11 +195,12 @@ export function renderWorkbook(wb, opt = {}) {
     coverImg,
     h('p', { class: 'wb-big wb-he', lang: 'he' }, 'אָלֶף'),
     h('h2', {}, `Aleph workbook: ${wb.belt.label}`),
-    h('p', {}, `Pronunciation style: ${opt.styleLabel || wb.tradition}.`),
+    wb.lessons.length ? h('p', {}, `Pronunciation style: ${opt.styleLabel || wb.tradition}.`) : null,
     h('p', {}, 'Name: ______________________   Started: ____________'),
-    h('p', {}, `Lessons: ${wb.lessons.map((l) => l.id).join(', ') || 'none'}`),
+    wb.lessons.length ? h('p', {}, `Lessons: ${wb.lessons.map((l) => l.id).join(', ')}`) : wb.about ? h('p', {}, wb.about) : null,
     h('ol', { class: 'wb-note', style: 'text-align:start;display:inline-block' }, ...wb.chapters.map((c) => h('li', {}, c.title)), wb.key.length ? h('li', {}, 'Answers') : null),
-    h('p', { class: 'wb-note' }, opt.status || 'DRAFT: made by the app from its own lessons. Stroke order and transliteration are not yet reviewed by a native teacher.'));
+    h('p', { class: 'wb-note' }, opt.status || (wb.lessons.length ? 'DRAFT: made by the app from its own lessons. Stroke order and transliteration are not yet reviewed by a native teacher.'
+      : 'DRAFT: made by the app from its own word lists and tables. The Hebrew and the meanings are not yet reviewed by a native teacher.')));
   const chapters = wb.chapters.map((c) => h('section', { class: 'wb-page', 'aria-labelledby': `wb-c-${c.id}` }, h('h2', { id: `wb-c-${c.id}` }, c.title), ...(BODY[c.id]?.(c) || [])));
   const key = wb.key.length ? h('section', { class: 'wb-page wb-key', 'aria-labelledby': 'wb-c-key' }, h('h2', { id: 'wb-c-key' }, 'Answers'),
     ...wb.key.map((k) => h('div', {}, h('h3', {}, k.title), ...k.lines.map((t) => h('p', {}, ...(Array.isArray(t) ? t : [t]).map((x) => (x && typeof x === 'object' ? he(x.he) : x))))))) : null;

@@ -3,13 +3,50 @@
 // learner actually asks, each in a few lines, with the way onward. Written
 // for usability review U-10 — before this page, Aleph had no help at all.
 import { h } from './ui.js';
+import { HELP_GROUPS, searchHelp } from './help.data.js';
 
 const li = (...k) => h('li', {}, ...k);
 const sec = (id, title, ...kids) => h('section', { class: 'card', id: `help-${id}`, 'aria-labelledby': `help-${id}-h` }, h('h2', { id: `help-${id}-h` }, title), ...kids);
+/** One answer, folded until asked for. */
+function answerNode(x, open) {
+  return h('details', { class: 'help-a', id: `help-a-${x.id}`, open: open ? '' : null },
+    h('summary', {}, x.q),
+    ...x.a.map((t) => h('p', {}, t)),
+    x.links?.length ? h('p', { class: 'help-go' }, ...x.links.flatMap(([href, label], i) => [i ? ' ' : '', h('a', { class: 'btn secondary', href }, label)])) : null);
+}
+
 export function mount(root, ctx) {
+  const results = h('div', { id: 'help-results' });
+  const said = h('p', { class: 'muted', role: 'status', 'aria-live': 'polite' });
+  const box = h('input', { type: 'search', id: 'help-q', autocomplete: 'off', enterkeyhint: 'search', placeholder: 'For example: hearts, print, new phone' });
+  const drawAnswers = () => {
+    const q = String(box.value || '').trim();
+    if (!q) {
+      said.textContent = '';
+      results.replaceChildren(...HELP_GROUPS.map((g) => h('section', { class: 'card', 'aria-labelledby': `help-g-${g.id}` }, h('h2', { id: `help-g-${g.id}` }, g.title), ...g.items.map((x) => answerNode(x, false)))));
+      return;
+    }
+    const hits = searchHelp(q);
+    said.textContent = hits.length ? `${hits.length} ${hits.length === 1 ? 'answer' : 'answers'} for “${q}”.` : `No answer here for “${q}”.`;
+    results.replaceChildren(hits.length
+      ? h('section', { class: 'card', 'aria-label': 'Answers found' }, ...hits.map((x, i) => answerNode(x, i === 0)))
+      : h('section', { class: 'card' }, h('p', {}, 'Try one plain word, such as “streak” or “sound”. Or look for a page or a Hebrew word instead:'),
+        h('p', {}, h('a', { class: 'btn', href: '#/search?q=' + encodeURIComponent(q) }, `Search Aleph for “${q}”`))));
+  };
+  box.addEventListener('input', drawAnswers);
+  // A link such as #/help?q=hearts opens on that answer (other pages can point a learner straight to it).
+  if (ctx?.query?.q) box.value = String(ctx.query.q);
+  drawAnswers();
+  // #/help?a=hearts (the header's Help link, from a page that has an answer of its own): that answer is open and in view.
+  const wanted = ctx?.query?.a ? results.querySelector?.(`#help-a-${String(ctx.query.a).replace(/[^a-z0-9-]/gi, '')}`) : null;
+  if (wanted) { wanted.open = true; wanted.setAttribute?.('open', ''); wanted.classList?.add('help-a-here'); setTimeout(() => { try { wanted.scrollIntoView({ block: 'center' }); } catch { /* no layout */ } }, 60); }
   root.replaceChildren(h('article', { class: 'stack help' },
     h('header', {}, h('h1', { id: 'view-title', tabindex: '-1' }, 'Help'),
       h('p', { class: 'muted' }, 'Short answers, in plain words. For the long version (the research and the fine print), see ', h('a', { href: '#/how' }, 'How this works'), '.')),
+
+    h('section', { class: 'card', 'aria-labelledby': 'help-find-h' }, h('h2', { id: 'help-find-h' }, 'Find an answer'),
+      h('p', {}, h('label', { for: 'help-q' }, 'Type a word or two about your question')), h('p', {}, box), said),
+    results,
 
     sec('start', 'Where do I start?',
       h('p', {}, 'Start with ', h('a', { href: '#/firstday' }, 'Your first 10 minutes'), ': one letter at a time until you have built a real word. You can do those steps again whenever you like. Practicing never takes away a finished mark.'),

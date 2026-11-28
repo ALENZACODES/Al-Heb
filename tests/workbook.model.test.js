@@ -68,5 +68,99 @@ test('chapters can be chosen, and the belt picks its books by level', () => {
   const all = buildWorkbook('white', { ...SRC, chapters: ['books'] });
   assert.deepEqual(all.chapters[0].books.map((b) => b.id), books.filter((b) => b.level === 'Grade 1').map((b) => b.id));
   assert.equal(buildWorkbook('white', { ...SRC, chapters: ['books'], bookIds: 'all' }).chapters[0].books.length, 63);
-  assert.equal(CHAPTERS.length, 6);
+  assert.equal(CHAPTERS.length, 9);
+});
+
+// ---- 28 Nov 2026: every word of a belt, three more word exercises, and three more kinds of workbook ----
+import { buildPackWorkbook, buildVerbWorkbook, buildSpeakingWorkbook, exerciseCount, packTopics, wordChapters, KINDS, WORD_CHAPTERS } from '../src/workbook/model.js';
+const PACKS = j('vocab/packs.json');
+const packWords = (id) => j(`vocab/packs/${id}.json`).words;
+const strip = (s) => String(s).replace(/[֑-ׇ]/g, '');
+
+test('a belt prints every one of its words in every word exercise, not the first dozen', () => {
+  const wb = buildWorkbook('blue', SRC);
+  const n = wb.counts.words;
+  assert.ok(n > 36, `blue has ${n} words`);
+  assert.equal(wb.chapters.find((c) => c.id === 'match').sets.reduce((t, s) => t + s.items.length, 0), n);
+  assert.equal(wb.chapters.find((c) => c.id === 'copy').items.length, n);
+  assert.equal(wb.chapters.find((c) => c.id === 'recall').sets.reduce((t, s) => t + s.items.length, 0), n);
+  assert.ok(wb.chapters.find((c) => c.id === 'build').items.length > 12);
+});
+
+test('missing letter: the letter put back gives the word, and the first letter is never the one left out', () => {
+  for (const p of PACKS.packs.slice(0, 12)) {
+    const ch = buildPackWorkbook(p, packWords(p.id)).chapters.find((c) => c.id === 'missing');
+    if (!ch) continue;
+    for (const x of ch.items) {
+      assert.equal(x.cells.filter((c) => c == null).length, 1, x.answer);
+      assert.notEqual(x.cells[0], null, x.answer);
+      assert.equal(x.cells.map((c) => (c == null ? x.letter : c)).join(''), clusters(x.answer).join(''), x.answer);
+    }
+  }
+});
+
+test('English to Hebrew: the word box holds exactly the answers of its set, in another order', () => {
+  const ch = buildPackWorkbook(PACKS.packs[3], packWords(PACKS.packs[3].id)).chapters.find((c) => c.id === 'recall');
+  for (const st of ch.sets) assert.deepEqual([...st.bank].sort(), st.items.map((x) => x.answer).sort());
+  assert.ok(ch.sets.some((st) => st.bank.join() !== st.items.map((x) => x.answer).join()), 'the box is mixed up');
+});
+
+test('every one of the word packs gives a workbook with answers, and no workbook spells the divine name', () => {
+  assert.equal(PACKS.packs.length, 146);
+  for (const p of PACKS.packs) {
+    const wb = buildPackWorkbook(p, packWords(p.id));
+    assert.ok(wb.chapters.length >= 3 && wb.key.length >= 2, `${p.id}: ${describe(wb)}`);
+    assert.doesNotMatch(strip(JSON.stringify(wb)), /יהוה/, p.id);
+  }
+  const topics = packTopics(PACKS);
+  assert.equal(topics.reduce((n, t) => n + t.packs.length, 0), 146);
+  assert.ok(topics.every((t) => /^[A-Z]/.test(t.label) && !t.label.includes('-')), 'topics have plain names');
+});
+
+test('verb tables: every form asked is the form in the table file, and the dictionary form is given, not asked', () => {
+  const conj = j('roots/conjugations.json');
+  const wb = buildVerbWorkbook(conj);
+  const ch = wb.chapters[0];
+  assert.equal(ch.verbs.length, Object.keys(conj.verbs).length);
+  for (const v of ch.verbs) {
+    const src = conj.verbs[v.id];
+    const asked = v.tenses.flatMap((t) => t.rows.map((r) => r.answer));
+    const all = ['past', 'present', 'future', 'imperative'].flatMap((t) => Object.entries(src[t] || {}).filter(([k]) => !(t === 'past' && k === '3ms')).map(([, he]) => he));
+    assert.deepEqual(asked.slice().sort(), all.slice().sort(), v.en);
+    assert.equal(v.he, src.he);
+  }
+  assert.match(wb.about, /not yet checked by a Hebrew teacher/);
+  assert.equal(buildVerbWorkbook(conj, { ids: Object.keys(conj.verbs).slice(0, 6) }).chapters[0].verbs.length, 6);
+});
+
+test('conversations: the order key puts the lines back as written; each pair asks for the other form', () => {
+  const dlg = j('curriculum/dialogues.json'), gp = j('curriculum/gender-pairs.json');
+  const wb = buildSpeakingWorkbook(dlg, gp);
+  const ch = wb.chapters.find((c) => c.id === 'lines');
+  for (const d of ch.dialogues) {
+    const src = dlg.dialogues.find((x) => x.id === d.id).lines;
+    assert.deepEqual(d.order.slice().sort((a, b) => a.at - b.at).map((o) => o.he), src.map((l) => l.he), d.id);
+    assert.ok(d.order.some((o, i) => o.at !== i + 1), `${d.id} is printed mixed up`);
+  }
+  const pairs = wb.chapters.find((c) => c.id === 'pairs');
+  assert.ok(pairs.items.length >= 10);
+  for (const x of pairs.items) assert.notEqual(x.given, x.answer, x.en);
+});
+
+test('the workbooks hold at least 21 times what they held before 28 Nov 2026', () => {
+  // Before: 723 answers across the ten belt workbooks plus 819 across the 63 book companions, each book counted once = 1,542
+  // (the same exerciseCount rule, run on the model as it was).
+  const BEFORE = 1542;
+  let now = 0;
+  for (const b of BELTS) now += exerciseCount(buildWorkbook(b.id, { ...SRC, chapters: CHAPTERS.map((c) => c.id).filter((c) => c !== 'books') }));
+  now += exerciseCount(buildWorkbook('white', { ...SRC, chapters: ['books'], bookIds: 'all' }));
+  for (const p of PACKS.packs) now += exerciseCount(buildPackWorkbook(p, packWords(p.id)));
+  now += exerciseCount(buildVerbWorkbook(j('roots/conjugations.json')));
+  now += exerciseCount(buildSpeakingWorkbook(j('curriculum/dialogues.json'), j('curriculum/gender-pairs.json')));
+  assert.ok(now >= 21 * BEFORE, `${now} answers now, ${BEFORE} before: ${(now / BEFORE).toFixed(1)} times`);
+  assert.equal(KINDS.length, 4);
+  assert.ok(WORD_CHAPTERS.every((c) => CHAPTERS.some((x) => x.id === c)));
+  // every chapter a workbook can hold is counted and described
+  const one = wordChapters([{ he: 'שָׁלוֹם', en: 'peace', raw: 'שָׁלוֹם' }, { he: 'בַּיִת', en: 'house', raw: 'בַּיִת' }], new Set(WORD_CHAPTERS), 't');
+  assert.deepEqual(one.chapters.map((c) => c.id), ['build', 'match', 'missing', 'recall', 'copy']);
 });

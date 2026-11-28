@@ -90,8 +90,8 @@ export const MILESTONE_BADGES = Object.freeze([
     category: 'milestones',
     section: 'mastery',
     name: 'First Steps',
-    requirement: 'The streak record shows a completed study day on this device: a day with at least 5 engaged minutes, counted by the streak engine.',
-    lockedText: 'Locked. Finish a study day: 5 engaged minutes makes the day count. Home shows the streak.',
+    requirement: 'The streak record shows a completed study day on this device: a day with 5 minutes of study or a passed lesson, counted by the streak engine.',
+    lockedText: 'Locked. Finish a study day: 5 minutes of study or one passed lesson makes the day count. Home shows the streak.',
   },
   {
     id: 'goal-met',
@@ -179,7 +179,7 @@ export const MILESTONE_BADGES = Object.freeze([
     section: 'mastery',
     name: 'Early Bird',
     requirement: 'A counted study day on this device began before 8 in the morning: the day-start stamp (the first app opening of that day) is before 8:00 and the streak engine counts that day as completed.',
-    lockedText: 'Locked. Start a study day before 8 AM and finish it: 5 engaged minutes makes the day count.',
+    lockedText: 'Locked. Start a study day before 8 AM and finish it: 5 minutes of study or one passed lesson makes the day count.',
   },
   {
     id: 'night-owl',
@@ -187,7 +187,7 @@ export const MILESTONE_BADGES = Object.freeze([
     section: 'mastery',
     name: 'Night Owl',
     requirement: 'A counted study day on this device began after 10 at night: the day-start stamp (the first app opening of that day) is 22:00 or later and the streak engine counts that day as completed.',
-    lockedText: 'Locked. Start a study day at 10 PM or later and finish it: 5 engaged minutes makes the day count.',
+    lockedText: 'Locked. Start a study day at 10 PM or later and finish it: 5 minutes of study or one passed lesson makes the day count.',
   },
   {
     id: 'root-digger',

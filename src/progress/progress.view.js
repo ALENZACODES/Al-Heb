@@ -138,11 +138,12 @@ export async function mount(root, ctx) {
     // 1b. games (25 Nov 2026 audit: Progress showed no game data at all). Same played / mastered rule and ledger as the Games
     // Library (src/games/scores.js), loaded on demand so the page does not wait for the game catalogue.
     const gamesSlot = h('section', { class: 'card', 'aria-labelledby': 'pg-h-games' }, h('h2', { id: 'pg-h-games' }, 'Games'), h('p', { class: 'small muted' }, 'Loading your game scores...'));
-    Promise.all([import('../games/library.catalog.js'), import('../games/scores.js')]).then(([cat, sc]) => {
+    Promise.all([import('../games/library.catalog.js'), import('../games/scores.js'), import('../lib/learner.js')]).then(([cat, sc, lr]) => {
       if (!alive) return;
-      const list = cat.allGames(); let led = {}; try { led = store.get(sc.SCORES_KEY) || {}; } catch { led = {}; }
-      const rows = list.map((g) => ({ g, st: sc.readGameState(store, g.id, led) })).filter((x) => x.st.played);
-      const mastered = rows.filter((x) => x.st.mastered).length, plays = rows.reduce((n, x) => n + x.st.plays, 0);
+      // One record for the games (src/lib/learner.js gamesRecord): the same played and mastered counts as the Games Library.
+      const list = cat.allGames(), rec = lr.gamesRecord(store, list), led = rec.ledger;
+      const rows = list.map((g) => ({ g, st: rec.states[g.id] })).filter((x) => x.st.played);
+      const mastered = rec.mastered, plays = rec.rounds;
       const recent = rows.filter((x) => led[x.g.id]?.lastAt).sort((a, b) => led[b.g.id].lastAt - led[a.g.id].lastAt).slice(0, 5);
       gamesSlot.replaceChildren(h('h2', { id: 'pg-h-games' }, 'Games'),
         rows.length ? h('p', {}, `${plural(rows.length, 'game', 'games')} played of ${list.length}, ${mastered} mastered, ${plural(plays, 'round', 'rounds')} in all.`)

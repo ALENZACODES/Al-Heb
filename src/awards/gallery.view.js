@@ -5,6 +5,7 @@
 // and stays wherever no approved picture resolves. Certificate artwork: none yet.
 import { h } from '../shell/ui.js';
 import { count, SCOPE, readCounts } from '../lib/counts.js';
+import { arcadeBadges } from '../lib/learner.js';
 import { load, save } from '../retention/state.js';
 import { grantMysteries, mysteryView } from '../retention/xp.js';
 import { GAME_STORE_KEYS } from './observe.js';
@@ -337,7 +338,7 @@ export async function mount(root, ctx) {
     h('p', { id: 'award-count', 'data-earned': String(rows.filter((r) => r.state === 'earned').length) }, `${count(rows.filter((r) => r.state === 'earned').length, 'badge')} earned. Counted: ${SCOPE.badges}.`),
     // Game badges live in the arcade's own record; say how many, here too, so the two counters never look like they disagree
     // (25 Nov 2026 audit: arcade badges, Awards and the Games Library each showed a different count).
-    (() => { let n = 0; try { n = Number(ctx?.store?.get?.('games.arcade.v1')?.totalBadges) || 0; } catch { n = 0; } return h('p', { id: 'award-game-badges', 'data-game-badges': String(n) }, `Plus ${count(n, 'game badge')} from the arcade games (perfect rounds, fast rounds and streaks), counted on the `, h('a', { href: '#/games' }, 'Games page'), '. Played and mastered games are counted on the ', h('a', { href: '#/game-library' }, 'Games Library'), ' and on ', h('a', { href: '#/progress' }, 'Progress'), ', from the same record.'); })(),
+    (() => { const n = arcadeBadges(ctx?.store); return h('p', { id: 'award-game-badges', 'data-game-badges': String(n) }, `Plus ${count(n, 'game badge')} from the arcade games (perfect rounds, fast rounds and streaks), counted on the `, h('a', { href: '#/games' }, 'Games page'), '. Played and mastered games are counted on the ', h('a', { href: '#/game-library' }, 'Games Library'), ' and on ', h('a', { href: '#/progress' }, 'Progress'), ', from the same record.'); })(),
     // The fine print stays on the page, one tap away, so the first screen is the awards themselves (28 Nov 2026: four paragraphs of
     // caveats came before any award).
     h('details', { class: 'aw-about' }, h('summary', {}, 'How awards are decided'),

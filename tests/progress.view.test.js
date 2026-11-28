@@ -238,5 +238,5 @@ test('F8 ring: Progress shows the same service ring as the Service page, for the
 
 test('Progress has a Games card built from the same played / mastered ledger as the Games Library (25 Nov audit)', () => {
   const src = readFileSync(new URL('../src/progress/progress.view.js', import.meta.url), 'utf8');
-  assert.match(src, /aria-labelledby': 'pg-h-games'/); assert.match(src, /sc\.readGameState\(store, g\.id, led\)/);
+  assert.match(src, /aria-labelledby': 'pg-h-games'/); assert.match(src, /lr\.gamesRecord\(store, list\)/); // src/lib/learner.js: the one games record (tests/learner.record.test.js checks the printed numbers)
 });

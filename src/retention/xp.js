@@ -66,6 +66,23 @@ export function lessonPayout(rec, { awardId, accuracy = 0, maxCombo = 0, now = D
   return { rec: r, xp: paid, parts, gems: r.gems.balance - gemsBefore, goalCrossed, first, duplicate: false };
 }
 
+/**
+ * Pay the lesson XP that is owed: lessons first finished today (curriculum.progress, the fact) with no XP award yet. This is how a
+ * finish is still counted when its end card was never seen by the rewards code (the page was closed on it, or the lesson ended
+ * before that code had loaded). Base XP only: accuracy and combo bonuses belong to a finish that was watched.
+ * @param {object} rec retention record @param {string[]} owed lesson ids (src/lib/learner.js owedToday)
+ * @returns {{rec:object, paid:string[], xp:number, gems:number}}
+ */
+export function reconcileLessons(rec, owed, now = Date.now()) {
+  let r = rec, xp = 0; const paid = [], day = dayKey(now), gemsBefore = rec.gems.balance;
+  for (const id of Array.isArray(owed) ? owed : []) {
+    const out = lessonPayout(r, { awardId: `recon|${id}|${day}`, accuracy: 0, maxCombo: 0, now });
+    if (out.duplicate) continue;
+    r = out.rec; xp += out.xp; paid.push(id);
+  }
+  return { rec: r, paid, xp, gems: r.gems.balance - gemsBefore };
+}
+
 /** A lesson pays at most this many times a day (re-doing the same lesson over and over is practice, not a way to mint XP). */
 export const LESSON_PAYS_PER_DAY = 2;
 export const SAME_FINISH_MS = 60000;

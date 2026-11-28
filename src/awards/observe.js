@@ -227,7 +227,9 @@ export function observeStreak(store, now) {
     last: proj.last,
     doneDates: rec.doneDates,
     goalMinutes,
-    goalMet: proj.todaySeconds >= goalMinutes * 60,
+    // Measured study time only, the same seconds the header ring shows (src/lib/counts.js minutesToday). todaySeconds is raised to
+    // five minutes when a passed lesson completes the day, so it said "daily goal reached" beside a header still at 1 of 5 minutes.
+    goalMet: (proj.activeSeconds ?? proj.todaySeconds) >= goalMinutes * 60,
     readError,
   };
 }

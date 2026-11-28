@@ -57,7 +57,7 @@ export async function mount(root, ctx) {
       ? h('ul', { class: 'credits', 'aria-label': 'Workbook PDFs' }, ...files.map((f) => h('li', {},
           h('strong', {}, `${LABEL[f.script] ?? f.script}, ${f.paper}${f.mnemonics ? ', with memory hooks' : ''}`),
           h('span', { class: 'block muted' }, `${count(f.pages, 'page')}, ${mb(f.bytes)}`),
-          h('a', { class: 'btn', href: new URL('../../assets/workbook/' + f.pdf, import.meta.url).href, download: f.pdf, 'aria-label': `Download PDF: ${LABEL[f.script] ?? f.script} workbook, ${f.paper}${f.mnemonics ? ', with memory hooks' : ''}` }, 'Download PDF'))))
+          h('a', { class: 'btn', href: new URL('../../assets/workbook/' + f.pdf, import.meta.url).href, download: String(f.pdf).replace(/^alef-/, 'aleph-'), 'aria-label': `Download PDF: ${LABEL[f.script] ?? f.script} workbook, ${f.paper}${f.mnemonics ? ', with memory hooks' : ''}` }, 'Download PDF'))))
       : h('p', { class: 'muted' }, 'No workbook files are listed in this build.'),
       m?.fonts ? h('p', { class: 'muted' }, 'Fonts: ' + m.fonts + '.') : '',
       h('p', { class: 'muted' }, 'These are large files and are not saved for offline use automatically. Download them while you are online.'));

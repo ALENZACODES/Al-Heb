@@ -16,7 +16,7 @@ const blockJ = [
   { id: 'J-0001', kind: 'word-object', set: 'j_vocab_x', key: 'h0000aaaa', width: '1024', height: '1024', alt: 'Flat illustration for the Hebrew word meaning "cup".' },
   { id: 'J-0002', kind: 'festival-scene', set: 'j_festival_purim', key: 'I-03', width: '1792', height: '1024', alt: 'A Purim table.' },
 ];
-const altText = { 'L01_alef_print_mnemonic': 'Ox head shaped like Alef.', 'BG_cafe': 'A cafe terrace.' };
+const altText = { 'L01_alef_print_mnemonic': 'Ox head shaped like Aleph.', 'BG_cafe': 'A cafe terrace.' };
 const edges = { L01_alef_print_mnemonic: [800, 1254], L01_alef_print_ari: [800], V01_kamatz_keyword: [800, 1254], VOC_cafe_02: [800, 1254], 'J-0001': [800, 1254], 'I-07-img1': [800, 1254], 'J-0002': [800, 1254], BG_cafe: [800, 1254] };
 const index = JSON.parse(JSON.stringify(buildIndexFrom({ manifest, blockJ, inter, altText, edges })));
 const mk = (approvals, extra = {}) => createImageResolver({ index, approvals: { approvals }, ...extra });
@@ -33,7 +33,7 @@ test('rejected is hidden too; approved shows with src, alt, aspect, dimensions',
   const r = mk(all).resolve('letter', 'alef');
   assert.equal(r.approved, true); assert.equal(r.id, 'L01_alef_print_mnemonic');
   assert.equal(r.src, 'assets/img/gen/L01_alef_print_mnemonic.800.webp');
-  assert.equal(r.alt, 'Ox head shaped like Alef.'); assert.equal(r.aspect, '1:1'); assert.deepEqual([r.width, r.height], [800, 800]);
+  assert.equal(r.alt, 'Ox head shaped like Aleph.'); assert.equal(r.aspect, '1:1'); assert.deepEqual([r.width, r.height], [800, 800]);
 });
 
 test('every kind resolves when approved, alt always non-empty (synthesised when the manifest has none)', () => {

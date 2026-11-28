@@ -73,8 +73,8 @@ export function deriveBeginnerRubric(lessonsFile, beltsFile) {
           id: 'letter:' + id,
           kind: 'letter',
           lessonIds: [lesson.id],
-          label: 'Letter ' + id,
-          requirement: `A checked question on the name or sound of ${id}, scored by the assessment. Marking lesson ${lesson.id} complete does not count, including when answers were wrong.`,
+          label: 'Letter ' + String(id).replace(/^alef$/, 'aleph'),
+          requirement: `A checked question on the name or sound of ${String(id).replace(/^alef$/, 'aleph')}, scored by the assessment. Marking lesson ${lesson.id} complete does not count, including when answers were wrong.`,
         });
         letterSeen.set(id, row);
         items.push(row);

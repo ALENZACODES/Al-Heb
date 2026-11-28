@@ -173,7 +173,7 @@ export function placeOptions(options, answer, rand) { const o = shuffled(options
  * Sound tokens a letter can make in a tradition, read from its consonants.json record (ipa and english, every dagesh/dot variant).
  * Bracketed IPA symbols are split on "~"/"/" and stripped of diacritics; community footnotes in plain parentheses are dropped,
  * but a parenthesis that itself starts with a bracket (e.g. "([p] with dagesh)") is kept. "silent" and "glottal" in the English
- * line become the tokens "0" and "?" so alef, ayin and a word-final he fall into one silent class. The English line itself is
+ * line become the tokens "0" and "?" so aleph, ayin and a word-final he fall into one silent class. The English line itself is
  * a token too, so two letters read out with the same words always clash even when the IPA has no brackets.
  * @returns {Set<string>}
  */

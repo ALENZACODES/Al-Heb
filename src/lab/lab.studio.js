@@ -256,10 +256,10 @@ export function rootForgeNextOk(spelling, soFar, ch) {
   return spelling[soFar.length] === ch;
 }
 
-/** Letter Sequence: the next letter in a real alef-bet pattern (forward, backward, or skip). */
+/** Letter Sequence: the next letter in a real aleph-bet pattern (forward, backward, or skip). */
 export function letterSequencePuzzle(letters, level, rnd = Math.random) {
   const alef = letters.filter((l) => !l.isFinal).slice().sort((a, b) => a.gematria - b.gematria);
-  // 22-letter order by gematria (1,2,3...10,20,...) matches alef-bet order.
+  // 22-letter order by gematria (1,2,3...10,20,...) matches aleph-bet order.
   const kinds = level <= 2 ? ['next'] : level <= 5 ? ['next', 'skip2'] : level <= 8 ? ['next', 'skip2', 'back'] : ['next', 'skip2', 'skip3', 'back'];
   const kind = kinds[randInt(rnd, kinds.length)];
   const stepN = kind === 'back' ? -1 : kind === 'skip2' ? 2 : kind === 'skip3' ? 3 : 1;
@@ -275,15 +275,15 @@ export function letterSequencePuzzle(letters, level, rnd = Math.random) {
     const shown = alef.slice(s, s + shownN);
     const answer = alef[s + shownN];
     const opts = choices(answer, alef.filter((l) => l.id !== answer.id).concat([answer]), 4, rnd, (a, b) => a.id === b.id);
-    return { kind: 'next', shown, answer, choices: opts, step: 1, hint: 'the next letter of the alef-bet' };
+    return { kind: 'next', shown, answer, choices: opts, step: 1, hint: 'the next letter of the aleph-bet' };
   }
   const shown = idx.slice(0, shownN).map((i) => alef[i]);
   const answer = alef[idx[shownN]];
   const opts = choices(answer, alef, 4, rnd, (a, b) => a.id === b.id);
-  const hint = kind === 'back' ? 'the previous letter of the alef-bet'
-    : kind === 'skip2' ? 'every second letter of the alef-bet'
-    : kind === 'skip3' ? 'every third letter of the alef-bet'
-    : 'the next letter of the alef-bet';
+  const hint = kind === 'back' ? 'the previous letter of the aleph-bet'
+    : kind === 'skip2' ? 'every second letter of the aleph-bet'
+    : kind === 'skip3' ? 'every third letter of the aleph-bet'
+    : 'the next letter of the aleph-bet';
   return { kind, shown, answer, choices: opts, step: stepN, hint: level <= 6 ? hint : 'the same pattern' };
 }
 

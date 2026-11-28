@@ -195,8 +195,8 @@ export function renderWord(he, ctx) {
   const raw = syllabifyWord(w, { translit: false, shvaClassifier: byPosition, exceptions: {}, readDivineName: true });
   const letters = raw.flatMap((s) => s.letters);
   letters.forEach((e, i) => { if (katanAt.has(i) && e.vowel === 'kamatz') e.katan = true; });
-  // syllabify.js reads a vav-cholam / shuruk after a SILENT alef as a consonant (מְאוֹד -> me.vod); the vav is a vowel
-  // letter for the alef (transliterate.js already reads it so). Repair, then regroup syllables (a vocalic letter
+  // syllabify.js reads a vav-cholam / shuruk after a SILENT aleph as a consonant (מְאוֹד -> me.vod); the vav is a vowel
+  // letter for the aleph (transliterate.js already reads it so). Repair, then regroup syllables (a vocalic letter
   // starts a syllable, exactly syllabify's rule), and merge a vowel-less first syllable (X1 שְׁתַּיִם) into the next.
   for (let i = 1; i < letters.length - 1; i++) {
     const a = letters[i]; const v = letters[i + 1];
@@ -292,7 +292,7 @@ export function renderWord(he, ctx) {
   }
   const stressFor = { israeli: isr, sephardi: { ...isr }, ashkenazi: ash };
 
-  // --- Ashkenazi final-syllable reduction: unstressed open final syllable written kamatz + he (or silent alef) -> [ə]
+  // --- Ashkenazi final-syllable reduction: unstressed open final syllable written kamatz + he (or silent aleph) -> [ə]
   const lastHead = headOf(syls[n - 1]);
   const lastLetter = syls[n - 1].letters[syls[n - 1].letters.length - 1];
   const ashReduce = n > 1 && ash.index !== n - 1 && lastHead.vowel === 'kamatz' && !lastHead.katan && isOpen(syls[n - 1])

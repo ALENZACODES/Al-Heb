@@ -1,7 +1,7 @@
 /**
  * Minute One: pure helpers, no DOM.
  *  - the first-run record (firstwin.v1: motivation, level, minutes, promise date) and the finish beats, unchanged;
- *  - the word builder (2026-11-07): a letter tray with the whole alef-bet, matching against data/firstday/buildable-words.json,
+ *  - the word builder (2026-11-07): a letter tray with the whole aleph-bet, matching against data/firstday/buildable-words.json,
  *    hints for a dead end, progressive unlocking of letters, and the "words built" tally under firstday.builder.v1.
  *
  * Matching rule: the tray has no vowel marks, so a word is recognised by its LETTERS ONLY (the pointed form is then shown and
@@ -120,7 +120,7 @@ export const FINISH_BEATS = Object.freeze([
 // Word builder
 // ---------------------------------------------------------------------------------------------------------------------------
 
-/** The 22 letters in alef-bet order (ids are the letter clip ids under audio/{m,f}/israeli/letter/), with the final forms. */
+/** The 22 letters in aleph-bet order (ids are the letter clip ids under audio/{m,f}/israeli/letter/), with the final forms. */
 export const ALEF_BET = Object.freeze([
   { id: 'alef', he: 'א', name: 'Aleph' }, { id: 'bet', he: 'ב', name: 'Bet' }, { id: 'gimel', he: 'ג', name: 'Gimel' },
   { id: 'dalet', he: 'ד', name: 'Dalet' }, { id: 'he', he: 'ה', name: 'He' }, { id: 'vav', he: 'ו', name: 'Vav' },
@@ -200,7 +200,7 @@ export function evaluate(index, letters) {
 export const STARTER_BARE = Object.freeze(['אבא', 'אמא', 'שלום', 'טוב', 'מים', 'ספר', 'ילד', 'לחם', 'בית', 'תודה']);
 /** Letters by how often they occur in the buildable words (the order more letters are unlocked in). */
 export const UNLOCK_ORDER = Object.freeze(['י', 'ה', 'ר', 'ו', 'ל', 'א', 'מ', 'ש', 'ב', 'ח', 'ע', 'ת', 'נ', 'ד', 'ק', 'פ', 'כ', 'ס', 'ג', 'צ', 'ט', 'ז']);
-/** Each word built opens UNLOCK_STEP more letters; from FULL_AT words on, the whole alef-bet and the final forms. */
+/** Each word built opens UNLOCK_STEP more letters; from FULL_AT words on, the whole aleph-bet and the final forms. */
 export const UNLOCK_STEP = 3, FULL_AT = 6;
 
 const lettersOf = (words) => { const s = new Set(); for (const w of words || []) for (const c of foldFinals(w?.bare || '')) s.add(c); return s; };
@@ -240,7 +240,7 @@ export function suggestions(index, rec, n = 3) {
 /**
  * Which base letters the tray shows: the letters of the words suggested now (so a suggestion can always be built), of the words
  * already built, and UNLOCK_STEP more per word built; from FULL_AT words on, or when the learner asks for all letters, the whole
- * alef-bet. Returned in alef-bet order.
+ * aleph-bet. Returned in aleph-bet order.
  */
 export function unlockedLetters(rec, index, suggested, showAll = false) {
   const r = normalizeBuilder(rec);
@@ -252,7 +252,7 @@ export function unlockedLetters(rec, index, suggested, showAll = false) {
   return all.filter((c) => set.has(c));
 }
 
-/** Final forms are offered as tiles once the whole alef-bet is open (before that the screen writes them for the learner). */
+/** Final forms are offered as tiles once the whole aleph-bet is open (before that the screen writes them for the learner). */
 export const finalsShown = (rec, showAll = false) => showAll || normalizeBuilder(rec).count >= FULL_AT;
 
 /** The saved tally: words built on this device (ids, unique), when the last one was built. */

@@ -147,7 +147,9 @@ export function buildIndexFrom({ manifest = [], blockJ = [], inter = [], altText
   }
   const alts = new Map(); // first pass: choose alt text + prefix
   const split = (t) => { const i = t.indexOf('"'); const j = t.indexOf(': '); const k = i >= 0 && (j < 0 || i < j) ? i + 1 : j >= 0 ? j + 2 : 0; return [t.slice(0, k), t.slice(k)]; };
-  const altFor = (stem, r) => altText[stem] || r.alt || synthAlt(stem, r.set);
+  // On screen the first letter is always spelled Aleph; ids and older briefs spell it "alef".
+  const aleph = (t) => String(t).replace(/\balef\b/g, 'aleph').replace(/\bAlef\b/g, 'Aleph');
+  const altFor = (stem, r) => aleph(altText[stem] || r.alt || synthAlt(stem, r.set));
   const count = {};
   for (const [stem, r] of recs) { const a = altFor(stem, r); alts.set(stem, a); const p = split(a)[0]; if (p) count[p] = (count[p] || 0) + 1; }
   const prefixes = Object.keys(count).filter((p) => count[p] >= 3 && p.length >= 12).sort();

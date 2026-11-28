@@ -3,7 +3,7 @@
  * Splash שָׁלוֹם (0–3s) → ≤4 pre-lesson screens that change the next → the WORD BUILDER → finish: gratitude → words LARGE →
  * accuracy/time → Day-1 streak (sole haptic) → share → Zeigarnik → Save (Create profile | Later equal) → personalise.
  *
- * The builder (2026-11-07): a letter tray with the whole alef-bet, opened a few letters at a time (progressive depth: the first
+ * The builder (2026-11-07): a letter tray with the whole aleph-bet, opened a few letters at a time (progressive depth: the first
  * screen shows only the letters of three suggested 3-4 letter words; each word built opens more; "All letters" is one tap away).
  * Tap a tile or use the keyboard (Hebrew letter keys, Backspace, Enter); the motor rule (tests/motor.test.js) allows no dragging
  * anywhere in the app. A word is recognised by its letters against
@@ -191,7 +191,7 @@ export async function mount(root, ctx) {
     builder = recordBuilt(builder, word, nowISO());
     try { store.set(BUILDER_KEY, builder); } catch { /* best effort: the word still shows and plays */ }
     aim = null;
-    const opened = builder.count > prev && builder.count < FULL_AT ? ' More letters are open.' : builder.count === FULL_AT && prev < FULL_AT ? ' The whole alef-bet is open now.' : '';
+    const opened = builder.count > prev && builder.count < FULL_AT ? ' More letters are open.' : builder.count === FULL_AT && prev < FULL_AT ? ' The whole aleph-bet is open now.' : '';
     statusMsg = `You built ${word.he} — ${word.translit}, “${word.en}”.${finalNote ? ' ' + finalNote : ''}${opened}`;
     render();
     sayWord(word);

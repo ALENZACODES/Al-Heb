@@ -17,7 +17,8 @@ export const KIND_TITLES = Object.freeze([
   ['asset', 'Scenes and Stories', 'Story scenes, places in Israel, the little books and the game worlds.'],
 ]);
 const PAGE = 60;      // pictures drawn at once in a search or an opened set
-const nice = (s) => String(s || '').replace(/[-_]+/g, ' ').replace(/\s+/g, ' ').trim().replace(/^./, (c) => c.toUpperCase());
+// Names here are built from file ids, where the first letter is spelled "alef"; on screen it is always Aleph.
+const nice = (s) => String(s || '').replace(/[-_]+/g, ' ').replace(/\s+/g, ' ').trim().replace(/\balef\b/gi, 'aleph').replace(/^./, (c) => c.toUpperCase());
 
 /**
  * Pure: the index (data/img/index.json) as sets ready to draw. Word pictures become one set.

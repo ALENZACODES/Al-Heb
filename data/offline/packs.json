@@ -44,7 +44,7 @@
     ],
     [
      "data/curriculum/hints.json",
-     2080,
+     2081,
      1
     ],
     [
@@ -84,7 +84,7 @@
     ],
     [
      "data/letters/letters.json",
-     200160,
+     200161,
      1
     ],
     [
@@ -94,17 +94,17 @@
     ],
     [
      "data/letters/mnemonics.json",
-     29336,
+     29338,
      1
     ],
     [
      "data/pronunciation/consonants.json",
-     36873,
+     36877,
      1
     ],
     [
      "data/pronunciation/niqqud.json",
-     23181,
+     23182,
      1
     ],
     [
@@ -199,7 +199,7 @@
     ],
     [
      "src/curriculum/exercises.session.js",
-     24525,
+     24526,
      1
     ],
     [
@@ -429,7 +429,7 @@
     ],
     [
      "src/pronunciation/shva.js",
-     8367,
+     8369,
      1
     ],
     [
@@ -791,7 +791,7 @@
     ],
     [
      "src/pronunciation/shva.js",
-     8367,
+     8369,
      1
     ],
     [
@@ -903,7 +903,7 @@
     ],
     [
      "data/curriculum/hints.json",
-     2080,
+     2081,
      1
     ],
     [
@@ -923,7 +923,7 @@
     ],
     [
      "data/letters/letters.json",
-     200160,
+     200161,
      1
     ],
     [
@@ -933,17 +933,17 @@
     ],
     [
      "data/letters/mnemonics.json",
-     29336,
+     29338,
      1
     ],
     [
      "data/pronunciation/consonants.json",
-     36873,
+     36877,
      1
     ],
     [
      "data/pronunciation/niqqud.json",
-     23181,
+     23182,
      1
     ],
     [
@@ -1008,7 +1008,7 @@
     ],
     [
      "src/curriculum/exercises.session.js",
-     24525,
+     24526,
      1
     ],
     [
@@ -1158,7 +1158,7 @@
     ],
     [
      "src/pronunciation/shva.js",
-     8367,
+     8369,
      1
     ],
     [
@@ -1267,7 +1267,7 @@
  "letterPictures": {
   "alef": [
    "assets/letters/morph/alef.svg",
-   4870,
+   4871,
    1
   ],
   "ayin": [

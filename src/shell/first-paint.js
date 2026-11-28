@@ -12,7 +12,7 @@
     var id = hash.slice('/letters/'.length);
     var L = roster[id];
     if (L) { title = L.name; glyph = L.he; }
-    else title = 'Letter ' + id;
+    else title = 'Letter ' + (id === 'alef' ? 'aleph' : id);
   } else return;
   var h1 = document.createElement('h1');
   h1.id = 'view-title';

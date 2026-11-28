@@ -123,7 +123,9 @@ export function buildAltText(prov, slots = loadSlots(), jRows = [...loadBlockJ()
   for (const s of slots) out[s.id] = interAltText(s);
   for (const r of jRows) out[r.id] = blockJAlt(r);
   for (const r of run3Rows) out[r.id] = run3Alt(r);
-  return Object.fromEntries(Object.entries(out).sort(([a], [b]) => a.localeCompare(b)));
+  // On screen the first letter is always spelled Aleph; ids and older briefs spell it "alef".
+  const aleph = (t) => String(t).replace(/\balef\b/g, 'aleph').replace(/\bAlef\b/g, 'Aleph');
+  return Object.fromEntries(Object.entries(out).sort(([a], [b]) => a.localeCompare(b)).map(([id, t]) => [id, aleph(t)]));
 }
 
 /** Writes the map into the manifest, keeping every other field. Returns the count. */

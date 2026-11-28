@@ -27,7 +27,7 @@ const CHECK = {
   'ipa-differs-from-words.json': 'rule IPA differs from the older words.json ipa',
   'words-ipa-syllable-count-differs': 'older words.json ipa could not be aligned',
   'vav-cholam-consonantal': 'vav read as consonant + o: confirm',
-  'alef-vav-mater-repaired': 'vav after alef read as a vowel letter: confirm',
+  'alef-vav-mater-repaired': 'vav after aleph read as a vowel letter: confirm',
   'kamatz-katan-before-chataf': 'kamatz read as o by rule: confirm',
   'kamatz-katan-list': 'kamatz katan (o) from the short list: confirm',
   'he-patach-no-mappiq': 'final he with patach read with sounded he: confirm',

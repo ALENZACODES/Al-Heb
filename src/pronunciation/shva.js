@@ -24,7 +24,7 @@
 //   T3 shva under the consonant after the prefixes כַּ מִ שֶׁ בַּ לַ הַ -> na, and after
 //      conjunctive shuruk וּ -> nach "for most scholars" (needs morphology / a lexicon,
 //      otherwise מִצְוֹת would wrongly get a vocal shva)
-//   T4 HebrewPod101 heuristic "second letter alef / heh / ayin -> short e"
+//   T4 HebrewPod101 heuristic "second letter aleph / heh / ayin -> short e"
 //   T5 colloquial Israeli shva realisation (zman, g'dola) beyond the small
 //      sonorant heuristic in transliterate.js; no corpus data exists in our notes.
 
@@ -52,7 +52,7 @@ export const SHVA_RULES = [
   { id: 'T1', level: 2, status: 'todo', text: 'Shva between two marked accents is vocal (עִירְךָ).', source: 'Sefaria sheet 626927' },
   { id: 'T2', level: 2, status: 'todo', text: 'Shva after a letter carrying a trope is vocal (conflicts with L3 reading; unresolved).', source: 'Sefaria sheet 626927' },
   { id: 'T3', level: 2, status: 'todo', text: 'Shva after the prefixes כַּ מִ שֶׁ בַּ לַ הַ is vocal; after conjunctive וּ most scholars say silent. Needs morphology.', source: 'Sefaria sheet 626927' },
-  { id: 'T4', level: 1, status: 'todo', text: 'If the second letter is alef, heh or ayin the shva is pronounced as a short e.', source: 'HebrewPod101 (heuristic)' },
+  { id: 'T4', level: 1, status: 'todo', text: 'If the second letter is aleph, heh or ayin the shva is pronounced as a short e.', source: 'HebrewPod101 (heuristic)' },
   { id: 'T5', level: 1, status: 'todo', text: 'Colloquial Israeli realisation (z\'man, g\'dola): no corpus data in our notes.', source: 'Wikipedia: Modern Hebrew phonology (qualitative only)' },
 ];
 

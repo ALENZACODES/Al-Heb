@@ -1,5 +1,5 @@
 // Silent Helpers: some letters in a pointed word are not said as consonants. A vav can carry the o or u vowel (וֹ וּ), a
-// yod can follow an i or e without a sound of its own, and a final he or a bare alef is silent. Tap every helper.
+// yod can follow an i or e without a sound of its own, and a final he or a bare aleph is silent. Tap every helper.
 // Real words from the app's word list; the rule set is g1-core.js helperTargets (words it does not cover are left out).
 import { mountArcade } from './arcade.js';
 import { helperTargets, shortEn, shuffle, letterClusters } from './g1-core.js';
@@ -17,17 +17,17 @@ export const KIND_SAY = Object.freeze({
   'vav-u': 'this vav is the u vowel (shuruk), not a v',
   yod: 'this yod only lengthens the vowel before it',
   he: 'a he at the end of a word with no vowel is silent',
-  alef: 'an alef with no vowel of its own is silent',
+  alef: 'an aleph with no vowel of its own is silent',
 });
 
 const spec = {
   id: 'g1-helpers', title: 'Silent Helpers', titleHe: 'סָמוּי',
-  blurb: 'Some letters work behind the scenes. A vav can be the o or u vowel, a yod can sit after an i or e without a sound, and a he at the end of a word or an alef with no vowel is silent. Find every helper: the letters you do not say as a consonant.',
+  blurb: 'Some letters work behind the scenes. A vav can be the o or u vowel, a yod can sit after an i or e without a sound, and a he at the end of a word or an aleph with no vowel is silent. Find every helper: the letters you do not say as a consonant.',
   howTo: ['Tap each letter you would not say as a consonant.', 'A wrong letter costs a point; a right one tells you what kind of helper it is.', 'When you have found them all, press All Found.', 'From level 4 some words have no helpers at all.'],
   levels: [
     { name: 'Vav helpers', kinds: ['vav-o', 'vav-u'], none: false, count: 8 },
     { name: 'Vav and yod', kinds: ['vav-o', 'vav-u', 'yod'], none: false, count: 8 },
-    { name: 'Silent he and alef', kinds: ['vav-o', 'vav-u', 'yod', 'he', 'alef'], none: false, count: 10 },
+    { name: 'Silent he and aleph', kinds: ['vav-o', 'vav-u', 'yod', 'he', 'alef'], none: false, count: 10 },
     { name: 'Some have none', kinds: ['vav-o', 'vav-u', 'yod', 'he', 'alef'], none: true, count: 10 },
     { name: 'Longer words', kinds: ['vav-o', 'vav-u', 'yod', 'he', 'alef'], none: true, count: 12, minLen: 4 },
   ],

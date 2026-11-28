@@ -325,7 +325,7 @@ async function show(match, ctxBase, { quiet = false } = {}) {
   if (route.name === 'letter' && params?.id && token === navToken) { // "Letter Bet - Aleph" rather than a generic title; falls back to the id, then to the route title
     let nm = '';
     try { const L = await (await fetch(new URL('../data/letters/letters.json', import.meta.url))).json(); nm = (Array.isArray(L) ? L : L.letters || []).find((x) => x.id === params.id)?.name || ''; } catch { /* keep the generic title */ }
-    if (token === navToken) document.title = `${route.title} ${nm || params.id.charAt(0).toUpperCase() + params.id.slice(1)} - Aleph`;
+    if (token === navToken) document.title = `${route.title} ${nm || (params.id === 'alef' ? 'Aleph' : params.id.charAt(0).toUpperCase() + params.id.slice(1))} - Aleph`;
   }
   // No preview note on pages: every page is presented as a finished part of Aleph.
   root.removeAttribute('aria-busy');

@@ -26,7 +26,7 @@ export function heldNodes(h, list) {
     out.push(h('details', { class: 'held-group', 'data-held-kind': k },
       h('summary', {}, `${KIND_TITLE[k] || k} (${items.length})`),
       h('ul', {}, ...items.map((x) => h('li', { 'data-held-path': x.path },
-        x.he ? h('span', { lang: 'he', dir: 'rtl', class: 'he' }, x.he) : null, x.he ? ' ' : null, x.en ? `${x.en}, ` : '', `${x.voiceName}'s voice`)))));
+        x.he ? h('span', { lang: 'he', dir: 'rtl', class: 'he' }, x.he) : null, x.he ? ' ' : null, x.en ? `${String(x.en).replace(/\bAlef\b/g, 'Aleph')}, ` : '', `${x.voiceName}'s voice`)))));
   }
   if (newer.length) {
     out.push(h('h3', {}, `Newer takes held back: ${plural(list.counts?.newerHeld ?? newer.length, 'prayer recording')}`), h('p', {}, NEWER_WHY),

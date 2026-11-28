@@ -28,7 +28,7 @@ export const SECTION_ROUTES = {
     'israel', 'israelsec', 'israelunits', 'israelunit', 'intermediate', 'intermediatelesson', 'practical', 'practicalunit', 'practicalpage', 'grammar', 'grammartopic', 'typing', 'classtrack', 'classtrackweek', 'classtrackmode',
     'soundgap', 'vowelboard', 'niqquddial', 'dottile', 'syllablechips', 'nikkud-fade', 'roots', 'gender-drill', 'scheduler', 'known-words',
     // Brain Lab (daily drills) and the Library (articles, letter videos), with their detail pages
-    'lab', 'labgame', 'library', 'libraryarticle',
+    'lab', 'labgame', 'library', 'libraryarticle', 'pictures',
     // Retention: weekly practice league and the streak-freeze shop
     'league', 'shop',
     // games hub and every game (owner 'games'), arcade included

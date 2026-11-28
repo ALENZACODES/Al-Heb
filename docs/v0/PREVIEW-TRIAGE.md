@@ -359,3 +359,4 @@ Home shows a backup reminder after three finished lessons (`docs/progress/BACKUP
 | `checkpoints` | keep | Checkpoint Tests (course lane): one per 10 lessons, lesson pass rule; opens the next block early, never marks lessons done. |
 | `benchmarks` | keep | Benchmark Map (course lane): the rank goals from belts.json with proven/unproven state; says the IJL list is not in the repo. |
 | `app-rules` | keep | How Hearts, Streaks, Minutes and Passing Work (course lane): the one rules page, built from the enforced constants; the Shop and Daily read from it. |
+| `pictures` | keep | Picture library (28 Nov): every picture the app shows, by set, with a search. Reads the same picture index as every other page; nothing new is drawn. |

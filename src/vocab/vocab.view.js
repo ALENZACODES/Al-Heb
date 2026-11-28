@@ -123,8 +123,10 @@ export function mount(root, ctx) {
   const modeBrowse = el('button', { type: 'button', class: 'btn', 'aria-pressed': 'true', onclick: () => setMode('browse') }, 'Browse');
   const modeReview = el('button', { type: 'button', class: 'btn', 'aria-pressed': 'false', onclick: () => setMode('review') }, 'Review');
   const modes = el('div', { class: 'vc-modes', role: 'group', 'aria-label': 'Vocabulary mode' }, modeBrowse, modeReview);
-  const scopeNote = el('p', { class: 'muted small', id: 'vc-scope' }, SCOPE_NOTE);
-  wrap.append(h1, scopeNote, notice, modes, audioNote, body, footer);
+  // The counting note sits under the list, one tap away: the first screen is the search box (28 Nov 2026: a paragraph of data
+  // counts came before it).
+  const scopeNote = el('details', { class: 'vc-about' }, el('summary', {}, 'About this word list'), el('p', { class: 'muted small', id: 'vc-scope' }, SCOPE_NOTE));
+  wrap.append(h1, notice, modes, audioNote, body, scopeNote, footer);
   root.append(wrap);
 
   /** @type {Record<string, any>} */

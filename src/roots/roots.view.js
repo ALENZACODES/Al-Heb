@@ -13,7 +13,7 @@ import { isAudioFree } from '../shell/audiofree.js';
 import { loadJson } from '../speak/loader.js';
 import { lookupClip, alternateClip, planIsExactFile, clipCaption, unavailableLine, CHECKING } from '../vocab/clips.js';
 import { loadFamilies, loadVerbs } from './loader.js';
-import { STORE_KEY, binyanName, BINYAN, verbTable, groupFamily, searchFamilies, searchVerbs, coverageText, buildQuiz, gradeAnswer, normalizeProgress, familyBadge } from './model.js';
+import { STORE_KEY, binyanName, BINYAN, verbTable, groupFamily, searchFamilies, searchVerbs, coverageText, buildQuiz, gradeAnswer, normalizeProgress, familyBadge, fullTable, FULL_TABLE_NOTE } from './model.js';
 import { SEVEN, binyanPage, binyanDrill, observationText, NO_SIGN, REVIEW_NOTE } from './binyanim.js';
 import { rootsCoverage } from '../lib/counts.js';
 
@@ -50,6 +50,33 @@ export function mount(root, ctx) {
     if (!clipPromise) clipPromise = loadJson('data/vocab/clip-lookup.json').then((j) => { clipLookup = j; return j; }).catch(() => { clipPromise = null; return null; });
     return clipPromise;
   };
+  // ---- full tables for the core verbs (data/roots/conjugations.json), loaded when a verb is first opened ----
+  let conj = ctx?.conjugations || null, conjPromise = null;
+  const ensureConj = () => {
+    if (conj) return Promise.resolve(conj);
+    if (!conjPromise) conjPromise = loadJson('data/roots/conjugations.json').then((j) => { conj = j; return j; }).catch(() => { conjPromise = null; return null; });
+    return conjPromise;
+  };
+  /** Every person of one verb, tense by tense, each row with its pronoun and a Listen button where a clip of that exact form exists. */
+  function fullTableNode(v, onFull) {
+    const host = el('div', { class: 'rt-full', 'data-full-table': v.id });
+    ensureConj().then((j) => {
+      const c = j?.verbs?.[v.id]; if (!alive || !c) return;
+      const sections = fullTable(c);
+      try { onFull?.(); } catch { /* minimal DOMs */ }
+      const total = sections.reduce((n, sec) => n + sec.rows.length, 0);
+      const soundLine = el('p', { class: 'muted', 'data-full-sound': '1' }, '');
+      ensureClips().then(() => { if (!alive || !clipLookup) return; const vv = voice(), tt = trad(); const have = sections.reduce((n, sec) => n + sec.rows.filter((r) => lookupClip(clipLookup, r.he, vv, tt) || alternateClip(clipLookup, r.he, vv, tt)).length, 0);
+        soundLine.textContent = have >= total ? 'Every form here has a Listen button.' : `Sound: ${have} of ${total} forms have a clip so far. The others are on the list to be recorded.`; });
+      host.replaceChildren(el('h3', {}, 'Every Person: ', heText(c.he), ` (${c.en})`), el('p', { class: 'muted' }, FULL_TABLE_NOTE), soundLine,
+        ...sections.map((sec) => el('table', { 'data-tense': sec.tense },
+          el('caption', {}, el('strong', {}, sec.label), `: ${sec.gist}`),
+          sec.rows.length ? el('tbody', {}, ...sec.rows.map((r) => el('tr', { 'data-person': r.key },
+            el('th', { scope: 'row' }, r.pronoun ? heText(r.pronoun) : null, r.pronoun ? ' ' : '', el('span', { class: 'muted' }, r.who)),
+            el('td', {}, heText(r.he)), el('td', {}, listen(r.he, `${sec.label}, ${r.who}, ${v.translit}`, true) || '')))) : null)));
+    });
+    return host;
+  }
   const voice = () => { const v = ctx?.settings?.get?.('voice'); return v === 'm' ? 'm' : 'f'; };
   const trad = () => { const c = ctx?.settings?.get?.('congregation'); return ['israeli', 'sephardi', 'ashkenazi'].includes(c) ? c : 'israeli'; };
   let dictAudio = null;
@@ -57,14 +84,14 @@ export function mount(root, ctx) {
     if (!dictAudio) dictAudio = loadJson('data/vocab/audio-dictionary.json').then((list) => { ctx.audio?.extend?.(list); return true; }).catch(() => { dictAudio = null; return false; });
     return dictAudio;
   };
-  function listen(he, name) {
+  function listen(he, name, quiet = false) {
     if (isAudioFree(ctx) || !ctx?.audio) return null;
     const cell = el('span', { class: 'rt-audio', 'data-audio-state': 'checking' }, 'Checking audio...');
     ensureClips().then(() => {
       if (!alive) return;
       const v = voice(), t = trad();
       const clip = clipLookup && (lookupClip(clipLookup, he, v, t) || alternateClip(clipLookup, he, v, t));
-      if (!clip) { cell.replaceChildren('No clip for this form.'); cell.setAttribute?.('data-audio-state', 'none'); return; }
+      if (!clip) { cell.replaceChildren(quiet ? '' : 'No clip for this form.'); cell.setAttribute?.('data-audio-state', 'none'); return; }
       const note = el('span', { class: 'muted' }, clipCaption(clip));
       const play = async () => {
         const want = { voice: clip.voice, tradition: clip.tradition, id: clip.id }, opts = { voice: clip.voice, tradition: clip.tradition, allowMismatchedTts: false };
@@ -93,11 +120,16 @@ export function mount(root, ctx) {
   function table(v) {
     const t = verbTable(v);
     const rows = t.rows.map((r) => el('tr', { 'data-form': r.key }, el('th', { scope: 'row' }, r.label), el('td', {}, heText(r.he)), el('td', {}, listen(r.he, `${r.label}, ${v.translit}`) || '')));
+    const missingItems = t.missing.length ? [el('li', {}, `Not in the data for this verb: ${t.missing.join(', ')}.`)] : [];
+    const notes = el('ul', {}, ...t.notes.map((n) => el('li', {}, n)), ...missingItems);
+    // once the every-person table is drawn, the two "the data has no other forms" notes no longer hold for this verb
+    const dropNotes = () => { notes.replaceChildren(...missingItems); };
     return el('div', { class: 'rt-verb' },
       el('table', {}, el('caption', {}, ...mixed(`${v.translit}: ${v.en}. Pattern: ${binyanName(t.binyan)}${BINYAN[t.binyan] ? ` (${BINYAN[t.binyan].gist})` : ''}. Family letters: ${t.root || 'not listed in the data'}.`)),
         el('thead', {}, el('tr', {}, el('th', { scope: 'col' }, 'Form'), el('th', { scope: 'col' }, 'Hebrew'), el('th', { scope: 'col' }, 'Sound'))), el('tbody', {}, ...rows)),
       el('p', { class: 'muted' }, VERB_FORMS_NOTE),
-      el('ul', {}, ...t.notes.map((n) => el('li', {}, n)), ...(t.missing.length ? [el('li', {}, `Not in the data for this verb: ${t.missing.join(', ')}.`)] : [])),
+      notes,
+      fullTableNode(v, dropNotes),
       t.root ? el('p', {}, el('a', { href: `#/roots?letters=${encodeURIComponent(t.root)}` }, 'Words listed under the same family letters')) : null,
       t.binyan && SEVEN.includes(t.binyan) ? el('p', {}, el('a', { href: `#/roots?mode=binyanim&b=${encodeURIComponent(t.binyan)}` }, `About the ${binyanName(t.binyan)} pattern`)) : null);
   }
@@ -135,8 +167,16 @@ export function mount(root, ctx) {
       list.replaceChildren(el('ul', {}, ...shown.map((x) => el('li', {}, btn(`${x.translit}: ${x.en}`, () => { selVerb = x.id; draw(); say(`${x.translit} opened.`); }, { 'aria-pressed': String(selVerb === x.id), 'aria-label': `Show forms of ${x.translit}, ${x.en}` })))));
       detail.replaceChildren(v ? table(v) : el('p', {}, qy.verb && selVerb === qy.verb ? 'That verb is not on this page.' : 'Pick a verb to see the forms the data has.'));
     };
+    // The core verbs with every person written out: a row of shortcuts, so a learner finds them without searching.
+    const core = el('p', { class: 'rt-core', 'data-core-verbs': '1' });
+    ensureConj().then((j) => {
+      if (!alive || !j?.verbs) return;
+      const ids = Object.keys(j.verbs).filter((id) => verbs.verbs.some((x) => x.id === id));
+      core.replaceChildren(el('strong', {}, `${ids.length} everyday verbs with every person written out: `), ...ids.flatMap((id) => { const x = verbs.verbs.find((y) => y.id === id);
+        return [btn([heText(x.he), ` ${j.verbs[id].en}`], () => { selVerb = id; draw(); say(`${x.translit} opened.`); }, { class: 'btn secondary', 'aria-label': `Open the full table for ${x.translit}, ${j.verbs[id].en}` }), ' ']; }));
+    });
     body.replaceChildren(el('p', {}, `${rootsCoverage().explorer.toLocaleString('en-US')} of the word list's ${rootsCoverage().verbs.toLocaleString('en-US')} verbs can be opened here.`),
-      field('rt-vq', 'Find a verb (English, sounds-like, or Hebrew letters)', q, (x) => { q = x; draw(); }), list, detail); draw();
+      core, field('rt-vq', 'Find a verb (English, sounds-like, or Hebrew letters)', q, (x) => { q = x; draw(); }), list, detail); draw();
   }
 
   /** The seven patterns (#15b): a list, and one page per pattern. */

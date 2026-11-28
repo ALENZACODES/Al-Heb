@@ -55,6 +55,7 @@ export const ROUTES = [
   { name: 'speakhub', pattern: '/speak-home', module: './speak-hub.view.js', tier: 'v0', nav: 'nav.speak', title: 'Speak', owner: 'speak' },
   { name: 'games', pattern: '/games', module: '../games/games.view.js', title: 'Games', tier: 'v0', owner: 'games', quick: 'nav.games' },
   { name: 'library', pattern: '/library', module: '../library/library.view.js', title: 'Library', tier: 'v0', owner: 'library', quick: 'nav.route.library' },
+  { name: 'pictures', pattern: '/pictures', module: '../img/library.view.js', title: 'Picture library', tier: 'preview', owner: 'library', quick: 'nav.route.pictures' },
   { name: 'libraryarticle', pattern: '/library/:id', module: '../library/library.view.js', title: 'Library', tier: 'v0', owner: 'library', paramQuery: { id: 'article' } },
   { name: 'lab', pattern: '/lab', module: '../lab/lab.view.js', title: 'Brain Lab', tier: 'v0', owner: 'lab', quick: 'nav.route.lab' },
   { name: 'league', pattern: '/league', module: '../retention/league.view.js', title: 'League', owner: 'retention', quick: 'nav.route.league' },

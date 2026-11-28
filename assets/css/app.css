@@ -555,3 +555,11 @@ details.draft-flag { background: none; border: 0; padding: 0; font-weight: inher
 .site-header .hdr-help:hover, .site-header .hdr-help:focus-visible { background: rgba(232,201,122,.14); color: #ffe9a8; }
 .fd-gate { margin: 0; color: #ffe9a8; min-height: 1.2em; }
 .fd-why-picked, .fd-why-right { margin: .25rem 0 0; }
+
+/* Verb tables (Roots and verb families): pointed Hebrew large enough to read its vowels; every-person tables share one column grid. */
+.rt-verb td:nth-child(2) { font-size: 1.45rem; line-height: 1.5; white-space: nowrap; }
+.rt-full table { inline-size: 100%; table-layout: fixed; margin-block: .4rem 1rem; }
+.rt-full caption { text-align: start; padding-block: .3rem; }
+.rt-full th { inline-size: 46%; font-weight: var(--fw-medium, 500); text-align: start; }
+.rt-full td:nth-child(2) { inline-size: 26%; }
+.rt-core .btn { margin-block: .15rem; }

@@ -88,6 +88,8 @@ function mountMap(root, ctx) {
       track === "read" && ctx?.hasRoute?.("classtrack") ? el("p", { class: "alef-plan-link" }, el("a", { href: "#/classtrack" }, "My study plan"), ": 10 weeks, 3 months, 6 months or a year, on your own dates, with help each week.") : null,
       ctx?.hasRoute?.("library") ? el("p", { class: "alef-plan-link" }, el("a", { href: "#/library" }, "Library"), ": short reads on Shabbat, the holidays and prayer, each with its Hebrew words.") : null,
       ctx?.hasRoute?.("lab") ? el("p", { class: "alef-plan-link" }, el("a", { href: "#/lab" }, "Brain Lab"), ": today’s three quick drills for your Hebrew eyes, ears and memory.") : null,
+      ctx?.hasRoute?.("roots") ? el("p", { class: "alef-plan-link" }, el("a", { href: "#/roots?mode=verbs" }, "Verb tables"), ": 24 everyday verbs with every person written out (I, you, he, she, we, they).") : null,
+      ctx?.hasRoute?.("pictures") ? el("p", { class: "alef-plan-link" }, el("a", { href: "#/pictures" }, "Picture library"), ": every picture in the app, set by set, with a search.") : null,
       // Scope named on the page (M-01): this is one track; the whole course and the ten-week plan count other sets (src/lib/counts.js SCOPE).
       el("p", { class: "alef-progress", role: "status", "data-scope": scopeOfTrack(track) }, `${doneInTrack} / ${list.length} ${tr(ctx, "learn.lessonsDone", "lessons done")} `, el("span", { class: "muted" }, `(${SCOPE[scopeOfTrack(track)]}; ${LESSONS.all} ${SCOPE.all})`)),
       el("p", { class: "alef-due", role: "status" }, dueCount

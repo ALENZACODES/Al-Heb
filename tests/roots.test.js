@@ -140,7 +140,7 @@ test('view: draft note, coverage, labelled 44px controls, family letters open wi
 test('view: verb search and drill record answers in the store', async () => {
   const V = await import('../src/roots/roots.view.js');
   const root = new N('main'); const store = memStore();
-  const un = V.mount(root, { store, rootsData: data }); await tick();
+  const un = V.mount(root, { store, rootsData: data, conjugations: { verbs: {} } }); await tick();
   await btn(root, /^Verb forms$/).click(); await tick();
   const first = root.all((n) => n.tag === 'button' && /^Show forms of/.test(n.attrs['aria-label'] || ''))[0];
   await first.click(); await tick();

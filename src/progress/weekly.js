@@ -79,7 +79,7 @@ export function weeklySentences(w) {
   const rest = w.rest.total ? `${n(w.rest.total, 'rest day', 'rest days')} honored (${[w.rest.shabbat && `${w.rest.shabbat} Shabbat`, w.rest.yomtov && `${w.rest.yomtov} Yom Tov`, w.rest.declared && `${w.rest.declared} you declared`].filter(Boolean).join(', ')})` : w.rest.studied ? `${n(w.rest.studied, 'rest day', 'rest days')} this week, and you studied anyway: it counted` : 'no rest days in this week';
   return {
     minutes: `At least ${n(w.minutesAtLeast, 'minute', 'minutes')} engaged`,
-    days: `${w.engagedDays} of 7 days reached the daily goal`,
+    days: `${w.engagedDays} of 7 days counted for your streak (5 minutes of study, or a passed lesson)`,
     words: `${w.newWordsExact === false ? 'At least ' : ''}${n(w.newWordsAtLeast, 'new word', 'new words')} first reviewed`,
     reviews: `${n(w.cardsReviewed, 'card', 'cards')} reviewed`,
     reads: `${n(w.reads, 'timed read', 'timed reads')} (self-reported)`,

@@ -128,6 +128,7 @@ export function mount(root, ctx) {
   let chapterRequest = 0, chapterActive = false;
   let chapterMedia = null;
   let chapterRate = 1;
+  let keepReading = true, carryOn = false; // keep reading: when a chapter recording ends, the next chapter starts by itself, through Deuteronomy 34
   let verseSeq = null, verseBtn = null; // plan #6: the verse-by-verse chapter player (list, index, paused) and its button
   const chapterRows = new Map(), shownTranslit = new Set(), hiddenEnglish = new Set(); // hiddenEnglish: verses whose English the learner hid (E7)
   const fingerGuide = createFingerGuide({ clock, calm: () => calmOn(ctx), announce: (text) => say(text), redraw: () => render() });
@@ -504,6 +505,31 @@ export function mount(root, ctx) {
     await ensureChapter();
     if (alive) render();
   }
+  /** Keep reading: the chapter after this one (Genesis 50 is followed by Exodus 1); null after Deuteronomy 34. */
+  function chapterAfter(book, chapter) {
+    const i = TORAH_BOOKS.findIndex((b) => b.id === book);
+    if (i < 0) return null;
+    if (chapter < TORAH_BOOKS[i].chapters) return { book, chapter: chapter + 1 };
+    return i + 1 < TORAH_BOOKS.length ? { book: TORAH_BOOKS[i + 1].id, chapter: 1 } : null;
+  }
+  async function nextChapterAloud() {
+    const next = chapterAfter(state.book, state.chapter);
+    if (!next) { say('The reading has reached the end of the Torah.'); return; }
+    stopTimer(); stopChapterAudio(); targetVerse = null; shownTranslit.clear(); hiddenEnglish.clear();
+    setState({ screen: 'chapter', book: next.book, chapter: next.chapter, portionId: null });
+    await ensureChapter();
+    if (!alive) return;
+    carryOn = true; render(); carryOn = false;
+  }
+  /** Home: the whole Torah read aloud in English from Genesis 1, chapter after chapter. */
+  async function listenFromStart() {
+    keepReading = true;
+    stopTimer(); stopChapterAudio(); targetVerse = null;
+    setState({ screen: 'chapter', book: 'genesis', chapter: 1, portionId: null, audioLang: 'en' });
+    await ensureChapter();
+    if (!alive) return;
+    render(); playChapter('en');
+  }
   function openPortion(p) { const secs = portionChapters(torah, p); if (secs.length) goChapter(secs[0].book, secs[0].chapter, p.id); }
   function fallbackLine(lang) {
     const kind = lang === 'en' ? 'line-en' : 'line';
@@ -531,6 +557,9 @@ export function mount(root, ctx) {
   function renderHome() {
     const out = [el('p', { class: 'trd-home-intro' }, 'The whole Torah, Hebrew and English side by side. All five books, every chapter.')];
     if (!torah) { out.push(el('p', { class: 'trd-error', role: 'alert' }, 'The Torah text could not be loaded. Check your connection and reload.')); return out; }
+    out.push(el('div', { class: 'trd-card trd-listen-all' }, el('h2', {}, 'Listen to the whole Torah'),
+      el('p', {}, 'The English reading from Genesis 1 to the end of Deuteronomy, one chapter after another, in the voice you chose (Ari or Noa).'),
+      el('button', { type: 'button', class: 'trd-listen-all-btn', onclick: () => listenFromStart() }, 'Start at Genesis 1')));
     const bookRow = torah.books.find((b) => b.id === state.book);
     if (bookRow && (bookRow.chaptersAvailable || 0) >= state.chapter) {
       out.push(el('div', { class: 'trd-card trd-continue' }, el('h2', {}, 'Continue reading'),
@@ -636,13 +665,21 @@ export function mount(root, ctx) {
       setVerseBtn();
     }
     const recording = torahManifest.find((e) => e.voice === voiceOf() && e.kind === torahChapterKind(lang) && e.id === torahChapterId(state.book, state.chapter, lang) && e.path && e.status !== 'missing');
+    if (carryOn && chapterMedia && recording && chapterMedia.getAttribute('src') !== recording.path) {
+      // Keep reading: the same player takes the next chapter (phones only let a player that the listener started go on by itself).
+      chapterMedia.setAttribute('src', recording.path);
+      chapterMedia.setAttribute('aria-label', `${chapterData.ref} ${lang === 'en' ? 'English' : 'Hebrew'} recording`);
+      try { chapterMedia.load?.(); chapterMedia.playbackRate = chapterRate; const p = chapterMedia.play?.(); if (p?.catch) p.catch(() => say(`Tap Play to go on with ${chapterData.ref}.`)); } catch { /* optional */ }
+    }
+    carryOn = false;
     if (chapterMedia?.getAttribute('src') !== recording?.path) {
       try { chapterMedia?.pause?.(); } catch { /* optional */ }
       chapterMedia = null;
     }
     if (recording && !chapterMedia) {
       chapterMedia = el('audio', { controls: true, preload: 'metadata', src: recording.path, style: 'display:block;width:100%;margin-block:.6rem', 'aria-label': `${chapterData.ref} ${lang === 'en' ? 'English' : 'Hebrew'} recording` });
-      chapterMedia.addEventListener('playing', () => say(`Playing ${chapterData.ref} in ${lang === 'en' ? 'English' : 'Hebrew'}.`));
+      chapterMedia.addEventListener('playing', () => say(`Playing ${chapterData.ref} in ${state.audioLang === 'en' ? 'English' : 'Hebrew'}.`));
+      chapterMedia.addEventListener('ended', () => { if (alive && keepReading) nextChapterAloud(); });
       // A long chapter can lose its download partway on the first play; pick it up again from the same second (up to 3 times)
       // instead of stopping, and only report a failure when the recording cannot load at all.
       const media = chapterMedia; let resumes = 0, lastTime = 0, wasPlaying = false;
@@ -700,6 +737,9 @@ export function mount(root, ctx) {
       el('button', { type: 'button', class: 'trd-stop-chapter', onclick: () => { stopChapterAudio(); try { ctx?.audio?.stop?.(); } catch { /* ignore */ } say('Chapter audio stopped.'); } }, 'Stop')),
       byVerse && missingVerses > 0 ? el('p', { class: 'trd-audio-wait', 'data-missing-verses': String(missingVerses) }, `${missingVerses} of ${chapterData.verses.length} verses in ${voiceName}’s voice are not ready yet; Play chapter skips them.`) : null,
       chapterMedia,
+      recording ? el('button', { type: 'button', class: 'trd-keep-reading', 'aria-pressed': String(keepReading),
+        onclick: (e) => { keepReading = !keepReading; e?.currentTarget?.setAttribute?.('aria-pressed', String(keepReading)); say(keepReading ? 'Keep reading is on: each chapter is followed by the next, to the end of Deuteronomy.' : 'Keep reading is off: the recording stops at the end of this chapter.'); } },
+        'Keep reading to the end of the Torah') : null,
       recording ? el('a', { href: recording.path, target: '_blank', rel: 'noopener' }, 'Open recording directly') : null,
       el('div', { class: 'trd-bar trd-recording-speeds', role: 'group', 'aria-label': 'Recording speed' }, el('span', {}, 'Recording speed:'), ...rateButtons)].filter(Boolean);
   }

@@ -597,3 +597,30 @@ test('C-07: the About-this-text note states the verse count and why it differs f
   assert.match(TORAH_TEXT_LABEL, new RegExp(`${idx.counts.verses.toLocaleString('en-US')} numbered verses \\(Deuteronomy ${deut}\\)`));
   assert.match(TORAH_TEXT_LABEL, /Masoretic note at the end of Deuteronomy counts 955 verses there and 5,845 in the whole Torah/);
 });
+
+test('keep reading: when a chapter recording ends the same player goes on with the next chapter, and can be switched off', async () => {
+  const loadJson = async rel => rel === 'data/audio/manifest-torah.json'
+    ? [1, 2, 3].map((n) => ({ kind: 'torah-chapter-en', id: `torah-en-genesis-${n}`, voice: 'm', tradition: 'english', status: 'tts', path: `audio/g${n}.mp3` }))
+    : JSON.parse(fs.readFileSync(new URL('../' + rel, import.meta.url), 'utf8'));
+  const { root } = await make({ stored: { screen: 'chapter', audioLang: 'en' }, query: { book: 'genesis', chapter: '1' }, loadJson });
+  const media = sel(root, 'audio'); let plays = 0;
+  media.load = () => {}; media.play = () => { plays++; return Promise.resolve(); };
+  assert.equal(sel(root, '.trd-keep-reading').getAttribute('aria-pressed'), 'true');
+  await media.fire('ended');
+  await waitFor(() => sel(root, 'audio')?.getAttribute('src') === 'audio/g2.mp3');
+  assert.equal(sel(root, 'audio'), media, 'the same player carries on');
+  assert.equal(plays, 1, 'the next chapter starts by itself');
+  await sel(root, '.trd-keep-reading').click();
+  await media.fire('ended'); await tick(); await tick();
+  assert.equal(sel(root, 'audio').getAttribute('src'), 'audio/g2.mp3', 'switched off: it stops at the end of the chapter');
+  assert.equal(plays, 1);
+});
+
+test('home: Listen to the whole Torah opens Genesis 1 in English and starts the recording', async () => {
+  const loadJson = async rel => rel === 'data/audio/manifest-torah.json'
+    ? [{ kind: 'torah-chapter-en', id: 'torah-en-genesis-1', voice: 'm', tradition: 'english', status: 'tts', path: 'audio/g1.mp3' }]
+    : JSON.parse(fs.readFileSync(new URL('../' + rel, import.meta.url), 'utf8'));
+  const { root } = await make({ stored: { screen: 'home' }, loadJson });
+  sel(root, '.trd-listen-all-btn').click();
+  await waitFor(() => sel(root, 'audio')?.getAttribute('src') === 'audio/g1.mp3');
+});

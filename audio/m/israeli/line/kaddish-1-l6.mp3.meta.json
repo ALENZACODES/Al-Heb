@@ -8,7 +8,7 @@
  "inputSha256": "0dd28e93e9d70ca96497a9c12bb3812e6f8d8acb9e68c78f3f1be0d8b7ddba35",
  "ingestedAt": "2026-11-12T02:31:28.423Z",
  "licence": "customer-owned",
- "note": "Round 6: joined from single-word clips of one voice, each heard alone by four phonetic checks.",
+ "note": "Joined from its word clips; round 12 replaced words the Hebrew-trained sound check did not hear.",
  "renderedAt": "2026-11-12T02:31:28.423Z",
  "redistributionCleared": false,
  "spokenText": "יְהֵא, שְׁלָמָא, רַבָּא, מִן, שְׁמַיָּא, וְחַיִּים, עָלֵינוּ, וְעַל, כָּל, יִשְׂרָאֵל, וְאִמְרוּ, אָמֵן.",
@@ -35,14 +35,14 @@
  "stitchedFromText": "יְהֵא שְׁלָמָא רַבָּא מִן־שְׁמַיָּא וְחַיִּים עָלֵינוּ וְעַל־כָּל־יִשְׂרָאֵל וְאִמְרוּ אָמֵן׃",
  "stitchedFrom": [
   "audio/m/israeli/word/brich-shmei-w104.mp3",
-  "tools/audio/stitch-src/m/w6-181e9aa45c.mp3",
+  "audio/m/israeli/word/kaddish-1-w50.mp3",
   "audio/m/israeli/word/kaddish-1-w23.mp3",
-  "tools/audio/stitch-src/m/w6-f209c99c17.mp3",
-  "tools/audio/stitch-src/m/w6-8a4e1d610f.mp3",
-  "tools/audio/stitch-src/m/w6-483368a43d.mp3",
-  "tools/audio/stitch-src/m/w6-778659c669.mp3",
+  "audio/m/israeli/word/kaddish-1-w52.mp3",
+  "tools/audio/stitch-src/m/w12-1ec0ae9168.mp3",
+  "audio/m/israeli/word/aleinu-1-w1.mp3",
+  "audio/m/israeli/word/kaddish-1-w55.mp3",
   "audio/m/israeli/word/kaddish-1-w19.mp3",
-  "tools/audio/stitch-src/m/w6-7becdefb07.mp3"
+  "audio/m/israeli/word/haftarah-after-w143.mp3"
  ],
  "voiceFamily": "WaveNet"
 }

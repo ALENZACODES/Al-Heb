@@ -5,7 +5,7 @@
  "tradition": "israeli",
  "voiceId": "he-IL-Wavenet-A",
  "inputText": "וּנְבִיאוֹהִי",
- "take": "w-rs",
+ "take": "r12-wp",
  "spokenText": "וּנְוִיאוֹהִי",
- "checkedBy": "four phonetic checks (renikud, lv60, xlsr53, ipa1000) + Hebrew wav2vec2; round 5"
+ "checkedBy": "Hebrew-trained sound check (renikud), match 0.93; round 12"
 }

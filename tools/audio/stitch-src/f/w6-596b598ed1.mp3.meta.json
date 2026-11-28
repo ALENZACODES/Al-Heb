@@ -5,12 +5,12 @@
  "tradition": "israeli",
  "voiceId": "he-IL-Wavenet-A",
  "inputText": "בֵּית",
- "take": "wp-car-cut",
+ "take": "r12-wp",
  "spokenText": "בֵּית",
  "checks": {
   "phonetic_heard_of_4": 4,
   "phonetic_mean": 0.93,
   "w2v_he": true
  },
- "checkedBy": "four phonetic checks (renikud, lv60, xlsr53, ipa1000) + Hebrew wav2vec2; round 6"
+ "checkedBy": "Hebrew-trained sound check (renikud), match 1.0; round 12"
 }

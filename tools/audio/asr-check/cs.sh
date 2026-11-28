@@ -1,7 +1,7 @@
 #!/bin/bash
 # Cloud Shell entry point for the Chirp re-records:  bash <(curl -sL <raw url of this file>) test|all
 set -e
-B=claude/multi4-check-2026-11-25
+B=claude/scan-2026-11-28
 P=$(gcloud config get-value project 2>/dev/null); P=${P:-gen-lang-client-0474790324}; gcloud config set project "$P" >/dev/null 2>&1 || true; export CLOUDSDK_CORE_PROJECT="$P"
 cd ~ && rm -rf Al-Heb
 git clone -q --depth 1 --filter=blob:none --sparse -b $B https://github.com/ALENZACODES/Al-Heb.git
@@ -20,6 +20,7 @@ elif [ "${1:0:1}" = a ]; then L=tools/audio/asr-check/round5-list.txt; O=~/aleph
 elif [ "$1" = t ]; then L=tools/audio/asr-check/round5-list.txt; O=~/aleph-takes-r10; X="--takes none --ssml10 tools/audio/asr-check/round10-ssml.json"
 elif [ "$1" = r9 ]; then L=tools/audio/asr-check/round5-list.txt; O=~/aleph-takes-r9; X="--takes none --lines9 tools/audio/asr-check/round9-lines.json"
 elif [ "$1" = r8 ]; then L=tools/audio/asr-check/round5-list.txt; O=~/aleph-takes-r8; X="--takes none --lines8 tools/audio/asr-check/round8-lines.json"
+elif [ "$1" = r12 ]; then L=tools/audio/asr-check/round5-list.txt; O=~/aleph-takes-r12; X="--takes none --words6 tools/audio/asr-check/round12-words.json"
 elif [ "$1" = r6 ]; then L=tools/audio/asr-check/round5-list.txt; O=~/aleph-takes-r6; X="--takes none --words6 tools/audio/asr-check/round6-words.json"
 elif [ "$1" = r5 ]; then L=tools/audio/asr-check/round5-list.txt; O=~/aleph-takes-r5; X="--takes none --words5 tools/audio/asr-check/round5-words.json"
 elif [ "$1" = r4 ]; then L=tools/audio/asr-check/round4-list.txt; O=~/aleph-takes-r4; X="--takes none --respell tools/audio/asr-check/round4-respell.json"

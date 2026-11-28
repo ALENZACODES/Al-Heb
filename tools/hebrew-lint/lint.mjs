@@ -210,6 +210,9 @@ export function walkJson(v, cb, p = '') {
   else if (Array.isArray(v)) v.forEach((x, i) => walkJson(x, cb, `${p}[${i}]`));
   else if (v && typeof v === 'object') for (const [key, x] of Object.entries(v)) {
     if (hasHebrew(key)) cb(key, `${p}.<key>`);
+    // A text scanner's reading of a picture (provenance records: ocr.blobs) is a guess at shapes, not Hebrew anyone wrote; a
+    // misread brush stroke is not a spelling error (28 Nov 2026).
+    if (key === 'ocr' && x && typeof x === 'object' && Array.isArray(x.blobs)) continue;
     walkJson(x, cb, `${p}.${key}`);
   }
 }

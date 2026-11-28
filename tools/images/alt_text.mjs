@@ -17,6 +17,7 @@ import { LETTERS } from './spec.mjs';
 import { readJson, writeJsonAtomic } from './ingest_lib.mjs';
 import { loadSlots } from './build_inter.mjs';
 import { loadBlockJ, blockJAlt } from './block_j_rows.mjs';
+const BLOCK_L_CSV = new URL('../../data/images/block-l.csv', import.meta.url).pathname;
 import { loadRun3, run3Alt } from './build_run3.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
@@ -115,8 +116,8 @@ export function interAltText(slot) {
 }
 
 /** altText map (id -> text), ids sorted: every ingested image (from its prompt) plus every intermediate-lesson slot (from the slots file),
- *  every block J row and every Run 3 row (from their csv alt columns). */
-export function buildAltText(prov, slots = loadSlots(), jRows = loadBlockJ(), run3Rows = loadRun3()) {
+ *  every block J and block L row and every Run 3 row (from their csv alt columns). */
+export function buildAltText(prov, slots = loadSlots(), jRows = [...loadBlockJ(), ...loadBlockJ(BLOCK_L_CSV)], run3Rows = loadRun3()) {
   const out = {};
   for (const id of Object.keys(prov.images)) out[id] = altTextFor(id, prov.images[id].prompt);
   for (const s of slots) out[s.id] = interAltText(s);

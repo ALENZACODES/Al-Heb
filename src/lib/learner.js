@@ -53,6 +53,19 @@ export function owedToday(completed, recentIds, now = Date.now()) {
     .map(([id]) => id).filter((id) => !ids.some((a) => paysLesson(a, id, day))).sort();
 }
 
+/**
+ * The days that were studied, for any screen that marks days (the Calendar): the days the streak record counted, plus every day a
+ * lesson was finished. A finished lesson is a fact of its own, so its day shows as studied even when the streak record of that day
+ * was written by an older version or never written at all.
+ * @param {any} streakRaw the stored streak record @param {any} completed curriculum.progress.completed @returns {Set<string>} ISO dates
+ */
+export function studiedDays(streakRaw, completed) {
+  const out = new Set();
+  for (const d of Array.isArray(obj(streakRaw).doneDates) ? obj(streakRaw).doneDates : []) if (typeof d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d)) out.add(d);
+  for (const t of Object.values(obj(completed))) { const n = toMs(t); if (Number.isFinite(n) && n > 0) out.add(dayKey(n)); }
+  return out;
+}
+
 /** Game badges earned in the arcade games (games.arcade.v1), the one number the arcade, Awards and the record show. */
 export function arcadeBadges(store) { try { return nat(obj(store?.get?.(ARCADE_KEY)).totalBadges); } catch { return 0; } }
 

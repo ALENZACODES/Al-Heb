@@ -35,7 +35,7 @@ export async function mount(root, ctx) {
   root.replaceChildren(h('article', { class: 'stack' },
     h('section', { class: 'card wb-noprint' },
       h('h1', { id: 'view-title', tabindex: '-1' }, 'Printable workbooks'),
-      h('p', {}, 'Make a workbook for any belt: stroke order and tracing for its letters, vowel drills, word building, word meanings, prayer practice in your reading style, and companion pages for the story books. It is built from the same lessons you study here, so it always matches them.'),
+      h('p', {}, 'Make a workbook for any belt: stroke order and tracing for its letters, vowel drills, word building, word meanings, prayer practice in your pronunciation style, and companion pages for the story books. It is built from the same lessons you study here, so it always matches them.'),
       h('p', { class: 'draft-flag', role: 'note' }, 'DRAFT: stroke order and transliteration are made by the app and not yet reviewed by a native teacher.')),
     h('section', { class: 'card wb-noprint', 'aria-labelledby': 'wb-make' }, h('h2', { id: 'wb-make' }, 'Make a workbook'), status, builder),
     preview,
@@ -95,7 +95,7 @@ export async function mount(root, ctx) {
 
   builder.replaceChildren(
     select('wb-belt', 'Belt', BELTS.map((b) => [b.id, b.label + (b.id === currentBelt(data.lessons, completed, b.track) ? ' (where you are)' : '')]), sel.belt, (v) => { sel.belt = v; draw(); }),
-    select('wb-style-pick', 'Reading style for transliteration', Object.entries(STYLE_LABEL), sel.tradition, (v) => { sel.tradition = v; draw(); }),
+    select('wb-style-pick', 'Pronunciation style for transliteration', Object.entries(STYLE_LABEL), sel.tradition, (v) => { sel.tradition = v; draw(); }),
     select('wb-paper', 'Paper', Object.entries(PAPER).map(([k, p]) => [k, p.label]), sel.paper, (v) => { sel.paper = v; draw(); }),
     chapterBoxes,
     select('wb-books', 'Story-book companions', [['belt', 'Books for this belt'], ['all', 'All 63 books (a long workbook)'], ['none', 'No books']], sel.books, (v) => { sel.books = v; draw(); }),

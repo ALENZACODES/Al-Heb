@@ -134,7 +134,7 @@ export function renderWorkbook(wb, opt = {}) {
     coverImg,
     h('p', { class: 'wb-big wb-he', lang: 'he' }, 'אָלֶף'),
     h('h2', {}, `Aleph workbook: ${wb.belt.label}`),
-    h('p', {}, `Reading style: ${opt.styleLabel || wb.tradition}.`),
+    h('p', {}, `Pronunciation style: ${opt.styleLabel || wb.tradition}.`),
     h('p', {}, 'Name: ______________________   Started: ____________'),
     h('p', {}, `Lessons: ${wb.lessons.map((l) => l.id).join(', ') || 'none'}`),
     h('ol', { class: 'wb-note', style: 'text-align:start;display:inline-block' }, ...wb.chapters.map((c) => h('li', {}, c.title)), wb.key.length ? h('li', {}, 'Answers') : null),

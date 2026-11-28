@@ -1,6 +1,6 @@
 # Aleph: pictures, block L (paste this whole page into the image chat)
 
-Blocks A to K and the two game-art batches are received. This block is 217 more files in four groups. Keep exactly the same look as before: the same warm hand-painted storybook style, the same colours (cream, dark green, gold, pomegranate red, navy), soft thick outlines.
+Blocks A to K and the two game-art batches are received. This block is 192 more files in four groups. Keep exactly the same look as before: the same warm hand-painted storybook style, the same colours (cream, dark green, gold, pomegranate red, navy), soft thick outlines.
 
 ## Rules for every file
 
@@ -223,37 +223,12 @@ One clear picture for one dictionary word. **1024 x 1024**, plain cream backgrou
 | WL_490_luck | A four-leaf clover |
 | WL_500_promise | Two children hooking their little fingers together |
 
-## Group 3: award medallions (27 files)
+## Group 3: award medallions (2 files)
 
-**1024 x 1024, transparent background.** Each is one round enamel medallion with a gold rim, seen straight on, the subject raised in the centre in the Aleph colours. All 27 must look like one matching set: same rim, same size, same lighting. No ribbon, no writing, no numbers.
+**1024 x 1024, transparent background.** Each is one round enamel medallion with a gold rim, seen straight on, the subject raised in the centre in the Aleph colours. They must match the award medallions you made before (the streak ladder and the milestone set): same rim, same size, same lighting. No ribbon, no writing, no numbers.
 
 | File | In the centre |
 | --- | --- |
-| MEDAL_streak-2 | a sprout with two leaves (award: Day Two) |
-| MEDAL_streak-3 | a seedling with three leaves (award: Day Three) |
-| MEDAL_streak-4 | a young branch with four leaves (award: Day Four) |
-| MEDAL_streak-5 | a branch with five leaves and one bud (award: Day Five) |
-| MEDAL_streak-6 | a leafy shoot with six leaves (award: Day Six) |
-| MEDAL_streak-7 | an olive branch (award: One Week) |
-| MEDAL_streak-14 | a small olive tree (award: Two Weeks) |
-| MEDAL_streak-30 | a ripe pomegranate (award: One Month) |
-| MEDAL_streak-100 | a full olive tree (award: Hundred Days) |
-| MEDAL_streak-180 | a crown over an olive branch (award: Half Year) |
-| MEDAL_streak-365 | a great tree of life with spreading branches and roots (award: One Year) |
-| MEDAL_first-day | two small footprints on a path (award: First Steps) |
-| MEDAL_goal-met | a target ring with one pomegranate seed in the centre (award: Daily Goal) |
-| MEDAL_games-5 | a wooden spinning top with plain blank sides (award: Gamer) |
-| MEDAL_yolo | a paper plane flying a loop (award: YOLO) |
-| MEDAL_cafe-master | a coffee cup with steam (award: Cafe Master) |
-| MEDAL_market-master | a market basket full of fruit (award: Market Master) |
-| MEDAL_letter-master | a quill pen and an ink pot (award: Letter Master) |
-| MEDAL_word-collector | an open box of colourful glass beads (award: Word Collector) |
-| MEDAL_prayer-voice | a small songbird singing (award: Prayer Voice) |
-| MEDAL_cantorial-fan | an old gramophone with a brass horn (award: Cantorial Fan) |
-| MEDAL_book-finisher | a closed book with a ribbon bookmark (award: Book Finisher) |
-| MEDAL_early-bird | a rooster at sunrise (award: Early Bird) |
-| MEDAL_night-owl | an owl under a crescent moon (award: Night Owl) |
-| MEDAL_root-digger | a small spade beside tree roots (award: Root Digger) |
 | MEDAL_game-session | a game board with round playing pieces (award: Practice Game Session) |
 | MEDAL_game-return | a swallow flying back to its nest (award: Returned to a Practice Game) |
 
@@ -267,6 +242,6 @@ One clear picture for one dictionary word. **1024 x 1024**, plain cream backgrou
 
 ## Check before you zip
 
-- 217 files in all: 75 + 112 + 27 + 3.
+- 192 files in all: 75 + 112 + 2 + 3.
 - Every name matches the table exactly.
 - Open ten at random and look for any writing or numbers. Redo any that have them.

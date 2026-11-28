@@ -186,31 +186,6 @@ WL_482_roll,word,v1a117be0,1024x1024,A ball rolling down a grassy hill.,גָּל
 WL_487_lift,word,v0928a8ab,1024x1024,A boy lifting a box above his head.,"הֶעֱלָה = to raise, lift"
 WL_490_luck,word,v884fd229,1024x1024,A four-leaf clover.,"מַזָּל = luck, fortune; zodiac sign"
 WL_500_promise,word,va9d063df,1024x1024,Two children hooking their little fingers together.,הִבְטִיחַ = to promise
-MEDAL_streak-2,medal,streak-2,1024x1024,A round medallion showing a sprout with two leaves.,Day Two
-MEDAL_streak-3,medal,streak-3,1024x1024,A round medallion showing a seedling with three leaves.,Day Three
-MEDAL_streak-4,medal,streak-4,1024x1024,A round medallion showing a young branch with four leaves.,Day Four
-MEDAL_streak-5,medal,streak-5,1024x1024,A round medallion showing a branch with five leaves and one bud.,Day Five
-MEDAL_streak-6,medal,streak-6,1024x1024,A round medallion showing a leafy shoot with six leaves.,Day Six
-MEDAL_streak-7,medal,streak-7,1024x1024,A round medallion showing an olive branch.,One Week
-MEDAL_streak-14,medal,streak-14,1024x1024,A round medallion showing a small olive tree.,Two Weeks
-MEDAL_streak-30,medal,streak-30,1024x1024,A round medallion showing a ripe pomegranate.,One Month
-MEDAL_streak-100,medal,streak-100,1024x1024,A round medallion showing a full olive tree.,Hundred Days
-MEDAL_streak-180,medal,streak-180,1024x1024,A round medallion showing a crown over an olive branch.,Half Year
-MEDAL_streak-365,medal,streak-365,1024x1024,A round medallion showing a great tree of life with spreading branches and roots.,One Year
-MEDAL_first-day,medal,first-day,1024x1024,A round medallion showing two small footprints on a path.,First Steps
-MEDAL_goal-met,medal,goal-met,1024x1024,A round medallion showing a target ring with one pomegranate seed in the centre.,Daily Goal
-MEDAL_games-5,medal,games-5,1024x1024,A round medallion showing a wooden spinning top with plain blank sides.,Gamer
-MEDAL_yolo,medal,yolo,1024x1024,A round medallion showing a paper plane flying a loop.,YOLO
-MEDAL_cafe-master,medal,cafe-master,1024x1024,A round medallion showing a coffee cup with steam.,Cafe Master
-MEDAL_market-master,medal,market-master,1024x1024,A round medallion showing a market basket full of fruit.,Market Master
-MEDAL_letter-master,medal,letter-master,1024x1024,A round medallion showing a quill pen and an ink pot.,Letter Master
-MEDAL_word-collector,medal,word-collector,1024x1024,A round medallion showing an open box of colourful glass beads.,Word Collector
-MEDAL_prayer-voice,medal,prayer-voice,1024x1024,A round medallion showing a small songbird singing.,Prayer Voice
-MEDAL_cantorial-fan,medal,cantorial-fan,1024x1024,A round medallion showing an old gramophone with a brass horn.,Cantorial Fan
-MEDAL_book-finisher,medal,book-finisher,1024x1024,A round medallion showing a closed book with a ribbon bookmark.,Book Finisher
-MEDAL_early-bird,medal,early-bird,1024x1024,A round medallion showing a rooster at sunrise.,Early Bird
-MEDAL_night-owl,medal,night-owl,1024x1024,A round medallion showing an owl under a crescent moon.,Night Owl
-MEDAL_root-digger,medal,root-digger,1024x1024,A round medallion showing a small spade beside tree roots.,Root Digger
 MEDAL_game-session,medal,game-session,1024x1024,A round medallion showing a game board with round playing pieces.,Practice Game Session
 MEDAL_game-return,medal,game-return,1024x1024,A round medallion showing a swallow flying back to its nest.,Returned to a Practice Game
 HEAD_two_02,header,HEAD_two_02,1792x1024,A workshop of writing: pens and blank pages laid out like a carpenter's tools on a bench.,still missing from the earlier order

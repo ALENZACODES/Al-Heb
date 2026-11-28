@@ -44,7 +44,7 @@ export function mount(root, ctx) {
   // one line, before step 1: which reading style this screen follows and what sound to expect with it (no recorded clips exist yet)
   const support = audioSupport(tradition, { browserVoiceAnyway: !!ctx?.settings?.get?.('browserVoiceAnyway'), audioFree: isAudioFree(ctx), recorded: ctx?.audio?.summary?.recorded || 0 });
   const styleLine = el('p', { class: 'fd-style muted small', id: 'fd-style', 'data-audio-support': support.supported },
-    el('strong', {}, `Reading style: ${LABELS[tradition]}.`), ' ', support.line, ' ', el('a', { href: '#/settings' }, 'Change in Settings'));
+    el('strong', {}, `Pronunciation style: ${LABELS[tradition]}.`), ' ', support.line, ' ', el('a', { href: '#/settings' }, 'Change in Settings'));
   // exit X + progress bar on top, one action area at the bottom (CSS: body.fd-player hides the shell chrome)
   const meterFill = el('span', { class: 'fd-meter-fill' });
   const meter = el('div', { class: 'fd-meter', role: 'progressbar', 'aria-label': 'Lesson progress', 'aria-valuemin': '0', 'aria-valuemax': '100', 'aria-valuenow': '0' }, meterFill);
@@ -98,14 +98,19 @@ export function mount(root, ctx) {
   const kicker = (txt) => el('p', { class: 'fd-kicker' }, txt);
   const KIND_LABEL = { letter: 'New letter', vowel: 'New vowel mark', syllable: 'Read a syllable', word: 'Read a word' };
 
+  // A new step or question starts at the top of the screen. A learner who had scrolled down to read "Why?" met the next question
+  // with its letter under the progress bar (28 Nov walk on a phone).
+  let screenKey = '';
+  const newScreen = (key) => { if (key === screenKey) return; screenKey = key; try { globalThis.scrollTo?.(0, 0); } catch { /* no window in tests */ } };
+
   function renderStep() {
     const i = stepIndex(onramp, progress);
-    if (i >= onramp.steps.length || onrampDone(onramp, progress)) return renderDone();
+    if (i >= onramp.steps.length || onrampDone(onramp, progress)) { newScreen('done'); return renderDone(); }
     const s = onramp.steps[i];
     const qs = stepQuestions(s, lessonQs);
     if (stage === 'q' && !qs.length) { stage = 'learn'; return win(s); }
     const stepLabel = `Step ${i + 1} of ${onramp.steps.length}`;
-    if (stage === 'learn') return renderLearn(s, i, stepLabel, qs);
+    if (stage === 'learn') { newScreen(`${i}:learn`); return renderLearn(s, i, stepLabel, qs); }
     const qi = Math.min(answered?.qi || 0, qs.length - 1);
     return renderQuestion(s, i, stepLabel, qs, qi);
   }
@@ -162,6 +167,7 @@ export function mount(root, ctx) {
     const q = qs[qi];
     const last = qi + 1 >= qs.length;
     const right = q.options[q.answerIndex];
+    newScreen(`${i}:q${qi}`);
     setMeter(unitsBefore(i) + 1 + qi + (verdict ? 1 : 0), `${stepLabel}, question ${qi + 1} of ${qs.length}`);
     const tiles = q.options.map((o, k) => {
       const b = el('button', { type: 'button', class: 'fd-opt fd-tile', 'data-n': String(k + 1), 'aria-pressed': String(sel === k), onclick: () => pick(k) },

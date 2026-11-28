@@ -10,6 +10,7 @@
 const QUIET_SRC = /(^|\/)audio\/(music|sfx)\/|\/stings\/|\/israeli\/games\//; // music, UI sounds, and game voice lines (silent when absent by design)
 const CONTROL = 'button, [role="button"], a.btn, .btn';
 const STUCK_PLAYING_MS = 20000, STUCK_LOADING_MS = 12000; // the line never outlives these, even if the sound's end is never reported
+const FINISHED_MS = 1500; // "Finished" is a nod, not news: it sat for four seconds on top of the answer explanation under it
 const CLICK_WINDOW_MS = 2500; // a sound that starts this long after a tap on a control belongs to that control
 
 /** Pure: the status line for a phase. @param {'loading'|'playing'|'finished'|'failed'|'stopped'} phase @param {string} [what] @param {string} [why] */
@@ -67,7 +68,7 @@ export function installPlayState({ audio, doc = globalThis.document, win = globa
     line.textContent = text; line.dataset.phase = phase; line.hidden = false;
     // "Playing" and "Loading" also expire: a sound whose end never arrives (a device voice that drops its end event, a page
     // change mid-clip) once left "Playing: Listen (Noa)" over the text of three pages until a reload (27 Nov 2026 review).
-    hideTimer = setTimeout(() => { line.hidden = true; }, phase === 'playing' ? STUCK_PLAYING_MS : phase === 'loading' ? STUCK_LOADING_MS : phase === 'failed' ? hideAfterMs * 2 : hideAfterMs);
+    hideTimer = setTimeout(() => { line.hidden = true; }, phase === 'playing' ? STUCK_PLAYING_MS : phase === 'loading' ? STUCK_LOADING_MS : phase === 'failed' ? hideAfterMs * 2 : phase === 'finished' ? Math.min(hideAfterMs, FINISHED_MS) : hideAfterMs);
   };
   // Leaving the page ends the line: whatever was playing belonged to the page that is gone.
   win.addEventListener?.('hashchange', () => { clearTimeout(hideTimer); line.hidden = true; if (active?.control) mark(active.control, 'stopped'); active = null; });

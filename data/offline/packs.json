@@ -254,7 +254,7 @@
     ],
     [
      "src/curriculum/learn.view.js",
-     18531,
+     18809,
      1
     ],
     [
@@ -294,7 +294,7 @@
     ],
     [
      "src/curriculum/progress.js",
-     5849,
+     6314,
      1
     ],
     [
@@ -509,7 +509,7 @@
     ],
     [
      "src/shell/nav-model.js",
-     12804,
+     13041,
      1
     ],
     [
@@ -574,7 +574,7 @@
     ],
     [
      "src/shell/router.js",
-     49802,
+     50644,
      1
     ],
     [
@@ -716,7 +716,7 @@
     ],
     [
      "src/corpus/read.view.js",
-     39142,
+     39154,
      1
     ],
     [
@@ -836,7 +836,7 @@
     ],
     [
      "src/shell/silent-reading.js",
-     3161,
+     3167,
      1
     ],
     [
@@ -1053,7 +1053,7 @@
     ],
     [
      "src/curriculum/progress.js",
-     5849,
+     6314,
      1
     ],
     [

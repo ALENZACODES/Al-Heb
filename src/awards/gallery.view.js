@@ -350,16 +350,18 @@ export async function mount(root, ctx) {
     mysterySection,
     h('section', { 'aria-labelledby': 'award-h-badges' },
       h('h2', { id: 'award-h-badges' }, 'Activity'),
-      h('p', {}, 'These medallions record a saved practice-game session. The picture is a temporary enamel stand-in with a mark for the game that saved the play.'),
+      h('p', {}, 'These medallions record a saved practice-game session, with a mark for the game that saved the play.'),
       h('ul', { class: 'aw-gallery' }, ...rows.filter((r) => r.category === 'practice').map((row) => h('li', {
         class: 'aw-badge', 'data-state': row.state, 'data-badge': row.id, 'data-category': 'activity',
       },
-      renderMedallion(h, {
+      // In a picture slot like every other medallion, so the two practice pictures (BADGE_game-session, BADGE_game-return) take
+      // over from the drawing the day they are approved. Until then the drawing stays.
+      h('span', { class: 'aw-art', 'data-badge-art': row.id }, renderMedallion(h, {
         glyph: row.state === 'earned' ? (row.id === 'game-return' ? 'return' : 'activity') : 'lock',
         state: row.state,
         finish: 'activity',
         game: row.state === 'earned' ? gameCode(settled.games, row.id) : 'none',
-      }),
+      })),
       h('div', {},
         h('h3', {}, row.name),
         h('p', { class: 'aw-state', 'data-state': row.state },
@@ -367,8 +369,8 @@ export async function mount(root, ctx) {
           h('span', {}, 'Activity')),
         h('p', { class: 'aw-req' }, row.requirement),
         h('p', {}, row.detail))))),
-      h('p', {}, 'Only these five games already save a play count. Other games are not badge sources here.'),
-      h('ul', { class: 'aw-links' }, ...GAME_STORE_KEYS.map((g) => h('li', {}, h('a', { class: 'aw-link', href: g.href }, g.title))))),
+      h('p', {}, 'Every game saves a play count, so any game can earn these. Five to start with:'),
+      h('ul', { class: 'aw-links' }, ...GAME_STORE_KEYS.slice(0, 5).map((g) => h('li', {}, h('a', { class: 'aw-link', href: g.href }, g.title))))),
     h('section', { 'aria-labelledby': 'award-h-ladder' },
       h('h2', { id: 'award-h-ladder' }, 'Streak ladder'),
       h('p', {}, 'One medallion per rung, from two counted days to a full year. The picture grows like a tree instead of showing a number. Days are counted by the streak engine, with Shabbat and festival days frozen so they never break the chain.'),

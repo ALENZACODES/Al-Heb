@@ -173,7 +173,7 @@ export function mount(root, ctx) {
       if (!alive || !j?.verbs) return;
       const ids = Object.keys(j.verbs).filter((id) => verbs.verbs.some((x) => x.id === id));
       core.replaceChildren(el('strong', {}, `${ids.length} everyday verbs with every person written out: `), ...ids.flatMap((id) => { const x = verbs.verbs.find((y) => y.id === id);
-        return [btn([heText(x.he), ` ${j.verbs[id].en}`], () => { selVerb = id; draw(); say(`${x.translit} opened.`); }, { class: 'btn secondary', 'aria-label': `Open the full table for ${x.translit}, ${j.verbs[id].en}` }), ' ']; }));
+        return [btn([heText(x.he), el('span', { style: 'margin-inline-start:.45em' }, j.verbs[id].en)], () => { selVerb = id; draw(); say(`${x.translit} opened.`); }, { class: 'btn secondary', 'aria-label': `Open the full table for ${x.translit}, ${j.verbs[id].en}` }), ' ']; }));
     });
     body.replaceChildren(el('p', {}, `${rootsCoverage().explorer.toLocaleString('en-US')} of the word list's ${rootsCoverage().verbs.toLocaleString('en-US')} verbs can be opened here.`),
       core, field('rt-vq', 'Find a verb (English, sounds-like, or Hebrew letters)', q, (x) => { q = x; draw(); }), list, detail); draw();

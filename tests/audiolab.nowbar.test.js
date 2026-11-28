@@ -77,9 +77,17 @@ test('page <audio> elements (books) show in the bar; music never does', () => {
 
 test('boot wires the bar after first paint, and the bar code stays out of the first install', async () => {
   const app = readFileSync(new URL('../src/app.js', import.meta.url), 'utf8');
-  assert.match(app, /import\('\.\/audiolab\/nowbar\.js'\)\.then\(\(m\) => m\.installNowBar\(\{ audio, settings \}\)\)/);
+  assert.match(app, /import\('\.\/audiolab\/nowbar\.js'\)\.then\(\(m\) => m\.installNowBar\(\{ audio, settings, showAfterMs: 1200 \}\)\)/);
   const { computeManifest } = await import('../tools/build-precache.mjs');
   const m = computeManifest(new URL('..', import.meta.url).pathname);
   assert.ok(!m.files.some((f) => f.startsWith('src/audiolab/')), 'src/audiolab/ is on demand');
   assert.ok(m.onDemand.includes('src/audiolab/nowbar.js'));
+});
+
+test('a short clip never shows the bar: with showAfterMs the bar appears only for a sound still playing after that long', async () => {
+  const src = (await import('node:fs')).readFileSync(new URL('../src/audiolab/nowbar.js', import.meta.url), 'utf8');
+  assert.match(src, /showAfterMs = 0/); // tests and other callers keep the immediate bar
+  assert.match(src, /if \(!bar\.hidden \|\| !\(showAfterMs > 0\)\) reveal\(\);/);
+  assert.match(src, /revealTimer = setTimeout\(reveal, showAfterMs\)/);
+  assert.match(src, /if \(revealTimer\) \{ clearTimeout\(revealTimer\); revealTimer = 0; \}/, 'a sound that ends first cancels the reveal');
 });

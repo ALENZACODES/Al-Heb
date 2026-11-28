@@ -225,7 +225,7 @@ export function mount(root, ctx = {}) {
     body.appendChild(list);
     // A tile with no symbol is a choice, not a gap (25 Nov 2026 audit read Chet, Khaf, Ayin, Resh and Final Kaf as missing): the stored
     // IPA for this reading style differs from the Israeli one or is given only in words, so the tile points to the card's own description.
-    if (!q && state.tiles.some((x) => !x.ipa)) body.appendChild(h('p', { class: 'muted small', 'data-atlas-ipa-note': '1' }, '"See card": in your reading style this letter sounds different from Israeli Hebrew and no symbol is stored for it yet. Tap it to read how it is said.'));
+    if (!q && state.tiles.some((x) => !x.ipa)) body.appendChild(h('p', { class: 'muted small', 'data-atlas-ipa-note': '1' }, '"See card": in your pronunciation style this letter sounds different from Israeli Hebrew and no symbol is stored for it yet. Tap it to read how it is said.'));
 
     const sel = !q && state.selected && tileById(state.selected);
     if (sel) {

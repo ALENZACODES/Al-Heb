@@ -563,3 +563,13 @@ details.draft-flag { background: none; border: 0; padding: 0; font-weight: inher
 .rt-full th { inline-size: 46%; font-weight: var(--fw-medium, 500); text-align: start; }
 .rt-full td:nth-child(2) { inline-size: 26%; }
 .rt-core .btn { margin-block: .15rem; }
+
+/* A button followed by its sentence (the hubs do this a lot): the sentence starts on its own line under the button instead of
+   wrapping around it. Rows of several buttons are left alone. */
+#main p:has(> .btn:first-child):not(:has(> .btn ~ .btn)):not(.row) { display: flex; flex-direction: column; align-items: flex-start; gap: .35rem; }
+/* The letter a quick-check question asks about: large enough to study. */
+.alef-ex-card p > .alef-he.alef-big, .alef-ex-card p > span > .alef-he.alef-big { font-size: 4.5rem; line-height: 1.2; }
+
+/* Dictionary: search first, filters in a drawer under it. */
+.vc-filters { margin-block: .5rem; }
+.vc-filters > summary { cursor: pointer; min-block-size: 44px; display: flex; align-items: center; }

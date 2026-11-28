@@ -351,13 +351,16 @@ export function mount(root, ctx) {
     const list = el('ul', { id: 'vc-list', class: 'vc-list', 'aria-label': 'Words' });
     const moreRow = el('div', { class: 'row' });
     body.replaceChildren(
-      el('div', { class: 'vc-controls' },
-        el('div', {}, el('label', { for: 'vc-tier' }, 'Tier'), tierSel),
-        el('div', {}, el('label', { for: 'vc-topic' }, 'Topic'), topicSel),
-        el('div', {}, el('label', { for: 'vc-tag' }, 'Kind of word'), tagSel),
-        el('div', {}, el('label', { for: 'vc-search' }, 'Search (Hebrew with or without vowel points, English, or transliteration)'), search)),
-      el('div', { class: 'vc-check' }, el('label', { for: 'vc-forms' }, formsBox, ' Show word forms (spellings that are only a form of another word). Ranks follow the frequency list, so a rank held by a form, such as rank 5, is skipped while forms are hidden.')),
-      el('div', { class: 'vc-check' }, el('label', { for: 'vc-broad' }, broadBox, ' Also show words that only contain these letters')),
+      // Search first: on a phone the three filters filled the first screen and the search box was the fourth control (28 Nov walk).
+      el('div', { class: 'vc-controls vc-search-first' },
+        el('div', {}, el('label', { for: 'vc-search' }, 'Search ', el('span', { class: 'small muted' }, '(Hebrew with or without vowel points, English, or how it sounds)')), search)),
+      el('details', { class: 'vc-filters', id: 'vc-filters', open: (sel.tier !== 'all' || sel.topic || sel.tag || sel.showForms || sel.broad) ? true : undefined }, el('summary', {}, 'Filter the list: tier, topic, kind of word'),
+        el('div', { class: 'vc-controls' },
+          el('div', {}, el('label', { for: 'vc-tier' }, 'Tier'), tierSel),
+          el('div', {}, el('label', { for: 'vc-topic' }, 'Topic'), topicSel),
+          el('div', {}, el('label', { for: 'vc-tag' }, 'Kind of word'), tagSel)),
+        el('div', { class: 'vc-check' }, el('label', { for: 'vc-forms' }, formsBox, ' Show word forms ', el('span', { class: 'small muted' }, '(spellings that are only a form of another word; a rank held by a form, such as rank 5, is skipped while forms are hidden)'))),
+        el('div', { class: 'vc-check' }, el('label', { for: 'vc-broad' }, broadBox, ' Also show words that only contain these letters'))),
       sense, status, addRow, heading, list, moreRow);
     let all = [], ranked = [], matches = [], shown = 0, hiddenNoise = 0;
 

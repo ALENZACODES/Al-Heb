@@ -47,7 +47,7 @@ export function barLine(phase, what = '') {
  * @param {{audio?:any, settings?:any, doc?:Document, win?:any, tickMs?:number}} o
  * @returns {null | {bar:HTMLElement, state:()=>any, hide:()=>void}}
  */
-export function installNowBar({ audio, settings, doc = globalThis.document, win = globalThis, tickMs = 250 } = {}) {
+export function installNowBar({ audio, settings, doc = globalThis.document, win = globalThis, tickMs = 250, showAfterMs = 0 } = {}) {
   if (!doc || !doc.body || win.__alefNowBar) return win?.__alefNowBar || null;
   try { if (!doc.getElementById('alef-nowbar-style')) { const s = doc.createElement('style'); s.id = 'alef-nowbar-style'; s.textContent = CSS; doc.head.append(s); } } catch { /* optional */ }
   const mk = (tag, attrs = {}, text = '') => { const n = doc.createElement(tag); for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v); if (text) n.textContent = text; return n; };
@@ -98,11 +98,21 @@ export function installNowBar({ audio, settings, doc = globalThis.document, win 
     pauseBtn.setAttribute('aria-label', paused ? 'Resume' : 'Pause');
     pauseBtn.disabled = !m;
   }
+  // A one-second letter or word needs no pause button, speed row or progress line, and on a lesson screen the bar landed on the
+  // Hear it and Trace it buttons. With showAfterMs set (the app passes 1200), the bar appears only for a sound still playing after
+  // that long; a short clip is over before it would have shown.
+  let revealTimer = 0;
+  function reveal() {
+    revealTimer = 0; if (!cur) return;
+    const wasHidden = bar.hidden;
+    bar.hidden = false; doc.body.classList.add('alef-nowbar-on'); draw();
+    if (wasHidden) clearOf();
+  }
   function show(next) {
     clearTimeout(hideTimer);
-    const wasHidden = bar.hidden;
-    cur = next; bar.hidden = false; doc.body.classList.add('alef-nowbar-on'); syncSpeed(); draw();
-    if (wasHidden) clearOf();
+    cur = next; syncSpeed(); draw();
+    if (!bar.hidden || !(showAfterMs > 0)) reveal();
+    else if (!revealTimer) revealTimer = setTimeout(reveal, showAfterMs);
     if (!timer) timer = win.setInterval ? win.setInterval(draw, tickMs) : setInterval(draw, tickMs);
   }
   /** When the bar appears over the button just pressed (or the row under it, such as Previous / Next), scroll the page so both sit above the bar. */
@@ -116,6 +126,7 @@ export function installNowBar({ audio, settings, doc = globalThis.document, win 
     } catch { /* layout-free DOMs */ }
   }
   function hide() {
+    if (revealTimer) { clearTimeout(revealTimer); revealTimer = 0; }
     cur = null; bar.hidden = true; doc.body.classList.remove('alef-nowbar-on');
     if (timer) { (win.clearInterval || clearInterval)(timer); timer = 0; }
   }

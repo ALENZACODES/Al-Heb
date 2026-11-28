@@ -32,7 +32,7 @@ export const PRACTICE_BADGES = Object.freeze([
     category: 'practice',
     name: 'Practice game session',
     requirement: 'Finish one practice game on this device so the game saves a play count. This records a session, not a lesson and not a winning score. Opening Awards does not count.',
-    lockedText: 'Locked. Finish one practice game: Antonym Tug-of-War, Vowel Catcher, Hebrew Pinball, Prefix Blast, or Memory Palace. A visit to this page does not count.',
+    lockedText: 'Locked. Finish one practice game. Any game on the Games page counts once it saves a play. A visit to this page does not count.',
   },
   {
     id: 'game-return',

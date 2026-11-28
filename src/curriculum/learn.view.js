@@ -84,12 +84,6 @@ function mountMap(root, ctx) {
           el("button", { type: "button", class: "alef-tab", "aria-pressed": String(track === id), id: `alef-tab-${id}`,
             onclick: () => { track = id; render(); } }, label))),
       continueCard(list[firstOpen] && !done.has(list[firstOpen].id) ? list[firstOpen] : null, doneInTrack, list.length, st),
-      ctx?.hasRoute?.("curriculum") ? el("p", { class: "alef-plan-link" }, el("a", { href: "#/curriculum" }, "Curriculum"), ": the whole course in one order, every lesson and every Practical page, stage by stage.") : null,
-      track === "read" && ctx?.hasRoute?.("classtrack") ? el("p", { class: "alef-plan-link" }, el("a", { href: "#/classtrack" }, "My study plan"), ": 10 weeks, 3 months, 6 months or a year, on your own dates, with help each week.") : null,
-      ctx?.hasRoute?.("library") ? el("p", { class: "alef-plan-link" }, el("a", { href: "#/library" }, "Library"), ": short reads on Shabbat, the holidays and prayer, each with its Hebrew words.") : null,
-      ctx?.hasRoute?.("lab") ? el("p", { class: "alef-plan-link" }, el("a", { href: "#/lab" }, "Brain Lab"), ": today’s three quick drills for your Hebrew eyes, ears and memory.") : null,
-      ctx?.hasRoute?.("roots") ? el("p", { class: "alef-plan-link" }, el("a", { href: "#/roots?mode=verbs" }, "Verb tables"), ": 24 everyday verbs with every person written out (I, you, he, she, we, they).") : null,
-      ctx?.hasRoute?.("pictures") ? el("p", { class: "alef-plan-link" }, el("a", { href: "#/pictures" }, "Picture library"), ": every picture in the app, set by set, with a search.") : null,
       // Scope named on the page (M-01): this is one track; the whole course and the ten-week plan count other sets (src/lib/counts.js SCOPE).
       el("p", { class: "alef-progress", role: "status", "data-scope": scopeOfTrack(track) }, `${doneInTrack} / ${list.length} ${tr(ctx, "learn.lessonsDone", "lessons done")} `, el("span", { class: "muted" }, `(${SCOPE[scopeOfTrack(track)]}; ${LESSONS.all} ${SCOPE.all})`)),
       el("p", { class: "alef-due", role: "status" }, dueCount
@@ -99,6 +93,14 @@ function mountMap(root, ctx) {
       Object.values(st.cards || {}).some((c) => c && c.state === "relearning") ? el("p", { class: "muted alef-due-note" }, "Cards you missed come back 10 minutes later, so this number can go up again after a review.") : null,
       !streakVisible(ctx) ? null : el("p", { class: "alef-streak" }, st.streak.count ? `Streak: ${daysText(st.streak.count)}.${st.streak.activeToday ? " Today counts." : " Study for 5 minutes today to add a day."}` : (st.streak.best ? `Your best streak was ${daysText(st.streak.best)}. A new one starts the next time you study for 5 minutes.` : plain("streakNone"))),
       track === "read" ? beltStrip(done) : null,
+      // The side doors of Learn, one tap away: on a phone these six paragraphs came before the lesson list and filled a whole screen.
+      el("details", { class: "alef-more-learn" }, el("summary", {}, "More in Learn: study plan, library, verb tables, pictures"),
+        ctx?.hasRoute?.("curriculum") ? el("p", { class: "alef-plan-link" }, el("a", { href: "#/curriculum" }, "Curriculum"), ": the whole course in one order, every lesson and every Practical page, stage by stage.") : null,
+        track === "read" && ctx?.hasRoute?.("classtrack") ? el("p", { class: "alef-plan-link" }, el("a", { href: "#/classtrack" }, "My study plan"), ": 10 weeks, 3 months, 6 months or a year, on your own dates, with help each week.") : null,
+        ctx?.hasRoute?.("library") ? el("p", { class: "alef-plan-link" }, el("a", { href: "#/library" }, "Library"), ": short reads on Shabbat, the holidays and prayer, each with its Hebrew words.") : null,
+        ctx?.hasRoute?.("lab") ? el("p", { class: "alef-plan-link" }, el("a", { href: "#/lab" }, "Brain Lab"), ": today’s three quick drills for your Hebrew eyes, ears and memory.") : null,
+        ctx?.hasRoute?.("roots") ? el("p", { class: "alef-plan-link" }, el("a", { href: "#/roots?mode=verbs" }, "Verb tables"), ": 24 everyday verbs with every person written out (I, you, he, she, we, they).") : null,
+        ctx?.hasRoute?.("pictures") ? el("p", { class: "alef-plan-link" }, el("a", { href: "#/pictures" }, "Picture library"), ": every picture in the app, set by set, with a search.") : null),
       el("details", { class: "alef-more-practice" }, el("summary", {}, "More ways to practice"), el("p", { class: "row alef-extras" },
         track === "read" ? el("a", { class: "btn secondary", href: "#/learn?loanwords=1" }, "Words you can already read") : null,
         track === "read" ? el("a", { class: "btn secondary", href: "#/learn?checkpoint=1" }, "Look-alike checkpoint") : null,

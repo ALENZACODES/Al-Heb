@@ -117,9 +117,13 @@ export function recordActivity(streak, now) {
   if (streak && streak.v === 2) return streak; // engaged-time engine owns the record (src/curriculum/streak.js)
   const today = dayKey(now);
   const s = { count: 0, best: 0, last: null, ...(streak || {}) };
-  if (s.last === today) return s;
+  // The day is also kept in doneDates, the list every day-by-day screen reads (the week strip, the Calendar, "N of 7 days
+  // counted"). Without it this older writer raised the streak to 2 while those screens showed one studied day.
+  const had = Array.isArray(s.doneDates) ? s.doneDates.filter((d) => typeof d === "string") : [];
+  const doneDates = had.includes(today) ? had : [...had, today].slice(-400);
+  if (s.last === today) return had.includes(today) ? s : { ...s, doneDates };
   const consecutive = s.last && dayNumber(today) - dayNumber(s.last) === 1;
   const count = consecutive ? s.count + 1 : 1;
-  return { count, best: Math.max(s.best || 0, count), last: today };
+  return { count, best: Math.max(s.best || 0, count), last: today, doneDates };
 }
 

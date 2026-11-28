@@ -8,7 +8,9 @@
 
 export const ART_STATUS = 'temporary';
 export const ART_ACCEPTED = 0;
-export const ART_NOTE = 'Temporary original vectors. Approved artwork: none yet. These are not final art files.';
+// 28 Nov 2026: this said "Approved artwork: none yet" long after the streak ladder and the milestone medallions had their pictures
+// (data/img/index.json, set "awards-medallions"). Only the two practice medallions and the certificate seal are still drawn in code.
+export const ART_NOTE = 'The medallion pictures are original Aleph artwork. The two practice-game medallions and the certificate seal are simple drawings for now.';
 
 /** Replacement seam. Leave the glyph geometry here until an approved file is named. */
 export const ART_FILES = Object.freeze({

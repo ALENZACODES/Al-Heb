@@ -58,8 +58,9 @@ test('current-page state: tab target is page, elsewhere in section is true, More
   assert.equal(currentState('letter', list).level, 'true');
   assert.equal(currentState('letter', list).tab, 'learn');
   assert.deepEqual(currentState('settings', list), { tab: null, level: null, more: true });
-  assert.deepEqual(currentState('loanwords', list, 'preview'), { tab: null, level: null, more: true }, 'a preview page marks More');
-  assert.deepEqual(currentState('read', list, 'preview'), { tab: null, level: null, more: true }, 'a preview page in a section without a tab marks More');
+  assert.deepEqual(currentState('loanwords', list, 'preview'), { tab: 'learn', level: 'true', more: false }, 'a preview page lights the tab of its own section');
+  assert.deepEqual(currentState('read', list, 'preview'), { tab: 'read', level: 'true', more: false }, 'the prayer reader lights the Read tab');
+  assert.deepEqual(currentState('read', list.filter((x) => x.section.id !== 'read'), 'preview'), { tab: null, level: null, more: true }, 'a preview page in a section without a tab marks More');
   assert.equal(currentState('home', list).tab, null);
   assert.equal(currentState('progress', list).tab, 'progress');
 });

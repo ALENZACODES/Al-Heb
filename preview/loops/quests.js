@@ -8,12 +8,12 @@ const TIERS = [
   [ // warm-up
     { id: 'review5', text: 'Review 5 cards', need: 5, have: (d) => d.r },
     { id: 'lesson1', text: 'Finish 1 lesson', need: 1, have: (d) => d.lessons.length },
-    { id: 'points10', text: 'Earn 10 points', need: 10, have: (d, p) => p },
+    { id: 'points10', text: 'Earn 10 activity points', need: 10, have: (d, p) => p },
   ],
   [ // steady
     { id: 'review12', text: 'Review 12 cards', need: 12, have: (d) => d.r },
     { id: 'voice1', text: 'Read aloud or say something once', need: 1, have: (d) => d.t + d.s },
-    { id: 'points20', text: 'Earn 20 points', need: 20, have: (d, p) => p },
+    { id: 'points20', text: 'Earn 20 activity points', need: 20, have: (d, p) => p },
   ],
   [ // mix
     { id: 'mix2', text: 'Try 2 different kinds of practice', need: 2, have: (d) => (d.lessons.length > 0) + (d.r > 0) + (d.t > 0) + (d.s > 0) },

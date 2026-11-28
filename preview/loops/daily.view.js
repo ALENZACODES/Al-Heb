@@ -77,7 +77,7 @@ export function mount(root, ctx) {
 
     // quests
     const questCard = h('section', { class: 'card', 'aria-labelledby': 'lp-h-quests' }, h('h2', { id: 'lp-h-quests' }, 'Small quests'),
-      m.quests ? h('div', {}, h('p', {}, m.questLine), h('ul', {}, ...m.questList.map((q) => h('li', { 'data-quest': q.id, 'data-done': String(q.done) },
+      m.quests ? h('div', {}, h('p', {}, m.questLine), h('p', { class: 'muted small' }, 'Activity points count lessons, review cards, timed reads and speaking tries. They are separate from XP.'), h('ul', {}, ...m.questList.map((q) => h('li', { 'data-quest': q.id, 'data-done': String(q.done) },
         `${q.done ? 'Done: ' : ''}${q.text} (${q.have} of ${q.need}) `, h('progress', { max: String(q.need), value: String(q.have), 'aria-label': q.text })))),
         h('p', { class: 'muted' }, 'They change every day, give no prizes and cost nothing to skip.')) : h('p', {}, 'Quests are hidden.'),
       h('button', { type: 'button', class: 'btn secondary', id: 'lp-quests-toggle', onclick: () => { save(store, withQuests(load(store), !m.quests)); status.textContent = m.quests ? 'Quests hidden.' : 'Quests shown.'; render('lp-quests-toggle'); } }, m.quests ? 'Hide quests' : 'Show quests'));

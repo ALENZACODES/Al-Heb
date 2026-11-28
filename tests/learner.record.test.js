@@ -8,6 +8,8 @@ import test, { mock } from 'node:test';
 import assert from 'node:assert/strict';
 import { N, tick } from './torahread.fakedom.js';
 N.prototype.remove = function remove() { if (this.parent) this.parent.children = this.parent.children.filter((c) => c !== this); };
+N.prototype.contains = function contains(n) { for (let x = n; x; x = x.parent) if (x === this) return true; return false; };
+globalThis.document.addEventListener ||= () => {}; globalThis.document.removeEventListener ||= () => {};
 
 const NOW = new Date('2026-11-11T15:00:00').getTime(), DAY = 86400000; // a Wednesday afternoon, Toronto
 mock.timers.enable({ apis: ['Date'], now: NOW });
@@ -167,6 +169,8 @@ test('Progress: lessons, reviews, the three daily goals, the streak, minutes and
   assert.deepEqual(num(p.text, /(\d+)day streak(\d+)\/(\d+)minutes today/, 'Progress header'), [r.streak.count, r.minutes.today, r.minutes.goal]);
   assert.deepEqual(num(p.text, /(\d+) games? played of (\d+), (\d+) mastered, (\d+) rounds? in all/, 'Progress games'), [r.games.played, r.games.total, r.games.mastered, r.games.rounds]);
   assert.deepEqual(num(p.text, /you finished (\d+) new lessons? today/, 'Progress lessons today'), [r.lessons.today]);
+  // the streak and the week's counted days agree: two days in a row means two counted days this week
+  assert.deepEqual(num(p.text, /(\d+) of 7 days counted for your streak/, 'Progress week days'), [Math.min(r.streak.count, 4)]); // Sunday to Wednesday so far
   assert.deepEqual(num(p.text, /(\d+) cards? reviewed/, 'Progress week cards'), [r.reviews.reviewedToday]);
   // the weekly minutes floor counts today's measured time only: a passed lesson does not turn into five minutes
   const [floor] = num(p.text, /At least (\d+) minutes? engaged/, 'Progress minutes floor');
@@ -190,6 +194,12 @@ test('Awards: game badges are the record, and the Daily Goal medallion follows t
   const first = p.root.all((n) => n.attrs && n.attrs['data-badge'] === 'first-day')[0];
   assert.equal(first.attrs['data-state'], 'earned', 'a passed lesson is a completed study day');
   assert.doesNotMatch(first.textContent, /at least 5 engaged minutes/, 'and the medallion does not claim five minutes of study for it');
+  // practice medallions follow the same games record as the Games Library: any game with a saved play counts
+  const badge = (id) => p.root.all((n) => n.attrs && n.attrs['data-badge'] === id)[0];
+  assert.equal(badge('game-session').attrs['data-state'], r.games.played >= 1 ? 'earned' : 'locked', `${r.games.played} games played`);
+  assert.equal(badge('game-return').attrs['data-state'], 'locked', 'no game has been played twice');
+  assert.doesNotMatch(p.text, /Only these five games/);
+  assert.doesNotMatch(p.text, /Approved artwork: none yet/);
   p.un();
 });
 
@@ -215,4 +225,28 @@ test('Home: the lesson cards due and the XP goal card are the record', async () 
   const gp = X.goalProgress(R.get(), NOW);
   assert.deepEqual([gp.xp, gp.goal], [r.xp.today, r.xp.goal]);
   assert.deepEqual(num(C.xpGoal(store.get('retention.v1'), NOW).text, /(\d+) of (\d+) XP today/, 'Home XP sentence'), [r.xp.today, r.xp.goal]);
+});
+
+test('Shop: gems, the streak, total XP, lessons finished and the best streak are the record', async () => {
+  const r = record(), p = await page('../src/retention/shop.view.js', {}, 900);
+  assert.deepEqual(num(p.text, /You have (\d+) gems/, 'Shop gems'), [r.gems]);
+  assert.deepEqual(num(p.text, /(\d+) days? in a row/, 'Shop streak'), [r.streak.count]);
+  assert.deepEqual(num(p.text, /Total XP(\d+)Lessons finished(\d+)Best streak(\d+) days?/, 'Shop numbers'), [r.xp.total, r.lessons.done, r.streak.best]);
+  p.un();
+});
+
+test('League: the door opens on the same lesson count the record holds', async () => {
+  const r = record(), p = await page('../src/retention/league.view.js', {}, 600);
+  if (r.lessons.done < 5) assert.match(p.text, /Leagues open after 5 lessons/); else assert.doesNotMatch(p.text, /Leagues open after 5 lessons/);
+  p.un();
+});
+
+test('Calendar: today is marked Studied exactly when the record says today counts', async () => {
+  const r = record(), p = await page('../src/curriculum/calendar.view.js', {}, 1200);
+  const today = /Wednesday 11 November 2026, 1 Kislev 5787(.*?)opens the day page/.exec(p.text);
+  assert.ok(today, 'today is on the calendar');
+  assert.equal(/\bStudied\b/.test(today[1]), r.streak.activeToday);
+  const yesterday = /Tuesday 10 November 2026, 30 Cheshvan 5787(.*?)opens the day page/.exec(p.text);
+  assert.ok(yesterday && /\bStudied\b/.test(yesterday[1]), 'yesterday, when two lessons were finished, is marked too');
+  p.un();
 });

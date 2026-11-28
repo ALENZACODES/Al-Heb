@@ -1,0 +1,6947 @@
+[
+{
+"file": "audio-takes/r12/f/w12-f330c8f1b8/w.mp3",
+"want": "שֵׁדָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-f330c8f1b8/wp.mp3",
+"want": "שֵׁדָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-58488dc21e/w.mp3",
+"want": "אמת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-58488dc21e/wp.mp3",
+"want": "אמת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-9436b8ae20/w.mp3",
+"want": "עָדִין",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-9436b8ae20/wp.mp3",
+"want": "עָדִין",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b6d95f73c7/w.mp3",
+"want": "מֵאֵן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b6d95f73c7/wp.mp3",
+"want": "מֵאֵן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ea8be641e1/w.mp3",
+"want": "סְיָג",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ea8be641e1/wp.mp3",
+"want": "סְיָג",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-8047bf1c62/w.mp3",
+"want": "כִּלְיָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-8047bf1c62/wp.mp3",
+"want": "כִּלְיָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c7f23138fa/w.mp3",
+"want": "השתין",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c7f23138fa/wp.mp3",
+"want": "השתין",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-5eb41a5b56/w.mp3",
+"want": "אבטח",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-5eb41a5b56/wp.mp3",
+"want": "אבטח",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-5eb41a5b56/w-rs.mp3",
+"want": "אבטח",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-3b81cb4aab/w.mp3",
+"want": "גֵּט",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-3b81cb4aab/wp.mp3",
+"want": "גֵּט",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-50336b5e4d/w.mp3",
+"want": "מְיַסֵּד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-50336b5e4d/wp.mp3",
+"want": "מְיַסֵּד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-4e4e2172c1/w.mp3",
+"want": "הוֹוֶה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-4e4e2172c1/wp.mp3",
+"want": "הוֹוֶה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-91241e868f/w.mp3",
+"want": "אתר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-91241e868f/wp.mp3",
+"want": "אתר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-f485e84db8/w.mp3",
+"want": "פִּיר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-f485e84db8/wp.mp3",
+"want": "פִּיר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1022756f2d/w.mp3",
+"want": "לע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1022756f2d/wp.mp3",
+"want": "לע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-bcb501fb7e/w.mp3",
+"want": "אָבֵל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-bcb501fb7e/wp.mp3",
+"want": "אָבֵל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-bcb501fb7e/w-rs.mp3",
+"want": "אָבֵל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-a7c37e6c57/w.mp3",
+"want": "אליל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-a7c37e6c57/wp.mp3",
+"want": "אליל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-6a9f4080ed/w.mp3",
+"want": "פֶּשַׁע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-6a9f4080ed/wp.mp3",
+"want": "פֶּשַׁע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1b9415cf04/w.mp3",
+"want": "הָזָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1b9415cf04/wp.mp3",
+"want": "הָזָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-8a8d151505/w.mp3",
+"want": "וֵטוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-8a8d151505/wp.mp3",
+"want": "וֵטוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-5de4912e20/w.mp3",
+"want": "הזיע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-5de4912e20/wp.mp3",
+"want": "הזיע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e1c0b64368/w.mp3",
+"want": "גּוֹיָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e1c0b64368/wp.mp3",
+"want": "גּוֹיָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-5eb31e064c/w.mp3",
+"want": "אֱוִיל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-5eb31e064c/wp.mp3",
+"want": "אֱוִיל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ebbb8b6f9a/w.mp3",
+"want": "פִּיחַ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ebbb8b6f9a/wp.mp3",
+"want": "פִּיחַ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-45a1522c90/w.mp3",
+"want": "אַלְיָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-45a1522c90/wp.mp3",
+"want": "אַלְיָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-86c2919e00/w.mp3",
+"want": "דְּיוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-86c2919e00/wp.mp3",
+"want": "דְּיוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-cf932e4a33/w.mp3",
+"want": "קְשִׂיטָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-cf932e4a33/wp.mp3",
+"want": "קְשִׂיטָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c3a7014e94/w.mp3",
+"want": "הֶחֱיָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c3a7014e94/wp.mp3",
+"want": "הֶחֱיָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-3e37f9680b/w.mp3",
+"want": "פֻּצָּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-3e37f9680b/wp.mp3",
+"want": "פֻּצָּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-189c41672f/w.mp3",
+"want": "עֶדְנָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-189c41672f/wp.mp3",
+"want": "עֶדְנָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e1d9ffe8be/w.mp3",
+"want": "רוֹוֵחַ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e1d9ffe8be/wp.mp3",
+"want": "רוֹוֵחַ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e7989f0828/w.mp3",
+"want": "יְלָלָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e7989f0828/wp.mp3",
+"want": "יְלָלָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-7a52d85cb0/w.mp3",
+"want": "פֵּאֵר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-7a52d85cb0/wp.mp3",
+"want": "פֵּאֵר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-7a06973b6a/w.mp3",
+"want": "מִרְעֶה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-7a06973b6a/wp.mp3",
+"want": "מִרְעֶה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c5930f0197/w.mp3",
+"want": "שִׁיֵּט",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c5930f0197/wp.mp3",
+"want": "שִׁיֵּט",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-276f1e951e/w.mp3",
+"want": "צבר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-276f1e951e/wp.mp3",
+"want": "צבר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-276f1e951e/w-rs.mp3",
+"want": "צבר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-68585518f4/w.mp3",
+"want": "צרי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-68585518f4/wp.mp3",
+"want": "צרי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1e4018e097/w.mp3",
+"want": "פלך",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1e4018e097/wp.mp3",
+"want": "פלך",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-857942ba00/w.mp3",
+"want": "קלי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-857942ba00/wp.mp3",
+"want": "קלי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ac4689edd2/w.mp3",
+"want": "פֶּרֶא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ac4689edd2/wp.mp3",
+"want": "פֶּרֶא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-760046081d/w.mp3",
+"want": "בֵּיאֵס",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-760046081d/wp.mp3",
+"want": "בֵּיאֵס",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-5edcac50a5/w.mp3",
+"want": "הצל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-5edcac50a5/wp.mp3",
+"want": "הצל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b23715bd8d/w.mp3",
+"want": "מְיֻשָּׁן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b23715bd8d/wp.mp3",
+"want": "מְיֻשָּׁן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-8041fc1b3b/w.mp3",
+"want": "עגל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-8041fc1b3b/wp.mp3",
+"want": "עגל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-60254d5201/w.mp3",
+"want": "עשרון",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-60254d5201/wp.mp3",
+"want": "עשרון",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-9db61c5720/w.mp3",
+"want": "בֹּהוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-9db61c5720/wp.mp3",
+"want": "בֹּהוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b18ae58c60/w.mp3",
+"want": "תקע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b18ae58c60/wp.mp3",
+"want": "תקע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d4ee6ee74a/w.mp3",
+"want": "נִהְיָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d4ee6ee74a/wp.mp3",
+"want": "נִהְיָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-51fee9edc0/w.mp3",
+"want": "סחר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-51fee9edc0/wp.mp3",
+"want": "סחר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-821bfab85d/w.mp3",
+"want": "פָּעָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-821bfab85d/wp.mp3",
+"want": "פָּעָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1313dc96af/w.mp3",
+"want": "נְיָר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1313dc96af/wp.mp3",
+"want": "נְיָר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-056ac521e8/w.mp3",
+"want": "כְּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-056ac521e8/wp.mp3",
+"want": "כְּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c2338d5451/w.mp3",
+"want": "אֵבֶל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c2338d5451/wp.mp3",
+"want": "אֵבֶל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c2338d5451/w-rs.mp3",
+"want": "אֵבֶל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-98c27bba6a/w.mp3",
+"want": "הושיע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-98c27bba6a/wp.mp3",
+"want": "הושיע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-fa42b719e3/w.mp3",
+"want": "סוּנִי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-fa42b719e3/wp.mp3",
+"want": "סוּנִי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-158b430c18/w.mp3",
+"want": "בָּעַר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-158b430c18/wp.mp3",
+"want": "בָּעַר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-085ace3c19/w.mp3",
+"want": "ערלה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-085ace3c19/wp.mp3",
+"want": "ערלה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-28f9f87737/w.mp3",
+"want": "פֶּלֶא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-28f9f87737/wp.mp3",
+"want": "פֶּלֶא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-52d2658756/w.mp3",
+"want": "חִוִּי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-52d2658756/wp.mp3",
+"want": "חִוִּי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c9515e2327/w.mp3",
+"want": "פִּיל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c9515e2327/wp.mp3",
+"want": "פִּיל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d2bbe13fb7/w.mp3",
+"want": "סוּף",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d2bbe13fb7/wp.mp3",
+"want": "סוּף",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-fafef96efc/w.mp3",
+"want": "פָּעַם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-fafef96efc/wp.mp3",
+"want": "פָּעַם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-39113acbdd/w.mp3",
+"want": "זֻעְזַע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-39113acbdd/wp.mp3",
+"want": "זֻעְזַע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-23d719e1ce/w.mp3",
+"want": "פָּאבּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-23d719e1ce/wp.mp3",
+"want": "פָּאבּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ace6357ca3/w.mp3",
+"want": "פַּעַר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ace6357ca3/wp.mp3",
+"want": "פַּעַר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d0fba8d41c/w.mp3",
+"want": "יוֹן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d0fba8d41c/wp.mp3",
+"want": "יוֹן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-f2ebca2fe2/w.mp3",
+"want": "גְּוִיָּתִי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-f2ebca2fe2/wp.mp3",
+"want": "גְּוִיָּתִי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-19af066bfd/w.mp3",
+"want": "אֲדֹנָי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-19af066bfd/wp.mp3",
+"want": "אֲדֹנָי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-3225c0a246/w.mp3",
+"want": "בְחֶפְצוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-3225c0a246/wp.mp3",
+"want": "בְחֶפְצוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-3225c0a246/w-rs.mp3",
+"want": "בְחֶפְצוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-210ec65ac5/w.mp3",
+"want": "בְּתִפְאָרָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-210ec65ac5/wp.mp3",
+"want": "בְּתִפְאָרָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1e4015e7c0/w.mp3",
+"want": "בְּיָדוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1e4015e7c0/wp.mp3",
+"want": "בְּיָדוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e67ad81ef9/w.mp3",
+"want": "בַשָּׁלוֹם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e67ad81ef9/wp.mp3",
+"want": "בַשָּׁלוֹם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e67ad81ef9/w-rs.mp3",
+"want": "בַשָּׁלוֹם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-2328563ae8/w.mp3",
+"want": "שָׂמָנוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-2328563ae8/wp.mp3",
+"want": "שָׂמָנוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-cac19d470e/w.mp3",
+"want": "לְרָצוֹן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-cac19d470e/wp.mp3",
+"want": "לְרָצוֹן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-0e1149a0bc/w.mp3",
+"want": "שֶׁכָּכָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-0e1149a0bc/wp.mp3",
+"want": "שֶׁכָּכָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-0e1149a0bc/w-rs.mp3",
+"want": "שֶׁכָּכָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1000961d08/w.mp3",
+"want": "לְדָוִד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1000961d08/wp.mp3",
+"want": "לְדָוִד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d558432f75/w.mp3",
+"want": "שִׁמְךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d558432f75/wp.mp3",
+"want": "שִׁמְךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-8c76b70ba9/w.mp3",
+"want": "וּמְהֻלָּל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-8c76b70ba9/wp.mp3",
+"want": "וּמְהֻלָּל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-86e6f20074/w.mp3",
+"want": "יָדֶךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-86e6f20074/wp.mp3",
+"want": "יָדֶךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e7574e3de0/w.mp3",
+"want": "בֵיתֶךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e7574e3de0/wp.mp3",
+"want": "בֵיתֶךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e7574e3de0/w-rs.mp3",
+"want": "בֵיתֶךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-794c649d43/w.mp3",
+"want": "אַתָּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-794c649d43/wp.mp3",
+"want": "אַתָּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b2dacd69fc/w.mp3",
+"want": "אַבְרָהָם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b2dacd69fc/wp.mp3",
+"want": "אַבְרָהָם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b2dacd69fc/w-rs.mp3",
+"want": "אַבְרָהָם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-61246a5bae/w.mp3",
+"want": "אֱלֹהֵינוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-61246a5bae/wp.mp3",
+"want": "אֱלֹהֵינוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-16599097c4/w.mp3",
+"want": "הָעוֹלָם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-16599097c4/wp.mp3",
+"want": "הָעוֹלָם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-534e552980/w.mp3",
+"want": "בָּשָׂר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-534e552980/wp.mp3",
+"want": "בָּשָׂר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1e7a5c67ee/w.mp3",
+"want": "יְבָרֶכְךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1e7a5c67ee/wp.mp3",
+"want": "יְבָרֶכְךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1e7a5c67ee/w-rs.mp3",
+"want": "יְבָרֶכְךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-233645dea8/w.mp3",
+"want": "צַדִּיקַיָּא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-233645dea8/wp.mp3",
+"want": "צַדִּיקַיָּא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-0ff7cf5933/w.mp3",
+"want": "כָּל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-0ff7cf5933/wp.mp3",
+"want": "כָּל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-0ff7cf5933/w-rs.mp3",
+"want": "כָּל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-84a020388a/w.mp3",
+"want": "וְאוֹרַיְתֵהּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-84a020388a/wp.mp3",
+"want": "וְאוֹרַיְתֵהּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-803aae9769/w.mp3",
+"want": "וּנְבִיאוֹהִי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-803aae9769/wp.mp3",
+"want": "וּנְבִיאוֹהִי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-803aae9769/w-rs.mp3",
+"want": "וּנְבִיאוֹהִי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-12199a23de/w.mp3",
+"want": "לְמֶעְבַּד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-12199a23de/wp.mp3",
+"want": "לְמֶעְבַּד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e04cd4f64d/w.mp3",
+"want": "דְכָל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e04cd4f64d/wp.mp3",
+"want": "דְכָל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e04cd4f64d/w-rs.mp3",
+"want": "דְכָל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-df21d4606f/w.mp3",
+"want": "וּלְחַיִּין",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-df21d4606f/wp.mp3",
+"want": "וּלְחַיִּין",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e093550598/w.mp3",
+"want": "הָפוּךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e093550598/wp.mp3",
+"want": "הָפוּךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ebb9321025/w.mp3",
+"want": "בְּבַקָּשָׁה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ebb9321025/wp.mp3",
+"want": "בְּבַקָּשָׁה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ebb9321025/w-rs.mp3",
+"want": "בְּבַקָּשָׁה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-8980cac776/w.mp3",
+"want": "אֶפְשָׁר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-8980cac776/wp.mp3",
+"want": "אֶפְשָׁר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-6b45e98295/w.mp3",
+"want": "אָלֶרְגִּי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-6b45e98295/wp.mp3",
+"want": "אָלֶרְגִּי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b5871f791d/w.mp3",
+"want": "כָּאן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b5871f791d/wp.mp3",
+"want": "כָּאן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-39c0a880da/w.mp3",
+"want": "בָאֱלֹהִים",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-39c0a880da/wp.mp3",
+"want": "בָאֱלֹהִים",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-39c0a880da/w-rs.mp3",
+"want": "בָאֱלֹהִים",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-05bfc282aa/w.mp3",
+"want": "כְּמַעֲשֶׂיךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-05bfc282aa/wp.mp3",
+"want": "כְּמַעֲשֶׂיךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d6842e8542/w.mp3",
+"want": "בָּהּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d6842e8542/wp.mp3",
+"want": "בָּהּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-4124bd82ab/w.mp3",
+"want": "מְאֻשָּׁר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-4124bd82ab/wp.mp3",
+"want": "מְאֻשָּׁר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-6841c1b885/w.mp3",
+"want": "בִּשְׂמֹאלָהּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-6841c1b885/wp.mp3",
+"want": "בִּשְׂמֹאלָהּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-10693ddcc6/w.mp3",
+"want": "וְיַאְדִּיר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-10693ddcc6/wp.mp3",
+"want": "וְיַאְדִּיר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-3085d35260/w.mp3",
+"want": "טוֹב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-3085d35260/wp.mp3",
+"want": "טוֹב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-3085d35260/w-rs.mp3",
+"want": "טוֹב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-adbdfaa913/w.mp3",
+"want": "נִשְׁמָע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-adbdfaa913/wp.mp3",
+"want": "נִשְׁמָע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-4ff7e27af2/w.mp3",
+"want": "אֶלָּא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-4ff7e27af2/wp.mp3",
+"want": "אֶלָּא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-3765a27140/w.mp3",
+"want": "יָהּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-3765a27140/wp.mp3",
+"want": "יָהּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-09723dad12/w.mp3",
+"want": "עַל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-09723dad12/wp.mp3",
+"want": "עַל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-f7d193bfa9/w.mp3",
+"want": "יַעֲנֵנוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-f7d193bfa9/wp.mp3",
+"want": "יַעֲנֵנוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d3082a29a2/w.mp3",
+"want": "יֵשׁ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d3082a29a2/wp.mp3",
+"want": "יֵשׁ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-765430de3b/w.mp3",
+"want": "שְׁמֵהּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-765430de3b/wp.mp3",
+"want": "שְׁמֵהּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e022a463ae/w.mp3",
+"want": "בְרָא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e022a463ae/wp.mp3",
+"want": "בְרָא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e022a463ae/w-rs.mp3",
+"want": "בְרָא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-182b332e91/w.mp3",
+"want": "עָלְמַיָּא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-182b332e91/wp.mp3",
+"want": "עָלְמַיָּא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-46b9f9b37b/w.mp3",
+"want": "בִּרְכָתָא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-46b9f9b37b/wp.mp3",
+"want": "בִּרְכָתָא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-46b9f9b37b/w-rs.mp3",
+"want": "בִּרְכָתָא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-74811229c0/w.mp3",
+"want": "תֻּשְׁבְּחָתָא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-74811229c0/wp.mp3",
+"want": "תֻּשְׁבְּחָתָא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-9546c98802/w.mp3",
+"want": "וְנֶחָמָתָא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-9546c98802/wp.mp3",
+"want": "וְנֶחָמָתָא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-678222eace/w.mp3",
+"want": "כָל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-678222eace/wp.mp3",
+"want": "כָל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-678222eace/w-rs.mp3",
+"want": "כָל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-909e63e55f/w.mp3",
+"want": "עָשָׂה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-909e63e55f/wp.mp3",
+"want": "עָשָׂה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b663b783f1/w.mp3",
+"want": "וַיִּשְׁבֹּת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b663b783f1/wp.mp3",
+"want": "וַיִּשְׁבֹּת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-bee9557462/w.mp3",
+"want": "בוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-bee9557462/wp.mp3",
+"want": "בוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-bee9557462/w-rs.mp3",
+"want": "בוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-9a47785b3d/w.mp3",
+"want": "הִוא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-9a47785b3d/wp.mp3",
+"want": "הִוא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-062dcecab3/w.mp3",
+"want": "כֹל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-062dcecab3/wp.mp3",
+"want": "כֹל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-062dcecab3/w-rs.mp3",
+"want": "כֹל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c9750b25fc/w.mp3",
+"want": "אֹהָלֶיךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c9750b25fc/wp.mp3",
+"want": "אֹהָלֶיךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-a7e27ee857/w.mp3",
+"want": "מִצָּר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-a7e27ee857/wp.mp3",
+"want": "מִצָּר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b50b043335/w.mp3",
+"want": "בָּאֵלִם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b50b043335/wp.mp3",
+"want": "בָּאֵלִם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-85ae4d3db5/w.mp3",
+"want": "לְפָנֶיךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-85ae4d3db5/wp.mp3",
+"want": "לְפָנֶיךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d3513ff34a/w.mp3",
+"want": "שֶׁהֶחֱזַרְתָּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d3513ff34a/wp.mp3",
+"want": "שֶׁהֶחֱזַרְתָּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-419ddbc836/w.mp3",
+"want": "אֱמוּנָתֶךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-419ddbc836/wp.mp3",
+"want": "אֱמוּנָתֶךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-9c5e787fa1/w.mp3",
+"want": "שָׁלוֹשׁ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-9c5e787fa1/wp.mp3",
+"want": "שָׁלוֹשׁ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-75cf64fa57/w.mp3",
+"want": "יִהְיֶה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-75cf64fa57/wp.mp3",
+"want": "יִהְיֶה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-5d3149ad1c/w.mp3",
+"want": "וְהָיוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-5d3149ad1c/wp.mp3",
+"want": "וְהָיוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-7a043d4719/w.mp3",
+"want": "שְׂחוֹק",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-7a043d4719/wp.mp3",
+"want": "שְׂחוֹק",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-9de18eb980/w.mp3",
+"want": "בְרִנָּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-9de18eb980/wp.mp3",
+"want": "בְרִנָּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-9de18eb980/w-rs.mp3",
+"want": "בְרִנָּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-da5544e246/w.mp3",
+"want": "הַנָּחָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-da5544e246/wp.mp3",
+"want": "הַנָּחָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-49c66cf3e9/w.mp3",
+"want": "קַבָּלָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-49c66cf3e9/wp.mp3",
+"want": "קַבָּלָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c8e22b57ad/w.mp3",
+"want": "בְאוֹר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c8e22b57ad/wp.mp3",
+"want": "בְאוֹר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c8e22b57ad/w-rs.mp3",
+"want": "בְאוֹר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-f350fb9730/w.mp3",
+"want": "מִקָּנָדָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-f350fb9730/wp.mp3",
+"want": "מִקָּנָדָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b4e1dec91c/w.mp3",
+"want": "תַּיָּר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b4e1dec91c/wp.mp3",
+"want": "תַּיָּר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-f42ceb6a16/w.mp3",
+"want": "עוֹשָׂה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-f42ceb6a16/wp.mp3",
+"want": "עוֹשָׂה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-bf7d188eb1/w.mp3",
+"want": "אֱלֹהֶיךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-bf7d188eb1/wp.mp3",
+"want": "אֱלֹהֶיךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-61a65faaa4/w.mp3",
+"want": "לְבָבְךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-61a65faaa4/wp.mp3",
+"want": "לְבָבְךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-61a65faaa4/w-rs.mp3",
+"want": "לְבָבְךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c34eac7eb4/w.mp3",
+"want": "לְבָנֶיךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c34eac7eb4/wp.mp3",
+"want": "לְבָנֶיךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c34eac7eb4/w-rs.mp3",
+"want": "לְבָנֶיךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-24a6debe2e/w.mp3",
+"want": "בָּם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-24a6debe2e/wp.mp3",
+"want": "בָּם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-32610a840b/w.mp3",
+"want": "בַדֶּרֶךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-32610a840b/wp.mp3",
+"want": "בַדֶּרֶךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-32610a840b/w-rs.mp3",
+"want": "בַדֶּרֶךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1cef050dd4/w.mp3",
+"want": "כִּי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1cef050dd4/wp.mp3",
+"want": "כִּי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-41aadac014/w.mp3",
+"want": "אֱלֹהִים",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-41aadac014/wp.mp3",
+"want": "אֱלֹהִים",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-9219c143fe/w.mp3",
+"want": "לְאִישׁ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-9219c143fe/wp.mp3",
+"want": "לְאִישׁ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-83b9f7978b/w.mp3",
+"want": "קְדֻשָּׁתוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-83b9f7978b/wp.mp3",
+"want": "קְדֻשָּׁתוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-4ecbf10b2f/w.mp3",
+"want": "גְדֻלָּתוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-4ecbf10b2f/wp.mp3",
+"want": "גְדֻלָּתוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-bd7e60ff4c/w.mp3",
+"want": "סְגֻלָּתוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-bd7e60ff4c/wp.mp3",
+"want": "סְגֻלָּתוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ea4cc27309/w.mp3",
+"want": "מָלַךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ea4cc27309/wp.mp3",
+"want": "מָלַךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-071ef02f6f/w.mp3",
+"want": "אִמְרֵי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-071ef02f6f/wp.mp3",
+"want": "אִמְרֵי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d06d936281/w.mp3",
+"want": "כִרְעוּתֵהּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d06d936281/wp.mp3",
+"want": "כִרְעוּתֵהּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d06d936281/w-rs.mp3",
+"want": "כִרְעוּתֵהּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-aaa6a407f3/w.mp3",
+"want": "וּבְיוֹמֵיכוֹן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-aaa6a407f3/wp.mp3",
+"want": "וּבְיוֹמֵיכוֹן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-aaa6a407f3/w-rs.mp3",
+"want": "וּבְיוֹמֵיכוֹן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c40434d214/w.mp3",
+"want": "לְכָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c40434d214/wp.mp3",
+"want": "לְכָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c40434d214/w-rs.mp3",
+"want": "לְכָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e7ccffd3be/w.mp3",
+"want": "הִגְדִּיל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e7ccffd3be/wp.mp3",
+"want": "הִגְדִּיל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-2aba72fc76/w.mp3",
+"want": "מְצַוְּךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-2aba72fc76/wp.mp3",
+"want": "מְצַוְּךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-2aba72fc76/w-rs.mp3",
+"want": "מְצַוְּךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-19396b2b02/w.mp3",
+"want": "בְּיוֹם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-19396b2b02/wp.mp3",
+"want": "בְּיוֹם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-80a665b711/w.mp3",
+"want": "עֻזּוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-80a665b711/wp.mp3",
+"want": "עֻזּוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ae343d5d3e/w.mp3",
+"want": "לְיוֹצֵר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ae343d5d3e/wp.mp3",
+"want": "לְיוֹצֵר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-41def17574/w.mp3",
+"want": "יְמִינְךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-41def17574/wp.mp3",
+"want": "יְמִינְךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-26d3e20eb2/w.mp3",
+"want": "יִהְיוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-26d3e20eb2/wp.mp3",
+"want": "יִהְיוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d15ad94853/w.mp3",
+"want": "בְנֵיהֶם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d15ad94853/wp.mp3",
+"want": "בְנֵיהֶם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d15ad94853/w-rs.mp3",
+"want": "בְנֵיהֶם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-731450bb49/w.mp3",
+"want": "ומושיע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-731450bb49/wp.mp3",
+"want": "ומושיע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-67e9407819/w.mp3",
+"want": "וִיחֻנֶּךָּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-67e9407819/wp.mp3",
+"want": "וִיחֻנֶּךָּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ba6cafc016/w.mp3",
+"want": "ברחמין",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ba6cafc016/wp.mp3",
+"want": "ברחמין",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ba6cafc016/w-rs.mp3",
+"want": "ברחמין",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-7a079a1a36/w.mp3",
+"want": "חיין",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-7a079a1a36/wp.mp3",
+"want": "חיין",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-8d69cfe564/w.mp3",
+"want": "דְקֻדְשָׁא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-8d69cfe564/wp.mp3",
+"want": "דְקֻדְשָׁא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-a274ad87fc/w.mp3",
+"want": "בר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-a274ad87fc/wp.mp3",
+"want": "בר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-a274ad87fc/w-rs.mp3",
+"want": "בר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-f11dcf1f02/w.mp3",
+"want": "וּמַסְגֵּא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-f11dcf1f02/wp.mp3",
+"want": "וּמַסְגֵּא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-91b1d49fa0/w.mp3",
+"want": "פָלָאפֶל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-91b1d49fa0/wp.mp3",
+"want": "פָלָאפֶל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ecdad95a24/w.mp3",
+"want": "פִּיתָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ecdad95a24/wp.mp3",
+"want": "פִּיתָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-7cfb518f18/w.mp3",
+"want": "בְּמִצְוֹתָיו",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-7cfb518f18/wp.mp3",
+"want": "בְּמִצְוֹתָיו",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-22fe3de82c/w.mp3",
+"want": "אָז",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-22fe3de82c/wp.mp3",
+"want": "אָז",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-038a2cf6aa/w.mp3",
+"want": "בֶּאֱמֶת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-038a2cf6aa/wp.mp3",
+"want": "בֶּאֱמֶת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-a1b357db1d/w.mp3",
+"want": "בְּעֶצֶם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-a1b357db1d/wp.mp3",
+"want": "בְּעֶצֶם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c6f1dabbfc/w.mp3",
+"want": "אֲבָל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c6f1dabbfc/wp.mp3",
+"want": "אֲבָל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c6f1dabbfc/w-rs.mp3",
+"want": "אֲבָל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ff2f254345/w.mp3",
+"want": "לָךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ff2f254345/wp.mp3",
+"want": "לָךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-5390a093db/w.mp3",
+"want": "בְּהַצְלָחָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-5390a093db/wp.mp3",
+"want": "בְּהַצְלָחָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-8ec1f09fbd/w.mp3",
+"want": "פַּעַם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-8ec1f09fbd/wp.mp3",
+"want": "פַּעַם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-f69e1f9a8f/w.mp3",
+"want": "שְׁאֵר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-f69e1f9a8f/wp.mp3",
+"want": "שְׁאֵר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-94bba7344d/w.mp3",
+"want": "פִּי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-94bba7344d/wp.mp3",
+"want": "פִּי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-300fff633a/w.mp3",
+"want": "פֶּן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-300fff633a/wp.mp3",
+"want": "פֶּן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-2b4b7785a9/w.mp3",
+"want": "גִּיל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-2b4b7785a9/wp.mp3",
+"want": "גִּיל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-62f3ec0b6e/w.mp3",
+"want": "יֻדַּע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-62f3ec0b6e/wp.mp3",
+"want": "יֻדַּע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-53b0dd254a/w.mp3",
+"want": "שהה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-53b0dd254a/wp.mp3",
+"want": "שהה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-6eba8b21df/w.mp3",
+"want": "מְיֻחָד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-6eba8b21df/wp.mp3",
+"want": "מְיֻחָד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-98095f1238/w.mp3",
+"want": "שָׂבַע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-98095f1238/wp.mp3",
+"want": "שָׂבַע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-98095f1238/w-rs.mp3",
+"want": "שָׂבַע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-5dddf673e0/w.mp3",
+"want": "חֵמָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-5dddf673e0/wp.mp3",
+"want": "חֵמָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-8a2821f447/w.mp3",
+"want": "לְלֹא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-8a2821f447/wp.mp3",
+"want": "לְלֹא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1f2426ea31/w.mp3",
+"want": "טוּב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1f2426ea31/wp.mp3",
+"want": "טוּב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1f2426ea31/w-rs.mp3",
+"want": "טוּב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-692e7f62df/w.mp3",
+"want": "תָּקַע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-692e7f62df/wp.mp3",
+"want": "תָּקַע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-9133ca81f5/w.mp3",
+"want": "פַּר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-9133ca81f5/wp.mp3",
+"want": "פַּר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c67c15c15b/w.mp3",
+"want": "שֵׁן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c67c15c15b/wp.mp3",
+"want": "שֵׁן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c1bed4348f/w.mp3",
+"want": "פַּרְק",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c1bed4348f/wp.mp3",
+"want": "פַּרְק",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-eca6fe078d/w.mp3",
+"want": "כרת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-eca6fe078d/wp.mp3",
+"want": "כרת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-eca6fe078d/w-rs.mp3",
+"want": "כרת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b01f2f5473/w.mp3",
+"want": "נִשּׂוּאִין",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b01f2f5473/wp.mp3",
+"want": "נִשּׂוּאִין",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1dc04ef75c/w.mp3",
+"want": "חֵךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1dc04ef75c/wp.mp3",
+"want": "חֵךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e5f93e0285/w.mp3",
+"want": "בְיָמֵינוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e5f93e0285/wp.mp3",
+"want": "בְיָמֵינוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e5f93e0285/w-rs.mp3",
+"want": "בְיָמֵינוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-a7700575bf/w.mp3",
+"want": "בְשֵׁם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-a7700575bf/wp.mp3",
+"want": "בְשֵׁם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-a7700575bf/w-rs.mp3",
+"want": "בְשֵׁם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-fcb82c8d24/w.mp3",
+"want": "בְּשָׂשׁוֹן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-fcb82c8d24/wp.mp3",
+"want": "בְּשָׂשׁוֹן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c1d68dfa45/w.mp3",
+"want": "בְשָׂמִים",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c1d68dfa45/wp.mp3",
+"want": "בְשָׂמִים",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c1d68dfa45/w-rs.mp3",
+"want": "בְשָׂמִים",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-655dc0b854/w.mp3",
+"want": "דְּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-655dc0b854/wp.mp3",
+"want": "דְּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-8a9f9d9adc/w.mp3",
+"want": "בְּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-8a9f9d9adc/wp.mp3",
+"want": "בְּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-2a666302c3/w.mp3",
+"want": "חשב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-2a666302c3/wp.mp3",
+"want": "חשב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-2a666302c3/w-rs.mp3",
+"want": "חשב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-62dd52601a/w.mp3",
+"want": "שָׁר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-62dd52601a/wp.mp3",
+"want": "שָׁר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-f89686329e/w.mp3",
+"want": "אִכֵּף",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-f89686329e/wp.mp3",
+"want": "אִכֵּף",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b1f0b67b2a/w.mp3",
+"want": "אָוֶן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b1f0b67b2a/wp.mp3",
+"want": "אָוֶן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-fa48b2ad54/w.mp3",
+"want": "לְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-fa48b2ad54/wp.mp3",
+"want": "לְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-189ddd74bb/w.mp3",
+"want": "יִבֵּא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-189ddd74bb/wp.mp3",
+"want": "יִבֵּא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-12e141e2f0/w.mp3",
+"want": "אָכֹם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-12e141e2f0/wp.mp3",
+"want": "אָכֹם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-12e141e2f0/w-rs.mp3",
+"want": "אָכֹם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-43f729ab57/w.mp3",
+"want": "פרי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-43f729ab57/wp.mp3",
+"want": "פרי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-a6ff358041/w.mp3",
+"want": "הגפן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-a6ff358041/wp.mp3",
+"want": "הגפן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b6fc0c13ba/w.mp3",
+"want": "יִשְׂרָאֵל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b6fc0c13ba/wp.mp3",
+"want": "יִשְׂרָאֵל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c34fa1b0aa/w.mp3",
+"want": "יָּהּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c34fa1b0aa/wp.mp3",
+"want": "יָּהּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-35193f2c5b/w.mp3",
+"want": "ואמרו",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-35193f2c5b/wp.mp3",
+"want": "ואמרו",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-69a6275e66/w.mp3",
+"want": "דְקוּדְשָׁא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-69a6275e66/wp.mp3",
+"want": "דְקוּדְשָׁא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ac15dfa0c3/w.mp3",
+"want": "בְרֵאשִׁית",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ac15dfa0c3/wp.mp3",
+"want": "בְרֵאשִׁית",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ac15dfa0c3/w-rs.mp3",
+"want": "בְרֵאשִׁית",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-f08372dd81/w.mp3",
+"want": "בָנוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-f08372dd81/wp.mp3",
+"want": "בָנוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-f08372dd81/w-rs.mp3",
+"want": "בָנוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-371d880876/w.mp3",
+"want": "נֶאְדָּר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-371d880876/wp.mp3",
+"want": "נֶאְדָּר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-fb46a847df/w.mp3",
+"want": "רפא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-fb46a847df/wp.mp3",
+"want": "רפא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-3e2b09b4a5/w.mp3",
+"want": "אֶחָד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-3e2b09b4a5/wp.mp3",
+"want": "אֶחָד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d5826fd1e5/w.mp3",
+"want": "אַרְבָּעָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d5826fd1e5/wp.mp3",
+"want": "אַרְבָּעָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1ee36223e6/w.mp3",
+"want": "שֶׁבַע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1ee36223e6/wp.mp3",
+"want": "שֶׁבַע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1ee36223e6/w-rs.mp3",
+"want": "שֶׁבַע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ced3e9887c/w.mp3",
+"want": "תִּשְׁעָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ced3e9887c/wp.mp3",
+"want": "תִּשְׁעָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-dfd5a4d29e/w.mp3",
+"want": "עֶשֶׂר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-dfd5a4d29e/wp.mp3",
+"want": "עֶשֶׂר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-4fee54014d/w.mp3",
+"want": "אֶלֶף",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-4fee54014d/wp.mp3",
+"want": "אֶלֶף",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-f35156e4be/w.mp3",
+"want": "תּוֹדָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-f35156e4be/wp.mp3",
+"want": "תּוֹדָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-fa8ddf8a71/w.mp3",
+"want": "אֵל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-fa8ddf8a71/wp.mp3",
+"want": "אֵל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e4cc534cd6/w.mp3",
+"want": "אדני",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e4cc534cd6/wp.mp3",
+"want": "אדני",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-94fefe7551/w.mp3",
+"want": "שלום",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-94fefe7551/wp.mp3",
+"want": "שלום",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-bb747ea5e8/w.mp3",
+"want": "שבת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-bb747ea5e8/wp.mp3",
+"want": "שבת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-bb747ea5e8/w-rs.mp3",
+"want": "שבת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-3d699392e1/w.mp3",
+"want": "וּבְשָׁכְבְּךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-3d699392e1/wp.mp3",
+"want": "וּבְשָׁכְבְּךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-3d699392e1/w-rs.mp3",
+"want": "וּבְשָׁכְבְּךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-13a9a0d1d7/w.mp3",
+"want": "מְזֻמָּן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-13a9a0d1d7/wp.mp3",
+"want": "מְזֻמָּן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b64edbca95/w.mp3",
+"want": "חֲבֵרָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b64edbca95/wp.mp3",
+"want": "חֲבֵרָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b64edbca95/w-rs.mp3",
+"want": "חֲבֵרָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-6902e30571/w.mp3",
+"want": "צַל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-6902e30571/wp.mp3",
+"want": "צַל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-3801def4df/w.mp3",
+"want": "בְּיַחַד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-3801def4df/wp.mp3",
+"want": "בְּיַחַד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-215927a694/w.mp3",
+"want": "שְׂבֵעָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-215927a694/wp.mp3",
+"want": "שְׂבֵעָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-215927a694/w-rs.mp3",
+"want": "שְׂבֵעָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-2fd0dd23b5/w.mp3",
+"want": "לִלְווֹת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-2fd0dd23b5/wp.mp3",
+"want": "לִלְווֹת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-736a2798e2/w.mp3",
+"want": "בִּנְסֹעַ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-736a2798e2/wp.mp3",
+"want": "בִּנְסֹעַ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ec0a9a0343/w.mp3",
+"want": "בְּיַד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ec0a9a0343/wp.mp3",
+"want": "בְּיַד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-65ebf7d55b/w.mp3",
+"want": "וַיְקַדְּשֵׁהוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-65ebf7d55b/wp.mp3",
+"want": "וַיְקַדְּשֵׁהוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ba7a9f4d30/w.mp3",
+"want": "הִיא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ba7a9f4d30/wp.mp3",
+"want": "הִיא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-f393d79e1c/w.mp3",
+"want": "טָבְוָן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-f393d79e1c/wp.mp3",
+"want": "טָבְוָן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-f393d79e1c/w-rs.mp3",
+"want": "טָבְוָן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-402a9a4196/w.mp3",
+"want": "עַבְדָּךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-402a9a4196/wp.mp3",
+"want": "עַבְדָּךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-402a9a4196/w-rs.mp3",
+"want": "עַבְדָּךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-50e8173955/w.mp3",
+"want": "לָנוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-50e8173955/wp.mp3",
+"want": "לָנוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-f9166920ca/w.mp3",
+"want": "אֶת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-f9166920ca/wp.mp3",
+"want": "אֶת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-63fe6a5e9c/w.mp3",
+"want": "תְּמוּנָתוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-63fe6a5e9c/wp.mp3",
+"want": "תְּמוּנָתוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-2f13c1e43a/w.mp3",
+"want": "בְּבֵיתֶךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-2f13c1e43a/wp.mp3",
+"want": "בְּבֵיתֶךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-2f13c1e43a/w-rs.mp3",
+"want": "בְּבֵיתֶךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-96591ff8f0/w.mp3",
+"want": "צִיּוֹן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-96591ff8f0/wp.mp3",
+"want": "צִיּוֹן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-5e16b22d33/w.mp3",
+"want": "קְדֻשָּׁתֶךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-5e16b22d33/wp.mp3",
+"want": "קְדֻשָּׁתֶךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c43244965f/w.mp3",
+"want": "הַמַּעֲלוֹת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c43244965f/wp.mp3",
+"want": "הַמַּעֲלוֹת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-61bce7fcb6/w.mp3",
+"want": "קָפֶה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-61bce7fcb6/wp.mp3",
+"want": "קָפֶה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-bee20ac9e4/w.mp3",
+"want": "יַעֲקֹב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-bee20ac9e4/wp.mp3",
+"want": "יַעֲקֹב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-bee20ac9e4/w-rs.mp3",
+"want": "יַעֲקֹב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-aca2c47a6c/w.mp3",
+"want": "וּבְמַלְכוּת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-aca2c47a6c/wp.mp3",
+"want": "וּבְמַלְכוּת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-aca2c47a6c/w-rs.mp3",
+"want": "וּבְמַלְכוּת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-4bca79e89a/w.mp3",
+"want": "וְדִבַּרְתָּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-4bca79e89a/wp.mp3",
+"want": "וְדִבַּרְתָּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-bdb045d8c1/w.mp3",
+"want": "שַׂמְּחֵנוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-bdb045d8c1/wp.mp3",
+"want": "שַׂמְּחֵנוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-6132d74b95/w.mp3",
+"want": "וּבְלֶכְתְּךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-6132d74b95/wp.mp3",
+"want": "וּבְלֶכְתְּךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-6132d74b95/w-rs.mp3",
+"want": "וּבְלֶכְתְּךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-fed960a231/w.mp3",
+"want": "וַאֲהַלְלָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-fed960a231/wp.mp3",
+"want": "וַאֲהַלְלָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-881b38b8e3/w.mp3",
+"want": "לּוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-881b38b8e3/wp.mp3",
+"want": "לּוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-81916460da/w.mp3",
+"want": "פִּינוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-81916460da/wp.mp3",
+"want": "פִּינוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-f9531c86d1/w.mp3",
+"want": "כּוֹס",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-f9531c86d1/wp.mp3",
+"want": "כּוֹס",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1cafdb07fd/w.mp3",
+"want": "לַכֹּל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1cafdb07fd/wp.mp3",
+"want": "לַכֹּל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-8f9121e71f/w.mp3",
+"want": "וָעֶד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-8f9121e71f/wp.mp3",
+"want": "וָעֶד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-25089080fe/w.mp3",
+"want": "אֲנִי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-25089080fe/wp.mp3",
+"want": "אֲנִי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-6e627aae32/w.mp3",
+"want": "בֵּית",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-6e627aae32/wp.mp3",
+"want": "בֵּית",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-8cd0d2587d/w.mp3",
+"want": "מִמַּעַיְנֵי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-8cd0d2587d/wp.mp3",
+"want": "מִמַּעַיְנֵי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-6f0463a360/w.mp3",
+"want": "רוֹצָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-6f0463a360/wp.mp3",
+"want": "רוֹצָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e0b777f698/w.mp3",
+"want": "תִדּוֹם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e0b777f698/wp.mp3",
+"want": "תִדּוֹם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-2d460ed79b/w.mp3",
+"want": "שְׁמֶךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-2d460ed79b/wp.mp3",
+"want": "שְׁמֶךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-10799791db/w.mp3",
+"want": "מְשִׁיחָךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-10799791db/wp.mp3",
+"want": "מְשִׁיחָךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-761e27c624/w.mp3",
+"want": "בַגּוֹיִם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-761e27c624/wp.mp3",
+"want": "בַגּוֹיִם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-761e27c624/w-rs.mp3",
+"want": "בַגּוֹיִם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d306c3f6aa/w.mp3",
+"want": "וּבְשֵׁם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d306c3f6aa/wp.mp3",
+"want": "וּבְשֵׁם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d306c3f6aa/w-rs.mp3",
+"want": "וּבְשֵׁם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-9dc69e648e/w.mp3",
+"want": "תִּרְדֹּף",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-9dc69e648e/wp.mp3",
+"want": "תִּרְדֹּף",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-70705ca386/w.mp3",
+"want": "אֱלֹהַי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-70705ca386/wp.mp3",
+"want": "אֱלֹהַי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-de875ef3cb/w.mp3",
+"want": "רִנָּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-de875ef3cb/wp.mp3",
+"want": "רִנָּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-66778f7531/w.mp3",
+"want": "יֵחָלְצוּן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-66778f7531/wp.mp3",
+"want": "יֵחָלְצוּן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b7ae471bba/w.mp3",
+"want": "לַאֲדֹנָי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b7ae471bba/wp.mp3",
+"want": "לַאֲדֹנָי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ccef904ed6/w.mp3",
+"want": "אֶפְחָד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-ccef904ed6/wp.mp3",
+"want": "אֶפְחָד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-a2903368f1/w.mp3",
+"want": "בֹּטֵחַ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-a2903368f1/wp.mp3",
+"want": "בֹּטֵחַ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c89ba6a560/w.mp3",
+"want": "מִשְׂגָּב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c89ba6a560/wp.mp3",
+"want": "מִשְׂגָּב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-c89ba6a560/w-rs.mp3",
+"want": "מִשְׂגָּב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-4be6a47bfb/w.mp3",
+"want": "יִנְחֲלוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-4be6a47bfb/wp.mp3",
+"want": "יִנְחֲלוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1c9e4941c9/w.mp3",
+"want": "וּבְחַיֵּי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1c9e4941c9/wp.mp3",
+"want": "וּבְחַיֵּי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1c9e4941c9/w-rs.mp3",
+"want": "וּבְחַיֵּי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-0ccdb212e9/w.mp3",
+"want": "עִם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-0ccdb212e9/wp.mp3",
+"want": "עִם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-4de9274ebc/w.mp3",
+"want": "אֵלֶּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-4de9274ebc/wp.mp3",
+"want": "אֵלֶּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-5cd0a8ecb0/w.mp3",
+"want": "וְנַפְשִׁי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-5cd0a8ecb0/wp.mp3",
+"want": "וְנַפְשִׁי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b6260e7762/w.mp3",
+"want": "שְׂמֵחִים",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b6260e7762/wp.mp3",
+"want": "שְׂמֵחִים",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-bf24ff86e7/w.mp3",
+"want": "וַאֲבָרֲכָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-bf24ff86e7/wp.mp3",
+"want": "וַאֲבָרֲכָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-bf24ff86e7/w-rs.mp3",
+"want": "וַאֲבָרֲכָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b8597117c0/w.mp3",
+"want": "מֶשֶׁךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-b8597117c0/wp.mp3",
+"want": "מֶשֶׁךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-db67dfc111/w.mp3",
+"want": "הַזָּרַע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-db67dfc111/wp.mp3",
+"want": "הַזָּרַע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-8ba4737c37/w.mp3",
+"want": "וְשָׂשׁוֹן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-8ba4737c37/wp.mp3",
+"want": "וְשָׂשׁוֹן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-cbb11b4105/w.mp3",
+"want": "פִי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-cbb11b4105/wp.mp3",
+"want": "פִי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-313a959d42/w.mp3",
+"want": "הַיּוֹם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-313a959d42/wp.mp3",
+"want": "הַיּוֹם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-9eea8daed5/w.mp3",
+"want": "בְּרִנָּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-9eea8daed5/wp.mp3",
+"want": "בְּרִנָּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1c1bf012f4/w.mp3",
+"want": "קָם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-1c1bf012f4/wp.mp3",
+"want": "קָם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-17f1d8173b/w.mp3",
+"want": "נִשְׁבַּעְתָּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-17f1d8173b/wp.mp3",
+"want": "נִשְׁבַּעְתָּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-fd6b6a2206/w.mp3",
+"want": "אֲבָרֲכֶךָּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-fd6b6a2206/wp.mp3",
+"want": "אֲבָרֲכֶךָּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-fd6b6a2206/w-rs.mp3",
+"want": "אֲבָרֲכֶךָּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-0de194e021/w.mp3",
+"want": "יֵשֵׁב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-0de194e021/wp.mp3",
+"want": "יֵשֵׁב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-0de194e021/w-rs.mp3",
+"want": "יֵשֵׁב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-5659e5d286/w.mp3",
+"want": "וְיַמְלִיךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-5659e5d286/wp.mp3",
+"want": "וְיַמְלִיךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-01ba9da280/w.mp3",
+"want": "וּמַבִּיט",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-01ba9da280/wp.mp3",
+"want": "וּמַבִּיט",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e73acb32da/w.mp3",
+"want": "יֵלֵךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-e73acb32da/wp.mp3",
+"want": "יֵלֵךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-0cc7594e52/w.mp3",
+"want": "בְּשִׁבְתְּךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-0cc7594e52/wp.mp3",
+"want": "בְּשִׁבְתְּךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-0cc7594e52/w-rs.mp3",
+"want": "בְּשִׁבְתְּךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-fb65421842/w.mp3",
+"want": "יֹאמְרוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-fb65421842/wp.mp3",
+"want": "יֹאמְרוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d780fc0f03/w.mp3",
+"want": "וְשִׂמְחָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d780fc0f03/wp.mp3",
+"want": "וְשִׂמְחָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-8a8124ff4a/w.mp3",
+"want": "דִּי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-8a8124ff4a/wp.mp3",
+"want": "דִּי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d3a1e6bc30/w.mp3",
+"want": "כְּבוֹדוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d3a1e6bc30/wp.mp3",
+"want": "כְּבוֹדוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-d3a1e6bc30/w-rs.mp3",
+"want": "כְּבוֹדוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-7ce03a06b7/w.mp3",
+"want": "יְהַלְלוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/f/w12-7ce03a06b7/wp.mp3",
+"want": "יְהַלְלוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-6a8da9295e/w.mp3",
+"want": "רְאוֹת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-6a8da9295e/wp.mp3",
+"want": "רְאוֹת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-583f2f94c2/w.mp3",
+"want": "העריץ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-583f2f94c2/wp.mp3",
+"want": "העריץ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-183cc9bbac/w.mp3",
+"want": "נִדָּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-183cc9bbac/wp.mp3",
+"want": "נִדָּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a78e5e7584/w.mp3",
+"want": "שֵׁדָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a78e5e7584/wp.mp3",
+"want": "שֵׁדָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-0db5c519c2/w.mp3",
+"want": "אמת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-0db5c519c2/wp.mp3",
+"want": "אמת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-6bc028e9cb/w.mp3",
+"want": "סְיָג",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-6bc028e9cb/wp.mp3",
+"want": "סְיָג",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-84ef614c55/w.mp3",
+"want": "כִּלְיָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-84ef614c55/wp.mp3",
+"want": "כִּלְיָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-04a4be8233/w.mp3",
+"want": "לוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-04a4be8233/wp.mp3",
+"want": "לוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-7e47e9aa3f/w.mp3",
+"want": "פַּח",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-7e47e9aa3f/wp.mp3",
+"want": "פַּח",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-c139b458ee/w.mp3",
+"want": "מֶם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-c139b458ee/wp.mp3",
+"want": "מֶם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-e84535f8e9/w.mp3",
+"want": "אבטח",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-e84535f8e9/wp.mp3",
+"want": "אבטח",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-e84535f8e9/w-rs.mp3",
+"want": "אבטח",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-0f96e15d29/w.mp3",
+"want": "גו",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-0f96e15d29/wp.mp3",
+"want": "גו",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-94a8558d53/w.mp3",
+"want": "נִעְנֵעַ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-94a8558d53/wp.mp3",
+"want": "נִעְנֵעַ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-b4f68470fc/w.mp3",
+"want": "דֹּק",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-b4f68470fc/wp.mp3",
+"want": "דֹּק",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-af756edcaa/w.mp3",
+"want": "רמה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-af756edcaa/wp.mp3",
+"want": "רמה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9b7c57851f/w.mp3",
+"want": "נָאַף",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9b7c57851f/wp.mp3",
+"want": "נָאַף",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a32ab23563/w.mp3",
+"want": "הרביץ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a32ab23563/wp.mp3",
+"want": "הרביץ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a32ab23563/w-rs.mp3",
+"want": "הרביץ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-78e8e43a0c/w.mp3",
+"want": "הִרְטִיב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-78e8e43a0c/wp.mp3",
+"want": "הִרְטִיב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-78e8e43a0c/w-rs.mp3",
+"want": "הִרְטִיב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9425a8814a/w.mp3",
+"want": "אֵיְדְּס",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9425a8814a/wp.mp3",
+"want": "אֵיְדְּס",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-8209351062/w.mp3",
+"want": "מְיַסֵּד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-8209351062/wp.mp3",
+"want": "מְיַסֵּד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-4823f432d8/w.mp3",
+"want": "עָיַף",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-4823f432d8/wp.mp3",
+"want": "עָיַף",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a77365c522/w.mp3",
+"want": "הוֹוֶה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a77365c522/wp.mp3",
+"want": "הוֹוֶה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-096eb27c91/w.mp3",
+"want": "יְרַקְרַק",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-096eb27c91/wp.mp3",
+"want": "יְרַקְרַק",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-ad40862d28/w.mp3",
+"want": "אתר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-ad40862d28/wp.mp3",
+"want": "אתר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a102cff25d/w.mp3",
+"want": "שָׁף",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a102cff25d/wp.mp3",
+"want": "שָׁף",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9cb2f21cc9/w.mp3",
+"want": "לע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9cb2f21cc9/wp.mp3",
+"want": "לע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-686ddd7bfb/w.mp3",
+"want": "גדיה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-686ddd7bfb/wp.mp3",
+"want": "גדיה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-0e2964fa9c/w.mp3",
+"want": "רְצוּעָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-0e2964fa9c/wp.mp3",
+"want": "רְצוּעָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-d23763908d/w.mp3",
+"want": "פֶּשַׁע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-d23763908d/wp.mp3",
+"want": "פֶּשַׁע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-275e665dc3/w.mp3",
+"want": "הזה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-275e665dc3/wp.mp3",
+"want": "הזה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-997d50f0f1/w.mp3",
+"want": "הִשְׁמִין",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-997d50f0f1/wp.mp3",
+"want": "הִשְׁמִין",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-099fbae303/w.mp3",
+"want": "צַבָּע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-099fbae303/wp.mp3",
+"want": "צַבָּע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-05dba69139/w.mp3",
+"want": "פָּח",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-05dba69139/wp.mp3",
+"want": "פָּח",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-6292360d45/w.mp3",
+"want": "תְּנוּךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-6292360d45/wp.mp3",
+"want": "תְּנוּךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a5fa5189d4/w.mp3",
+"want": "גְּאֻלָּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a5fa5189d4/wp.mp3",
+"want": "גְּאֻלָּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-b8cd974bcc/w.mp3",
+"want": "קוּקוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-b8cd974bcc/wp.mp3",
+"want": "קוּקוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9e9f5df42f/w.mp3",
+"want": "בֵּאֵר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9e9f5df42f/wp.mp3",
+"want": "בֵּאֵר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-3f70a11553/w.mp3",
+"want": "זָע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-3f70a11553/wp.mp3",
+"want": "זָע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-917a054561/w.mp3",
+"want": "פִּיחַ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-917a054561/wp.mp3",
+"want": "פִּיחַ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-1690541a82/w.mp3",
+"want": "אַלְיָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-1690541a82/wp.mp3",
+"want": "אַלְיָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9e63bb8323/w.mp3",
+"want": "דְּיוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9e63bb8323/wp.mp3",
+"want": "דְּיוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-11333042da/w.mp3",
+"want": "דִּמְיֵן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-11333042da/wp.mp3",
+"want": "דִּמְיֵן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9696714dec/w.mp3",
+"want": "קְשִׂיטָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9696714dec/wp.mp3",
+"want": "קְשִׂיטָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-77aeb34f2b/w.mp3",
+"want": "ערג",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-77aeb34f2b/wp.mp3",
+"want": "ערג",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-97db2b9bd1/w.mp3",
+"want": "הֶחֱיָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-97db2b9bd1/wp.mp3",
+"want": "הֶחֱיָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-8a45de1d7a/w.mp3",
+"want": "הִזִּיק",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-8a45de1d7a/wp.mp3",
+"want": "הִזִּיק",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a31e1dbd93/w.mp3",
+"want": "רוֹוֵחַ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a31e1dbd93/wp.mp3",
+"want": "רוֹוֵחַ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-5b44653325/w.mp3",
+"want": "אפר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-5b44653325/wp.mp3",
+"want": "אפר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-6acd06dbb2/w.mp3",
+"want": "פֵּאֵר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-6acd06dbb2/wp.mp3",
+"want": "פֵּאֵר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-4a79c41986/w.mp3",
+"want": "יעל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-4a79c41986/wp.mp3",
+"want": "יעל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-17b031384e/w.mp3",
+"want": "גשר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-17b031384e/wp.mp3",
+"want": "גשר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-faad6c3538/w.mp3",
+"want": "כַּעַס",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-faad6c3538/wp.mp3",
+"want": "כַּעַס",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-8655f1ae00/w.mp3",
+"want": "אָרוּס",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-8655f1ae00/wp.mp3",
+"want": "אָרוּס",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a45e3a4417/w.mp3",
+"want": "צבר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a45e3a4417/wp.mp3",
+"want": "צבר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a45e3a4417/w-rs.mp3",
+"want": "צבר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-f178adeb8b/w.mp3",
+"want": "בשל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-f178adeb8b/wp.mp3",
+"want": "בשל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-f178adeb8b/w-rs.mp3",
+"want": "בשל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-6223a1f5e3/w.mp3",
+"want": "אָנוּשׁ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-6223a1f5e3/wp.mp3",
+"want": "אָנוּשׁ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-f2ed29450c/w.mp3",
+"want": "הֻרְאָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-f2ed29450c/wp.mp3",
+"want": "הֻרְאָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-c1418d1e20/w.mp3",
+"want": "צרי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-c1418d1e20/wp.mp3",
+"want": "צרי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-43d9a588c8/w.mp3",
+"want": "קלי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-43d9a588c8/wp.mp3",
+"want": "קלי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-c8ccc8c005/w.mp3",
+"want": "אָבוּד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-c8ccc8c005/wp.mp3",
+"want": "אָבוּד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-c8ccc8c005/w-rs.mp3",
+"want": "אָבוּד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-00d9bc0473/w.mp3",
+"want": "פֶּרֶא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-00d9bc0473/wp.mp3",
+"want": "פֶּרֶא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a34bea4b8f/w.mp3",
+"want": "אִיֵּת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a34bea4b8f/wp.mp3",
+"want": "אִיֵּת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-0ad4f78549/w.mp3",
+"want": "בֵּיאֵס",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-0ad4f78549/wp.mp3",
+"want": "בֵּיאֵס",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-550586eb7b/w.mp3",
+"want": "גרוטאה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-550586eb7b/wp.mp3",
+"want": "גרוטאה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-dfe501bda7/w.mp3",
+"want": "גֵּאֶה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-dfe501bda7/wp.mp3",
+"want": "גֵּאֶה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-87415a2d18/w.mp3",
+"want": "הצל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-87415a2d18/wp.mp3",
+"want": "הצל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-382d838c14/w.mp3",
+"want": "רִיר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-382d838c14/wp.mp3",
+"want": "רִיר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-ce52be8dc6/w.mp3",
+"want": "מְיֻשָּׁן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-ce52be8dc6/wp.mp3",
+"want": "מְיֻשָּׁן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-f2c9879a80/w.mp3",
+"want": "עשרון",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-f2c9879a80/wp.mp3",
+"want": "עשרון",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-0914603e2e/w.mp3",
+"want": "רצה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-0914603e2e/wp.mp3",
+"want": "רצה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-7f4a3e1e05/w.mp3",
+"want": "גְּדִי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-7f4a3e1e05/wp.mp3",
+"want": "גְּדִי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-f582543c7d/w.mp3",
+"want": "תקע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-f582543c7d/wp.mp3",
+"want": "תקע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a1150ee1f1/w.mp3",
+"want": "נִהְיָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a1150ee1f1/wp.mp3",
+"want": "נִהְיָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-2c1920bb2e/w.mp3",
+"want": "סחר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-2c1920bb2e/wp.mp3",
+"want": "סחר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-7c7230e27e/w.mp3",
+"want": "הָמָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-7c7230e27e/wp.mp3",
+"want": "הָמָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-6c59a7544b/w.mp3",
+"want": "אוּד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-6c59a7544b/wp.mp3",
+"want": "אוּד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-27600da48a/w.mp3",
+"want": "נְיָר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-27600da48a/wp.mp3",
+"want": "נְיָר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-26866f63c7/w.mp3",
+"want": "עִוָּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-26866f63c7/wp.mp3",
+"want": "עִוָּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a6f3bba533/w.mp3",
+"want": "כְּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a6f3bba533/wp.mp3",
+"want": "כְּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-00648d90fd/w.mp3",
+"want": "אָרוּר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-00648d90fd/wp.mp3",
+"want": "אָרוּר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9a4cad1429/w.mp3",
+"want": "לַיִשׁ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9a4cad1429/wp.mp3",
+"want": "לַיִשׁ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9852ae7f65/w.mp3",
+"want": "רַעַם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9852ae7f65/wp.mp3",
+"want": "רַעַם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-80fd059c66/w.mp3",
+"want": "סוּנִי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-80fd059c66/wp.mp3",
+"want": "סוּנִי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-4ae3ec91cb/w.mp3",
+"want": "ערלה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-4ae3ec91cb/wp.mp3",
+"want": "ערלה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-de78d278c0/w.mp3",
+"want": "חִוִּי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-de78d278c0/wp.mp3",
+"want": "חִוִּי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-80f6844f02/w.mp3",
+"want": "פִּיל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-80f6844f02/wp.mp3",
+"want": "פִּיל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-eefbbaab33/w.mp3",
+"want": "תיש",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-eefbbaab33/wp.mp3",
+"want": "תיש",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-afeeed7a06/w.mp3",
+"want": "התקין",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-afeeed7a06/wp.mp3",
+"want": "התקין",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-70e8c715fa/w.mp3",
+"want": "אִפּוּר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-70e8c715fa/wp.mp3",
+"want": "אִפּוּר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-5d38a8c5fe/w.mp3",
+"want": "פָּעַם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-5d38a8c5fe/wp.mp3",
+"want": "פָּעַם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-4fe5d3f0c6/w.mp3",
+"want": "צחקק",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-4fe5d3f0c6/wp.mp3",
+"want": "צחקק",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-762ebc934f/w.mp3",
+"want": "חוּט",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-762ebc934f/wp.mp3",
+"want": "חוּט",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-c1e56d54f8/w.mp3",
+"want": "צרעה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-c1e56d54f8/wp.mp3",
+"want": "צרעה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-dda9f3e188/w.mp3",
+"want": "העלים",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-dda9f3e188/wp.mp3",
+"want": "העלים",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-2be066ec9b/w.mp3",
+"want": "פָּג",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-2be066ec9b/wp.mp3",
+"want": "פָּג",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-3ea47690de/w.mp3",
+"want": "פַּעַר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-3ea47690de/wp.mp3",
+"want": "פַּעַר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-d46e59a07c/w.mp3",
+"want": "אִכֵּל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-d46e59a07c/wp.mp3",
+"want": "אִכֵּל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9d93cdd7a8/w.mp3",
+"want": "השיא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9d93cdd7a8/wp.mp3",
+"want": "השיא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-bd701614b4/w.mp3",
+"want": "בְּטֶרֶם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-bd701614b4/wp.mp3",
+"want": "בְּטֶרֶם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-da39c8dba7/w.mp3",
+"want": "אֲדֹנָי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-da39c8dba7/wp.mp3",
+"want": "אֲדֹנָי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-b34b71d48e/w.mp3",
+"want": "בְחֶפְצוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-b34b71d48e/wp.mp3",
+"want": "בְחֶפְצוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-b34b71d48e/w-rs.mp3",
+"want": "בְחֶפְצוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a8c2e6e06e/w.mp3",
+"want": "בְּתִפְאָרָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a8c2e6e06e/wp.mp3",
+"want": "בְּתִפְאָרָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-5609d47c09/w.mp3",
+"want": "בְּיָדוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-5609d47c09/wp.mp3",
+"want": "בְּיָדוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-42fdd5c8b2/w.mp3",
+"want": "בַשָּׁלוֹם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-42fdd5c8b2/wp.mp3",
+"want": "בַשָּׁלוֹם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-42fdd5c8b2/w-rs.mp3",
+"want": "בַשָּׁלוֹם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-8adaafa374/w.mp3",
+"want": "עֻזּוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-8adaafa374/wp.mp3",
+"want": "עֻזּוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-039416aa91/w.mp3",
+"want": "שֶׁכָּכָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-039416aa91/wp.mp3",
+"want": "שֶׁכָּכָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-039416aa91/w-rs.mp3",
+"want": "שֶׁכָּכָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-5984c5d986/w.mp3",
+"want": "לְדָוִד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-5984c5d986/wp.mp3",
+"want": "לְדָוִד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-e3755db364/w.mp3",
+"want": "וַאֲבָרֲכָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-e3755db364/wp.mp3",
+"want": "וַאֲבָרֲכָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-e3755db364/w-rs.mp3",
+"want": "וַאֲבָרֲכָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-222ce08c45/w.mp3",
+"want": "לְעוֹלָם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-222ce08c45/wp.mp3",
+"want": "לְעוֹלָם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-36da4df403/w.mp3",
+"want": "אֲבָרֲכֶךָּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-36da4df403/wp.mp3",
+"want": "אֲבָרֲכֶךָּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-36da4df403/w-rs.mp3",
+"want": "אֲבָרֲכֶךָּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-b60de11edb/w.mp3",
+"want": "וּמְהֻלָּל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-b60de11edb/wp.mp3",
+"want": "וּמְהֻלָּל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-ec324890f2/w.mp3",
+"want": "בֵיתֶךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-ec324890f2/wp.mp3",
+"want": "בֵיתֶךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-ec324890f2/w-rs.mp3",
+"want": "בֵיתֶךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-f05ce80b5a/w.mp3",
+"want": "אַתָּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-f05ce80b5a/wp.mp3",
+"want": "אַתָּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-34811f2392/w.mp3",
+"want": "אַבְרָהָם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-34811f2392/wp.mp3",
+"want": "אַבְרָהָם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-34811f2392/w-rs.mp3",
+"want": "אַבְרָהָם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-0ad2b5c268/w.mp3",
+"want": "וִיחֻנֶּךָּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-0ad2b5c268/wp.mp3",
+"want": "וִיחֻנֶּךָּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-8c4910a69f/w.mp3",
+"want": "צַדִּיקַיָּא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-8c4910a69f/wp.mp3",
+"want": "צַדִּיקַיָּא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a624f5a86d/w.mp3",
+"want": "כָּל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a624f5a86d/wp.mp3",
+"want": "כָּל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a624f5a86d/w-rs.mp3",
+"want": "כָּל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-aea1d46622/w.mp3",
+"want": "וּנְבִיאוֹהִי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-aea1d46622/wp.mp3",
+"want": "וּנְבִיאוֹהִי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-aea1d46622/w-rs.mp3",
+"want": "וּנְבִיאוֹהִי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-621d67ae99/w.mp3",
+"want": "לְמֶעְבַּד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-621d67ae99/wp.mp3",
+"want": "לְמֶעְבַּד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-97b68ac662/w.mp3",
+"want": "דְכָל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-97b68ac662/wp.mp3",
+"want": "דְכָל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-97b68ac662/w-rs.mp3",
+"want": "דְכָל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-401b5ab3dc/w.mp3",
+"want": "וּלְחַיִּין",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-401b5ab3dc/wp.mp3",
+"want": "וּלְחַיִּין",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9215ce3b12/w.mp3",
+"want": "הָפוּךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9215ce3b12/wp.mp3",
+"want": "הָפוּךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-16023a7c7f/w.mp3",
+"want": "שָׁחוֹר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-16023a7c7f/wp.mp3",
+"want": "שָׁחוֹר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-4f40b8401f/w.mp3",
+"want": "מְאֹד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-4f40b8401f/wp.mp3",
+"want": "מְאֹד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9a9f950221/w.mp3",
+"want": "אָלֶרְגִּי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9a9f950221/wp.mp3",
+"want": "אָלֶרְגִּי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-5b1b6688b6/w.mp3",
+"want": "כָּאן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-5b1b6688b6/wp.mp3",
+"want": "כָּאן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-920d1737aa/w.mp3",
+"want": "לְכִי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-920d1737aa/wp.mp3",
+"want": "לְכִי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-920d1737aa/w-rs.mp3",
+"want": "לְכִי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-50c1ae1b36/w.mp3",
+"want": "פְּנֵה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-50c1ae1b36/wp.mp3",
+"want": "פְּנֵה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9099e52235/w.mp3",
+"want": "בָאֱלֹהִים",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9099e52235/wp.mp3",
+"want": "בָאֱלֹהִים",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9099e52235/w-rs.mp3",
+"want": "בָאֱלֹהִים",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-d21bf5eb07/w.mp3",
+"want": "כְּמַעֲשֶׂיךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-d21bf5eb07/wp.mp3",
+"want": "כְּמַעֲשֶׂיךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-e76c9d9c45/w.mp3",
+"want": "טוֹב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-e76c9d9c45/wp.mp3",
+"want": "טוֹב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-e76c9d9c45/w-rs.mp3",
+"want": "טוֹב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-77615f108d/w.mp3",
+"want": "אֶפְשָׁר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-77615f108d/wp.mp3",
+"want": "אֶפְשָׁר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-649efd126f/w.mp3",
+"want": "שַׁבָּת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-649efd126f/wp.mp3",
+"want": "שַׁבָּת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-4dce08a25f/w.mp3",
+"want": "שָׁבוּעַ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-4dce08a25f/wp.mp3",
+"want": "שָׁבוּעַ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-4dce08a25f/w-rs.mp3",
+"want": "שָׁבוּעַ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-0d3f135f94/w.mp3",
+"want": "אֱלֹהֵינוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-0d3f135f94/wp.mp3",
+"want": "אֱלֹהֵינוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-bd82465919/w.mp3",
+"want": "הָעוֹלָם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-bd82465919/wp.mp3",
+"want": "הָעוֹלָם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-f4cf8b8ed3/w.mp3",
+"want": "מִן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-f4cf8b8ed3/wp.mp3",
+"want": "מִן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-e7f67e70ab/w.mp3",
+"want": "בְשָׂמִים",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-e7f67e70ab/wp.mp3",
+"want": "בְשָׂמִים",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-e7f67e70ab/w-rs.mp3",
+"want": "בְשָׂמִים",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a7520d7734/w.mp3",
+"want": "לַמִּשְׁטָרָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a7520d7734/wp.mp3",
+"want": "לַמִּשְׁטָרָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-d0bd06eaac/w.mp3",
+"want": "יֵשׁ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-d0bd06eaac/wp.mp3",
+"want": "יֵשׁ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9957380022/w.mp3",
+"want": "שְׁמֵהּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9957380022/wp.mp3",
+"want": "שְׁמֵהּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-915c22f401/w.mp3",
+"want": "בְרָא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-915c22f401/wp.mp3",
+"want": "בְרָא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-915c22f401/w-rs.mp3",
+"want": "בְרָא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-82a903e72a/w.mp3",
+"want": "כִרְעוּתֵהּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-82a903e72a/wp.mp3",
+"want": "כִרְעוּתֵהּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-82a903e72a/w-rs.mp3",
+"want": "כִרְעוּתֵהּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-55672e7e96/w.mp3",
+"want": "עָלְמַיָּא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-55672e7e96/wp.mp3",
+"want": "עָלְמַיָּא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-6549f1c37e/w.mp3",
+"want": "בִּרְכָתָא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-6549f1c37e/wp.mp3",
+"want": "בִּרְכָתָא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-6549f1c37e/w-rs.mp3",
+"want": "בִּרְכָתָא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-85f7a18731/w.mp3",
+"want": "וְשִׁירָתָא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-85f7a18731/wp.mp3",
+"want": "וְשִׁירָתָא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-c21718657b/w.mp3",
+"want": "תֻּשְׁבְּחָתָא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-c21718657b/wp.mp3",
+"want": "תֻּשְׁבְּחָתָא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-80e80c7638/w.mp3",
+"want": "וְנֶחָמָתָא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-80e80c7638/wp.mp3",
+"want": "וְנֶחָמָתָא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-cf75fa7e94/w.mp3",
+"want": "בְּעָלְמָא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-cf75fa7e94/wp.mp3",
+"want": "בְּעָלְמָא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-7d5f6c5a49/w.mp3",
+"want": "אָמֵן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-7d5f6c5a49/wp.mp3",
+"want": "אָמֵן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-1ec0ae9168/w.mp3",
+"want": "וְחַיִּים",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-1ec0ae9168/wp.mp3",
+"want": "וְחַיִּים",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-19b946a6ad/w.mp3",
+"want": "אֲשֶׁר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-19b946a6ad/wp.mp3",
+"want": "אֲשֶׁר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-fb61d92097/w.mp3",
+"want": "עָשָׂה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-fb61d92097/wp.mp3",
+"want": "עָשָׂה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-3fa1dedc94/w.mp3",
+"want": "לְכָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-3fa1dedc94/wp.mp3",
+"want": "לְכָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-3fa1dedc94/w-rs.mp3",
+"want": "לְכָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-dd8ac0020d/w.mp3",
+"want": "שָׁמוֹר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-dd8ac0020d/wp.mp3",
+"want": "שָׁמוֹר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-ff128df261/w.mp3",
+"want": "כֹל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-ff128df261/wp.mp3",
+"want": "כֹל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-ff128df261/w-rs.mp3",
+"want": "כֹל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-490ee4f22a/w.mp3",
+"want": "מִצָּר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-490ee4f22a/wp.mp3",
+"want": "מִצָּר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-3784d20a0a/w.mp3",
+"want": "לְפָנֶיךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-3784d20a0a/wp.mp3",
+"want": "לְפָנֶיךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-86d7fbdca0/w.mp3",
+"want": "נִשְׁמָתִי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-86d7fbdca0/wp.mp3",
+"want": "נִשְׁמָתִי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-0739377c5e/w.mp3",
+"want": "אֱמוּנָתֶךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-0739377c5e/wp.mp3",
+"want": "אֱמוּנָתֶךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-1b5af0954d/w.mp3",
+"want": "אֶחָד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-1b5af0954d/wp.mp3",
+"want": "אֶחָד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-3bfcb60269/w.mp3",
+"want": "בַדֶּרֶךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-3bfcb60269/wp.mp3",
+"want": "בַדֶּרֶךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-3bfcb60269/w-rs.mp3",
+"want": "בַדֶּרֶךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-2df76cde3c/w.mp3",
+"want": "יָדֶךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-2df76cde3c/wp.mp3",
+"want": "יָדֶךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-74f772a2bb/w.mp3",
+"want": "וְהָיוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-74f772a2bb/wp.mp3",
+"want": "וְהָיוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-1d2711ef82/w.mp3",
+"want": "שְׂחוֹק",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-1d2711ef82/wp.mp3",
+"want": "שְׂחוֹק",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-d638156ee2/w.mp3",
+"want": "בַגּוֹיִם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-d638156ee2/wp.mp3",
+"want": "בַגּוֹיִם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-d638156ee2/w-rs.mp3",
+"want": "בַגּוֹיִם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-51260276e4/w.mp3",
+"want": "בְרִנָּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-51260276e4/wp.mp3",
+"want": "בְרִנָּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-51260276e4/w-rs.mp3",
+"want": "בְרִנָּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-d6e102211a/w.mp3",
+"want": "הַנָּחָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-d6e102211a/wp.mp3",
+"want": "הַנָּחָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-b89edac838/w.mp3",
+"want": "מָתַי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-b89edac838/wp.mp3",
+"want": "מָתַי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-fdf701ff71/w.mp3",
+"want": "בְאוֹר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-fdf701ff71/wp.mp3",
+"want": "בְאוֹר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-fdf701ff71/w-rs.mp3",
+"want": "בְאוֹר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-5442fb0dca/w.mp3",
+"want": "תַּיָּר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-5442fb0dca/wp.mp3",
+"want": "תַּיָּר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-04b9efa533/w.mp3",
+"want": "עוֹשָׂה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-04b9efa533/wp.mp3",
+"want": "עוֹשָׂה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-1fb2bd017a/w.mp3",
+"want": "בְּבַקָּשָׁה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-1fb2bd017a/wp.mp3",
+"want": "בְּבַקָּשָׁה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-1fb2bd017a/w-rs.mp3",
+"want": "בְּבַקָּשָׁה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-c8cde70df8/w.mp3",
+"want": "מְצַוְּךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-c8cde70df8/wp.mp3",
+"want": "מְצַוְּךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-c8cde70df8/w-rs.mp3",
+"want": "מְצַוְּךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-c57ae07b1f/w.mp3",
+"want": "אֱלֹהֶיךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-c57ae07b1f/wp.mp3",
+"want": "אֱלֹהֶיךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-afd25f73b8/w.mp3",
+"want": "וּבְשָׁכְבְּךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-afd25f73b8/wp.mp3",
+"want": "וּבְשָׁכְבְּךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-afd25f73b8/w-rs.mp3",
+"want": "וּבְשָׁכְבְּךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-fdf70ea365/w.mp3",
+"want": "נְתָנוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-fdf70ea365/wp.mp3",
+"want": "נְתָנוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-18c5ee6e5b/w.mp3",
+"want": "סְגֻלָּתוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-18c5ee6e5b/wp.mp3",
+"want": "סְגֻלָּתוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-2d62d39f4e/w.mp3",
+"want": "נְבָרֵךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-2d62d39f4e/wp.mp3",
+"want": "נְבָרֵךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-2d62d39f4e/w-rs.mp3",
+"want": "נְבָרֵךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-892a3b8bf1/w.mp3",
+"want": "שֶׁגְּמָלְךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-892a3b8bf1/wp.mp3",
+"want": "שֶׁגְּמָלְךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-5f6471b80f/w.mp3",
+"want": "יִגְמָלְךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-5f6471b80f/wp.mp3",
+"want": "יִגְמָלְךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-2d9f965c52/w.mp3",
+"want": "מְבָרַךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-2d9f965c52/wp.mp3",
+"want": "מְבָרַךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-2d9f965c52/w-rs.mp3",
+"want": "מְבָרַךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-b226233c7f/w.mp3",
+"want": "וּלְעָלְמֵי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-b226233c7f/wp.mp3",
+"want": "וּלְעָלְמֵי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-8c3fe3462a/w.mp3",
+"want": "מָלַךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-8c3fe3462a/wp.mp3",
+"want": "מָלַךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-662aa032cf/w.mp3",
+"want": "בְּיוֹם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-662aa032cf/wp.mp3",
+"want": "בְּיוֹם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-33ae2f5ed1/w.mp3",
+"want": "אִירָא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-33ae2f5ed1/wp.mp3",
+"want": "אִירָא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-c5a11032cd/w.mp3",
+"want": "לְיוֹצֵר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-c5a11032cd/wp.mp3",
+"want": "לְיוֹצֵר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-3908ed9fcd/w.mp3",
+"want": "לִבִּי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-3908ed9fcd/wp.mp3",
+"want": "לִבִּי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-c6ce64ae1d/w.mp3",
+"want": "יִהְיוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-c6ce64ae1d/wp.mp3",
+"want": "יִהְיוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-897624c54d/w.mp3",
+"want": "וַאֲהַלְלָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-897624c54d/wp.mp3",
+"want": "וַאֲהַלְלָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-794692b966/w.mp3",
+"want": "בְנֵיהֶם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-794692b966/wp.mp3",
+"want": "בְנֵיהֶם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-794692b966/w-rs.mp3",
+"want": "בְנֵיהֶם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-b6f9b02844/w.mp3",
+"want": "דְּלִבָּאי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-b6f9b02844/wp.mp3",
+"want": "דְּלִבָּאי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-aade2d4382/w.mp3",
+"want": "ברחמין",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-aade2d4382/wp.mp3",
+"want": "ברחמין",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-aade2d4382/w-rs.mp3",
+"want": "ברחמין",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-d09e888495/w.mp3",
+"want": "דְקֻדְשָׁא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-d09e888495/wp.mp3",
+"want": "דְקֻדְשָׁא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-ff03154ab5/w.mp3",
+"want": "קמה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-ff03154ab5/wp.mp3",
+"want": "קמה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-042261a7f3/w.mp3",
+"want": "וּמַסְגֵּא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-042261a7f3/wp.mp3",
+"want": "וּמַסְגֵּא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-1025515bef/w.mp3",
+"want": "בֵּהּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-1025515bef/wp.mp3",
+"want": "בֵּהּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-b25128f2b8/w.mp3",
+"want": "מַיִם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-b25128f2b8/wp.mp3",
+"want": "מַיִם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-0708ba2a06/w.mp3",
+"want": "בִּירָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-0708ba2a06/wp.mp3",
+"want": "בִּירָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-f824540a40/w.mp3",
+"want": "פָלָאפֶל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-f824540a40/wp.mp3",
+"want": "פָלָאפֶל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-73d7dba9b7/w.mp3",
+"want": "בְּמִצְוֹתָיו",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-73d7dba9b7/wp.mp3",
+"want": "בְּמִצְוֹתָיו",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-6dd7c42085/w.mp3",
+"want": "בָּהּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-6dd7c42085/wp.mp3",
+"want": "בָּהּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a7bee07e7b/w.mp3",
+"want": "בֶּאֱמֶת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a7bee07e7b/wp.mp3",
+"want": "בֶּאֱמֶת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-5e5109e79f/w.mp3",
+"want": "אֲבָל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-5e5109e79f/wp.mp3",
+"want": "אֲבָל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-5e5109e79f/w-rs.mp3",
+"want": "אֲבָל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-3ea9a19a52/w.mp3",
+"want": "וּנְרוֹמְמָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-3ea9a19a52/wp.mp3",
+"want": "וּנְרוֹמְמָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-61b8313b24/w.mp3",
+"want": "לָךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-61b8313b24/wp.mp3",
+"want": "לָךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-afb3146df1/w.mp3",
+"want": "מְצֻיָּן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-afb3146df1/wp.mp3",
+"want": "מְצֻיָּן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-34c8c7c3e0/w.mp3",
+"want": "בְּהַצְלָחָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-34c8c7c3e0/wp.mp3",
+"want": "בְּהַצְלָחָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-59207c3799/w.mp3",
+"want": "יֻדַּע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-59207c3799/wp.mp3",
+"want": "יֻדַּע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-2ec5dee33e/w.mp3",
+"want": "מְיֻחָד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-2ec5dee33e/wp.mp3",
+"want": "מְיֻחָד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-680c57b044/w.mp3",
+"want": "שָׂבַע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-680c57b044/wp.mp3",
+"want": "שָׂבַע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-680c57b044/w-rs.mp3",
+"want": "שָׂבַע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-0f0b9fe541/w.mp3",
+"want": "בַּד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-0f0b9fe541/wp.mp3",
+"want": "בַּד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a39e3a8e5e/w.mp3",
+"want": "פֵּאָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a39e3a8e5e/wp.mp3",
+"want": "פֵּאָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-02b43fc22d/w.mp3",
+"want": "רַע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-02b43fc22d/wp.mp3",
+"want": "רַע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-cfcd9ab3c2/w.mp3",
+"want": "חמה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-cfcd9ab3c2/wp.mp3",
+"want": "חמה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-94ffa8c38e/w.mp3",
+"want": "לְלֹא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-94ffa8c38e/wp.mp3",
+"want": "לְלֹא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-5a2780fd85/w.mp3",
+"want": "טוּב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-5a2780fd85/wp.mp3",
+"want": "טוּב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-5a2780fd85/w-rs.mp3",
+"want": "טוּב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a163b9d0a9/w.mp3",
+"want": "בָּא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a163b9d0a9/wp.mp3",
+"want": "בָּא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-fc13a7a7a0/w.mp3",
+"want": "פַּר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-fc13a7a7a0/wp.mp3",
+"want": "פַּר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-99a2b18860/w.mp3",
+"want": "פַּרְק",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-99a2b18860/wp.mp3",
+"want": "פַּרְק",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-1caae28960/w.mp3",
+"want": "בְּאֵר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-1caae28960/wp.mp3",
+"want": "בְּאֵר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-45c194d17f/w.mp3",
+"want": "חֵךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-45c194d17f/wp.mp3",
+"want": "חֵךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-452b5fd914/w.mp3",
+"want": "יְרִיעָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-452b5fd914/wp.mp3",
+"want": "יְרִיעָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-4bbc1811e5/w.mp3",
+"want": "בְיָמֵינוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-4bbc1811e5/wp.mp3",
+"want": "בְיָמֵינוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-4bbc1811e5/w-rs.mp3",
+"want": "בְיָמֵינוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-6fe6d677e0/w.mp3",
+"want": "בְשֵׁם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-6fe6d677e0/wp.mp3",
+"want": "בְשֵׁם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-6fe6d677e0/w-rs.mp3",
+"want": "בְשֵׁם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-3b0f1d4999/w.mp3",
+"want": "לִישׁוּעָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-3b0f1d4999/wp.mp3",
+"want": "לִישׁוּעָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-93a72d896e/w.mp3",
+"want": "דְּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-93a72d896e/wp.mp3",
+"want": "דְּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-713c7357f1/w.mp3",
+"want": "בְּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-713c7357f1/wp.mp3",
+"want": "בְּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9a79464b74/w.mp3",
+"want": "סָר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9a79464b74/wp.mp3",
+"want": "סָר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-1c53a7a490/w.mp3",
+"want": "שָׁר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-1c53a7a490/wp.mp3",
+"want": "שָׁר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-14b25de0ae/w.mp3",
+"want": "אָוֶן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-14b25de0ae/wp.mp3",
+"want": "אָוֶן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a435f66f46/w.mp3",
+"want": "לְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a435f66f46/wp.mp3",
+"want": "לְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-643d058902/w.mp3",
+"want": "אִחֵר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-643d058902/wp.mp3",
+"want": "אִחֵר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-1a41c3f3c7/w.mp3",
+"want": "גִּלָּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-1a41c3f3c7/wp.mp3",
+"want": "גִּלָּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-db93bb7c18/w.mp3",
+"want": "עֶזְרָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-db93bb7c18/wp.mp3",
+"want": "עֶזְרָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-d1ebb68d64/w.mp3",
+"want": "אָכֹם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-d1ebb68d64/wp.mp3",
+"want": "אָכֹם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-d1ebb68d64/w-rs.mp3",
+"want": "אָכֹם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-7889f26f00/w.mp3",
+"want": "הוּא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-7889f26f00/wp.mp3",
+"want": "הוּא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-13c760b8ca/w.mp3",
+"want": "יְבָרֶכְךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-13c760b8ca/wp.mp3",
+"want": "יְבָרֶכְךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-13c760b8ca/w-rs.mp3",
+"want": "יְבָרֶכְךָ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-5fdda1cc58/w.mp3",
+"want": "וַיְהִי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-5fdda1cc58/wp.mp3",
+"want": "וַיְהִי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9dbcee74d3/w.mp3",
+"want": "בִּנְסֹעַ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9dbcee74d3/wp.mp3",
+"want": "בִּנְסֹעַ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-97bd5bd255/w.mp3",
+"want": "סֻכָּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-97bd5bd255/wp.mp3",
+"want": "סֻכָּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-26742ee7b5/w.mp3",
+"want": "בָנוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-26742ee7b5/wp.mp3",
+"want": "בָנוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-26742ee7b5/w-rs.mp3",
+"want": "בָנוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9068136192/w.mp3",
+"want": "בְרֵאשִׁית",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9068136192/wp.mp3",
+"want": "בְרֵאשִׁית",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9068136192/w-rs.mp3",
+"want": "בְרֵאשִׁית",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-cf8f6cf2e6/w.mp3",
+"want": "הִוא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-cf8f6cf2e6/wp.mp3",
+"want": "הִוא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-182d943dcd/w.mp3",
+"want": "וינח",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-182d943dcd/wp.mp3",
+"want": "וינח",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-c459a75e63/w.mp3",
+"want": "בְּשִׁיר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-c459a75e63/wp.mp3",
+"want": "בְּשִׁיר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-ad8cfefcc1/w.mp3",
+"want": "נֶאְדָּר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-ad8cfefcc1/wp.mp3",
+"want": "נֶאְדָּר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-c170f9f098/w.mp3",
+"want": "בִּי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-c170f9f098/wp.mp3",
+"want": "בִּי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-aa86b9d89d/w.mp3",
+"want": "רפא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-aa86b9d89d/wp.mp3",
+"want": "רפא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-32ad5db9d2/w.mp3",
+"want": "שֶׁבַע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-32ad5db9d2/wp.mp3",
+"want": "שֶׁבַע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-32ad5db9d2/w-rs.mp3",
+"want": "שֶׁבַע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-d77726b37d/w.mp3",
+"want": "תִּשְׁעָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-d77726b37d/wp.mp3",
+"want": "תִּשְׁעָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-b72d3a63d6/w.mp3",
+"want": "עֶשֶׂר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-b72d3a63d6/wp.mp3",
+"want": "עֶשֶׂר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a4038bf805/w.mp3",
+"want": "עֲשָׂרָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a4038bf805/wp.mp3",
+"want": "עֲשָׂרָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a2ba819656/w.mp3",
+"want": "מֵאָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a2ba819656/wp.mp3",
+"want": "מֵאָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-5c328eb1d5/w.mp3",
+"want": "מָחָר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-5c328eb1d5/wp.mp3",
+"want": "מָחָר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-001b590c07/w.mp3",
+"want": "תּוֹדָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-001b590c07/wp.mp3",
+"want": "תּוֹדָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-f557deefc8/w.mp3",
+"want": "סַבָּבָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-f557deefc8/wp.mp3",
+"want": "סַבָּבָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-f557deefc8/w-rs.mp3",
+"want": "סַבָּבָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9a6b5f3c79/w.mp3",
+"want": "ובכל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9a6b5f3c79/wp.mp3",
+"want": "ובכל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9a6b5f3c79/w-rs.mp3",
+"want": "ובכל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-7bc2916db8/w.mp3",
+"want": "אדני",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-7bc2916db8/wp.mp3",
+"want": "אדני",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9a108f345a/w.mp3",
+"want": "שלום",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9a108f345a/wp.mp3",
+"want": "שלום",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-cd2a46f586/w.mp3",
+"want": "שבת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-cd2a46f586/wp.mp3",
+"want": "שבת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-cd2a46f586/w-rs.mp3",
+"want": "שבת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-94c749e680/w.mp3",
+"want": "בָּם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-94c749e680/wp.mp3",
+"want": "בָּם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-5e3e36c332/w.mp3",
+"want": "ימלא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-5e3e36c332/wp.mp3",
+"want": "ימלא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9d0eaed735/w.mp3",
+"want": "מְזֻמָּן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9d0eaed735/wp.mp3",
+"want": "מְזֻמָּן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-ba49416f67/w.mp3",
+"want": "חַף",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-ba49416f67/wp.mp3",
+"want": "חַף",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-74a619ce11/w.mp3",
+"want": "צַל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-74a619ce11/wp.mp3",
+"want": "צַל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9f53479316/w.mp3",
+"want": "בְּיַחַד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9f53479316/wp.mp3",
+"want": "בְּיַחַד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-4809808ca4/w.mp3",
+"want": "גְּדוֹלִים",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-4809808ca4/wp.mp3",
+"want": "גְּדוֹלִים",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-895ca5deb3/w.mp3",
+"want": "שִׂנְאָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-895ca5deb3/wp.mp3",
+"want": "שִׂנְאָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-b11267d696/w.mp3",
+"want": "אָטוּם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-b11267d696/wp.mp3",
+"want": "אָטוּם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-8353a96ec1/w.mp3",
+"want": "בְּיַד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-8353a96ec1/wp.mp3",
+"want": "בְּיַד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-62ed911703/w.mp3",
+"want": "וַיְקַדְּשֵׁהוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-62ed911703/wp.mp3",
+"want": "וַיְקַדְּשֵׁהוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9188fbb84a/w.mp3",
+"want": "אָז",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9188fbb84a/wp.mp3",
+"want": "אָז",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-cf5c23e4ea/w.mp3",
+"want": "תָּמִיד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-cf5c23e4ea/wp.mp3",
+"want": "תָּמִיד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-1859747d95/w.mp3",
+"want": "נֶאֱמָן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-1859747d95/wp.mp3",
+"want": "נֶאֱמָן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-3796276289/w.mp3",
+"want": "לְכָבוֹד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-3796276289/wp.mp3",
+"want": "לְכָבוֹד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-3796276289/w-rs.mp3",
+"want": "לְכָבוֹד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9a5fc9bf8b/w.mp3",
+"want": "אֶת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9a5fc9bf8b/wp.mp3",
+"want": "אֶת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-bdd37d5f97/w.mp3",
+"want": "הַשָּׁמַיִם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-bdd37d5f97/wp.mp3",
+"want": "הַשָּׁמַיִם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-3a990e293d/w.mp3",
+"want": "יַעֲשֶׂה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-3a990e293d/wp.mp3",
+"want": "יַעֲשֶׂה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-180c49aa03/w.mp3",
+"want": "שְׁלָמָא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-180c49aa03/wp.mp3",
+"want": "שְׁלָמָא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9ea4cfdebc/w.mp3",
+"want": "שָׁלוֹם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9ea4cfdebc/wp.mp3",
+"want": "שָׁלוֹם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-4d80a43e5c/w.mp3",
+"want": "הַכֹּל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-4d80a43e5c/wp.mp3",
+"want": "הַכֹּל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-c24e0274ed/w.mp3",
+"want": "בְּכָל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-c24e0274ed/wp.mp3",
+"want": "בְּכָל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-c24e0274ed/w-rs.mp3",
+"want": "בְּכָל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-774f578a7a/w.mp3",
+"want": "דְּבָרָיו",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-774f578a7a/wp.mp3",
+"want": "דְּבָרָיו",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-774f578a7a/w-rs.mp3",
+"want": "דְּבָרָיו",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-930082df2e/w.mp3",
+"want": "שֶׁכָּל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-930082df2e/wp.mp3",
+"want": "שֶׁכָּל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-930082df2e/w-rs.mp3",
+"want": "שֶׁכָּל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-e4ccf5ded8/w.mp3",
+"want": "וָצֶדֶק",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-e4ccf5ded8/wp.mp3",
+"want": "וָצֶדֶק",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-74791bc834/w.mp3",
+"want": "בֵּית",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-74791bc834/wp.mp3",
+"want": "בֵּית",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-e1948ef671/w.mp3",
+"want": "כִּי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-e1948ef671/wp.mp3",
+"want": "כִּי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-1fab03b128/w.mp3",
+"want": "שֵׁשֶׁת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-1fab03b128/wp.mp3",
+"want": "שֵׁשֶׁת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-ad5a3977e5/w.mp3",
+"want": "יִתְבָּרַךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-ad5a3977e5/wp.mp3",
+"want": "יִתְבָּרַךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-23104702e8/w.mp3",
+"want": "בְּנֵי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-23104702e8/wp.mp3",
+"want": "בְּנֵי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9097811de2/w.mp3",
+"want": "וּבְמַלְכוּת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9097811de2/wp.mp3",
+"want": "וּבְמַלְכוּת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9097811de2/w-rs.mp3",
+"want": "וּבְמַלְכוּת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-5823c67fd7/w.mp3",
+"want": "עָלֵינוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-5823c67fd7/wp.mp3",
+"want": "עָלֵינוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-cd6774d857/w.mp3",
+"want": "נֶפֶשׁ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-cd6774d857/wp.mp3",
+"want": "נֶפֶשׁ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-42aa184766/w.mp3",
+"want": "בָּרוּךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-42aa184766/wp.mp3",
+"want": "בָּרוּךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-3aa67a18b2/w.mp3",
+"want": "אָתָּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-3aa67a18b2/wp.mp3",
+"want": "אָתָּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-3a47894eb1/w.mp3",
+"want": "מֶשֶׁךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-3a47894eb1/wp.mp3",
+"want": "מֶשֶׁךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-1ea1271316/w.mp3",
+"want": "הַזָּרַע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-1ea1271316/wp.mp3",
+"want": "הַזָּרַע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-07c744464d/w.mp3",
+"want": "וּבְיוֹמֵיכוֹן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-07c744464d/wp.mp3",
+"want": "וּבְיוֹמֵיכוֹן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-07c744464d/w-rs.mp3",
+"want": "וּבְיוֹמֵיכוֹן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-42335a1c10/w.mp3",
+"want": "יֵשֵׁב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-42335a1c10/wp.mp3",
+"want": "יֵשֵׁב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-42335a1c10/w-rs.mp3",
+"want": "יֵשֵׁב",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-eba9f101f4/w.mp3",
+"want": "לִבֵּנוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-eba9f101f4/wp.mp3",
+"want": "לִבֵּנוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-7820071ae1/w.mp3",
+"want": "וְלִמְנוּחָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-7820071ae1/wp.mp3",
+"want": "וְלִמְנוּחָה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-f5f0ec6b0f/w.mp3",
+"want": "כְּבוֹדוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-f5f0ec6b0f/wp.mp3",
+"want": "כְּבוֹדוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-f5f0ec6b0f/w-rs.mp3",
+"want": "כְּבוֹדוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-724f7b2c50/w.mp3",
+"want": "רֵיקָם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-724f7b2c50/wp.mp3",
+"want": "רֵיקָם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-f4a8b38ba7/w.mp3",
+"want": "שָׁבַת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-f4a8b38ba7/wp.mp3",
+"want": "שָׁבַת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-f4a8b38ba7/w-rs.mp3",
+"want": "שָׁבַת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-0892a3e9f3/w.mp3",
+"want": "מוֹדִים",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-0892a3e9f3/wp.mp3",
+"want": "מוֹדִים",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-66ec9e92db/w.mp3",
+"want": "וְיַמְלִיךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-66ec9e92db/wp.mp3",
+"want": "וְיַמְלִיךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-b641c96715/w.mp3",
+"want": "אֱמֶת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-b641c96715/wp.mp3",
+"want": "אֱמֶת",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-da0ece9f2c/w.mp3",
+"want": "הָאֹמֵר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-da0ece9f2c/wp.mp3",
+"want": "הָאֹמֵר",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-d19a93ebc9/w.mp3",
+"want": "מָגֵן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-d19a93ebc9/wp.mp3",
+"want": "מָגֵן",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-e0de9c4c63/w.mp3",
+"want": "דָּוִד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-e0de9c4c63/wp.mp3",
+"want": "דָּוִד",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-b222b3f673/w.mp3",
+"want": "לִקְדֻשָּׁה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-b222b3f673/wp.mp3",
+"want": "לִקְדֻשָּׁה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-f9b408ad2c/w.mp3",
+"want": "הַשְּׁבִיעִי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-f9b408ad2c/wp.mp3",
+"want": "הַשְּׁבִיעִי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-f9b408ad2c/w-rs.mp3",
+"want": "הַשְּׁבִיעִי",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a59e02aac0/w.mp3",
+"want": "כִּסְאוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-a59e02aac0/wp.mp3",
+"want": "כִּסְאוֹ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-bd84c36387/w.mp3",
+"want": "אֲנַחְנוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-bd84c36387/wp.mp3",
+"want": "אֲנַחְנוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-92eb13dbf4/w.mp3",
+"want": "עַבְדָּךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-92eb13dbf4/wp.mp3",
+"want": "עַבְדָּךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-92eb13dbf4/w-rs.mp3",
+"want": "עַבְדָּךְ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-294e62b7dc/w.mp3",
+"want": "וְעַל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-294e62b7dc/wp.mp3",
+"want": "וְעַל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-7fba589f6d/w.mp3",
+"want": "וְיִתְקַדַּשׁ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-7fba589f6d/wp.mp3",
+"want": "וְיִתְקַדַּשׁ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-346a004ad1/w.mp3",
+"want": "יוֹם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-346a004ad1/wp.mp3",
+"want": "יוֹם",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-2977941cee/w.mp3",
+"want": "הִיא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-2977941cee/wp.mp3",
+"want": "הִיא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9a225645f3/w.mp3",
+"want": "שְׁמַיָּא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-9a225645f3/wp.mp3",
+"want": "שְׁמַיָּא",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-b7c2479ec2/w.mp3",
+"want": "יְהַלְלוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-b7c2479ec2/wp.mp3",
+"want": "יְהַלְלוּ",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-fcdb95211e/w.mp3",
+"want": "יְחַיֶּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-fcdb95211e/wp.mp3",
+"want": "יְחַיֶּה",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-b773a17ef7/w.mp3",
+"want": "אל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-b773a17ef7/wp.mp3",
+"want": "אל",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-726d4c01d3/w.mp3",
+"want": "רָע",
+"kind": "take"
+},
+{
+"file": "audio-takes/r12/m/w12-726d4c01d3/wp.mp3",
+"want": "רָע",
+"kind": "take"
+}
+]

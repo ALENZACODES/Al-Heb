@@ -131,18 +131,33 @@ export async function createArcade(root, ctx, spec) {
   // M-13: the Start button is on screen from the first paint. A tap that lands while the letters and words are still loading
   // is kept and starts the round the moment they arrive, instead of hitting a page that has no button yet (a dead first click).
   let dataReady = false, pendingStart = false;
-  const startBtn = h('button', { type: 'button', class: 'btn arc-start', onclick: () => {
+  const pressStart = () => {
     if (dataReady) { restart(); return; }
-    pendingStart = true; startBtn.textContent = 'Starting…'; status.textContent = 'Getting the letters ready…';
-  } }, `Start level ${level}`);
+    pendingStart = true; startBtn.textContent = 'Starting…'; quickBtn.textContent = 'Starting…'; status.textContent = 'Getting the letters ready…';
+  };
+  const startBtn = h('button', { type: 'button', class: 'btn arc-start', onclick: pressStart }, `Start level ${level}`);
   results.replaceChildren(startBtn);
-  root.replaceChildren(h('article', { class: 'card game-card arcade', 'data-game': spec.id },
+  // 28 Nov 2026, phone sweep of all 186 games: on 156 of them Start sat more than a screen below the top (after the picture,
+  // the blurb, How to play and the level buttons), and the board was below that again. So: a Start button right under the
+  // title, and while a round is on the page shows the board, not the introduction (see setPlaying).
+  const quickBtn = h('button', { type: 'button', class: 'btn arc-start arc-start-top', onclick: pressStart }, `Start level ${level}`);
+  const card = h('article', { class: 'card game-card arcade', 'data-game': spec.id },
     h('div', { class: 'arc-eyebrow' }, `ARCADE · ${spec.levels.length} LEVELS`),
     titleEl,
+    h('p', { class: 'arc-quick' }, quickBtn),
     art(spec.id, 'env', '', 'game-env arc-env'),
     h('p', { class: 'arc-blurb' }, uiEnglish(ctx, spec.blurb)),
     howTo, levelBar, h('div', { class: 'row arc-row' }, dailyBtn, pauseBtn), hud, status, board, controls, results, streakEl,
-    h('p', { class: 'muted arc-foot' }, 'Scores and badges are saved on this device.')));
+    h('p', { class: 'muted arc-foot' }, 'Scores and badges are saved on this device.'));
+  root.replaceChildren(card);
+  /** While a round is on, the card is marked so a phone shows the score, the board and its buttons at the top of the screen. */
+  const setPlaying = (on) => {
+    try {
+      card.classList?.toggle('is-playing', !!on);
+      const to = on ? hud : results;
+      (globalThis.requestAnimationFrame || ((f) => setTimeout(f, 0)))(() => { try { if (alive) to.scrollIntoView?.({ block: on ? 'start' : 'nearest' }); } catch { /* no layout here */ } });
+    } catch { /* decoration only: never let it stop a game */ }
+  };
 
   // Data
   const words = spec.needsWords === false ? [] : await loadWords(ctx).catch(() => []);
@@ -161,6 +176,7 @@ export async function createArcade(root, ctx, spec) {
         // the spoken name is the words on the button plus this hidden line (no aria-label, so the two can never disagree)
         h('span', { class: 'visually-hidden' }, `${locked ? `, level ${l}, locked` : `, ${lv?.stars || 0} of 3 stars`}`), h('span', { class: 'arc-level-stars', 'aria-hidden': 'true' }, stars));
     }));
+    quickBtn.textContent = `Start level ${level}`;
     const best = record.levels?.[level]?.best || 0;
     hudBest.textContent = best ? `Best L${level}: ${best}` : 'No best yet';
   }
@@ -309,6 +325,7 @@ export async function createArcade(root, ctx, spec) {
       if (!startedAt) return;
       const timeMs = Date.now() - startedAt;
       startedAt = 0; clearLoops(); setPaused(false); pauseBtn.hidden = true; board.classList.remove('is-ready');
+      setPlaying(false);
       const par = spec.par(level, A.cfg);
       const previousBest = record.best;
       const out = applyResult(record, { level, score, par, misses, slips, timeMs, daily, day: dayKey() });
@@ -370,6 +387,7 @@ export async function createArcade(root, ctx, spec) {
     rnd = daily ? seededRandom(seedFrom(`${spec.id}|${dayKey()}|${level}`)) : mode.tournament ? tournamentRandom(spec.id, mode.week) : Math.random;
     renderLevels();
     startedAt = Date.now();
+    setPlaying(true);
     timeLeft = untimed ? 0 : Math.max(20, Math.round(spec.seconds ? spec.seconds(level, A.cfg) : 90));
     hudTime.textContent = untimed ? '' : `⏱ ${timeLeft}s`;
     if (!untimed) timerId = setInterval(tickTimer, 1000);

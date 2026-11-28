@@ -126,3 +126,19 @@ button.arc-cell:focus-visible { outline: 3px solid var(--accent, #2a6); outline-
 /* The train reads right to left: the engine leads at the right, so it faces right with the words coupled behind it. */
 .arc-train .arc-train-art { transform: scaleX(-1); }
 .arc-ice-art { block-size: 7rem; inline-size: auto; display: block; margin-inline: auto; }
+
+/* Start right under the title; and during a round on a phone, the board instead of the introduction (28 Nov 2026). */
+.arc-quick { margin: .35rem 0 .5rem; }
+.arc-hud { scroll-margin-top: 5.5rem; }
+.arc-results { scroll-margin-top: 5.5rem; }
+.arcade.is-playing .arc-quick { display: none !important; } /* important: the general rule that lays out one-button paragraphs is more specific */
+@media (max-width: 760px) {
+  .arcade.is-playing > .arc-eyebrow, .arcade.is-playing > .arc-env, .arcade.is-playing > .arc-blurb, .arcade.is-playing > .arc-howto,
+  .arcade.is-playing > .arc-levels, .arcade.is-playing .arc-daily, .arcade.is-playing > .arc-foot, .arcade.is-playing > .arc-streak { display: none; }
+  .arcade.is-playing > h1, .arcade.is-playing > h2 { font-size: 1.15rem; margin-block: 0 .25rem; }
+  /* Pause sits beside the score instead of taking a row of its own, so more of the board fits above the tab bar. */
+  .arcade.is-playing > .arc-row { float: inline-end; margin: 0 0 .2rem .5rem; }
+  .arcade.is-playing > .arc-row .arc-pause { min-block-size: 44px; padding-block: .3rem; }
+  .arcade.is-playing > .arc-status { clear: both; margin-block: .2rem .35rem; }
+  .arcade.is-playing > .arc-hud { margin-block: 0 .2rem; }
+}

@@ -97,8 +97,10 @@ export function mount(root, ctx) {
       header.querySelector?.('.alef-rank-home')?.remove?.();
       if (!today.firstRun && cur.ranks?.length && cur.rankSummary && cur.rankBadge) {
         const rs = cur.rankSummary(cur.ranks, st.completed);
-        if (rs.highest || rs.current) header.append(h('p', { class: 'alef-rank-home' }, 'Your rank: ', rs.highest ? cur.rankBadge(h, rs.highest) : 'none yet',
-          rs.current ? h('span', {}, ' · next: ', cur.rankBadge(h, rs.current)) : ' · every rank earned'));
+        // Home says "White belt"; the code beside it elsewhere ("P0") is explained on Learn and Progress, where the ladder is shown.
+        const plain = (r) => ({ text: `${r.beltName} belt` });
+        if (rs.highest || rs.current) header.append(h('p', { class: 'alef-rank-home' }, 'Your rank: ', rs.highest ? cur.rankBadge(h, rs.highest, plain(rs.highest)) : 'none yet',
+          rs.current ? h('span', {}, ' · next: ', cur.rankBadge(h, rs.current, plain(rs.current))) : ' · every rank earned'));
       }
       // A returning learner sees their next step first: the Today card moves up under the title, and the hero's
       // "Start your first 10 minutes" (already done) gives way to it. A first visit keeps the showcase on top.

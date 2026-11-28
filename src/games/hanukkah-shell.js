@@ -175,6 +175,9 @@ export function createPage(root, ctx, { id, title, titleHe, blurb, howTo = [], c
     h('div', { class: 'hk-eyebrow arc-eyebrow' }, 'HANUKKAH · ', heSpan('חֲנֻכָּה')),
     h('h1', { id: 'view-title', tabindex: '-1' }, title + ' ', heSpan(titleHe)),
     cast ? castLine(cast) : null,
+    // 28 Nov 2026 phone sweep: Start sat one and a half to nearly three screens down (rules, the picture, the four letters, the
+    // team names). One tap now goes straight to it; the rules stay where they are for anyone who wants them first.
+    h('p', { class: 'hk-skip' }, h('button', { type: 'button', class: 'btn secondary', onclick: (e) => { try { const me = e?.currentTarget; const go = [...(article.querySelectorAll?.('button') || [])].find((x) => x !== me && /^(Start|Spin|Play)/.test((x.textContent || '').trim())); (go || status).scrollIntoView?.({ block: 'center' }); go?.focus?.({ preventScroll: true }); } catch { /* no layout here */ } } }, 'Skip the rules: go to Start ↓')),
     h('p', { class: 'arc-blurb' }, blurb),
     howTo.length ? h('details', { class: 'arc-howto', open: best?.plays ? undefined : true }, h('summary', {}, 'How to Play'), h('ol', {}, ...howTo.map((s) => h('li', {}, s)))) : null,
     envPicture(id), status, board, controls, results,

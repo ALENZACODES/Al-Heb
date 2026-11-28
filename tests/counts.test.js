@@ -235,3 +235,11 @@ test('M-01: activity points (the Daily calendar) are counted once, in counts.js,
   assert.match(daily, /activityText\(c\.points\)/);
   assert.doesNotMatch(daily, /\$\{c\.points\} points`/);
 });
+
+test('todayLine: the three daily goals in one sentence, in a fixed order, skipping the ones a screen does not have', () => {
+  assert.equal(C.todayLine({ minutes: { min: 3, goal: 10 }, xp: { xp: 15, goal: 20 }, cards: { cards: 2, target: 10 } }), 'Today: 3 of 10 minutes · 15 of 20 XP · 2 of 10 review cards.');
+  assert.equal(C.todayLine({ xp: { xp: 0, goal: 20 } }), 'Today: 0 of 20 XP.');
+  assert.equal(C.todayLine({ minutes: null, cards: { cards: 1, target: 5 } }), 'Today: 1 of 5 review cards.');
+  assert.equal(C.todayLine({}), ''); assert.equal(C.todayLine(), '');
+  assert.match(C.GOAL_GLOSSARY, /Minutes[\s\S]*XP[\s\S]*Review cards/);
+});

@@ -116,3 +116,11 @@ test('lean v0: hidden preview pages are preview-tier, still searchable, and each
   // every preview route has exactly one decision row
   for (const r of ROUTES.filter((x) => tierOf(x) === 'preview' && isStatic(x))) assert.match(doc, new RegExp('^\\| `' + r.name + '` \\| (hide|merge|keep) \\|', 'm'), `${r.name} has no triage row`);
 });
+
+test('Read door: The Jewish Table cookbook page is linked, and the page exists with a way back', async () => {
+  const fs = await import('node:fs');
+  const src = fs.readFileSync(new URL('../src/shell/read-hub.view.js', import.meta.url), 'utf8');
+  assert.match(src, /\['cookbook\/', 'The Jewish Table/);
+  const page = fs.readFileSync(new URL('../cookbook/index.html', import.meta.url), 'utf8');
+  assert.match(page, /href="\.\.\/">Back to Aleph/);
+});

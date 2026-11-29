@@ -1,14 +1,13 @@
 {
  "status": "tts",
  "source": "tts:google",
- "engine": "google",
+ "engine": "stitched-from-word-clips",
  "voiceId": "he-IL-Chirp3-HD-Fenrir",
  "tradition": "israeli",
  "inputText": "אֵין־כָּמוֹךָ בָאֱלֹהִים אֲדֹנָי וְאֵין כְּמַעֲשֶׂיךָ׃",
- "inputSha256": "de1d3ff03d6dcf803163444c410cca8b4fa4519de33dce24e92b731ca04512cc",
  "ingestedAt": "2026-11-12T02:18:39.635Z",
  "licence": "customer-owned",
- "note": "Synthetic voice; licence customer-owned under the vendor terms (docs/audio/CONTRACT.md); redistribution clearance still needs counsel",
+ "note": "Joined from its word clips (round 13): every word heard by the Hebrew-trained sound check; naturalness score +0.06 against the recording it replaces.",
  "renderedAt": "2026-11-12T02:18:39.635Z",
  "redistributionCleared": false,
  "spokenText": "אֵין כָּמוֹךָ בָאֱלֹהִים אֲדֹנָי וְאֵין כְּמַעֲשֶׂיךָ",
@@ -30,5 +29,13 @@
   "voiceId": "he-IL-Wavenet-B",
   "engine": "stitched-from-word-clips",
   "renderedAt": null
- }
+ },
+ "stitchedFromText": "אֵין־כָּמוֹךָ בָאֱלֹהִים אֲדֹנָי וְאֵין כְּמַעֲשֶׂיךָ׃",
+ "stitchedFrom": [
+  "audio/m/israeli/word/ein-kamocha-w1.mp3",
+  "audio/m/israeli/word/ein-kamocha-w2.mp3",
+  "tools/audio/stitch-src/m/w12-da39c8dba7.mp3",
+  "audio/m/israeli/word/adon-olam-1-w32.mp3",
+  "tools/audio/stitch-src/m/w12-d21bf5eb07.mp3"
+ ]
 }

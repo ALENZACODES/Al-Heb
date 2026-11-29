@@ -1,14 +1,13 @@
 {
  "status": "tts",
  "source": "tts:google",
- "engine": "google",
+ "engine": "stitched-from-word-clips",
  "voiceId": "he-IL-Chirp3-HD-Kore",
  "tradition": "israeli",
  "inputText": "לְכָה דוֹדִי לִקְרַאת כַּלָּה פְּנֵי שַׁבָּת נְקַבְּלָה׃ שָׁמוֹר וְזָכוֹר בְּדִבּוּר אֶחָד הִשְׁמִיעָנוּ אֵל הַמְיוּחָד אֲדֹנָי אֶחָד וּשְׁמוֹ אֶחָד לְשֵׁם וּלְתִפְאֶרֶת וְלִתְהִלָּה׃",
- "inputSha256": "e7ee6cff2cde6c8570e58da8f0c7fd31d3ce818402cb8dc1974a640051001dd6",
  "ingestedAt": "2026-11-12T02:17:33.636Z",
  "licence": "customer-owned",
- "note": "Synthetic voice; licence customer-owned under the vendor terms (docs/audio/CONTRACT.md); redistribution clearance still needs counsel",
+ "note": "Joined from its word clips (round 13): every word heard by the Hebrew-trained sound check; naturalness score +0.3 against the recording it replaces.",
  "renderedAt": "2026-11-12T02:17:33.636Z",
  "redistributionCleared": false,
  "spokenText": "לְכָה דוֹדִי לִקְרַאת כַּלָּה פְּנֵי שַׁבָּת נְקַבְּלָה שָׁמוֹר וְזָכוֹר בְּדִבּוּר אֶחָד הִשְׁמִיעָנוּ אֵל הַמְיוּחָד אֲדֹנָי אֶחָד וּשְׁמוֹ אֶחָד לְשֵׁם וּלְתִפְאֶרֶת וְלִתְהִלָּה",
@@ -34,5 +33,29 @@
   "voiceId": "he-IL-Wavenet-A",
   "engine": "stitched-from-word-clips",
   "renderedAt": null
- }
+ },
+ "stitchedFromText": "לְכָה דוֹדִי לִקְרַאת כַּלָּה פְּנֵי שַׁבָּת נְקַבְּלָה׃ שָׁמוֹר וְזָכוֹר בְּדִבּוּר אֶחָד הִשְׁמִיעָנוּ אֵל הַמְיוּחָד אֲדֹנָי אֶחָד וּשְׁמוֹ אֶחָד לְשֵׁם וּלְתִפְאֶרֶת וְלִתְהִלָּה׃",
+ "stitchedFrom": [
+  "tools/audio/stitch-src/f/w12-c40434d214.mp3",
+  "audio/f/israeli/word/lecha-dodi-1-w2.mp3",
+  "audio/f/israeli/word/lecha-dodi-1-w3.mp3",
+  "audio/f/israeli/word/lecha-dodi-1-w4.mp3",
+  "audio/f/israeli/word/lecha-dodi-1-w5.mp3",
+  "audio/f/israeli/word/candle-shabbat-w14.mp3",
+  "audio/f/israeli/word/lecha-dodi-1-w7.mp3",
+  "audio/f/israeli/word/lecha-dodi-1-w8.mp3",
+  "audio/f/israeli/word/lecha-dodi-1-w9.mp3",
+  "audio/f/israeli/word/lecha-dodi-1-w10.mp3",
+  "audio/f/israeli/word/adon-olam-1-w31.mp3",
+  "audio/f/israeli/word/lecha-dodi-1-w12.mp3",
+  "audio/f/israeli/word/yigdal-w63.mp3",
+  "audio/f/israeli/word/lecha-dodi-1-w14.mp3",
+  "tools/audio/stitch-src/f/w12-19af066bfd.mp3",
+  "audio/f/israeli/word/adon-olam-1-w31.mp3",
+  "audio/f/israeli/word/lecha-dodi-1-w17.mp3",
+  "audio/f/israeli/word/adon-olam-1-w31.mp3",
+  "audio/f/israeli/word/lecha-dodi-1-w19.mp3",
+  "audio/f/israeli/word/lecha-dodi-1-w20.mp3",
+  "audio/f/israeli/word/lecha-dodi-1-w21.mp3"
+ ]
 }

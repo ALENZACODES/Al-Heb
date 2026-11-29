@@ -1,14 +1,13 @@
 {
  "status": "tts",
  "source": "tts:google",
- "engine": "google",
+ "engine": "stitched-from-word-clips",
  "voiceId": "he-IL-Chirp3-HD-Charon",
  "tradition": "israeli",
  "inputText": "יִהְיוּ לְרָצוֹן אִמְרֵי פִי וְהֶגְיוֹן לִבִּי לְפָנֶיךָ אֲדֹנָי צוּרִי וְגוֹאֲלִי׃",
- "inputSha256": "80f2c4e6be5d349aee83fb82ec82c7efd0167405aefcadfa53446565875804c8",
  "ingestedAt": "2026-11-12T02:23:45.921Z",
  "licence": "customer-owned",
- "note": "Synthetic voice; licence customer-owned under the vendor terms (docs/audio/CONTRACT.md); redistribution clearance still needs counsel",
+ "note": "Joined from its word clips (round 13): every word heard by the Hebrew-trained sound check; naturalness score +0.07 against the recording it replaces.",
  "renderedAt": "2026-11-12T02:23:45.921Z",
  "redistributionCleared": false,
  "spokenText": "יִהְיוּ לְרָצוֹן אִמְרֵי פִי וְהֶגְיוֹן לִבִּי לְפָנֶיךָ אֲדֹנָי צוּרִי וְגוֹאֲלִי",
@@ -31,5 +30,18 @@
   "voiceId": "he-IL-Wavenet-B",
   "engine": "stitched-from-word-clips",
   "renderedAt": null
- }
+ },
+ "stitchedFromText": "יִהְיוּ לְרָצוֹן אִמְרֵי פִי וְהֶגְיוֹן לִבִּי לְפָנֶיךָ אֲדֹנָי צוּרִי וְגוֹאֲלִי׃",
+ "stitchedFrom": [
+  "audio/m/israeli/word/amidah-elohai-netzor-w48.mp3",
+  "audio/m/israeli/word/amidah-elohai-netzor-w49.mp3",
+  "audio/m/israeli/word/amidah-elohai-netzor-w50.mp3",
+  "audio/m/israeli/word/amidah-elohai-netzor-w51.mp3",
+  "audio/m/israeli/word/amidah-elohai-netzor-w52.mp3",
+  "tools/audio/stitch-src/m/w12-3908ed9fcd.mp3",
+  "tools/audio/stitch-src/m/w12-3784d20a0a.mp3",
+  "tools/audio/stitch-src/m/w12-da39c8dba7.mp3",
+  "audio/m/israeli/word/amidah-elohai-netzor-w56.mp3",
+  "audio/m/israeli/word/amidah-elohai-netzor-w57.mp3"
+ ]
 }

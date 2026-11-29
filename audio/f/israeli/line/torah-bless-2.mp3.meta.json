@@ -1,14 +1,13 @@
 {
  "status": "tts",
  "source": "tts:google",
- "engine": "google",
+ "engine": "stitched-from-word-clips",
  "voiceId": "he-IL-Chirp3-HD-Aoede",
  "tradition": "israeli",
  "inputText": "בָּרוּךְ אַתָּה אֲדֹנָי אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם אֲשֶׁר נָתַן לָנוּ תּוֹרַת אֱמֶת וְחַיֵּי עוֹלָם נָטַע בְּתוֹכֵנוּ׃ בָּרוּךְ אַתָּה אֲדֹנָי נוֹתֵן הַתּוֹרָה׃",
- "inputSha256": "2831311a84df46fe40adf8183a659b76f727998121693e2ffc0a83e9c18f7f40",
  "ingestedAt": "2026-11-12T02:16:11.758Z",
  "licence": "customer-owned",
- "note": "Synthetic voice; licence customer-owned under the vendor terms (docs/audio/CONTRACT.md); redistribution clearance still needs counsel",
+ "note": "Joined from its word clips (round 13): every word heard by the Hebrew-trained sound check; naturalness score +0.14 against the recording it replaces.",
  "renderedAt": "2026-11-12T02:16:11.758Z",
  "redistributionCleared": false,
  "spokenText": "בָּרוּךְ אַתָּה אֲדֹנָי אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם אֲשֶׁר נָתַן לָנוּ תּוֹרַת אֱמֶת וְחַיֵּי עוֹלָם נָטַע בְּתוֹכֵנוּ בָּרוּךְ אַתָּה אֲדֹנָי נוֹתֵן הַתּוֹרָה",
@@ -29,5 +28,28 @@
   "voiceId": "he-IL-Wavenet-A",
   "engine": "google-cloud-tts",
   "renderedAt": null
- }
+ },
+ "stitchedFromText": "בָּרוּךְ אַתָּה אֲדֹנָי אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם אֲשֶׁר נָתַן לָנוּ תּוֹרַת אֱמֶת וְחַיֵּי עוֹלָם נָטַע בְּתוֹכֵנוּ׃ בָּרוּךְ אַתָּה אֲדֹנָי נוֹתֵן הַתּוֹרָה׃",
+ "stitchedFrom": [
+  "audio/f/israeli/word/aleinu-1-w38.mp3",
+  "audio/f/israeli/word/avot-1-w2.mp3",
+  "tools/audio/stitch-src/f/w12-19af066bfd.mp3",
+  "audio/f/israeli/word/aleinu-1-w54.mp3",
+  "audio/f/israeli/word/adon-olam-1-w14.mp3",
+  "audio-takes/f/wd33f194ec9-s.mp3",
+  "audio/f/israeli/word/adon-olam-1-w3.mp3",
+  "audio/f/israeli/word/h8982ad83.mp3",
+  "tools/audio/stitch-src/f/w12-50e8173955.mp3",
+  "audio/f/israeli/word/sim-shalom-w25.mp3",
+  "audio/f/israeli/word/aleinu-1-w58.mp3",
+  "audio/f/israeli/word/torah-bless-2-w12.mp3",
+  "audio/f/israeli/word/adon-olam-1-w2.mp3",
+  "audio/f/israeli/word/torah-bless-2-w14.mp3",
+  "audio/f/israeli/word/torah-bless-2-w15.mp3",
+  "audio/f/israeli/word/aleinu-1-w38.mp3",
+  "audio/f/israeli/word/avot-1-w2.mp3",
+  "tools/audio/stitch-src/f/w12-19af066bfd.mp3",
+  "audio/f/israeli/word/birkat-hamazon-1-w16.mp3",
+  "audio/f/israeli/word/haftarah-after-w105.mp3"
+ ]
 }

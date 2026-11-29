@@ -1,14 +1,13 @@
 {
  "status": "tts",
  "source": "tts:google",
- "engine": "google",
+ "engine": "stitched-from-word-clips",
  "voiceId": "he-IL-Chirp3-HD-Aoede",
  "tradition": "israeli",
  "inputText": "מַה־טֹּבוּ אֹהָלֶיךָ יַעֲקֹב מִשְׁכְּנֹתֶיךָ יִשְׂרָאֵל׃",
- "inputSha256": "97c2d21dd08be90aa5e6d784598641ba06f0ffdcca8e8e0b31bfefb70b9ce11b",
  "ingestedAt": "2026-11-12T02:17:42.324Z",
  "licence": "customer-owned",
- "note": "Synthetic voice; licence customer-owned under the vendor terms (docs/audio/CONTRACT.md); redistribution clearance still needs counsel",
+ "note": "Joined from its word clips (round 13): every word heard by the Hebrew-trained sound check; naturalness score +0.44 against the recording it replaces.",
  "renderedAt": "2026-11-12T02:17:42.324Z",
  "redistributionCleared": false,
  "spokenText": "מַה טֹּבוּ אֹהָלֶיךָ יַעֲקֹב מִשְׁכְּנֹתֶיךָ יִשְׂרָאֵל",
@@ -28,5 +27,13 @@
   "voiceId": "he-IL-Wavenet-A",
   "engine": "stitched-from-word-clips",
   "renderedAt": null
- }
+ },
+ "stitchedFromText": "מַה־טֹּבוּ אֹהָלֶיךָ יַעֲקֹב מִשְׁכְּנֹתֶיךָ יִשְׂרָאֵל׃",
+ "stitchedFrom": [
+  "audio/f/israeli/word/mah-tovu-1-w1.mp3",
+  "tools/audio/stitch-src/f/w12-c9750b25fc.mp3",
+  "tools/audio/stitch-src/f/w12-bee20ac9e4.mp3",
+  "audio/f/israeli/word/mah-tovu-1-w4.mp3",
+  "tools/audio/stitch-src/f/w12-b6fc0c13ba.mp3"
+ ]
 }

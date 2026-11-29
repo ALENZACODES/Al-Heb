@@ -1,4 +1,4 @@
-// Reform synagogues in Canada: the data file, its pictures, and the directory and detail screens (fake DOM; view logic only).
+// Reform synagogue directory: the data file, its pictures, and the directory and detail screens (fake DOM; view logic only).
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
@@ -8,6 +8,8 @@ import { N } from './torahread.fakedom.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const D = JSON.parse(readFileSync(join(root, 'data/synagogues/canada.json'), 'utf8'));
+const US = JSON.parse(readFileSync(join(root, 'data/synagogues/usa.json'), 'utf8'));
+const allPlaces = [...D.congregations, ...US.congregations];
 const { mount } = await import('../src/synagogues/synagogues.view.js');
 const { ROUTES, matchRoute } = await import('../src/shell/router.js');
 const { PARENT, ROUTE_SECTION } = await import('../src/shell/nav-model.js');
@@ -16,7 +18,7 @@ await import('../src/shell/nav.strings.js'); // merges the nav.route.* labels in
 
 async function show(query = {}, extra = {}) {
   const r = new N('main');
-  const un = await mount(r, { query, hasRoute: () => true, ...extra });
+  const un = await mount(r, { query, hasRoute: () => true, synagoguesData: D, ...extra });
   return { root: r, text: r.textContent, un };
 }
 
@@ -48,7 +50,7 @@ test('data: every current congregation has an address and at least one way to re
 
 test('pictures: every listed picture exists in full and thumbnail size, has alt text, and every file on disk is listed', () => {
   let n = 0;
-  for (const c of D.congregations) {
+  for (const c of allPlaces) {
     for (const im of c.images || []) {
       n++;
       assert.ok(existsSync(join(root, 'assets/synagogues', c.id, im.file)), `${c.id}/${im.file}`);
@@ -56,9 +58,9 @@ test('pictures: every listed picture exists in full and thumbnail size, has alt 
       assert.ok(typeof im.alt === 'string' && im.alt.length > 10, `${c.id}/${im.file} alt`);
     }
   }
-  assert.equal(n, 46); // five photos that did not show the congregation were removed (audit M-03)
+  assert.equal(n, 806);
   for (const dir of readdirSync(join(root, 'assets/synagogues'))) {
-    const c = D.congregations.find((x) => x.id === dir);
+    const c = allPlaces.find((x) => x.id === dir);
     assert.ok(c, `assets/synagogues/${dir} has no entry in the data file`);
     for (const f of readdirSync(join(root, 'assets/synagogues', dir))) {
       if (f === 'thumb') continue;
@@ -151,7 +153,36 @@ test('standalone page: synagogues/index.html is current, lists every congregatio
   const { buildPage } = await import('../tools/synagogues/build-page.mjs');
   const html = readFileSync(join(root, 'synagogues/index.html'), 'utf8');
   assert.equal(html, buildPage());
-  for (const c of D.congregations) assert.ok(html.includes(`href="../#/synagogues/${c.id}"`), c.id);
+  for (const c of allPlaces) assert.ok(html.includes(`href="../#/synagogues/${c.id}"`), c.id);
   assert.ok(!/<script|\son[a-z]+\s*=/i.test(html));
-  assert.match(html, /<title>Reform Synagogues in Canada<\/title>/);
+  assert.match(html, /<title>Reform Synagogues in Canada and the United States<\/title>/);
+});
+
+test('US profiles have labeled, credited photographs and sourced histories', () => {
+  const states = new Map(US.states.map((s) => [s.code, s.name]));
+  assert.equal(US.congregations.length, 136);
+  assert.equal(US.congregations.flatMap((c) => c.images).length, 760);
+  for (const c of US.congregations) {
+    assert.ok(c.summary && c.story.length >= 2 && c.sources.length);
+    assert.ok(c.images.length);
+    for (const im of c.images) {
+      assert.ok(im.alt.includes(c.name) && im.alt.includes(c.city) && im.alt.includes(states.get(c.state)), c.id);
+      assert.ok(im.credit && im.license && im.source.startsWith('https://'), c.id);
+      for (const sub of ['', 'thumb']) assert.ok(existsSync(join(root, 'assets/synagogues', c.id, sub, im.file)));
+    }
+  }
+});
+
+test('the directory loads both countries and switching a US photograph updates its attribution', async () => {
+  const { root: r } = await show({}, { synagoguesData: undefined });
+  assert.equal(r.queryAll('li[data-id]').length, allPlaces.length);
+  assert.match(r.querySelector('h1').textContent, /Canada and the United States/);
+  const c = US.congregations.find((p) => p.images.length > 1);
+  const detail = (await show({ id: c.id }, { synagoguesData: undefined })).root;
+  const gallery = detail.querySelector('[data-part="gallery"]');
+  const credit = gallery.querySelector('[data-part="photo-credit"]');
+  assert.equal(credit.querySelector('a').getAttribute('href'), c.images[0].source);
+  await gallery.queryAll('button')[1].fire('click');
+  assert.equal(credit.querySelector('a').getAttribute('href'), c.images[1].source);
+  assert.equal(gallery.querySelector('.syn-hero img').getAttribute('alt'), c.images[1].alt);
 });

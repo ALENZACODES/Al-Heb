@@ -1,10 +1,10 @@
 // @ts-check
 /**
- * Reform synagogues in Canada. One module, two views chosen by ctx.query.id:
+ * Reform synagogue directory. One module, two views chosen by ctx.query.id:
  *   (none)   the directory: every congregation grouped by province, west to east, with a picture where one is held
  *   <id>     one congregation: pictures, its history in a few paragraphs, visiting and contact details, and sources
  * mount(root, ctx) -> unmount. ctx: { query?, hasRoute?, route? } plus optional `synagoguesData` for tests.
- * Data: the country files listed in data/synagogues/sources.json (today data/synagogues/canada.json only), merged into one
+ * Data: the country files listed in data/synagogues/sources.json, merged into one
  * searchable directory by ./directory.js; pictures: assets/synagogues/<id>/ (full) and assets/synagogues/<id>/thumb/.
  * Offline once visited: the data and pictures are runtime-cached, not installed up front (tools/build-precache.mjs).
  */
@@ -72,10 +72,11 @@ const siteLabel = (u) => String(u).replace(/^https?:\/\//, "").replace(/\/$/, ""
 const nz = (s) => typeof s === "string" && s.trim().length > 0;
 /** Apple Maps on iPhone, iPad and Mac; Google Maps everywhere else. */
 const isApple = () => { try { const n = globalThis.navigator || {}; return /iPhone|iPad|iPod|Macintosh/i.test(n.userAgent || "") || (n.platform === "MacIntel" && n.maxTouchPoints > 1); } catch { return false; } };
-const mapQuery = (c) => (nz(c.address) ? c.address : `${c.name}, ${c.city}`);
+const mapQuery = (c) => nz(c.address) ? c.address : [c.name, c.city, c.state].filter(Boolean).join(", ");
 const appleMaps = (c) => `https://maps.apple.com/?q=${encodeURIComponent(c.name)}&address=${encodeURIComponent(mapQuery(c))}`;
-const googleMaps = (c) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${c.name}, ${mapQuery(c)}`)}`;
+const googleMaps = (c) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapQuery(c))}`;
 function mapLinks(c, { both = false } = {}) {
+  if (c.historicLocationOnly || (c.country === "US" && !nz(c.address))) return null;
   const apple = isApple();
   const main = h("a", { class: "syn-map", href: apple ? appleMaps(c) : googleMaps(c), target: "_blank", rel: "noopener", "aria-label": `Directions to ${c.name} in ${apple ? "Apple" : "Google"} Maps` }, "📍 ", apple ? "Apple Maps" : "Google Maps");
   if (!both) return h("div", { class: "syn-map-row" }, main);
@@ -105,7 +106,7 @@ function tile(ctx, c) {
       : h("span", { class: "syn-soon" }, h("span", { "aria-hidden": "true" }, heSpan("בֵּית כְּנֶסֶת")), h("small", {}, "Photo to come")));
   const body = h("div", { class: "syn-tile-body" },
     h("strong", { class: "syn-tile-name" }, c.name),
-    h("span", { class: "syn-muted" }, [c.city, c.status === "legacy" ? "" : sinceText(c)].filter(Boolean).join(" · ")));
+    h("span", { class: "syn-muted" }, [c.country === "US" ? `${c.city}, ${c.state}` : c.city, c.siteLabel, c.status === "legacy" ? "" : sinceText(c)].filter(Boolean).join(" · ")));
   const href = `#/synagogues/${c.id}`;
   return h("li", { "data-id": c.id }, hasRoute(ctx)("synagogue") ? h("a", { class: "syn-tile", href }, pic, body) : h("div", { class: "syn-tile" }, pic, body), mapLinks(c));
 }
@@ -114,7 +115,7 @@ function listView(ctx, D) {
   const parts = [];
   parts.push(h("section", { class: "syn-card", "data-part": "intro" },
     h("p", { class: "syn-lead" }, heSpan("בֵּית כְּנֶסֶת"), " ", h("em", {}, "beit knesset"), " means a house of gathering. It is the Hebrew word for a synagogue."),
-    h("p", {}, D.countries.length > 1 ? "Find a Reform synagogue near you. Open any congregation to read about it and get directions." : "Find a Reform synagogue near you, from Vancouver to Montreal. Open any congregation to read its history, see its building and get directions.")));
+    h("p", {}, D.countries.length > 1 ? "Explore current and historic Reform synagogues. Choose a congregation to see its photographs and read its history." : "Find a Reform synagogue near you, from Vancouver to Montreal. Open any congregation to read its history, see its building and get directions.")));
   // Search (idea N9): one box over every country file; a country picker appears once a second country is listed.
   const many = D.countries.length > 1, words = regionWords(D);
   const input = h("input", { type: "search", id: "syn-q", autocomplete: "off", enterkeyhint: "search", style: "min-block-size:48px;inline-size:100%;font:inherit" });
@@ -159,13 +160,22 @@ function groups(ctx, D, found) {
 function gallery(c) {
   const imgs = c.images || [];
   if (!imgs.length) return null;
-  let idx = 0;
   const main = h("img", { src: IMG(c.id, imgs[0].file), alt: imgs[0].alt || "", decoding: "async", loading: "eager" });
   const cap = h("div", { class: "syn-caption syn-muted" }, imgs.length > 1 ? `Picture 1 of ${imgs.length}` : "Picture");
   const hero = h("figure", { class: "syn-hero", style: "margin:0" }, main, h("figcaption", {}, cap));
+  const credit = h("div", { class: "syn-muted", "data-part": "photo-credit", "aria-live": "polite" });
+  const updateCredit = (im) => {
+    if (!im.source) return;
+    const link = (href, label) => h("a", { href, target: "_blank", rel: "noopener" }, label);
+    credit.replaceChildren(
+      h("p", {}, im.alt),
+      h("p", {}, link(im.source, "Original photograph"), " · ", im.credit, " · ",
+        im.licenseUrl ? link(im.licenseUrl, im.license) : im.license, " · Resized for Alef."));
+  };
+  updateCredit(imgs[0]);
   const buttons = [];
   const show = (i) => {
-    idx = i;
+    updateCredit(imgs[i]);
     main.setAttribute("src", IMG(c.id, imgs[i].file));
     main.setAttribute("alt", imgs[i].alt || "");
     cap.textContent = `Picture ${i + 1} of ${imgs.length}`;
@@ -179,12 +189,13 @@ function gallery(c) {
       return h("li", {}, b);
     }))
     : null;
-  return h("div", { "data-part": "gallery" }, hero, thumbs);
+  return h("div", { "data-part": "gallery" }, hero, imgs[0].source ? credit : null, thumbs);
 }
 
 function facts(c) {
   const rows = [];
   const row = (k, v) => { if (v) rows.push(h("dt", {}, k), h("dd", {}, v)); };
+  if (c.country === "US") row("Location", [c.city, c.state].join(", "));
   row("Address", nz(c.address) ? h("span", {}, c.address, c.addressNote ? h("span", { class: "syn-muted" }, ` (${c.addressNote})`) : null) : null);
   if (!nz(c.address) && c.addressNote) row("Address", h("span", { class: "syn-muted" }, c.addressNote));
   row("Map", mapLinks(c, { both: true }));
@@ -200,9 +211,10 @@ function detailView(ctx, D, c) {
   const prev = D.congregations[i - 1], next = D.congregations[i + 1];
   const parts = [];
   const place = `${c.city}, ${(D.provinces.find((p) => p.code === c.province && p.country === c.country) || {}).name || c.province}`;
-  parts.push(h("p", { class: "syn-muted" }, [place, sinceText(c)].filter(Boolean).join(" · "), c.status === "legacy" ? h("span", { class: "syn-badge" }, FORMER) : null));
+  parts.push(h("p", { class: "syn-muted" }, [place, c.siteLabel, sinceText(c)].filter(Boolean).join(" · "), c.status === "legacy" ? h("span", { class: "syn-badge" }, FORMER) : null));
   if (c.summary) parts.push(h("p", { class: "syn-lead" }, c.summary));
-  parts.push(mapLinks(c, { both: true }));
+  const maps = mapLinks(c, { both: true });
+  if (maps) parts.push(maps);
   const g = gallery(c);
   parts.push(g || h("div", { "data-part": "gallery" }, h("div", { class: "syn-photo-soon" }, h("p", {}, "Photo to come"))));
   // A congregation imported with contact details only has no history yet: the section is left out rather than shown empty.
@@ -223,7 +235,7 @@ export async function mount(root, ctx) {
   let alive = true;
   const style = h("style", {}); style.textContent = CSS;
   const id = ctx?.query?.id || "";
-  const title = h("h1", { id: "view-title", tabindex: "-1" }, id ? "Synagogue" : "Reform Synagogues in Canada");
+  const title = h("h1", { id: "view-title", tabindex: "-1" }, id ? "Synagogue" : "Reform Synagogues");
   const body = h("div", { class: "syn" });
   const back = id && hasRoute(ctx)("synagogues") ? h("p", {}, h("a", { href: "#/synagogues" }, "← All Synagogues")) : null;
   root.replaceChildren(style, ...(back ? [back] : []), title, body);

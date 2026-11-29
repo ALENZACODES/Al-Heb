@@ -1,8 +1,6 @@
 // @ts-check
 // Synagogue directory model (idea N9). Pure: no DOM, no fetch.
-// The directory is one searchable list built from one data file per country. Today there is one file, Canada
-// (data/synagogues/canada.json). The list of files is data/synagogues/sources.json; a United States file in the same shape can be
-// added there later (tools/synagogues/import-directory.mjs writes one from a spreadsheet export) and nothing else has to change.
+// Country files named in data/synagogues/sources.json share one searchable list.
 // A country file is { title, updated, provinces|states|regions: [{ code, name }], congregations: [{ id, name, city,
 // province|state|region, status, ... }] }.
 

@@ -59,7 +59,7 @@ export const ENUMERATE = {
   },
   '/classtrack/:week': async () => arr(rd('data/curriculum/class-track.json'), 'weeks').map((w) => String(w.week)),
   '/classtrack/:week/:mode': async () => arr(rd('data/curriculum/class-track.json'), 'weeks').map((w) => [String(w.week), 'handout']),
-  '/synagogues/:id': async () => ids(arr(rd('data/synagogues/canada.json'), 'congregations')),
+  '/synagogues/:id': async () => rd('data/synagogues/sources.json').files.flatMap(({ file }) => ids(arr(rd(file), 'congregations'))),
   '/book/:id': async () => ids(arr(rd('data/books/index.json'), 'books')),
   '/library/:id': async () => ids(arr(rd('data/library/articles.json'), 'articles')),
   '/lab/:game': async () => ids((await import(pathToFileURL(join(root, 'src/lab/lab.core.js')).href)).GAMES),

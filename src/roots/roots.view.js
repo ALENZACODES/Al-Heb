@@ -123,15 +123,28 @@ export function mount(root, ctx) {
     const missingItems = t.missing.length ? [el('li', {}, `Not in the data for this verb: ${t.missing.join(', ')}.`)] : [];
     const notes = el('ul', {}, ...t.notes.map((n) => el('li', {}, n)), ...missingItems);
     // once the every-person table is drawn, the two "the data has no other forms" notes no longer hold for this verb
-    const dropNotes = () => { notes.replaceChildren(...missingItems); };
+    // the rule-built Every Form button (src/grammar/conjugate.view.js) is for verbs with no written every-person table
+    const every = everyForm(v);
+    const dropNotes = () => { notes.replaceChildren(...missingItems); every.hidden = true; };
     return el('div', { class: 'rt-verb' },
       el('table', {}, el('caption', {}, ...mixed(`${v.translit}: ${v.en}. Pattern: ${binyanName(t.binyan)}${BINYAN[t.binyan] ? ` (${BINYAN[t.binyan].gist})` : ''}. Family letters: ${t.root || 'not listed in the data'}.`)),
         el('thead', {}, el('tr', {}, el('th', { scope: 'col' }, 'Form'), el('th', { scope: 'col' }, 'Hebrew'), el('th', { scope: 'col' }, 'Sound'))), el('tbody', {}, ...rows)),
       el('p', { class: 'muted' }, VERB_FORMS_NOTE),
       notes,
       fullTableNode(v, dropNotes),
+      every,
       t.root ? el('p', {}, el('a', { href: `#/roots?letters=${encodeURIComponent(t.root)}` }, 'Words listed under the same family letters')) : null,
       t.binyan && SEVEN.includes(t.binyan) ? el('p', {}, el('a', { href: `#/roots?mode=binyanim&b=${encodeURIComponent(t.binyan)}` }, `About the ${binyanName(t.binyan)} pattern`)) : null);
+  }
+  /** Every person, number and tense of a regular verb, built by rule (src/grammar/conjugate.js, loaded on the press). */
+  function everyForm(v) {
+    const box = el('div', { class: 'rt-every-form' });
+    const show = btn('Show Every Form', () => {
+      show.disabled = true;
+      import('../grammar/conjugate.view.js').then((m) => { if (!alive) return; box.replaceChildren(m.fullTable(el, ctx, v)); say('Every form is shown.'); }).catch(() => { show.disabled = false; box.textContent = 'The full table could not be loaded. Check your connection and press again.'; });
+    }, { class: 'btn secondary', 'aria-label': `Show every form of ${v.translit}` });
+    box.append(show);
+    return box;
   }
   function wordLine(w, loose) {
     return el('li', {}, heText(w.he), ` ${w.translit}: ${w.en}`, loose ? ' (loose match)' : '', w.forms && w.pos === 'verb' ? btn('Verb forms', () => { selVerb = selVerb === w.id ? null : w.id; renderFamilies(); }, { 'aria-expanded': String(selVerb === w.id), 'aria-label': `Verb forms for ${w.translit}` }) : null,
@@ -159,13 +172,17 @@ export function mount(root, ctx) {
   }
 
   function renderVerbs() {
-    const list = el('div', {}), detail = el('div', {});
+    const list = el('div', {}), detail = el('div', {}), found = el('div', { 'aria-live': 'polite' });
     const draw = () => {
       const res = searchVerbs(verbs.verbs, q, 20);
       const v = verbs.verbs.find((x) => x.id === selVerb);
       const shown = v && !res.includes(v) ? [v, ...res] : res;
       list.replaceChildren(el('ul', {}, ...shown.map((x) => el('li', {}, btn(`${x.translit}: ${x.en}`, () => { selVerb = x.id; draw(); say(`${x.translit} opened.`); }, { 'aria-pressed': String(selVerb === x.id), 'aria-label': `Show forms of ${x.translit}, ${x.en}` })))));
       detail.replaceChildren(v ? table(v) : el('p', {}, qy.verb && selVerb === qy.verb ? 'That verb is not on this page.' : 'Pick a verb to see the forms the data has.'));
+      // Typed Hebrew letters can be any form of a verb (wrote, we will write): say which verb it is and open its table.
+      const typed = q;
+      if (/[א-ת]/.test(typed)) import('../grammar/conjugate.view.js').then((m) => { if (alive && q === typed) found.replaceChildren(m.finder(el, btn, verbs.verbs, typed, (id) => { selVerb = id; draw(); })); }).catch(() => {});
+      else found.replaceChildren();
     };
     // The core verbs with every person written out: a row of shortcuts, so a learner finds them without searching.
     const core = el('p', { class: 'rt-core', 'data-core-verbs': '1' });
@@ -176,7 +193,7 @@ export function mount(root, ctx) {
         return [btn([heText(x.he), el('span', { style: 'margin-inline-start:.45em' }, j.verbs[id].en)], () => { selVerb = id; draw(); say(`${x.translit} opened.`); }, { class: 'btn secondary', 'aria-label': `Open the full table for ${x.translit}, ${j.verbs[id].en}` }), ' ']; }));
     });
     body.replaceChildren(el('p', {}, `${rootsCoverage().explorer.toLocaleString('en-US')} of the word list's ${rootsCoverage().verbs.toLocaleString('en-US')} verbs can be opened here.`),
-      core, field('rt-vq', 'Find a verb (English, sounds-like, or Hebrew letters)', q, (x) => { q = x; draw(); }), list, detail); draw();
+      core, field('rt-vq', 'Find a verb (English, sounds-like, or Hebrew letters)', q, (x) => { q = x; draw(); }), found, list, detail); draw();
   }
 
   /** The seven patterns (#15b): a list, and one page per pattern. */

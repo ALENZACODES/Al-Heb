@@ -175,7 +175,7 @@ export async function createArcade(root, ctx, spec) {
         'aria-label': `Level ${l}. ${spec.levels[l - 1]?.name || ''}. ${locked ? 'Locked' : `${lv?.stars || 0} of 3 stars`}`,
         onclick: () => { if (!locked) { level = l; renderLevels(); restart(); } },
       }, h('span', { class: 'arc-level-n' }, locked ? h('span', { 'aria-hidden': 'true' }, '🔒') : `Level ${l}`), h('span', { class: 'visually-hidden' }, ', '), h('span', { class: 'arc-level-name' }, spec.levels[l - 1]?.name || ''),
-        // the spoken name is the words on the button plus this hidden line (no aria-label, so the two can never disagree)
+        // Keep the level status available when the stars and lock icon are hidden.
         h('span', { class: 'visually-hidden' }, `${locked ? `, level ${l}, locked` : `, ${lv?.stars || 0} of 3 stars`}`), h('span', { class: 'arc-level-stars', 'aria-hidden': 'true' }, stars));
     }));
     quickBtn.textContent = `Start level ${level}`;

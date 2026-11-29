@@ -587,3 +587,22 @@ html:has(body.ob-player) { scroll-padding-block-end: 12rem; }
   :root:not([data-calm]) .show-tile:focus-visible .wf-game-thumb { transform: scale(1.025); }
   @keyframes reveal-letter { from { transform: perspective(24rem) rotateY(-28deg); } to { transform: perspective(24rem) rotateY(0); } }
 }
+
+/* Rimon greets the learner at the first Start button. */
+body:not([data-rimon-quiet]) .arc-start-top::before {
+  content: "";
+  display: inline-block;
+  inline-size: 1.65rem;
+  block-size: 1.65rem;
+  margin-inline-end: .4rem;
+  vertical-align: middle;
+  background: url("../games/arcade/cast/rimon-face.png") center / contain no-repeat;
+}
+@media (prefers-reduced-motion: no-preference) {
+  :root:not([data-calm]) .arc-start-top::before { transition: transform .16s ease-out; }
+  :root:not([data-calm]) .arc-start-top:focus-visible::before { transform: translateY(-2px) rotate(-8deg); }
+  @media (hover: hover) {
+    :root:not([data-calm]) .arc-start-top:hover::before { transform: translateY(-2px) rotate(-8deg); }
+  }
+  :root:not([data-calm]) .arc-start-top:active::before { transform: translateY(1px) rotate(4deg); }
+}

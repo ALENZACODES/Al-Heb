@@ -66,7 +66,7 @@ test('a missing file and a rejected play do not speak Dutch, and stop interrupts
 test('the sound line comes from playing, ended, and stopped, not from the click', () => {
   const plan = { source: 'file', voice: 'f', tradition: 'sephardi', fileTradition: 'israeli', entryStatus: 'tts', entrySource: 'paid-cloud' };
   assert.match(playbackLine({ type: 'playing', rate: 0.7, ...plan }).text, /Playing:.*Israeli voice · Sephardi reading shown · Woman \(Noa\)\. Slow, 0\.7×/);
-  assert.match(playbackLine({ type: 'playing', rate: 1, ...plan, tradition: 'israeli', fileTradition: undefined }).text, /\(woman, Israeli\)\. Normal speed/);
+  assert.match(playbackLine({ type: 'playing', rate: 1, ...plan, tradition: 'israeli', fileTradition: undefined }).text, /Israeli reading shown · Woman \(Noa\)\. Normal speed/);
   assert.match(describeResult({ ...plan }).text, /^Sound: .*Israeli voice · Sephardi reading shown · Woman \(Noa\)$/);
   assert.equal(traditionCaption('sephardi', 'israeli'), 'Israeli voice; Sephardi reading shown in English letters');
   assert.equal(traditionCaption('israeli'), 'Israeli'); assert.equal(traditionCaption('ashkenazi', 'ashkenazi'), 'Ashkenazi');

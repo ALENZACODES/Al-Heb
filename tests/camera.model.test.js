@@ -174,7 +174,9 @@ test('camera: word-by-word help uses the sign list, then the app dictionary, the
   assert.equal(dict.size, 2);
   const bare = createGlossary({ entries: [{ he: 'מסעדה כשרה', en: 'Kosher Restaurant', pointed: 'מִסְעָדָה כְּשֵׁרָה', translit: "mis'ada kshera" }] });
   assert.deepEqual(dict.senses('ספר').map((x) => [x.en, x.pos]), [['book', 'noun'], ['barber', 'noun'], ['frontier', 'noun']]);
-  const w = wordBreakdown('מסעדה כשרה 12 הספר של זזז', bare, dict);
+  const w = wordBreakdown('מסעדה כשרה 12 הספר של זזז', bare, dict, { keepPhrases: true });
+  const sample = wordBreakdown('חנות אופטיקה', createGlossary({ entries: [{ he: 'חנות אופטיקה', en: 'Optical store' }, { he: 'חנות', en: 'Shop' }, { he: 'אופטיקה', en: 'Optics' }] }), dict);
+  assert.deepEqual(sample.map((part) => [part.word, part.senses[0].en]), [['חנות', 'Shop'], ['אופטיקה', 'Optics']]);
   assert.deepEqual(w.map((x) => [x.word, x.kind]), [['מסעדה כשרה', 'sign-list'], ['12', 'number'], ['הספר', 'prefix'], ['של', 'dictionary'], ['זזז', 'unknown']]);
   assert.equal(w[0].senses[0].en, 'Kosher Restaurant');
   assert.deepEqual(w[2].prefix, { letter: 'ה', meaning: 'the' }); assert.equal(w[2].senses[0].en, 'book');

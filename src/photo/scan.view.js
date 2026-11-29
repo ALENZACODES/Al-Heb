@@ -19,7 +19,17 @@ export function shownHebrew(text) {
 }
 
 export const ACCURACY_NOTICE = 'Accuracy notice: this reader has only been tested on 145 computer-generated images (about 88% of letters right there). It has not been measured on real photos, so expect mistakes, especially with vowel points, curved pages, glare or small print. Treat the result as a study aid, check it against the page, and do not rely on it for anything important (medical, legal, kashrut, prayer text for a ritual).';
-export const NO_TRANSLATION_NOTICE = 'This app has no built-in Hebrew-to-English translator. Prayer lines that match the built-in texts show the stored translation; everything else shows no English. Nothing was sent anywhere to try.';
+export const NO_TRANSLATION_NOTICE = "Translation unavailable for other lines. Matching prayer lines show their stored English.";
+const PACK_LINK = '#/packs?pack=translate-he-en';
+async function installedTranslator() {
+  if (typeof Worker !== 'function' || typeof caches === 'undefined') return null;
+  try {
+    const [{ sharedPack }, { finishLine }] = await Promise.all([import('../talk/nmt/client.js'), import('../talk/nmt/postedit.js')]);
+    const pack = sharedPack();
+    if (!(await pack.state('he-en')).ready || !(await pack.load('he-en'))) return null;
+    return async (text) => finishLine(await pack.translate('he-en', text), text, 'he-en');
+  } catch { return null; }
+}
 const ROW = 'display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start';
 const BTN = 'display:inline-flex;flex-direction:column;align-items:center;min-width:3.4em;padding:4px 6px;font-size:1.1em';
 export const TRADITION_LABEL = { israeli: 'Israeli', sephardi: 'Sephardi', ashkenazi: 'Ashkenazi' };
@@ -63,9 +73,11 @@ export function mount(root, ctx = {}) {
   if (!forced) wrap.append(el('p', { class: 'photo-online-off muted', role: 'note' }, 'No online vowel service in this build. Unpointed text stays as read on this device.'));
   const helperInput = el('input', { type: 'url', id: 'photo-helper', placeholder: 'http://127.0.0.1:8787', 'aria-label': 'Helper address (this computer only), for local translation, optional', style: 'width:14em' });
   const helperMsg = el('span', { class: 'photo-helper-msg', role: 'status' });
+  const packLink = () => el('a', { href: PACK_LINK }, 'Open the Hebrew-to-English pack');
+  if (!forced) wrap.append(el('p', { class: 'photo-pack-link' }, "Scan's translation turns on when the Hebrew-to-English pack is installed. ", packLink()));
   if (!forced) wrap.append(el('details', { class: 'photo-translate-setup' },
-    el('summary', {}, 'Translation: off. How to turn it on (optional)'),
-    el('p', {}, 'Translation needs a helper program running on your own computer. Photos are never sent to it unless you also choose that; only the recognised Hebrew text is, and only to the address below. Steps: run `node tools/ocr-server.mjs` from the project folder (needs Python and the Argos Translate package with its he-en model; see docs/photo/TRANSLATION.md), then enter its address here.'),
+    el('summary', {}, 'Optional translation with a local helper'),
+    el('p', {}, 'You can also translate with a helper program on your own computer. Photos are never sent to it unless you also choose that; only the recognised Hebrew text is, and only to the address below. Steps: run `node tools/ocr-server.mjs` from the project folder (needs Python and the Argos Translate package with its he-en model; see docs/photo/TRANSLATION.md), then enter its address here.'),
     el('label', { for: 'photo-helper' }, 'Helper address (this computer only): '), helperInput, helperMsg,
     el('p', {}, 'Quality is weak on single words (measured on 30 phrases, about half the words right). Results are always labelled machine translation. A cloud translator is not offered: see the open question in docs/photo/TRANSLATION.md.')));
   const status = el('p', { class: 'photo-status', role: 'status', 'aria-live': 'polite' });
@@ -130,7 +142,7 @@ export function mount(root, ctx = {}) {
     const skip = /^no translation engine$/;
     for (const w of result.warnings) out.append(el('p', { class: 'photo-warn' }, w));
     if (!result.demo) out.append(el('p', { class: 'photo-engines' }, `Engines: ${result.engine}`));
-    if (!result.translationAvailable) out.append(el('p', { class: 'photo-no-translation', role: 'note' }, NO_TRANSLATION_NOTICE));
+    if (!result.translationAvailable) out.append(el('p', { class: 'photo-no-translation', role: 'note' }, NO_TRANSLATION_NOTICE, ' ', packLink()));
     for (const line of result.lines) {
       if (line.ocrText && !result.demo) out.append(el('p', { class: 'photo-ocrtext' }, `Line ${line.index + 1} as read by OCR: `, heEl(shownHebrew(line.ocrText))));
       for (const lw of line.warnings) if (!skip.test(lw)) out.append(el('p', { class: 'photo-warn' }, `Line ${line.index + 1}: ${lw}`));
@@ -175,8 +187,8 @@ export function mount(root, ctx = {}) {
         out.append(card);
       }
       if (line.english) out.append(el('p', { class: 'photo-english' }, `${line.english.text} (${line.english.label})`));
-      else if (line.englishStatus === 'unavailable' && line.words.some((x) => x.kind === 'hebrew')) out.append(el('p', { class: 'photo-english-missing' }, `Line ${line.index + 1}: translation unavailable offline.`));
-      else if (line.englishStatus === 'failed') out.append(el('p', { class: 'photo-english-missing' }, `Line ${line.index + 1}: the translation helper did not answer.`));
+      else if (line.englishStatus === 'unavailable' && line.words.some((x) => x.kind === 'hebrew')) out.append(el('p', { class: 'photo-english-missing' }, `Line ${line.index + 1}: translation unavailable offline. `, packLink()));
+      else if (line.englishStatus === 'failed') out.append(el('p', { class: 'photo-english-missing' }, `Line ${line.index + 1}: translation did not finish. Try this line again.`));
     }
   };
 
@@ -198,7 +210,7 @@ export function mount(root, ctx = {}) {
         if (typed && !isLocalHelperUrl(typed)) { helperMsg.textContent = ' Only an address on this computer (localhost or 127.0.0.1) is accepted; translation stays off.'; }
         else helperMsg.textContent = '';
         const helperUrl = typed && isLocalHelperUrl(typed) ? typed : (ctx.photoLocalServer || null);
-        engines = createPhotoEngines({ localServerUrl: helperUrl,
+        engines = createPhotoEngines({ localServerUrl: helperUrl, packTranslator: helperUrl ? null : await installedTranslator(),
           onProgress: (m) => { if (m?.status) status.textContent = scanStatusText(m); } });
         // Tidy the reading against the app's own word list (look-alike letters put right). Loaded on first use; skipped if it cannot load.
         if (!engines.correct && ctx.photoFix !== false) engines.correct = async (boxes) => (await import('../handcheck/ocr-fix.js')).fixBoxes(boxes);

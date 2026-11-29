@@ -34,7 +34,9 @@ export function mount(root, ctx = {}) {
     h('label', { class: 'field', for: 'pk-limit' }, COPY.limit, limit),
     storage);
   root.replaceChildren(h('style', {}, CSS), h('section', { class: 'card pk', 'aria-labelledby': 'view-title' },
-    title, h('p', {}, COPY.lead), shabbat, status, list, choices,
+    title, h('p', {}, COPY.lead),
+    h('p', {}, "Scan's translation turns on when the Hebrew-to-English pack is installed. The English-to-Hebrew pack enables the reverse direction in Talk."),
+    shabbat, status, list, choices,
     h('p', {}, h('a', { class: 'btn secondary', href: '#/' }, 'Home'), ' ', h('a', { class: 'btn secondary', href: '#/settings' }, 'Settings'))));
 
   /** @type {ReturnType<typeof createPacks>|null} */
@@ -127,8 +129,15 @@ export function mount(root, ctx = {}) {
     if (!alive) return;
     const offered = packs.list();
     if (!offered.length) { status.textContent = COPY.none; return; }
+    const requested = ctx.query?.pack;
+    if (requested) offered.sort((a, b) => Number(b.name === requested) - Number(a.name === requested));
     rows = offered.map(row);
     list.replaceChildren(...rows.map((r) => r.node));
+    if (offered[0]?.name === requested) {
+      const heading = rows[0].node.querySelector('h2');
+      heading.setAttribute('tabindex', '-1');
+      heading.focus?.();
+    }
     wifi.checked = packs.getWifiOnly();
     wifi.addEventListener('change', () => { packs?.setWifiOnly(wifi.checked); status.textContent = wifi.checked ? 'Saved ✓ Packs will download on Wi-Fi only.' : 'Saved ✓ Packs may download on any connection.'; });
     limit.value = String(LIMIT_CHOICES.includes(packs.getLimit()) ? packs.getLimit() : 0);
@@ -136,6 +145,26 @@ export function mount(root, ctx = {}) {
     choices.hidden = false;
     for (const r of rows) await r.paint();
     paintStorage();
+    if (offered.some((p) => p.name === 'translate-he-en')) {
+      try {
+        const { loadManifest, packFiles } = await import('../talk/nmt/pack.js');
+        const manifest = await loadManifest();
+        if (!alive) return;
+        const files = new Map();
+        let separateMB = 0;
+        for (const direction of ['he-en', 'en-he']) {
+          const entry = manifest.packs[direction];
+          if (!entry) continue;
+          const needed = packFiles(manifest, direction);
+          separateMB += loader.megabytes(needed.reduce((sum, f) => sum + f.bytes, 0));
+          for (const f of needed) files.set(f.key, f.bytes);
+          const card = list.querySelector('[data-pack="translate-' + direction + '"]');
+          card?.querySelector('h2')?.after(h('p', { class: 'muted' }, 'Standard quality · version ' + manifest.version + '. Best for everyday sentences.'));
+        }
+        const total = [...files.values()].reduce((sum, bytes) => sum + bytes, 0);
+        if (total) list.after(h('p', {}, 'Both standard translation packs together are listed at about ' + separateMB + ' MB. Shared files download once, so the combined transfer is ' + (total / 1000000).toFixed(1) + ' million bytes.'));
+      } catch { /* The individual download controls can still be used while offline. */ }
+    }
   })();
 
   return () => { alive = false; for (const r of Object.values(running)) r.stop?.abort(); };

@@ -364,13 +364,14 @@ export function createDictionary(index) {
  * as a possibility). A word that matches none of these is reported as unknown.
  * @returns {Array<{word:string, kind:'number'|'sign-list'|'dictionary'|'prefix'|'joined'|'plural'|'unknown', senses:Array<{he:string,en:string,translit:string|null}>, prefix?:{letter:string,meaning:string}}>}
  */
-export function wordBreakdown(he, glossary, dictionary) {
+export function wordBreakdown(he, glossary, dictionary, { keepPhrases = false } = {}) {
   if (containsSacredName(he)) return [];
   const toks = tokens(he); const out = [];
   for (let i = 0; i < toks.length;) {
     const word = toks[i];
     if (NUM_RE.test(word) || LATIN_RE.test(word)) { out.push({ word, kind: 'number', senses: [] }); i++; continue; }
-    const listed = glossary?.longest?.(toks, i);          // a listed phrase ("kosher restaurant") stays together
+    const entry = glossary?.entry?.(word);
+    const listed = keepPhrases ? glossary?.longest?.(toks, i) : entry && { entry, n: 1 };
     if (listed) { out.push({ word: toks.slice(i, i + listed.n).join(' '), kind: 'sign-list', senses: [{ he: listed.entry.pointed || listed.entry.he, en: listed.entry.en, translit: listed.entry.translit, pos: listed.entry.describes ? 'adj' : 'noun', head: listed.entry.head }] }); i += listed.n; continue; }
     i++;
     const exact = dictionary?.senses(word) || [];
@@ -508,7 +509,7 @@ export function shortGloss(en) {
  * Measured by hiding each listed entry in turn (tools/camera-translate/leave-one-out.mjs).
  */
 export function wordForWord(he, glossary, dictionary) {
-  const words = wordBreakdown(he, glossary, dictionary);
+  const words = wordBreakdown(he, glossary, dictionary, { keepPhrases: true });
   if (!words.some((w) => w.kind !== 'number')) return null;
   const parts = [];
   for (const w of words) {

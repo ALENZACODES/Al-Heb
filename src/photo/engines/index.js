@@ -15,7 +15,7 @@ let sharedBrowserOcr = null; // one WASM worker for the page's lifetime
  * @param {{localServerUrl?:string|null, useLocalOcr?:boolean, preprocess?:boolean, psm?:number, onProgress?:Function, fetch?:Function, tesseractLoader?:Function}} [o]
  * @returns engine bundle for runPipeline (+ `.disclosure`: plain-language list of what leaves the device)
  */
-export function createPhotoEngines({ localServerUrl = null, useLocalOcr = false, preprocess = true, deskew = true, psm = 6, onProgress, fetch: f, tesseractLoader } = {}) {
+export function createPhotoEngines({ packTranslator = null, localServerUrl = null, useLocalOcr = false, preprocess = true, deskew = true, psm = 6, onProgress, fetch: f, tesseractLoader } = {}) {
   const local = localServerUrl ? createLocalServer({ url: localServerUrl, fetch: f }) : null;
   let ocrPart;
   if (local && useLocalOcr) ocrPart = local.ocr;
@@ -25,7 +25,10 @@ export function createPhotoEngines({ localServerUrl = null, useLocalOcr = false,
   }
   const parts = { ocr: ocrPart };
   const disclosure = [];
-  if (local) { parts.translate = local.translate; disclosure.push(`Translation runs on your own helper at ${localServerUrl}.`); }
+  if (packTranslator) {
+    parts.translate = { name: 'Hebrew-to-English pack', translate: packTranslator };
+    disclosure.push('Translation uses the Hebrew-to-English pack on this device.');
+  } else if (local) { parts.translate = local.translate; disclosure.push(`Translation runs on your own helper at ${localServerUrl}.`); }
   if (local && useLocalOcr) disclosure.push(`The photo is sent to your own helper at ${localServerUrl}.`);
   const bundle = composeEngines(parts);
   bundle.disclosure = disclosure;

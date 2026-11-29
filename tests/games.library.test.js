@@ -176,3 +176,10 @@ test('D4/D9: the games page decorates played cards with the score and adds pract
   assert.ok(env.root.querySelectorAll('a').some((a) => a.getAttribute('href') === '#/rootbuilder'), 'the new games have a hub section');
   void buttons;
 });
+
+test('old double entries and partial plays each preserve the actual number of finished levels', () => {
+  const record = { version: 1, unlocked: 2, plays: 3, levels: { 1: { plays: 2, stars: 3 } } };
+  const state = gameState(record, { best: 100, last: 0, plays: 5 });
+  assert.equal(state.plays, 3);
+  assert.equal(state.rounds, 2);
+});

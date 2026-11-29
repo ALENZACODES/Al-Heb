@@ -35,13 +35,17 @@ export const MASTERED_RULE = 'Mastered means three stars on every level of a gam
 
 /**
  * One game's state for a card. rec = games.<id>.v1 (any of the shapes the games write), entry = its ledger entry.
- * @returns {{played:boolean, mastered:boolean, best:number, last:number|null, plays:number, stars:number}}
+ * @returns {{played:boolean, mastered:boolean, best:number, last:number|null, plays:number, rounds:number, stars:number}}
  */
 export function gameState(rec, entry) {
   const r = obj(rec), e = obj(entry);
   const levels = obj(r.levels);
   const levelIds = Object.keys(levels);
-  const plays = Math.max(nat(r.plays), nat(e.plays), nat(r.rounds));
+  // The arcade record includes partial plays; only its level totals count finished rounds.
+  // Older arcade ledgers counted some finishes twice. The per-level record was written once.
+  const arcade = r.version === 1 && r.levels && Number.isInteger(r.unlocked);
+  const plays = arcade ? nat(r.plays) : Math.max(nat(r.plays), nat(e.plays), nat(r.rounds));
+  const rounds = arcade ? Object.values(levels).reduce((sum, level) => sum + nat(level?.plays), 0) : plays;
   const best = Math.max(nat(r.best), nat(e.best), nat(e.last), ...Object.values(levels).map((level) => nat(level?.best)));
   // a game with levels: the arcade shell keeps stars for each of its five levels
   const allLevels = levelIds.length > 0 && [1, 2, 3, 4, 5].every((l) => nat(obj(levels[l]).stars) >= 3);
@@ -50,7 +54,7 @@ export function gameState(rec, entry) {
   const played = plays > 0 || best > 0 || (Array.isArray(r.found) && r.found.length > 0);
   // stars: the most stars this game has given in any one round (any level), for the level ladder's requirements (src/games/levels.js)
   const stars = Math.min(3, Math.max(nat(e.bestStars), nat(r.lastStars), ...levelIds.map((l) => nat(obj(levels[l]).stars))));
-  return { played, mastered: played && (allLevels || earnedAll || single), best, last: e.last == null ? null : nat(e.last), plays, stars };
+  return { played, mastered: played && (allLevels || earnedAll || single), best, last: e.last == null ? null : nat(e.last), plays, rounds, stars };
 }
 
 /** "Best 120 · Last 80", "Best 40", "No finished round yet" (played but never finished), or "" when the game has never been played. */

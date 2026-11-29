@@ -79,7 +79,7 @@ export function gamesRecord(store, games) {
   const states = Object.fromEntries(list.map((g) => [g.id, readGameState(store, g.id, led)]));
   const p = gamesProgress(states);
   const badges = arcadeBadges(store);
-  return { total: list.length, played: p.played, mastered: p.mastered, rounds: Object.values(states).reduce((n, s) => n + nat(s && s.plays), 0), badges, states, ledger: led };
+  return { total: list.length, played: p.played, mastered: p.mastered, rounds: Object.values(states).reduce((n, s) => n + nat(s && s.rounds), 0), badges, states, ledger: led };
 }
 
 /**

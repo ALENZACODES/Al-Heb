@@ -1,7 +1,5 @@
 // @ts-check
-// What the shared arcade shell (src/games/arcade.js) does for the daily challenge (D3), tournament runs (D5) and the score
-// ledger (D4) at the start and end of a round. Kept here so arcade.js only gains a few lines.
-import { recordScore } from './scores.js';
+// Daily challenges and tournament runs use the result already saved by the arcade shell.
 import { DAILY_KEY, noteDaily, dailyGameId, shareText } from './daily.js';
 import { TOURNEY_KEY, TOURNEY_LEVEL, weekKey, nextGameId, noteRound, tourneyShareText } from './tournament.js';
 import { seededRandom, seedFrom, dayKey } from './arcade.model.js';
@@ -41,7 +39,6 @@ export const tournamentRandom = (id, week) => seededRandom(seedFrom(`${id}|${wee
  */
 export function afterRound(h, ctx, r) {
   const now = r.now ?? Date.now();
-  recordScore(ctx?.store, r.id, r.score, r.stars, now);
   const nodes = [];
   if (r.daily) {
     const day = dayKey(new Date(now));

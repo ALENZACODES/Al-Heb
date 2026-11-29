@@ -175,3 +175,16 @@ test('the app\'s own store runs the start-up check, and the two installed files 
   assert.ok(readFileSync(new URL('../src/shell/profile-slots.js', import.meta.url)).length < 6000);
   assert.equal(switchTo('p1', createMemoryStorage()).active, 'p1', 'switching to the learner already in use does nothing');
 });
+
+test('a page leaving a profile cannot flush its minutes into a fresh guest', () => {
+  const { s } = device();
+  const departing = createStore({ storage: s, window: null });
+  departing.set('streak', { count: 7, activeSeconds: 340 });
+  startGuest(s, Date.now());
+  assert.equal(departing.set('streak', { count: 7, activeSeconds: 350 }), false);
+  const guest = createStore({ storage: s, window: null });
+  assert.equal(guest.get('streak'), undefined);
+  guest.set('streak', { count: 0, activeSeconds: 12 });
+  departing.remove('streak');
+  assert.deepEqual(guest.get('streak'), { count: 0, activeSeconds: 12 });
+});

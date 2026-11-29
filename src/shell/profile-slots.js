@@ -66,11 +66,11 @@ export function endGuest(s = ls()) {
 export function bootProfiles(s = ls(), g = /** @type {any} */ (globalThis)) {
   if (!s) return;
   try {
-    if (!s.getItem(REG_KEY)) return; // one learner, never switched: nothing to do
+    g.addEventListener?.('storage', (e) => { if (e.key === REG_KEY) g.location?.reload?.(); });
+    if (!s.getItem(REG_KEY)) return;
     let reg = readReg(s);
     if (reg.pending) reg = finish(reg, s);
     if (reg.active === GUEST && Date.now() - (reg.guest?.at || 0) > GUEST_HOURS * 3600000) reg = endGuest(s);
-    g.addEventListener?.('storage', (e) => { if (e.key === REG_KEY) g.location?.reload?.(); });
     const d = g.document;
     if (reg.active === GUEST && d?.body) {
       const a = d.createElement('a');

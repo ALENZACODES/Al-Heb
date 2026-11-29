@@ -13,7 +13,7 @@
 // Code that keeps a whole object in memory should use store.update(key, fn) or merge on write
 // (settings.js does) so another tab's change to a different field is not overwritten.
 
-import { bootProfiles } from './shell/profile-slots.js';
+import { bootProfiles, readReg, LIVE } from './shell/profile-slots.js';
 
 export const SCHEMA_VERSION = 1;
 const APP_ID = 'alef';
@@ -91,6 +91,13 @@ export function createStore(opts = {}) {
   const usingDefault = opts.storage === undefined;
   const primary = usingDefault ? safeLS() : opts.storage;
   function safeLS() { try { return localStorage; } catch { return null; } } // touching localStorage can throw (cookies blocked)
+  const owner = prefix === LIVE && primary ? readReg(primary).active : null;
+  // A pagehide callback from the old tab may still run after the live keys have moved.
+  const stillActive = () => {
+    if (!owner) return true;
+    const current = readReg(primary);
+    return current.active === owner && !current.pending;
+  };
   let backend = primary;
   let persistent = true;
   /** @type {DegradedReason} */
@@ -158,6 +165,7 @@ export function createStore(opts = {}) {
     },
     /** @param {string} key @param {any} value @returns {boolean} true when the write reached durable storage */
     set(key, value) {
+      if (!stillActive()) return false;
       const raw = JSON.stringify(value);
       if (raw === undefined) { api.remove(key); return persistent; }
       try { backend.setItem(prefix + key, raw); }
@@ -170,6 +178,7 @@ export function createStore(opts = {}) {
     update(key, fn, fallback) { const v = fn(api.get(key, fallback)); api.set(key, v); return v; },
     /** @param {string} key */
     remove(key) {
+      if (!stillActive()) return;
       try { backend.removeItem(prefix + key); } catch { /* ignore */ }
       // After a fallback to memory the old copy is still in the real storage and would return on the next load: remove it too.
       if (!persistent && primary && primary !== backend) { try { primary.removeItem(prefix + key); } catch { /* ignore */ } }
@@ -180,6 +189,7 @@ export function createStore(opts = {}) {
     subscribe(fn) { listeners.add(fn); return () => listeners.delete(fn); },
     /** Remove every Aleph entry (including ones that fail to parse). Keeps the schema stamp. */
     clear() {
+      if (!stillActive()) return;
       for (const full of Object.keys(rawAll())) { if (full === prefix + META) continue; try { backend.removeItem(full); } catch { /* ignore */ } emit(full.slice(prefix.length), undefined); }
       // After a fallback to memory the old copy is still in the real storage and would return on the next load: remove it too.
       if (!persistent && primary && primary !== backend) {
@@ -274,7 +284,7 @@ export function createStore(opts = {}) {
     listenForOtherTabs(win) {
       if (!win?.addEventListener) return () => {};
       const onStorage = (/** @type {any} */ e) => {
-        if (!persistent) return; // in-memory mode shares nothing across tabs
+        if (!persistent || !stillActive()) return; // in-memory mode shares nothing across tabs
         if (e.storageArea && primary && e.storageArea !== primary) return;
         if (e.key == null) { for (const k of api.keys()) emit(k, api.get(k), { external: true }); emit('*', undefined, { external: true }); return; } // another tab cleared storage
         if (!e.key.startsWith(prefix) || e.key === prefix + META) return;

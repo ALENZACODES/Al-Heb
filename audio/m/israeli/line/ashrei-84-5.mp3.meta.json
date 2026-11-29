@@ -1,14 +1,13 @@
 {
  "status": "tts",
  "source": "tts:google",
- "engine": "google",
+ "engine": "stitched-from-word-clips",
  "voiceId": "he-IL-Chirp3-HD-Charon",
  "tradition": "israeli",
  "inputText": "אַשְׁרֵי יוֹשְׁבֵי בֵיתֶךָ עוֹד יְהַלְלוּךָ סֶּלָה׃",
- "inputSha256": "1dd16ca62ed94751f70a85b742feb2637c60c7d430e3012d3740e2ba5605b864",
  "ingestedAt": "2026-11-12T02:29:24.141Z",
  "licence": "customer-owned",
- "note": "Synthetic voice; licence customer-owned under the vendor terms (docs/audio/CONTRACT.md); redistribution clearance still needs counsel",
+ "note": "Joined from its word clips (round 13): every word heard by the Hebrew-trained sound check; naturalness score +0.18 against the recording it replaces.",
  "renderedAt": "2026-11-12T02:29:24.141Z",
  "redistributionCleared": false,
  "spokenText": "אַשְׁרֵי יוֹשְׁבֵי בֵיתֶךָ עוֹד יְהַלְלוּךָ סֶּלָה",
@@ -31,5 +30,14 @@
   "voiceId": "he-IL-Wavenet-B",
   "engine": "stitched-from-word-clips",
   "renderedAt": null
- }
+ },
+ "stitchedFromText": "אַשְׁרֵי יוֹשְׁבֵי בֵיתֶךָ עוֹד יְהַלְלוּךָ סֶּלָה׃",
+ "stitchedFrom": [
+  "audio-takes/m/w36467b9f56-p.mp3",
+  "audio/m/israeli/word/ashrei-84-5-w2.mp3",
+  "tools/audio/stitch-src/m/w12-ec324890f2.mp3",
+  "audio/m/israeli/word/aleinu-1-w56.mp3",
+  "audio/m/israeli/word/ashrei-84-5-w5.mp3",
+  "audio/m/israeli/word/ashrei-84-5-w6.mp3"
+ ]
 }

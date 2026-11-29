@@ -1,13 +1,18 @@
 {
  "status": "tts",
  "source": "paid-cloud",
- "engine": "google-cloud-tts",
+ "engine": "stitched-from-word-clips",
  "voiceId": "he-IL-Wavenet-B",
  "tradition": "israeli",
  "inputText": "הַקָּדוֹשׁ בָּרוּךְ הוּא",
- "inputSha256": "a6bbe219764af22ff47bea4fa473d08a3dc086e7c2a74db0cffa2b7bb1918b11",
  "ingestedAt": null,
  "licence": "customer-owned",
- "note": "Backfilled from the manifest (fix #21): paid-cloud library rendered on Google Cloud TTS with the Israeli WaveNet pair the owner passed for production 2026-11-05 (m he-IL-Wavenet-B, f he-IL-Wavenet-A; docs/audio/CASTING-REPORT.md). Slot-level provenance, not per-clip verified; render date not recorded.",
- "inputTextKind": "hebrew"
+ "note": "Joined from its word clips (round 13): every word heard by the Hebrew-trained sound check; naturalness score +0.06 against the recording it replaces.",
+ "inputTextKind": "hebrew",
+ "stitchedFromText": "הַקָּדוֹשׁ בָּרוּךְ הוּא",
+ "stitchedFrom": [
+  "audio/m/israeli/word/aleinu-1-w37.mp3",
+  "audio-takes/m/w81c2fc3ec1-p.mp3",
+  "tools/audio/stitch-src/m/w12-7889f26f00.mp3"
+ ]
 }

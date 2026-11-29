@@ -7,6 +7,7 @@ const LINKS = [
   ['#/read', 'Read texts'],
   ['#/books', 'Little books'],
   ['#/library', 'Library'],
+  ['cookbook/', 'The Jewish Table: cookbooks and kosher guide'], // its own page (/cookbook/), with a Back to Aleph link
   ['#/torahreader', 'Torah reader'],
   ['#/shabbat', 'Shabbat Companion'], // lane 5
   ['#/service', 'Follow the service'],
@@ -20,6 +21,6 @@ export function mount(root) {
     h('h1', { id: 'view-title', tabindex: '-1' }, 'Read'),
     h('p', { class: 'muted' }, 'Stories, prayers and texts, in one place.'),
     h('ul', { class: 'tiles' },
-      ...LINKS.map(([href, label]) => h('li', {}, h('a', { class: 'tile', href }, destIcon(href.slice(2), 48, 'read'), h('span', {}, label)))))));
+      ...LINKS.map(([href, label]) => h('li', {}, h('a', { class: 'tile', href }, destIcon(href.startsWith('#/') ? href.slice(2) : 'cookbook', 48, 'read'), h('span', {}, label)))))));
   // every door has its gold coin, like the Go to list on Home (owner, 2026-11-12: no entry without its icon)
 }

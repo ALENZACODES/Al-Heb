@@ -26,7 +26,7 @@ The review included first-visit and returning-learner navigation, the keyboard c
 | Letter Twins | Eight indistinguishable “Face-down card” buttons on level 1 | Each card has a numbered label in both face-down and revealed states. Level 4 is correctly identified as sound matching. |
 | Arcade | The level number followed the title on locked buttons | A level button announces its level, name and lock or star status in that order. |
 | Israel lessons | Cash translated as “invited guest” in three shopping lessons. Help translated as “court (of the Temple)” in two everyday lessons. | “Cash” and “help” in the five lessons and corresponding practical activities. |
-| The Jewish Table | Cookbook and atlas | Twelve ingredient photos, revealable Hebrew names, recipe links and two shopping-list exercises. Source and licence appear beside each photo and in [the credit file](../../../cookbook/ingredients/credits.json). |
+| The Jewish Table | Cookbook and atlas | Twelve ingredient photos, revealable Hebrew names, examples from existing recipes and two shopping-list exercises. Source and licence appear beside each photo and in [the credit file](../../../cookbook/ingredients/credits.json). |
 | Printable workbooks | Four founding-edition PDFs plus the existing workbook builder and tracing packs | Four additional PDFs with 14 pages total and individual answer keys. |
 
 ## Practice downloads

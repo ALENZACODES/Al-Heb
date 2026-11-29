@@ -37,3 +37,47 @@ test('dist: /listen, /grammar and /placement fetch no missing file and show no l
     }
   } finally { await browser.close(); srv.close(); }
 });
+
+test('printable practice and ingredient photos open from the built site', { skip, timeout: 90000 }, async () => {
+  const server = await startServer(dist, parseHeaders(readFileSync(join(dist, '_headers'), 'utf8')));
+  const base = `http://127.0.0.1:${server.address().port}/`;
+  let browser;
+  try {
+    browser = await chromium.launch();
+    const context = await browser.newContext({ serviceWorkers: 'block', viewport: { width: 375, height: 760 } });
+    const page = await context.newPage();
+    await page.goto(base + '#/workbook');
+    const downloads = page.locator('.wb-practice-list a');
+    await downloads.first().waitFor();
+    assert.equal(await downloads.count(), 4);
+    for (const link of await downloads.all()) {
+      const url = await link.getAttribute('href');
+      const response = await context.request.get(new URL(url, base).href);
+      assert.equal(response.status(), 200, url);
+      assert.equal((await response.body()).subarray(0, 5).toString(), '%PDF-', url);
+    }
+    await page.goto(base + '#/cookbook');
+    await page.getByRole('link', { name: 'Learn 12 Hebrew ingredient names from photos' }).click();
+    const cards = page.locator('.item');
+    assert.equal(await cards.count(), 12);
+    for (const width of [375, 1280]) {
+      await page.setViewportSize({ width, height: 800 });
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'ingredient page fits at ' + width);
+    }
+    for (const card of await cards.all()) {
+      const picture = card.locator('img');
+      await picture.scrollIntoViewIfNeeded();
+      await picture.evaluate(img => img.decode());
+      assert.ok(await picture.evaluate(img => img.naturalWidth > 0));
+      const reveal = card.locator('summary');
+      await reveal.focus();
+      await reveal.press('Enter');
+      assert.ok(await card.locator('details[open] [lang="he"]').first().isVisible());
+      await reveal.press('Enter');
+      assert.equal(await card.locator('details[open]').count(), 0);
+    }
+  } finally {
+    await browser?.close();
+    server.close();
+  }
+});

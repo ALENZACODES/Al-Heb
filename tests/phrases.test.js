@@ -316,7 +316,8 @@ test('phrase list and a phrase page show the pointed line, the meaning, and an h
   assert.match(text, /No separate slow recording/);
   
   assert.equal(detail.find((n) => n.attrs && n.attrs['data-clip-id'] === 'greetings-03').length, 1);
-  assert.equal(/Ari|Noa|Rimon/.test(text), false);
+  assert.match(text, /Woman \(Noa\)/);
+  assert.doesNotMatch(text, /Ari|Rimon/);
   detail.find((n) => n.attrs && n.attrs['data-act'] === 'listen')[0].click();
   await new Promise((r) => setTimeout(r, 20));
   assert.match(detail.textContent, /Nothing else was played/);

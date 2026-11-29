@@ -15,7 +15,7 @@ const fetchJson = async (ctx, url) => {
 export async function mount(root, ctx) {
   root.append(h("h1", {}, "Little books"));
   root.append(h("p", { class: "muted" },
-    "Little Hebrew story books, read along page by page. Big print, full vowels, and a voice on the pages that have a recording. Start at Beginner 1 — the shelf is grouped by level."));
+    "Start with a Beginner 1 story. Read the large, fully pointed Hebrew one page at a time. Where a page has a clip, you can listen as you read."));
   root.append(h("p", {}, h("a", { href: "#/practical" }, "Practice these places"), "."));
   const wrap = h("div", { class: "book-groups" }, h("p", { class: "muted", role: "status" }, "Loading the bookshelf…")); // plan 4.9: no empty shelf while it loads
   root.append(wrap);

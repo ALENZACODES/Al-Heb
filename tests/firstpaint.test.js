@@ -87,7 +87,7 @@ test('failed manifest load: offline state, honest text, still no false claim, re
   const a = make(async () => { if (++n === 1) throw new Error('offline'); return [entry]; });
   assert.equal(await a.ensureManifest(), false);
   assert.equal(a.manifestState, 'offline'); assert.equal(a.has('letter', 'bet'), false);
-  assert.match(a.state.text, /could not be loaded/);
+  assert.match(a.state.text, /The clip list could not load/);
   assert.equal(await a.ensureManifest(), true);
   assert.equal(a.has('letter', 'bet'), true);
 });
@@ -100,7 +100,7 @@ test('failed manifest load with a summary of zero clips: still offline, but the 
   assert.equal(a.state.text, "No recordings yet. Uses your device's Hebrew voice, if it has one."); assert.equal(a.state.mode, 'idle');
   // clips are listed (or the summary is unavailable / malformed): the honest "could not be loaded" line stays
   for (const ls of [async () => ({ total: 10, recorded: 2, tts: 0 }), async () => ({ total: 10, recorded: 0, tts: 3 }), async () => { throw new Error('offline'); }, async () => null, undefined]) {
-    const b = mk(ls); await b.ensureManifest(); assert.match(b.state.text, /could not be loaded/);
+    const b = mk(ls); await b.ensureManifest(); assert.match(b.state.text, /The clip list could not load/);
   }
 });
 
@@ -151,7 +151,7 @@ test('sound bar: nothing is shown until the list has been asked for; a real fail
   d.rej(new Error('offline')); await a.ensureManifest();
   assert.equal(a.manifestState, 'offline'); assert.ok(!a.state.pending);
   w.show(a.state.mode, !!a.state.pending); assert.equal(bar.hidden, false, 'a failed load is shown');
-  assert.match(a.state.text, /could not be loaded/);
+  assert.match(a.state.text, /The clip list could not load/);
   const ok = make(async () => [entry]); await ok.ensureManifest();
   assert.ok(!ok.state.pending, 'once loaded the status is the real one');
 });

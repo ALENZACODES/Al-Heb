@@ -10,8 +10,8 @@ import { isNameWord, NAME_ABBREV } from './names.js';
 export const DEVICE_LABEL = 'device voice, not recorded yet'; // the phone or browser reads it: say so, never a teacher's name or 'Israeli voice'
 export const NO_AUDIO = STATUS_LABELS.missing;
 /** S-11: a clip held back for review (data/lab/clip-holds.json) is never played; the screen says so and says what plays instead. */
-export const HELD_DEVICE = 'This recording is held for review, so your device voice reads it instead';
-export const HELD_NONE = 'This recording is held for review, so it does not play yet';
+export const HELD_DEVICE = 'This clip is held for review, so your device voice reads it instead';
+export const HELD_NONE = 'This clip is held for review, so it does not play yet';
 /** The four-letter Name (or ה׳) is never played, including by the device voice. */
 export const NAME_NOT_PLAYED = 'This is the Name, shown as ה׳. It is not played aloud.';
 

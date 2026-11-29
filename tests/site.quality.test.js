@@ -146,8 +146,8 @@ test('the generated view inventory covers every local route, including Day-0 Wor
 test('first-day words and games use dedicated clean, local cultural-object artwork', () => {
   const css = read('assets/css/astral-home.css');
   const assets = [
-    'assets/img/gen/PORTAL_words_clay.webp',
-    'assets/img/gen/PORTAL_games_shofar.webp',
+    'assets/img/doorways/words.webp',
+    'assets/img/doorways/games.webp',
   ];
   for (const path of assets) {
     const bytes = readFileSync(new URL('../' + path, import.meta.url));

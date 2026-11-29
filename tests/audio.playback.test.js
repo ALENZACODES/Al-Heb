@@ -65,9 +65,9 @@ test('a missing file and a rejected play do not speak Dutch, and stop interrupts
 
 test('the sound line comes from playing, ended, and stopped, not from the click', () => {
   const plan = { source: 'file', voice: 'f', tradition: 'sephardi', fileTradition: 'israeli', entryStatus: 'tts', entrySource: 'paid-cloud' };
-  assert.match(playbackLine({ type: 'playing', rate: 0.7, ...plan }).text, /Playing:.*\(woman, Israeli voice; Sephardi reading shown in English letters\)\. Slow, 0\.7×/);
-  assert.match(playbackLine({ type: 'playing', rate: 1, ...plan, tradition: 'israeli', fileTradition: undefined }).text, /\(woman, Israeli\)\. Normal speed/);
-  assert.match(describeResult({ ...plan }).text, /^Sound: .*\(woman, Israeli voice; Sephardi reading shown in English letters\)\.$/);
+  assert.match(playbackLine({ type: 'playing', rate: 0.7, ...plan }).text, /Playing:.*Israeli voice · Sephardi reading shown · Woman \(Noa\)\. Slow, 0\.7×/);
+  assert.match(playbackLine({ type: 'playing', rate: 1, ...plan, tradition: 'israeli', fileTradition: undefined }).text, /Israeli reading shown · Woman \(Noa\)\. Normal speed/);
+  assert.match(describeResult({ ...plan }).text, /^Sound: .*Israeli voice · Sephardi reading shown · Woman \(Noa\)$/);
   assert.equal(traditionCaption('sephardi', 'israeli'), 'Israeli voice; Sephardi reading shown in English letters');
   assert.equal(traditionCaption('israeli'), 'Israeli'); assert.equal(traditionCaption('ashkenazi', 'ashkenazi'), 'Ashkenazi');
   assert.equal(playbackLine({ type: 'ended' }).text, 'Sound finished.');
@@ -87,7 +87,7 @@ test('shell play reports the media event for an exact man Israeli clip at normal
   assert.equal(r.source, 'file');
   assert.equal(r.ended, true);
   assert.match(seen.at(-1), /Sound finished/);
-  assert.match(seen.join('\n'), /Playing:.*man, Israeli.*Normal speed/);
+  assert.match(seen.join('\n'), /Playing:.*Israeli reading shown · Man \(Ari\).*Normal speed/);
 });
 
 test('local manifest: exact files that exist are not reported as another tradition', () => {

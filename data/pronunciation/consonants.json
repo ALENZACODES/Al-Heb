@@ -23,8 +23,8 @@
     "american_synagogue": "silent / a glottal stop between vowels (uh-oh)"
    },
    "say": {
-    "israeli": "Aleph says nothing; it holds a vowel, like the catch in uh-oh.",
-    "sephardi": "Aleph says nothing; it holds a vowel, like the catch in uh-oh.",
+    "israeli": "Aleph says a brief catch like uh-oh, or it can be silent.",
+    "sephardi": "Aleph says a brief catch in the throat like the break in uh-oh.",
     "ashkenazi": "Aleph says nothing; it only holds a vowel."
    },
    "changesSound": false,
@@ -233,7 +233,7 @@
    "say": {
     "israeli": "Vav says V, like the v in vine; it can also be O or U.",
     "sephardi": "Vav says V, like the v in vine; it can also be O or U.",
-    "ashkenazi": "Vav says V, like the v in vine; it can also be O or U."
+    "ashkenazi": "Vav says V as in vine and can also carry a vowel."
    },
    "changesSound": false,
    "notes": "As a vowel letter see the cholam/shuruk records.",
@@ -301,7 +301,7 @@
    },
    "say": {
     "israeli": "Chet says CH, like the ch in Bach: clear your throat softly.",
-    "sephardi": "Chet says CH, like the ch in Bach, but deeper in the throat.",
+    "sephardi": "Chet says a breathy H made deeper in the throat.",
     "ashkenazi": "Chet says CH, like the ch in Bach: clear your throat softly."
    },
    "changesSound": true,
@@ -472,9 +472,9 @@
     "american_synagogue": "kh as in loch"
    },
    "say": {
-    "israeli": "Final Kaf says CH, like clearing your throat softly.",
-    "sephardi": "Final Kaf says CH, like clearing your throat softly.",
-    "ashkenazi": "Final Kaf says CH, like clearing your throat softly."
+    "israeli": "Final Kaf says the ch in loch, or K with a dot.",
+    "sephardi": "Final Kaf says the ch in loch, or K with a dot.",
+    "ashkenazi": "Final Kaf says the ch in loch, or K with a dot."
    },
    "changesSound": false,
    "notes": "Same sounds as kaf; the Priestly Blessing ends one word with ךָּ (dagesh) so it is read k.",
@@ -633,8 +633,8 @@
     "american_synagogue": "silent"
    },
    "say": {
-    "israeli": "Ayin says nothing, like Aleph; it only holds a vowel.",
-    "sephardi": "Ayin says a squeezed throat sound; Israeli Hebrew keeps it silent.",
+    "israeli": "Ayin says a brief catch like uh-oh, or it can be silent.",
+    "sephardi": "Ayin says a squeezed throat sound as you start the vowel.",
     "ashkenazi": "Ayin says nothing, like Aleph; it only holds a vowel."
    },
    "changesSound": true,
@@ -803,8 +803,8 @@
     "american_synagogue": "most Americans say English r as in rail"
    },
    "say": {
-    "israeli": "Resh says R, like French r: at the back of your throat, not the tongue.",
-    "sephardi": "Resh says R, like Spanish r: tap your tongue tip behind your top teeth.",
+    "israeli": "Resh says a soft R at the back of your throat.",
+    "sephardi": "Resh says a rolled Spanish r with the tongue tip behind the upper teeth.",
     "ashkenazi": "Resh says R: tongue tip or back of the throat, depending on your dialect."
    },
    "changesSound": true,
@@ -911,7 +911,7 @@
    "say": {
     "israeli": "Tav says T, like the t in table; Tet sounds the same.",
     "sephardi": "Tav says T, like the t in table; Tet sounds the same.",
-    "ashkenazi": "Tav says S, a hiss, like the s in Shabbos; with a dot, T."
+    "ashkenazi": "Tav says S, a hiss as in Shabbos, or with a dot, T."
    },
    "changesSound": true,
    "notes": "The single most audible Ashkenazi/Sephardi switch (Yit-gadal vs Yis-gadal).",
@@ -1043,9 +1043,9 @@
     "american_synagogue": "f as in fluff"
    },
    "say": {
-    "israeli": "Final Pe says F, like the f in fluff.",
-    "sephardi": "Final Pe says F, like the f in fluff.",
-    "ashkenazi": "Final Pe says F, like the f in fluff."
+    "israeli": "Final Pe says F as in fish, or P with a dot.",
+    "sephardi": "Final Pe says F as in fish, or P with a dot.",
+    "ashkenazi": "Final Pe says F as in fish, or P with a dot."
    },
    "changesSound": true,
    "notes": "Same sound as the non-final form. Aspiration of p/t/k compared with English is unsourced (see drills).",

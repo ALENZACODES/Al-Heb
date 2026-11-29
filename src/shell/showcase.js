@@ -87,7 +87,7 @@ export function showcaseNode(ctx) {
     h('div', { class: 'show-hero-copy' },
     h('p', { class: 'show-kicker' }, 'The Tree of Life'),
     h('p', { class: 'show-title' }, 'Learn to read ', heSpan('עִבְרִית'), ' — Hebrew'),
-    h('p', { class: 'show-sub' }, 'Prayers, Torah and everyday Israel. A few minutes a day, in your own tradition\u2019s voice.'),
+    h('p', { class: 'show-sub' }, 'Read prayers, Torah and everyday Hebrew in your tradition. For now, listen with an Israeli voice.'),
     // One front door (27 Nov 2026 review: three competing starts). A first visit is told where to begin; the other two
     // buttons stay, as side doors. home.view.js hides the first button and this line once the first 10 minutes are done.
     h('p', { class: 'show-start-here' }, 'New to Hebrew? Start here:'),

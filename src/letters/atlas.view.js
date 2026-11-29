@@ -254,6 +254,7 @@ export function mount(root, ctx = {}) {
         ctx.route ? h('p', {}, h('button', { onclick: () => { try { ctx.route('/letters/' + (sel.parent || sel.id)); } catch (e) { /* ignore */ } } }, t('atlas.trace', 'Trace this letter'))) : null);
       body.appendChild(panel);
     }
+    body.appendChild(h('p', {}, h('a', { href: 'assets/workbook/reading-table.html' }, 'Compare every letter and vowel across three traditions')));
     body.appendChild(statusEl);
     if (keep) { const el = body.querySelector(keep) || body.querySelector('[data-act="quiz"]'); if (el) el.focus(); }
   }

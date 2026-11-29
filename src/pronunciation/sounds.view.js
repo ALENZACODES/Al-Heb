@@ -221,6 +221,7 @@ export function mount(root, ctx = {}) {
 
     // --- every letter and vowel, described in words (no audio needed)
     const wordsBox = h('div', { id: 'sounds-in-words' });
+    wrap.append(h('p', {}, h('a', { href: 'assets/workbook/reading-table.html' }, 'Compare every letter and vowel across three traditions')));
     wrap.append(h('h2', {}, 'How each sound is said, in words'),
       h('p', {}, isAudioFree(ctx) ? 'You chose "I do not use audio", so the Tap-to-hear parts are left out and the sounds are written here.' : 'For when you cannot or do not want to listen: each letter and vowel described in words, with a comparison to English.'), wordsBox);
     let sdata = null;

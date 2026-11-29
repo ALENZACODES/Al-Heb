@@ -1,0 +1,43 @@
+Asset or asset component,Rights holder and licence,Source or attribution
+assets/img/doorways/books.webp,All Rights Reserved © 2026 John Khan.,Retouched approved ALEF picture. See picture-assignments.csv for original file and placement.
+assets/img/doorways/games.webp,All Rights Reserved © 2026 John Khan.,Retouched approved ALEF picture. See picture-assignments.csv for original file and placement.
+assets/img/doorways/letters.webp,All Rights Reserved © 2026 John Khan.,Retouched approved ALEF picture. See picture-assignments.csv for original file and placement.
+assets/img/doorways/prayers.webp,All Rights Reserved © 2026 John Khan.,Retouched approved ALEF picture. See picture-assignments.csv for original file and placement.
+assets/img/doorways/words.webp,All Rights Reserved © 2026 John Khan.,Retouched approved ALEF picture. See picture-assignments.csv for original file and placement.
+assets/img/songs/balcony-musicians.webp,All Rights Reserved © 2026 John Khan.,Retouched approved ALEF picture. See picture-assignments.csv for original file and placement.
+data/books/book54.json,All Rights Reserved © 2026 John Khan.,ALEF founding edition
+data/books/book8.json,All Rights Reserved © 2026 John Khan.,ALEF founding edition
+data/corpus/maoz-tzur-full.json,"Traditional Hebrew, public domain. New English translation and transliteration. All Rights Reserved © 2026 John Khan.",Traditional six-stanza text. See docs/prayers/completeness.md.
+data/pronunciation/consonants.json,All Rights Reserved © 2026 John Khan.,ALEF founding edition
+data/pronunciation/reading-table.json,All Rights Reserved © 2026 John Khan.,ALEF founding edition
+data/traditions/sounds.json,All Rights Reserved © 2026 John Khan.,ALEF founding edition
+data/vocab/learner-examples-500.json,All Rights Reserved © 2026 John Khan. Frequency order derived from FrequencyWords under CC BY-SA 4.0.,"Hermit Dave, FrequencyWords · https://github.com/hermitdave/FrequencyWords · https://creativecommons.org/licenses/by-sa/4.0/"
+docs/prayers/completeness.md,All Rights Reserved © 2026 John Khan.,ALEF founding edition
+docs/prayers/maoz-tzur.html,"Traditional Hebrew, public domain. New English translation and transliteration. All Rights Reserved © 2026 John Khan.",Traditional six-stanza text. See docs/prayers/completeness.md.
+docs/prayers/twenty-readings.html,"Hebrew under public domain, CC0 or CC BY as credited with each prayer. Original English and page arrangement. All Rights Reserved © 2026 John Khan.",Source edition and credit appear with every prayer.
+docs/pronunciation/reading-table.html,All Rights Reserved © 2026 John Khan.,ALEF founding edition
+docs/review/first-visitor/asset-rights.csv,All Rights Reserved © 2026 John Khan.,ALEF founding edition
+docs/review/first-visitor/copy-changes.csv,All Rights Reserved © 2026 John Khan.,ALEF founding edition
+docs/review/first-visitor/copy-changes.md,All Rights Reserved © 2026 John Khan.,ALEF founding edition
+docs/review/first-visitor/dictionary-sources.csv,All Rights Reserved © 2026 John Khan. Frequency order derived from FrequencyWords under CC BY-SA 4.0.,"Hermit Dave, FrequencyWords · https://github.com/hermitdave/FrequencyWords · https://creativecommons.org/licenses/by-sa/4.0/"
+docs/review/first-visitor/duplicate-lines.csv,All Rights Reserved © 2026 John Khan.,ALEF founding edition
+docs/review/first-visitor/duplicate-lines.md,All Rights Reserved © 2026 John Khan.,ALEF founding edition
+docs/review/first-visitor/for-the-builder.md,All Rights Reserved © 2026 John Khan.,ALEF founding edition
+docs/review/first-visitor/picture-assignments.csv,All Rights Reserved © 2026 John Khan.,ALEF founding edition
+docs/review/first-visitor/picture-notes.md,All Rights Reserved © 2026 John Khan.,ALEF founding edition
+docs/vocab/first-500.html,All Rights Reserved © 2026 John Khan. Frequency order derived from FrequencyWords under CC BY-SA 4.0.,"Hermit Dave, FrequencyWords · https://github.com/hermitdave/FrequencyWords · https://creativecommons.org/licenses/by-sa/4.0/"
+docs/workbook/founding/01-letters.pdf,All Rights Reserved © 2026 John Khan.,"docs/workbook/founding/sources-and-rights.txt identifies the included pictures, verses and original exercises."
+docs/workbook/founding/02-vowels.pdf,All Rights Reserved © 2026 John Khan.,"docs/workbook/founding/sources-and-rights.txt identifies the included pictures, verses and original exercises."
+docs/workbook/founding/03-first-words.pdf,All Rights Reserved © 2026 John Khan.,"docs/workbook/founding/sources-and-rights.txt identifies the included pictures, verses and original exercises."
+docs/workbook/founding/04-prayers.pdf,All Rights Reserved © 2026 John Khan.,"docs/workbook/founding/sources-and-rights.txt identifies the included pictures, verses and original exercises."
+docs/workbook/founding/sources-and-rights.txt,All Rights Reserved © 2026 John Khan.,ALEF founding edition
+docs/review/first-visitor/README.md,All Rights Reserved © 2026 John Khan.,ALEF founding edition
+assets/workbook/maoz-tzur.html,"Traditional Hebrew, public domain. New English translation and transliteration. All Rights Reserved © 2026 John Khan.",Traditional six-stanza text. See docs/prayers/completeness.md.
+assets/workbook/twenty-readings.html,"Hebrew under public domain, CC0 or CC BY as credited with each prayer. Original English and page arrangement. All Rights Reserved © 2026 John Khan.",Source edition and credit appear with every prayer.
+assets/workbook/reading-table.html,All Rights Reserved © 2026 John Khan.,ALEF founding edition
+assets/workbook/first-500.html,All Rights Reserved © 2026 John Khan. Frequency order derived from FrequencyWords under CC BY-SA 4.0.,"Hermit Dave, FrequencyWords · https://github.com/hermitdave/FrequencyWords · https://creativecommons.org/licenses/by-sa/4.0/"
+assets/workbook/founding/01-letters.pdf,All Rights Reserved © 2026 John Khan.,"docs/workbook/founding/sources-and-rights.txt identifies the included pictures, verses and original exercises."
+assets/workbook/founding/02-vowels.pdf,All Rights Reserved © 2026 John Khan.,"docs/workbook/founding/sources-and-rights.txt identifies the included pictures, verses and original exercises."
+assets/workbook/founding/03-first-words.pdf,All Rights Reserved © 2026 John Khan.,"docs/workbook/founding/sources-and-rights.txt identifies the included pictures, verses and original exercises."
+assets/workbook/founding/04-prayers.pdf,All Rights Reserved © 2026 John Khan.,"docs/workbook/founding/sources-and-rights.txt identifies the included pictures, verses and original exercises."
+assets/workbook/founding/sources-and-rights.txt,All Rights Reserved © 2026 John Khan.,ALEF founding edition

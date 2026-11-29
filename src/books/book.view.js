@@ -13,11 +13,11 @@ import { ensureStyle as ensureListenStyle } from "../audiolab/ui.js";
 /** A8: the read-along highlight uses estimated word timings (there are no measured ones for book pages); the page says so. */
 export const ESTIMATED_NOTE = "Read along: the highlighted word follows estimated timings (shared out by word length), not measured ones.";
 /** Pages whose clip was timed from its recording (data/books/timings, tools/books/build_timings.py; 25 Nov 2026 critique, item 13). */
-export const MEASURED_NOTE = "Read along: the highlighted word follows timings taken from the pauses in this recording. They can still be a word early or late.";
+export const MEASURED_NOTE = "The highlight follows pauses in the clip. It can be a word early or late.";
 import { applyFocus, loadFocus } from "./focus.js"; // the drawn part of a picture that sits on a wide blank sheet (25 Nov 2026 audit)
 import { bookPage } from "./extras.js"; // lane games-books: difficulty, new-word marks, English per line, completion card, next in level
 /** S-04: a page held back because it says the divine name; nothing plays, and the page says why. */
-export const HELD_PAGE = "This page's recording is held for review: the checks heard words in it wrongly. Read it from the page.";
+export const HELD_PAGE = "This page’s clip is held for review because the word checks flagged a possible mismatch. You can still read the page.";
 
 const fetchJson = async (ctx, url) => {
   const r = await (ctx.fetchFn ?? fetch)(url);
@@ -182,7 +182,7 @@ export async function mount(root, ctx) {
     if (!np.audio || !np.audio[v]) { audioState.textContent = "Read along stopped: this page's voice is not recorded yet."; return; }
     startVoice(v, v === "m" ? "Listen (Ari)" : "Listen (Noa)");
   });
-  audioEl.addEventListener("error", () => { if (wanted && audioEl.getAttribute("src")) audioState.textContent = "No sound: this page's recording did not load."; });
+  audioEl.addEventListener("error", () => { if (wanted && audioEl.getAttribute("src")) audioState.textContent = "This page’s clip did not load."; });
 
   // C-04 (12 Nov site check): a page turn stops the voice, and the status line belongs to the page on screen. A play that
   // resolves after the page changed (a slow clip) is stopped too, so the old page never plays over the new one.

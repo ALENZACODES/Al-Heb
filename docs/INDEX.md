@@ -86,6 +86,7 @@ copies and 764 draft animation poses, none approved and none wired into the app)
 | [`placement/`](placement/) | 1 | Placement check: route entry (DRAFT, UNREVIEWED) (`ROUTES.md`) |
 | [`plain-language-review/`](plain-language-review/) | 2 | Brief: apply the plain-language edits on Aleph (`EDIT-BRIEF.md`) |
 | [`plan/`](plan/) | 8 | Coder 100: Audio Lane (12 November 2026) (`CODER-100-audio.md`) |
+| [`prayers/`](prayers/) | 3 | Complete prayer and hymn texts (`completeness.md`) |
 | [`progress/`](progress/) | 3 | Progress screen (lane: progress) (`README.md`) |
 | [`pronunciation/`](pronunciation/) | 8 | Lane 3: vowels, pronunciation traditions, transliteration (`README.md`) |
 | [`qa/`](qa/) | 448 | Accessibility pass on the 15 v0 routes (375x667) (`A11Y-V0.md`) |

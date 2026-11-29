@@ -1,0 +1,1729 @@
+{
+  "profiles": {
+    "israeli": "Common contemporary Israeli pronunciation.",
+    "sephardi": "Traditional Sephardi reference reading, retaining ḥ, ʿ and tongue-tip r. Other Sephardi communities differ.",
+    "ashkenazi": "One traditional eastern Ashkenazi reference reading with ey for tsere and oy for holam. Regional alternatives are identified in the notes."
+  },
+  "notation": "∅ means no separate sound. Letters that mark a vowel may have no consonant reading. IPA in square brackets gives sounds.",
+  "rows": [
+    {
+      "id": "alef",
+      "name": "Aleph",
+      "glyph": "א",
+      "kind": "letter",
+      "note": "A vowel letter can be silent. ∅ means no separate sound or Latin letter.",
+      "readings": {
+        "israeli": [
+          {
+            "when": "consonant",
+            "ipa": "[ʔ] or ∅",
+            "transliteration": "’ or ∅",
+            "description": "A brief catch between the parts of uh-oh, or no consonant."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "consonant",
+            "ipa": "[ʔ]",
+            "transliteration": "’",
+            "description": "A brief closure in the throat, like the break in uh-oh."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "consonant",
+            "ipa": "∅",
+            "transliteration": "∅",
+            "description": "Pass directly into the adjacent sound."
+          }
+        ]
+      },
+      "beginnerSummary": {
+        "israeli": "Aleph says a brief catch like uh-oh, or it can be silent.",
+        "sephardi": "Aleph says a brief catch in the throat like the break in uh-oh.",
+        "ashkenazi": "Aleph says nothing; it only holds a vowel."
+      }
+    },
+    {
+      "id": "bet",
+      "name": "Bet",
+      "glyph": "ב",
+      "kind": "letter",
+      "note": "",
+      "readings": {
+        "israeli": [
+          {
+            "when": "with dagesh",
+            "ipa": "[b]",
+            "transliteration": "b",
+            "description": "b as in book."
+          },
+          {
+            "when": "without dagesh",
+            "ipa": "[v]",
+            "transliteration": "v",
+            "description": "v as in vine."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "with dagesh",
+            "ipa": "[b]",
+            "transliteration": "b",
+            "description": "b as in book."
+          },
+          {
+            "when": "without dagesh",
+            "ipa": "[v]",
+            "transliteration": "v",
+            "description": "v as in vine."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "with dagesh",
+            "ipa": "[b]",
+            "transliteration": "b",
+            "description": "b as in book."
+          },
+          {
+            "when": "without dagesh",
+            "ipa": "[v]",
+            "transliteration": "v",
+            "description": "v as in vine."
+          }
+        ]
+      },
+      "beginnerSummary": {
+        "israeli": "Bet says B, like the b in ball; no dot, V as in vine.",
+        "sephardi": "Bet says B, like the b in ball; no dot, V as in vine.",
+        "ashkenazi": "Bet says B, like the b in ball; no dot, V as in vine."
+      }
+    },
+    {
+      "id": "gimel",
+      "name": "Gimel",
+      "glyph": "ג",
+      "kind": "letter",
+      "note": "",
+      "readings": {
+        "israeli": [
+          {
+            "when": "consonant",
+            "ipa": "[ɡ]",
+            "transliteration": "g",
+            "description": "g as in go."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "consonant",
+            "ipa": "[ɡ]",
+            "transliteration": "g",
+            "description": "g as in go."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "consonant",
+            "ipa": "[ɡ]",
+            "transliteration": "g",
+            "description": "g as in go."
+          }
+        ]
+      },
+      "beginnerSummary": {
+        "israeli": "Gimel says G, like the g in grumpy, never like gem.",
+        "sephardi": "Gimel says G, like the g in grumpy, never like gem.",
+        "ashkenazi": "Gimel says G, like the g in grumpy, never like gem."
+      }
+    },
+    {
+      "id": "dalet",
+      "name": "Dalet",
+      "glyph": "ד",
+      "kind": "letter",
+      "note": "",
+      "readings": {
+        "israeli": [
+          {
+            "when": "consonant",
+            "ipa": "[d]",
+            "transliteration": "d",
+            "description": "d as in day."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "consonant",
+            "ipa": "[d]",
+            "transliteration": "d",
+            "description": "d as in day."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "consonant",
+            "ipa": "[d]",
+            "transliteration": "d",
+            "description": "d as in day."
+          }
+        ]
+      },
+      "beginnerSummary": {
+        "israeli": "Dalet says D, like the d in dive.",
+        "sephardi": "Dalet says D, like the d in dive.",
+        "ashkenazi": "Dalet says D, like the d in dive."
+      }
+    },
+    {
+      "id": "he",
+      "name": "He",
+      "glyph": "ה",
+      "kind": "letter",
+      "note": "As a word-final vowel letter, unmarked he normally has no consonant sound. A final mappiq marks pronounced h.",
+      "readings": {
+        "israeli": [
+          {
+            "when": "consonant",
+            "ipa": "[h]",
+            "transliteration": "h",
+            "description": "h as in hat."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "consonant",
+            "ipa": "[h]",
+            "transliteration": "h",
+            "description": "h as in hat."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "consonant",
+            "ipa": "[h]",
+            "transliteration": "h",
+            "description": "h as in hat."
+          }
+        ]
+      },
+      "beginnerSummary": {
+        "israeli": "He says H, like the h in hey; usually silent ending a word.",
+        "sephardi": "He says H, like the h in hey; usually silent ending a word.",
+        "ashkenazi": "He says H, like the h in hey; usually silent ending a word."
+      }
+    },
+    {
+      "id": "vav",
+      "name": "Vav",
+      "glyph": "ו",
+      "kind": "letter",
+      "note": "Consonantal vav. See shuruk and holam male for vowel uses. Some communities use w.",
+      "readings": {
+        "israeli": [
+          {
+            "when": "consonant",
+            "ipa": "[v]",
+            "transliteration": "v",
+            "description": "v as in vine."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "consonant",
+            "ipa": "[v]",
+            "transliteration": "v",
+            "description": "v as in vine."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "consonant",
+            "ipa": "[v]",
+            "transliteration": "v",
+            "description": "v as in vine."
+          }
+        ]
+      },
+      "beginnerSummary": {
+        "israeli": "Vav says V, like the v in vine; it can also be O or U.",
+        "sephardi": "Vav says V, like the v in vine; it can also be O or U.",
+        "ashkenazi": "Vav says V as in vine and can also carry a vowel."
+      }
+    },
+    {
+      "id": "zayin",
+      "name": "Zayin",
+      "glyph": "ז",
+      "kind": "letter",
+      "note": "",
+      "readings": {
+        "israeli": [
+          {
+            "when": "consonant",
+            "ipa": "[z]",
+            "transliteration": "z",
+            "description": "z as in zoo."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "consonant",
+            "ipa": "[z]",
+            "transliteration": "z",
+            "description": "z as in zoo."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "consonant",
+            "ipa": "[z]",
+            "transliteration": "z",
+            "description": "z as in zoo."
+          }
+        ]
+      },
+      "beginnerSummary": {
+        "israeli": "Zayin says Z, like the z in zipper.",
+        "sephardi": "Zayin says Z, like the z in zipper.",
+        "ashkenazi": "Zayin says Z, like the z in zipper."
+      }
+    },
+    {
+      "id": "chet",
+      "name": "Chet",
+      "glyph": "ח",
+      "kind": "letter",
+      "note": "The three readings place the constriction at different points. Traditional Sephardi ḥ also differs from soft kaf.",
+      "readings": {
+        "israeli": [
+          {
+            "when": "consonant",
+            "ipa": "[χ]",
+            "transliteration": "kh",
+            "description": "A rough sound made near the uvula, like the end of Bach."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "consonant",
+            "ipa": "[ħ]",
+            "transliteration": "ḥ",
+            "description": "Breathe out through a narrowed throat. The deep h has no English equivalent."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "consonant",
+            "ipa": "[x]",
+            "transliteration": "kh",
+            "description": "ch as in Scottish loch, made with the back of the tongue."
+          }
+        ]
+      },
+      "beginnerSummary": {
+        "israeli": "Chet says CH, like the ch in Bach: clear your throat softly.",
+        "sephardi": "Chet says a breathy H made deeper in the throat.",
+        "ashkenazi": "Chet says CH, like the ch in Bach: clear your throat softly."
+      }
+    },
+    {
+      "id": "tet",
+      "name": "Tet",
+      "glyph": "ט",
+      "kind": "letter",
+      "note": "",
+      "readings": {
+        "israeli": [
+          {
+            "when": "consonant",
+            "ipa": "[t]",
+            "transliteration": "t",
+            "description": "t as in top."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "consonant",
+            "ipa": "[t]",
+            "transliteration": "t",
+            "description": "t as in top."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "consonant",
+            "ipa": "[t]",
+            "transliteration": "t",
+            "description": "t as in top."
+          }
+        ]
+      },
+      "beginnerSummary": {
+        "israeli": "Tet says T, like the t in tea; Tav sounds the same.",
+        "sephardi": "Tet says T, like the t in tea; Tav sounds the same.",
+        "ashkenazi": "Tet says T, like the t in tea."
+      }
+    },
+    {
+      "id": "yod",
+      "name": "Yod",
+      "glyph": "י",
+      "kind": "letter",
+      "note": "Consonantal yod. After hiriq it can mark the vowel i.",
+      "readings": {
+        "israeli": [
+          {
+            "when": "consonant",
+            "ipa": "[j]",
+            "transliteration": "y",
+            "description": "y as in yes."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "consonant",
+            "ipa": "[j]",
+            "transliteration": "y",
+            "description": "y as in yes."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "consonant",
+            "ipa": "[j]",
+            "transliteration": "y",
+            "description": "y as in yes."
+          }
+        ]
+      },
+      "beginnerSummary": {
+        "israeli": "Yod says Y, like the y in yo-yo.",
+        "sephardi": "Yod says Y, like the y in yo-yo.",
+        "ashkenazi": "Yod says Y, like the y in yo-yo."
+      }
+    },
+    {
+      "id": "kaf",
+      "name": "Kaf",
+      "glyph": "כ",
+      "kind": "letter",
+      "note": "",
+      "readings": {
+        "israeli": [
+          {
+            "when": "with dagesh",
+            "ipa": "[k]",
+            "transliteration": "k",
+            "description": "k as in key."
+          },
+          {
+            "when": "without dagesh",
+            "ipa": "[χ]",
+            "transliteration": "kh",
+            "description": "A rough sound made near the uvula, like the end of Bach."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "with dagesh",
+            "ipa": "[k]",
+            "transliteration": "k",
+            "description": "k as in key."
+          },
+          {
+            "when": "without dagesh",
+            "ipa": "[x]",
+            "transliteration": "kh",
+            "description": "ch as in Scottish loch, made with the back of the tongue."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "with dagesh",
+            "ipa": "[k]",
+            "transliteration": "k",
+            "description": "k as in key."
+          },
+          {
+            "when": "without dagesh",
+            "ipa": "[x]",
+            "transliteration": "kh",
+            "description": "ch as in Scottish loch, made with the back of the tongue."
+          }
+        ]
+      },
+      "beginnerSummary": {
+        "israeli": "Kaf says K, like the k in kernel; no dot, clear your throat softly (ch).",
+        "sephardi": "Kaf says K, like the k in kernel; no dot, clear your throat softly (ch).",
+        "ashkenazi": "Kaf says K, like the k in kernel; no dot, clear your throat softly (ch)."
+      }
+    },
+    {
+      "id": "lamed",
+      "name": "Lamed",
+      "glyph": "ל",
+      "kind": "letter",
+      "note": "",
+      "readings": {
+        "israeli": [
+          {
+            "when": "consonant",
+            "ipa": "[l]",
+            "transliteration": "l",
+            "description": "l as in lip."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "consonant",
+            "ipa": "[l]",
+            "transliteration": "l",
+            "description": "l as in lip."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "consonant",
+            "ipa": "[l]",
+            "transliteration": "l",
+            "description": "l as in lip."
+          }
+        ]
+      },
+      "beginnerSummary": {
+        "israeli": "Lamed says L, like the l in lamp.",
+        "sephardi": "Lamed says L, like the l in lamp.",
+        "ashkenazi": "Lamed says L, like the l in lamp."
+      }
+    },
+    {
+      "id": "mem",
+      "name": "Mem",
+      "glyph": "מ",
+      "kind": "letter",
+      "note": "",
+      "readings": {
+        "israeli": [
+          {
+            "when": "consonant",
+            "ipa": "[m]",
+            "transliteration": "m",
+            "description": "m as in map."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "consonant",
+            "ipa": "[m]",
+            "transliteration": "m",
+            "description": "m as in map."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "consonant",
+            "ipa": "[m]",
+            "transliteration": "m",
+            "description": "m as in map."
+          }
+        ]
+      },
+      "beginnerSummary": {
+        "israeli": "Mem says M, like the m in mom.",
+        "sephardi": "Mem says M, like the m in mom.",
+        "ashkenazi": "Mem says M, like the m in mom."
+      }
+    },
+    {
+      "id": "nun",
+      "name": "Nun",
+      "glyph": "נ",
+      "kind": "letter",
+      "note": "",
+      "readings": {
+        "israeli": [
+          {
+            "when": "consonant",
+            "ipa": "[n]",
+            "transliteration": "n",
+            "description": "n as in net."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "consonant",
+            "ipa": "[n]",
+            "transliteration": "n",
+            "description": "n as in net."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "consonant",
+            "ipa": "[n]",
+            "transliteration": "n",
+            "description": "n as in net."
+          }
+        ]
+      },
+      "beginnerSummary": {
+        "israeli": "Nun says N, like the n in nap.",
+        "sephardi": "Nun says N, like the n in nap.",
+        "ashkenazi": "Nun says N, like the n in nap."
+      }
+    },
+    {
+      "id": "samekh",
+      "name": "Samekh",
+      "glyph": "ס",
+      "kind": "letter",
+      "note": "",
+      "readings": {
+        "israeli": [
+          {
+            "when": "consonant",
+            "ipa": "[s]",
+            "transliteration": "s",
+            "description": "s as in sun."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "consonant",
+            "ipa": "[s]",
+            "transliteration": "s",
+            "description": "s as in sun."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "consonant",
+            "ipa": "[s]",
+            "transliteration": "s",
+            "description": "s as in sun."
+          }
+        ]
+      },
+      "beginnerSummary": {
+        "israeli": "Samekh says S, like the s in sit.",
+        "sephardi": "Samekh says S, like the s in sit.",
+        "ashkenazi": "Samekh says S, like the s in sit."
+      }
+    },
+    {
+      "id": "ayin",
+      "name": "Ayin",
+      "glyph": "ע",
+      "kind": "letter",
+      "note": "Traditional Sephardi retains a voiced pharyngeal. Israeli often has a glottal stop or no consonant.",
+      "readings": {
+        "israeli": [
+          {
+            "when": "consonant",
+            "ipa": "[ʔ] or ∅",
+            "transliteration": "’ or ∅",
+            "description": "A brief catch between the parts of uh-oh, or no consonant."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "consonant",
+            "ipa": "[ʕ]",
+            "transliteration": "ʿ",
+            "description": "Narrow the throat as for ḥ and add voice. English has no equivalent."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "consonant",
+            "ipa": "∅",
+            "transliteration": "∅",
+            "description": "Pass directly into the adjacent sound."
+          }
+        ]
+      },
+      "beginnerSummary": {
+        "israeli": "Ayin says a brief catch like uh-oh, or it can be silent.",
+        "sephardi": "Ayin says a squeezed throat sound as you start the vowel.",
+        "ashkenazi": "Ayin says nothing, like Aleph; it only holds a vowel."
+      }
+    },
+    {
+      "id": "pe",
+      "name": "Pe",
+      "glyph": "פ",
+      "kind": "letter",
+      "note": "",
+      "readings": {
+        "israeli": [
+          {
+            "when": "with dagesh",
+            "ipa": "[p]",
+            "transliteration": "p",
+            "description": "p as in pen."
+          },
+          {
+            "when": "without dagesh",
+            "ipa": "[f]",
+            "transliteration": "f",
+            "description": "f as in fin."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "with dagesh",
+            "ipa": "[p]",
+            "transliteration": "p",
+            "description": "p as in pen."
+          },
+          {
+            "when": "without dagesh",
+            "ipa": "[f]",
+            "transliteration": "f",
+            "description": "f as in fin."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "with dagesh",
+            "ipa": "[p]",
+            "transliteration": "p",
+            "description": "p as in pen."
+          },
+          {
+            "when": "without dagesh",
+            "ipa": "[f]",
+            "transliteration": "f",
+            "description": "f as in fin."
+          }
+        ]
+      },
+      "beginnerSummary": {
+        "israeli": "Pe says P, like the p in pop; no dot, F as in fluff.",
+        "sephardi": "Pe says P, like the p in pop; no dot, F as in fluff.",
+        "ashkenazi": "Pe says P, like the p in pop; no dot, F as in fluff."
+      }
+    },
+    {
+      "id": "tsadi",
+      "name": "Tsadi",
+      "glyph": "צ",
+      "kind": "letter",
+      "note": "",
+      "readings": {
+        "israeli": [
+          {
+            "when": "consonant",
+            "ipa": "[ts]",
+            "transliteration": "ts",
+            "description": "ts as at the end of cats, spoken together."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "consonant",
+            "ipa": "[ts]",
+            "transliteration": "ts",
+            "description": "ts as at the end of cats, spoken together."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "consonant",
+            "ipa": "[ts]",
+            "transliteration": "ts",
+            "description": "ts as at the end of cats, spoken together."
+          }
+        ]
+      },
+      "beginnerSummary": {
+        "israeli": "Tsadi says TS, like the ts in pizza: a T sliding into S.",
+        "sephardi": "Tsadi says TS, like the ts in pizza: a T sliding into S.",
+        "ashkenazi": "Tsadi says TS, like the ts in pizza: a T sliding into S."
+      }
+    },
+    {
+      "id": "qof",
+      "name": "Qof",
+      "glyph": "ק",
+      "kind": "letter",
+      "note": "",
+      "readings": {
+        "israeli": [
+          {
+            "when": "consonant",
+            "ipa": "[k]",
+            "transliteration": "k",
+            "description": "k as in key."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "consonant",
+            "ipa": "[k]",
+            "transliteration": "k",
+            "description": "k as in key."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "consonant",
+            "ipa": "[k]",
+            "transliteration": "k",
+            "description": "k as in key."
+          }
+        ]
+      },
+      "beginnerSummary": {
+        "israeli": "Qof says K, like the k in kite: back of tongue lifts to the roof.",
+        "sephardi": "Qof says K, like the k in kite: back of tongue lifts to the roof.",
+        "ashkenazi": "Qof says K, like the k in kite: back of tongue lifts to the roof."
+      }
+    },
+    {
+      "id": "resh",
+      "name": "Resh",
+      "glyph": "ר",
+      "kind": "letter",
+      "note": "Place and manner differ. Regional Ashkenazi practice varies.",
+      "readings": {
+        "israeli": [
+          {
+            "when": "consonant",
+            "ipa": "[ʁ̞]",
+            "transliteration": "r",
+            "description": "Make a voiced r with the back of the tongue near the uvula."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "consonant",
+            "ipa": "[r]",
+            "transliteration": "r",
+            "description": "Roll the tongue tip against the ridge behind the upper teeth."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "consonant",
+            "ipa": "[r] or [ʁ]",
+            "transliteration": "r",
+            "description": "A rolled tongue-tip r or a throaty r, depending on the community."
+          }
+        ]
+      },
+      "beginnerSummary": {
+        "israeli": "Resh says a soft R at the back of your throat.",
+        "sephardi": "Resh says a rolled Spanish r with the tongue tip behind the upper teeth.",
+        "ashkenazi": "Resh says R: tongue tip or back of the throat, depending on your dialect."
+      }
+    },
+    {
+      "id": "shin",
+      "name": "Shin",
+      "glyph": "ש",
+      "kind": "letter",
+      "note": "The upper dot selects shin or sin. An unpointed word requires lexical knowledge.",
+      "readings": {
+        "israeli": [
+          {
+            "when": "right dot",
+            "ipa": "[ʃ]",
+            "transliteration": "sh",
+            "description": "sh as in ship."
+          },
+          {
+            "when": "left dot",
+            "ipa": "[s]",
+            "transliteration": "s",
+            "description": "s as in sun."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "right dot",
+            "ipa": "[ʃ]",
+            "transliteration": "sh",
+            "description": "sh as in ship."
+          },
+          {
+            "when": "left dot",
+            "ipa": "[s]",
+            "transliteration": "s",
+            "description": "s as in sun."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "right dot",
+            "ipa": "[ʃ]",
+            "transliteration": "sh",
+            "description": "sh as in ship."
+          },
+          {
+            "when": "left dot",
+            "ipa": "[s]",
+            "transliteration": "s",
+            "description": "s as in sun."
+          }
+        ]
+      },
+      "beginnerSummary": {
+        "israeli": "Shin says sh with the right dot; Sin says s with the left dot.",
+        "sephardi": "Shin says sh with the right dot; Sin says s with the left dot.",
+        "ashkenazi": "Shin says sh with the right dot; Sin says s with the left dot."
+      }
+    },
+    {
+      "id": "tav",
+      "name": "Tav",
+      "glyph": "ת",
+      "kind": "letter",
+      "note": "A plain tav is s in this Ashkenazi reading.",
+      "readings": {
+        "israeli": [
+          {
+            "when": "with dagesh",
+            "ipa": "[t]",
+            "transliteration": "t",
+            "description": "t as in top."
+          },
+          {
+            "when": "without dagesh",
+            "ipa": "[t]",
+            "transliteration": "t",
+            "description": "t as in top."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "with dagesh",
+            "ipa": "[t]",
+            "transliteration": "t",
+            "description": "t as in top."
+          },
+          {
+            "when": "without dagesh",
+            "ipa": "[t]",
+            "transliteration": "t",
+            "description": "t as in top."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "with dagesh",
+            "ipa": "[t]",
+            "transliteration": "t",
+            "description": "t as in top."
+          },
+          {
+            "when": "without dagesh",
+            "ipa": "[s]",
+            "transliteration": "s",
+            "description": "s as in sun."
+          }
+        ]
+      },
+      "beginnerSummary": {
+        "israeli": "Tav says T, like the t in table; Tet sounds the same.",
+        "sephardi": "Tav says T, like the t in table; Tet sounds the same.",
+        "ashkenazi": "Tav says S, a hiss as in Shabbos, or with a dot, T."
+      }
+    },
+    {
+      "id": "kaf-final",
+      "name": "Final Kaf",
+      "glyph": "ך",
+      "kind": "final form",
+      "note": "",
+      "readings": {
+        "israeli": [
+          {
+            "when": "with dagesh",
+            "ipa": "[k]",
+            "transliteration": "k",
+            "description": "k as in key."
+          },
+          {
+            "when": "without dagesh",
+            "ipa": "[χ]",
+            "transliteration": "kh",
+            "description": "A rough sound made near the uvula, like the end of Bach."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "with dagesh",
+            "ipa": "[k]",
+            "transliteration": "k",
+            "description": "k as in key."
+          },
+          {
+            "when": "without dagesh",
+            "ipa": "[x]",
+            "transliteration": "kh",
+            "description": "ch as in Scottish loch, made with the back of the tongue."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "with dagesh",
+            "ipa": "[k]",
+            "transliteration": "k",
+            "description": "k as in key."
+          },
+          {
+            "when": "without dagesh",
+            "ipa": "[x]",
+            "transliteration": "kh",
+            "description": "ch as in Scottish loch, made with the back of the tongue."
+          }
+        ]
+      },
+      "beginnerSummary": {
+        "israeli": "Final Kaf says the ch in loch, or K with a dot.",
+        "sephardi": "Final Kaf says the ch in loch, or K with a dot.",
+        "ashkenazi": "Final Kaf says the ch in loch, or K with a dot."
+      }
+    },
+    {
+      "id": "mem-final",
+      "name": "Final Mem",
+      "glyph": "ם",
+      "kind": "final form",
+      "note": "",
+      "readings": {
+        "israeli": [
+          {
+            "when": "consonant",
+            "ipa": "[m]",
+            "transliteration": "m",
+            "description": "m as in map."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "consonant",
+            "ipa": "[m]",
+            "transliteration": "m",
+            "description": "m as in map."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "consonant",
+            "ipa": "[m]",
+            "transliteration": "m",
+            "description": "m as in map."
+          }
+        ]
+      },
+      "beginnerSummary": {
+        "israeli": "Final Mem says M, like the m in mom.",
+        "sephardi": "Final Mem says M, like the m in mom.",
+        "ashkenazi": "Final Mem says M, like the m in mom."
+      }
+    },
+    {
+      "id": "nun-final",
+      "name": "Final Nun",
+      "glyph": "ן",
+      "kind": "final form",
+      "note": "",
+      "readings": {
+        "israeli": [
+          {
+            "when": "consonant",
+            "ipa": "[n]",
+            "transliteration": "n",
+            "description": "n as in net."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "consonant",
+            "ipa": "[n]",
+            "transliteration": "n",
+            "description": "n as in net."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "consonant",
+            "ipa": "[n]",
+            "transliteration": "n",
+            "description": "n as in net."
+          }
+        ]
+      },
+      "beginnerSummary": {
+        "israeli": "Final Nun says N, like the n in nail.",
+        "sephardi": "Final Nun says N, like the n in nail.",
+        "ashkenazi": "Final Nun says N, like the n in nail."
+      }
+    },
+    {
+      "id": "pe-final",
+      "name": "Final Pe",
+      "glyph": "ף",
+      "kind": "final form",
+      "note": "",
+      "readings": {
+        "israeli": [
+          {
+            "when": "with dagesh",
+            "ipa": "[p]",
+            "transliteration": "p",
+            "description": "p as in pen."
+          },
+          {
+            "when": "without dagesh",
+            "ipa": "[f]",
+            "transliteration": "f",
+            "description": "f as in fin."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "with dagesh",
+            "ipa": "[p]",
+            "transliteration": "p",
+            "description": "p as in pen."
+          },
+          {
+            "when": "without dagesh",
+            "ipa": "[f]",
+            "transliteration": "f",
+            "description": "f as in fin."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "with dagesh",
+            "ipa": "[p]",
+            "transliteration": "p",
+            "description": "p as in pen."
+          },
+          {
+            "when": "without dagesh",
+            "ipa": "[f]",
+            "transliteration": "f",
+            "description": "f as in fin."
+          }
+        ]
+      },
+      "beginnerSummary": {
+        "israeli": "Final Pe says F as in fish, or P with a dot.",
+        "sephardi": "Final Pe says F as in fish, or P with a dot.",
+        "ashkenazi": "Final Pe says F as in fish, or P with a dot."
+      }
+    },
+    {
+      "id": "tsadi-final",
+      "name": "Final Tsadi",
+      "glyph": "ץ",
+      "kind": "final form",
+      "note": "",
+      "readings": {
+        "israeli": [
+          {
+            "when": "consonant",
+            "ipa": "[ts]",
+            "transliteration": "ts",
+            "description": "ts as at the end of cats, spoken together."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "consonant",
+            "ipa": "[ts]",
+            "transliteration": "ts",
+            "description": "ts as at the end of cats, spoken together."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "consonant",
+            "ipa": "[ts]",
+            "transliteration": "ts",
+            "description": "ts as at the end of cats, spoken together."
+          }
+        ]
+      },
+      "beginnerSummary": {
+        "israeli": "Final Tsadi says TS, like the ts in cats: a T sliding into S.",
+        "sephardi": "Final Tsadi says TS, like the ts in cats: a T sliding into S.",
+        "ashkenazi": "Final Tsadi says TS, like the ts in cats: a T sliding into S."
+      }
+    },
+    {
+      "id": "shva",
+      "name": "Sheva",
+      "glyph": "◌ְ",
+      "kind": "vowel",
+      "note": "Israeli consonant clusters often suppress a written mobile sheva. Ashkenazi liturgical sheva can also be eh.",
+      "readings": {
+        "israeli": [
+          {
+            "when": "vocal",
+            "ipa": "[e̞]",
+            "transliteration": "e",
+            "description": "A steady eh, between the vowels of bed and day."
+          },
+          {
+            "when": "silent",
+            "ipa": "∅",
+            "transliteration": "∅",
+            "description": "Pass directly into the adjacent sound."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "vocal",
+            "ipa": "[e]",
+            "transliteration": "e",
+            "description": "A steady eh vowel, close to the first sound of day."
+          },
+          {
+            "when": "silent",
+            "ipa": "∅",
+            "transliteration": "∅",
+            "description": "Pass directly into the adjacent sound."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "vocal",
+            "ipa": "[ə]",
+            "transliteration": "e",
+            "description": "A brief uh sound, like the first vowel of about."
+          },
+          {
+            "when": "silent",
+            "ipa": "∅",
+            "transliteration": "∅",
+            "description": "Pass directly into the adjacent sound."
+          }
+        ]
+      },
+      "codepoints": [
+        "U+05B0"
+      ]
+    },
+    {
+      "id": "chataf-segol",
+      "name": "Hataf segol",
+      "glyph": "◌ֱ",
+      "kind": "vowel",
+      "note": "Use a short vowel.",
+      "readings": {
+        "israeli": [
+          {
+            "when": "reduced",
+            "ipa": "[e̞]",
+            "transliteration": "e",
+            "description": "A steady eh, between the vowels of bed and day."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "reduced",
+            "ipa": "[e]",
+            "transliteration": "e",
+            "description": "A steady eh vowel, close to the first sound of day."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "reduced",
+            "ipa": "[e]",
+            "transliteration": "e",
+            "description": "A steady eh vowel, close to the first sound of day."
+          }
+        ]
+      },
+      "codepoints": [
+        "U+05B1"
+      ]
+    },
+    {
+      "id": "chataf-patach",
+      "name": "Hataf patah",
+      "glyph": "◌ֲ",
+      "kind": "vowel",
+      "note": "Use a short vowel.",
+      "readings": {
+        "israeli": [
+          {
+            "when": "reduced",
+            "ipa": "[a]",
+            "transliteration": "a",
+            "description": "Open ah as in father."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "reduced",
+            "ipa": "[a]",
+            "transliteration": "a",
+            "description": "Open ah as in father."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "reduced",
+            "ipa": "[a]",
+            "transliteration": "a",
+            "description": "Open ah as in father."
+          }
+        ]
+      },
+      "codepoints": [
+        "U+05B2"
+      ]
+    },
+    {
+      "id": "chataf-kamatz",
+      "name": "Hataf kamatz",
+      "glyph": "◌ֳ",
+      "kind": "vowel",
+      "note": "Use a short rounded vowel.",
+      "readings": {
+        "israeli": [
+          {
+            "when": "reduced",
+            "ipa": "[o̞]",
+            "transliteration": "o",
+            "description": "A steady rounded oh, without the English glide."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "reduced",
+            "ipa": "[o]",
+            "transliteration": "o",
+            "description": "A steady rounded oh, without the English glide."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "reduced",
+            "ipa": "[ɔ]",
+            "transliteration": "o",
+            "description": "A rounded aw as in saw in accents that distinguish it from father."
+          }
+        ]
+      },
+      "codepoints": [
+        "U+05B3"
+      ]
+    },
+    {
+      "id": "chirik",
+      "name": "Hiriq",
+      "glyph": "◌ִ",
+      "kind": "vowel",
+      "note": "Written without or with a following yod. A following silent yod can spell the same vowel.",
+      "readings": {
+        "israeli": [
+          {
+            "when": "with or without vowel yod",
+            "ipa": "[i]",
+            "transliteration": "i",
+            "description": "ee as in see."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "with or without vowel yod",
+            "ipa": "[i]",
+            "transliteration": "i",
+            "description": "ee as in see."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "with or without vowel yod",
+            "ipa": "[i]",
+            "transliteration": "i",
+            "description": "ee as in see."
+          }
+        ]
+      },
+      "codepoints": [
+        "U+05B4"
+      ]
+    },
+    {
+      "id": "tzere",
+      "name": "Tsere",
+      "glyph": "◌ֵ",
+      "kind": "vowel",
+      "note": "A following yod is often a vowel letter. Some Israeli words with tsere-yod have ey. A following silent yod can also spell this vowel.",
+      "readings": {
+        "israeli": [
+          {
+            "when": "usual",
+            "ipa": "[e̞]",
+            "transliteration": "e",
+            "description": "A steady eh, between the vowels of bed and day."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "usual",
+            "ipa": "[e]",
+            "transliteration": "e",
+            "description": "A steady eh vowel, close to the first sound of day."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "usual",
+            "ipa": "[ej]",
+            "transliteration": "ey",
+            "description": "A glide from eh toward ee, like ay in day."
+          }
+        ]
+      },
+      "codepoints": [
+        "U+05B5"
+      ]
+    },
+    {
+      "id": "segol",
+      "name": "Segol",
+      "glyph": "◌ֶ",
+      "kind": "vowel",
+      "note": "",
+      "readings": {
+        "israeli": [
+          {
+            "when": "usual",
+            "ipa": "[e̞]",
+            "transliteration": "e",
+            "description": "A steady eh, between the vowels of bed and day."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "usual",
+            "ipa": "[e]",
+            "transliteration": "e",
+            "description": "A steady eh vowel, close to the first sound of day."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "usual",
+            "ipa": "[e]",
+            "transliteration": "e",
+            "description": "A steady eh vowel, close to the first sound of day."
+          }
+        ]
+      },
+      "codepoints": [
+        "U+05B6"
+      ]
+    },
+    {
+      "id": "patach",
+      "name": "Patah",
+      "glyph": "◌ַ",
+      "kind": "vowel",
+      "note": "In a furtive patah the vowel comes before the final guttural, as in the end of ruaḥ.",
+      "readings": {
+        "israeli": [
+          {
+            "when": "usual",
+            "ipa": "[a]",
+            "transliteration": "a",
+            "description": "Open ah as in father."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "usual",
+            "ipa": "[a]",
+            "transliteration": "a",
+            "description": "Open ah as in father."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "usual",
+            "ipa": "[a]",
+            "transliteration": "a",
+            "description": "Open ah as in father."
+          }
+        ]
+      },
+      "codepoints": [
+        "U+05B7"
+      ]
+    },
+    {
+      "id": "kamatz",
+      "name": "Kamatz gadol",
+      "glyph": "◌ָ",
+      "kind": "vowel",
+      "note": "A plain printed kamatz can also represent kamatz katan. A final silent he can follow this vowel.",
+      "readings": {
+        "israeli": [
+          {
+            "when": "usual",
+            "ipa": "[a]",
+            "transliteration": "a",
+            "description": "Open ah as in father."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "usual",
+            "ipa": "[a]",
+            "transliteration": "a",
+            "description": "Open ah as in father."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "usual",
+            "ipa": "[ɔ]",
+            "transliteration": "o",
+            "description": "A rounded aw as in saw in accents that distinguish it from father."
+          }
+        ]
+      },
+      "codepoints": [
+        "U+05B8"
+      ]
+    },
+    {
+      "id": "kamatz-katan",
+      "name": "Kamatz katan",
+      "glyph": "◌ׇ",
+      "kind": "vowel",
+      "note": "Often printed with ordinary kamatz. Read by the word and its grammatical form.",
+      "readings": {
+        "israeli": [
+          {
+            "when": "usual",
+            "ipa": "[o̞]",
+            "transliteration": "o",
+            "description": "A steady rounded oh, without the English glide."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "usual",
+            "ipa": "[o]",
+            "transliteration": "o",
+            "description": "A steady rounded oh, without the English glide."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "usual",
+            "ipa": "[ɔ]",
+            "transliteration": "o",
+            "description": "A rounded aw as in saw in accents that distinguish it from father."
+          }
+        ]
+      },
+      "codepoints": [
+        "U+05C7"
+      ]
+    },
+    {
+      "id": "cholam",
+      "name": "Holam",
+      "glyph": "◌ֹ",
+      "kind": "vowel",
+      "note": "The Ashkenazi column uses oy. Other established regional readings include ey and oh.",
+      "readings": {
+        "israeli": [
+          {
+            "when": "usual",
+            "ipa": "[o̞]",
+            "transliteration": "o",
+            "description": "A steady rounded oh, without the English glide."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "usual",
+            "ipa": "[o]",
+            "transliteration": "o",
+            "description": "A steady rounded oh, without the English glide."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "usual",
+            "ipa": "[ɔj]",
+            "transliteration": "oy",
+            "description": "oy as in boy."
+          }
+        ]
+      },
+      "codepoints": [
+        "U+05B9"
+      ]
+    },
+    {
+      "id": "cholam-male",
+      "name": "Holam male",
+      "glyph": "וֹ",
+      "kind": "vowel spelling",
+      "note": "The vav carries the vowel.",
+      "readings": {
+        "israeli": [
+          {
+            "when": "vowel vav",
+            "ipa": "[o̞]",
+            "transliteration": "o",
+            "description": "A steady rounded oh, without the English glide."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "vowel vav",
+            "ipa": "[o]",
+            "transliteration": "o",
+            "description": "A steady rounded oh, without the English glide."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "vowel vav",
+            "ipa": "[ɔj]",
+            "transliteration": "oy",
+            "description": "oy as in boy."
+          }
+        ]
+      },
+      "codepoints": [
+        "U+05D5",
+        "U+05B9"
+      ]
+    },
+    {
+      "id": "holam-haser-for-vav",
+      "name": "Holam haser for vav",
+      "glyph": "וֺ",
+      "kind": "vowel spelling",
+      "note": "U+05BA distinguishes a consonantal vav followed by holam. Add the v of the consonant before the vowel.",
+      "readings": {
+        "israeli": [
+          {
+            "when": "vowel after consonantal vav",
+            "ipa": "[o̞]",
+            "transliteration": "o",
+            "description": "A steady rounded oh, without the English glide."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "vowel after consonantal vav",
+            "ipa": "[o]",
+            "transliteration": "o",
+            "description": "A steady rounded oh, without the English glide."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "vowel after consonantal vav",
+            "ipa": "[ɔj]",
+            "transliteration": "oy",
+            "description": "oy as in boy."
+          }
+        ]
+      },
+      "codepoints": [
+        "U+05D5",
+        "U+05BA"
+      ]
+    },
+    {
+      "id": "kubutz",
+      "name": "Kubutz",
+      "glyph": "◌ֻ",
+      "kind": "vowel",
+      "note": "Three diagonal dots.",
+      "readings": {
+        "israeli": [
+          {
+            "when": "usual",
+            "ipa": "[u]",
+            "transliteration": "u",
+            "description": "oo as in food."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "usual",
+            "ipa": "[u]",
+            "transliteration": "u",
+            "description": "oo as in food."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "usual",
+            "ipa": "[u]",
+            "transliteration": "u",
+            "description": "oo as in food."
+          }
+        ]
+      },
+      "codepoints": [
+        "U+05BB"
+      ]
+    },
+    {
+      "id": "shuruk",
+      "name": "Shuruk",
+      "glyph": "וּ",
+      "kind": "vowel spelling",
+      "note": "The dot in vowel vav marks u. A dot in consonantal vav can instead be dagesh.",
+      "readings": {
+        "israeli": [
+          {
+            "when": "vowel vav",
+            "ipa": "[u]",
+            "transliteration": "u",
+            "description": "oo as in food."
+          }
+        ],
+        "sephardi": [
+          {
+            "when": "vowel vav",
+            "ipa": "[u]",
+            "transliteration": "u",
+            "description": "oo as in food."
+          }
+        ],
+        "ashkenazi": [
+          {
+            "when": "vowel vav",
+            "ipa": "[u]",
+            "transliteration": "u",
+            "description": "oo as in food."
+          }
+        ]
+      },
+      "codepoints": [
+        "U+05D5",
+        "U+05BC"
+      ]
+    }
+  ],
+  "sources": [
+    "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/22/36/14/30/2022361430/2022361430.pdf",
+    "https://jewishvirtuallibrary.org/pronunciations-of-hebrew",
+    "https://www.unicode.org/charts/PDF/U0590.pdf"
+  ],
+  "rights": "Editorial descriptions and arrangement. All Rights Reserved © 2026 John Khan."
+}

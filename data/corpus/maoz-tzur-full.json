@@ -1,0 +1,164 @@
+{
+  "id": "maoz-tzur",
+  "title": "Maoz Tzur",
+  "hebrewRights": "Traditional Hebrew hymn, public domain. Mordechai acrostic in stanzas 1–5. The attribution of stanza 6 is uncertain.",
+  "readingAndTranslationRights": "All Rights Reserved © 2026 John Khan.",
+  "stanzas": [
+    {
+      "number": 1,
+      "theme": "The house of prayer",
+      "lines": [
+        {
+          "he": "מָעוֹז צוּר יְשׁוּעָתִי לְךָ נָאֶה לְשַׁבֵּחַ",
+          "transliteration": "Ma'oz tsur yeshu'ati, lekha na'eh leshabe'akh.",
+          "english": "Stronghold, rock of my deliverance, you are worthy of praise."
+        },
+        {
+          "he": "תִּכּוֹן בֵּית תְּפִלָּתִי וְשָׁם תּוֹדָה נְזַבֵּחַ",
+          "transliteration": "Tikon beit tefilati, vesham todah nezabe'akh.",
+          "english": "Let my house of prayer stand firm, and there we will offer thanks."
+        },
+        {
+          "he": "לְעֵת תָּכִין מַטְבֵּחַ מִצָּר הַמְנַבֵּחַ",
+          "transliteration": "Le'et takhin matbe'akh, mitsar hamenabe'akh.",
+          "english": "When you bring down the enemy who bays at us,"
+        },
+        {
+          "he": "אָז אֶגְמֹר בְּשִׁיר מִזְמוֹר חֲנֻכַּת הַמִּזְבֵּחַ",
+          "transliteration": "Az egmor beshir mizmor, khanukat hamizbe'akh.",
+          "english": "then I will celebrate the altar’s dedication with a song of praise."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "theme": "The exodus from Egypt",
+      "lines": [
+        {
+          "he": "רָעוֹת שָׂבְעָה נַפְשִׁי בְּיָגוֹן כֹּחִי כָּלָה",
+          "transliteration": "Ra'ot sav'ah nafshi, beyagon kokhi kalah.",
+          "english": "My soul had its fill of troubles. Grief exhausted my strength."
+        },
+        {
+          "he": "חַיַּי מֵרְרוּ בְּקֹשִׁי בְּשִׁעְבּוּד מַלְכוּת עֶגְלָה",
+          "transliteration": "Khayai mereru vekoshi, beshibud malkhut eglah.",
+          "english": "They made my life bitter with hard labour in Egypt, the kingdom called a heifer."
+        },
+        {
+          "he": "וּבְיָדוֹ הַגְּדוֹלָה הוֹצִיא אֶת הַסְּגֻלָּה",
+          "transliteration": "Uveyado hagedolah, hotsi et hasegulah.",
+          "english": "With his mighty hand he brought out his treasured people."
+        },
+        {
+          "he": "חֵיל פַּרְעֹה וְכָל זַרְעוֹ יָרְדוּ כְאֶבֶן בִּמְצוּלָה",
+          "transliteration": "Kheil Par'oh vekhol zar'o, yardu khe'even bimtsulah.",
+          "english": "Pharaoh’s army and all his offspring sank like a stone into the depths."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "theme": "The Babylonian exile",
+      "lines": [
+        {
+          "he": "דְּבִיר קָדְשׁוֹ הֱבִיאַנִי וְגַם שָׁם לֹא שָׁקַטְתִּי",
+          "transliteration": "Devir kodsho hevi'ani, vegam sham lo shakat'ti.",
+          "english": "He brought me to his holy sanctuary, yet even there I found no rest."
+        },
+        {
+          "he": "וּבָא נוֹגֵשׂ וְהִגְלַנִי כִּי זָרִים עָבַדְתִּי",
+          "transliteration": "Uva noges vehiglani, ki zarim avadti.",
+          "english": "An oppressor came and exiled me because I had served foreign gods."
+        },
+        {
+          "he": "וְיֵין רַעַל מָסַכְתִּי כִּמְעַט שֶׁעָבַרְתִּי",
+          "transliteration": "Veyein ra'al masakhti, kim'at she'avarti.",
+          "english": "I mixed a cup of poisoned wine. I nearly perished."
+        },
+        {
+          "he": "קֵץ בָּבֶל זְרֻבָּבֶל לְקֵץ שִׁבְעִים נוֹשָׁעְתִּי",
+          "transliteration": "Kets Bavel, Zerubavel, lekets shiv'im nosha'ti.",
+          "english": "Babylon came to an end. In Zerubbabel’s time, after seventy years, I was delivered."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "theme": "The deliverance of Purim",
+      "lines": [
+        {
+          "he": "כְּרוֹת קוֹמַת בְּרוֹשׁ בִּקֵּשׁ אֲגָגִי בֶּן הַמְּדָתָא",
+          "transliteration": "Kerot komat berosh bikesh, Agagi ben Hamedata.",
+          "english": "The Agagite, son of Hammedatha, sought to fell the towering cypress."
+        },
+        {
+          "he": "וְנִהְיְתָה לוֹ לְפַח וּלְמוֹקֵשׁ וְגַאֲוָתוֹ נִשְׁבָּתָה",
+          "transliteration": "Venihyetah lo lefakh ulemokesh, vega'avato nishbatah.",
+          "english": "His plan became his own snare, and his pride came to an end."
+        },
+        {
+          "he": "רֹאשׁ יְמִינִי נִשֵּׂאתָ וְאוֹיֵב שְׁמוֹ מָחִיתָ",
+          "transliteration": "Rosh yemini niseta, ve'oyev shemo makhita.",
+          "english": "You raised up the Benjaminite and erased his enemy’s name."
+        },
+        {
+          "he": "רֹב בָּנָיו וְקִנְיָנָיו עַל הָעֵץ תָּלִיתָ",
+          "transliteration": "Rov banav vekinyanav, al ha'ets talita.",
+          "english": "His many sons and his possessions you hung upon the tree."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "theme": "The lights of Hanukkah",
+      "lines": [
+        {
+          "he": "יְוָנִים נִקְבְּצוּ עָלַי אֲזַי בִּימֵי חַשְׁמַנִּים",
+          "transliteration": "Yevanim nikbetsu alai, azai bimei Khashmanim.",
+          "english": "The Greeks gathered against me in the days of the Hasmoneans."
+        },
+        {
+          "he": "וּפָרְצוּ חוֹמוֹת מִגְדָּלַי וְטִמְּאוּ כָּל הַשְּׁמָנִים",
+          "transliteration": "Ufartsu khomot migdalai, vetim'u kol hashemanim.",
+          "english": "They broke through the walls of my towers and defiled all the oils."
+        },
+        {
+          "he": "וּמִנּוֹתַר קַנְקַנִּים נַעֲשָׂה נֵס לַשּׁוֹשַׁנִּים",
+          "transliteration": "Uminotar kankanim, na'asah nes lashoshanim.",
+          "english": "With what remained in the jars, a miracle was done for the people called lilies."
+        },
+        {
+          "he": "בְּנֵי בִינָה יְמֵי שְׁמוֹנָה קָבְעוּ שִׁיר וּרְנָנִים",
+          "transliteration": "Benei vinah, yemei shemonah, kav'u shir urenanim.",
+          "english": "The wise set aside eight days for song and rejoicing."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "theme": "A plea for deliverance",
+      "lines": [
+        {
+          "he": "חֲשֹׂף זְרוֹעַ קָדְשֶׁךָ וְקָרֵב קֵץ הַיְשׁוּעָה",
+          "transliteration": "Khasof zero'a kodshekha, vekarev kets hayeshu'ah.",
+          "english": "Bare your holy arm and bring the time of deliverance near."
+        },
+        {
+          "he": "נְקֹם נִקְמַת דַּם עֲבָדֶיךָ מֵאֻמָּה הָרְשָׁעָה",
+          "transliteration": "Nekom nikmat dam avadekha, me'umah haresha'ah.",
+          "english": "Avenge the blood of your servants upon the wicked nation."
+        },
+        {
+          "he": "כִּי אָרְכָה לָנוּ הַשָּׁעָה וְאֵין קֵץ לִימֵי הָרָעָה",
+          "transliteration": "Ki arkhah lanu hasha'ah, ve'ein kets limei hara'ah.",
+          "english": "Our waiting has grown long, and these days of hardship have no end."
+        },
+        {
+          "he": "דְּחֵה אַדְמוֹן בְּצֵל צַלְמוֹן הָקֵם לָנוּ רוֹעִים שִׁבְעָה",
+          "transliteration": "Dekheh Admon betsel Tsalmon, hakem lanu ro'im shiv'ah.",
+          "english": "Drive the ruddy foe into shadow. Raise up seven shepherds for us."
+        }
+      ]
+    }
+  ]
+}

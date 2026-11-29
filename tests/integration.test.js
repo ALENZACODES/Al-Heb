@@ -175,9 +175,9 @@ test('Tetragrammaton lines/words are stored with the spoken substitute (Adonai) 
   assert.equal(e.text, 'אֲדֹנָי');
 });
 test('shell audio: honest status text for tts, file and refusal; manifest summary', () => {
-  assert.match(describeResult({ source: 'tts-fallback', tradition: 'israeli' }).text, /text-to-speech voice, not a recording/);
-  assert.match(describeResult({ source: 'tts-fallback', tradition: 'sephardi', mismatch: true }).text, /reads Israeli pronunciation, not Sephardi/);
-  assert.match(describeResult({ source: 'file', voice: 'f', tradition: 'israeli', entryStatus: 'recorded' }).text, /Recorded by a human reader \(woman, Israeli\)/);
+  assert.match(describeResult({ source: 'tts-fallback', tradition: 'israeli' }).text, /Your device chooses the voice/);
+  assert.match(describeResult({ source: 'tts-fallback', tradition: 'sephardi', mismatch: true }).text, /uses Israeli pronunciation while you follow the Sephardi reading/);
+  assert.match(describeResult({ source: 'file', voice: 'f', tradition: 'israeli', entryStatus: 'recorded' }).text, /Recorded by a human reader · Israeli reading shown · Woman \(Noa\)/);
   assert.match(describeResult({ source: 'none', reason: 'no-hebrew-browser-voice' }).text, /no Hebrew voice/);
   const s = summarizeManifest(manifest); assert.equal(s.recorded, 0); assert.equal(s.tts, manifest.filter((e) => e.status === 'tts' || e.status === 'synthetic-unreviewed').length); assert.ok(manifest.every((e) => e.status !== 'recorded')); assert.equal(s.total, manifest.length);
 });

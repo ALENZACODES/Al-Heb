@@ -45,7 +45,7 @@ test('S-11: a held clip never plays; the plan falls to the device voice (or noth
   const s = a.status('syllable', 'bet-u');
   assert.equal(s.source, 'tts-fallback'); assert.equal(s.held, true); assert.equal(s.heldPath, 'audio/f/israeli/syllable/bet-u.mp3');
   assert.equal(audioAccess(a, 'syllable', 'bet-u').label, HELD_DEVICE);
-  assert.match(describeResult(s).text, /held for review, so your device's Hebrew voice reads it instead/);
+  assert.match(describeResult(s).text, /clip is held for review\. Your device’s Hebrew voice reads the words/);
   assert.match(playbackLine({ type: 'playing', held: true }).text, /held for review/);
   const quiet = createAudio({ settings: { voice: 'f', congregation: 'israeli' }, manifest, AudioCtor: class {}, speech: null, held: ['audio/f/israeli/syllable/bet-u.mp3'] });
   const q = quiet.status('syllable', 'bet-u');

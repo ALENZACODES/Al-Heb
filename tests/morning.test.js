@@ -94,20 +94,20 @@ test("QA walk: Friday 23:00 streak 6 -> Saturday frozen (observant) -> Sunday co
   const strip = d.model.strip().map((x) => x.state);
   assert.equal(strip.at(-1), "done"); assert.equal(strip.at(-2), "frozen");
 });
-test("QA walk with observant mode OFF: the same Saturday breaks the streak (the freeze, not a bug, saved it)", () => {
+test("QA walk with observant mode OFF: the same Saturday rests all the same (28 Nov 2026 rule: Shabbat is a rest day for everyone)", () => {
   const d = device({ record: v2({ count: 6, best: 6, last: iso(...FRI) }), prefs: { observant: false } });
   d.open(at(...SUN, 8, 0));
   const before = d.shown(at(...SUN, 8, 0));
-  assert.equal(before.count, 0); assert.equal(before.broken, true); assert.equal(before.best, 6); // longest kept
+  assert.equal(before.count, 6); assert.equal(before.broken, false); assert.equal(before.best, 6);
   d.study(at(...SUN, 8, 0), 300);
-  assert.equal(d.shown(at(...SUN, 9, 0)).count, 1);
-  assert.equal(d.shown(at(...SUN, 9, 0)).best, 6);
+  assert.equal(d.shown(at(...SUN, 9, 0)).count, 7);
+  assert.equal(d.shown(at(...SUN, 9, 0)).best, 7);
 });
-test("opt-in freeze for non-observant users works; observant can switch freeze off", () => {
+test("the old freeze setting is no longer read: on or off, observant or not, Shabbat never breaks a streak", () => {
   const a = device({ record: v2({ count: 6, best: 6, last: iso(...FRI) }), prefs: { observant: false, freeze: true } });
   a.open(at(...SUN, 8)); assert.equal(a.shown(at(...SUN, 8)).count, 6);
   const b = device({ record: v2({ count: 6, best: 6, last: iso(...FRI) }), prefs: { observant: true, freeze: false } });
-  b.open(at(...SUN, 8)); assert.equal(b.shown(at(...SUN, 8)).count, 0);
+  b.open(at(...SUN, 8)); assert.equal(b.shown(at(...SUN, 8)).count, 6);
 });
 test("a missed weekday still breaks the streak even in observant mode", () => {
   const d = device({ record: v2({ count: 6, best: 6, last: iso(2026, 11, 9) }), prefs: { observant: true } }); // Monday

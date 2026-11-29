@@ -78,7 +78,7 @@ export function weeklySummary(s, now) {
 /** One plain sentence per fact, the wording the screen uses. */
 export function weeklySentences(w) {
   const n = (k, one, many) => `${k} ${k === 1 ? one : many}`;
-  const rest = w.rest.total ? `${n(w.rest.total, 'rest day', 'rest days')} honored (${[w.rest.shabbat && `${w.rest.shabbat} Shabbat`, w.rest.yomtov && `${w.rest.yomtov} Yom Tov`, w.rest.declared && `${w.rest.declared} you declared`].filter(Boolean).join(', ')})` : w.rest.studied ? `${n(w.rest.studied, 'rest day', 'rest days')} this week, and you studied anyway: it counted` : 'no rest days in this week';
+  const rest = w.rest.total ? `${n(w.rest.total, 'rest day', 'rest days')} honored (${[w.rest.shabbat && `${w.rest.shabbat} Shabbat`, w.rest.yomtov && `${w.rest.yomtov} Yom Tov`, w.rest.declared && `${w.rest.declared} you declared`].filter(Boolean).join(', ')})` : 'no rest days in this week';
   return {
     minutes: `At least ${n(w.minutesAtLeast, 'minute', 'minutes')} engaged`,
     days: `${w.engagedDays} of 7 days counted for your streak (5 minutes of study, or a passed lesson)`,

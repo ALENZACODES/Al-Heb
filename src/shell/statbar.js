@@ -21,7 +21,7 @@ export function statModel({ streak = null, dailyGoal = null, now = Date.now() } 
   // Each spoken name starts with the number the chip shows (WCAG 2.5.3 label in name): "0" -> "0-day streak...", "3/10" -> "3/10 minutes today...".
   const streakLabel = count === 0 ? `${streakText(0)}. Study 5 minutes today to start one.`
     : `${streakText(count)}${lit ? ', today counts' : p.restToday ? ', today is a rest day' : '. Study 5 minutes today to keep it'}.`;
-  const goalLabel = `${mg.short} minutes today${met ? ', daily goal met' : ''}.`;
+  const goalLabel = p.restToday ? `${mg.short} minutes today. Today is a rest day: minutes are not counted.` : `${mg.short} minutes today${met ? ', daily goal met' : ''}.`;
   return { count, lit, rest: p.restToday, todayMin, goalMin, pct, met, streakLabel, goalLabel };
 }
 /** Gems and hearts for the same bar (retention.v1). Shown once the learner has earned something, never in calm mode. */

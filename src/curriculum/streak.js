@@ -85,7 +85,12 @@ export function normalizeRecord(raw) {
 /** The record to store (migrates a v1 record: keeps count/best/last, adds v:2). */
 export const toStored = (rec) => ({ ...rec, v: STREAK_V });
 
-const isFrozen = (rec, iso, extra) => (rec.freeze && isRestDay(iso, rec.mode)) || rec.frozenDates.includes(iso) || !!(extra && extra.has && extra.has(iso));
+// THE rule (decided 28 Nov 2026, review 5): Shabbat and Yom Tov are rest days for everyone. A rest day never breaks a streak, is
+// never a study day, and no XP or quests are counted on it. It used to depend on a per-learner "freeze" setting, so one screen
+// said "today counts" on a Saturday while another said "a rest day". The setting is no longer read anywhere.
+const isFrozen = (rec, iso, extra) => isRestDay(iso, rec.mode) || rec.frozenDates.includes(iso) || !!(extra && extra.has && extra.has(iso));
+/** True when the streak record treats `iso` as a rest day: Shabbat, Yom Tov, or a day the learner declared. */
+export const isFrozenDay = (raw, iso, extraRest) => isFrozen(normalizeRecord(raw), iso, extraRest instanceof Set ? extraRest : extraRest ? new Set(extraRest) : null);
 
 /**
  * Where the streak stands at `now`, without changing anything.
@@ -118,7 +123,7 @@ export function projectStreak(raw, now, extraRest) {
 export function rollover(raw, now, extraRest) {
   const rec = normalizeRecord(raw), today = dayKey(now);
   const out = { ...rec };
-  if (rec.last && rec.freeze) {
+  if (rec.last) {
     const gap = dayNum(today) - dayNum(rec.last);
     const add = [];
     for (let i = 1; i < Math.min(gap, 400); i++) { const d = addDaysISO(rec.last, i); if (isFrozen(rec, d, extraRest ? new Set(extraRest) : null)) add.push(d); }
@@ -171,11 +176,11 @@ export function weekStrip(raw, now, extraRest) {
   const out = [];
   for (let i = 6; i >= 0; i--) {
     const d = addDaysISO(today, -i);
-    const done = rec.doneDates.includes(d) || (rec.v === undefined && rec.last && dayNum(d) <= dayNum(rec.last) && dayNum(d) > dayNum(rec.last) - rec.count && d <= today);
+    // A Shabbat or festival day is shown as a rest day even in an old record that once counted it as studied: one rule on every screen.
+    const done = !isRestDay(d, rec.mode) && (rec.doneDates.includes(d) || (rec.v === undefined && rec.last && dayNum(d) <= dayNum(rec.last) && dayNum(d) > dayNum(rec.last) - rec.count && d <= today));
     const frozen = !done && isFrozen(rec, d, extra);
     out.push({ date: d, weekday: weekday(parseISO(d)), state: done ? "done" : frozen ? "frozen" : d === today ? "today" : "open", restKind: frozen ? restKind(d, rec.mode) : null,
-      // a rest day the learner studied on anyway: it counts as studied, and screens can still say it was a rest day
-      studiedOnRest: done && isRestDay(d, rec.mode) ? (restKind(d, rec.mode) || 'rest') : null });
+      studiedOnRest: null }); // kept for older callers: a rest day is never a studied day now
   }
   return out;
 }

@@ -111,7 +111,7 @@ test('copy: Title Case title, no outside-tool wording, the spelling caveat is sa
   const V = await import('../src/bridge/bridge.view.js');
   assert.equal(V.TITLE, 'Reading Without Vowels');
   const src = readFileSync(new URL('src/bridge/bridge.view.js', root), 'utf8') + readFileSync(new URL('src/bridge/model.js', root), 'utf8');
-  assert.ok(!new RegExp('\\b(' + ['AI','G'+'PT','Cla'+'ude','L'+'LM','machine learning'].join('|') + ')\\b').test(src));
+  assert.ok(!/\b(AI|GPT|\u0043laude|LLM|machine learning)\b/.test(src));
   assert.match(B.SPELLING_NOTE, /does not add letters/);
 });
 

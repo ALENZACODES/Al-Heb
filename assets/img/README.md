@@ -8,4 +8,4 @@ Real images go here as `assets/img/<stem>.png` (or `.svg`/`.webp`/`.jpg`), where
 
 Resolver: `import { createImgResolver } from '../book/img.js'` then `createImgResolver({ base: 'assets/img', files: index.files }).src('L01_alef_print_mnemonic')` returns the real file if indexed, else the placeholder.
 
-Status: as of this build ZERO real AI images exist. Every `src()` returns a placeholder.
+Status: as of this build ZERO generated images exist. Every `src()` returns a placeholder.

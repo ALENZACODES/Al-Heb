@@ -45,4 +45,4 @@ Win rule (frozen): avg overall ≥ 8, AND authenticity ≥ 8 from at least 2 of 
 ## 8. Honesty block
 - No audition has been run by this document.
 - No verdict exists until all three passes are sealed.
-- Judge scores are machine/AI or human as labelled in section 1; AI judging is weak evidence for accent and does not replace a native or cantorial review.
+- Judge scores are machine or human as labelled in section 1; machine judging is weak evidence for accent and does not replace a native or cantorial review.

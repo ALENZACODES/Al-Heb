@@ -17,7 +17,7 @@ RESULTS = HUB / "tradition-styles-results.json"
 OUT = HUB / "tradition-aware-stt.json"
 LEDGER = HUB / "tradition-styles-spend.json"
 REPORT = HUB / "TRADITION-STYLES-TEST-2026-11-10.md"
-FAILS = HUB / ("cl" + "aude-lanes") / ("STYLES-FAILS-FOR-" + "CL" + "AUDE.md")
+FAILS = HUB / "review-lanes" / "STYLES-FAILS-FOR-REVIEW.md"
 BUDGET = 5.0
 CAP = {"sephardi": 1.33, "ashkenazi": 1.15}
 

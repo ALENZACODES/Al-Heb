@@ -2,7 +2,7 @@
 """Google Cloud TTS→STT, translation, and reverse-translation checks for Practical items.
 
 Never voices the divine Name. Does not invent Hebrew. Spend cap US$15.
-Writes results, the review table, and the fails packet.
+Writes results, the review table, and the review fail packet.
 """
 from __future__ import annotations
 
@@ -25,7 +25,7 @@ LEDGER_NONQA = SHARED / "ai-studio-2026-11-06" / "non-qa-spend-ledger.json"
 LEDGER_RUN = SHARED / "overnight-2026-11-10" / "practical-gcloud-spend.json"
 OUT_JSON = ROOT / "data/curriculum/practical/gcloud-results.json"
 OUT_MD = ROOT / "docs/review/PRACTICAL-GCLOUD-TEST-2026-11-10.md"
-OUT_FAILS = SHARED / "overnight-2026-11-10" / ("cl" + "aude-lanes") / ("PRACTICAL-FAILS-FOR-" + "CL" + "AUDE.md")
+OUT_FAILS = SHARED / "overnight-2026-11-10" / "review-lanes" / "PRACTICAL-FAILS-FOR-REVIEW.md"
 CHECKPOINT = ROOT / "data/curriculum/practical/_gcloud-checkpoint.json"
 
 BUDGET_USD = 15.0
@@ -640,7 +640,7 @@ def write_outputs(items, results_by_key, checkpoint, stt_note=""):
         "(2) Hebrew→English meaning matches the stored gloss;",
         "(3) English→Hebrew matches the source after nikkud is stripped, or a Vertex judge agrees the meaning is the same.",
         "Glosses that only failed because they drifted from the lesson or phrasebook source were restored from that source and re-checked.",
-        "Items that still fail are hidden from the Practical UI and listed in the fails packet.",
+        "Items that still fail are hidden from the Practical UI and listed for review in `PRACTICAL-FAILS-FOR-REVIEW.md`.",
         "",
         "| unit | id | Hebrew | gloss | STT | WER | HE→EN | EN→HE | result | why |",
         "|---|---|---|---|---|---:|---|---|---|---|",
@@ -664,7 +664,7 @@ def write_outputs(items, results_by_key, checkpoint, stt_note=""):
         )
     OUT_MD.write_text("\n".join(lines) + "\n")
 
-    # Fail packet, grouped by cause
+    # Review packet, grouped by cause
     try:
         import importlib.util
         helper = ROOT / "tools/curriculum/write_practical_fails.py"
@@ -672,7 +672,7 @@ def write_outputs(items, results_by_key, checkpoint, stt_note=""):
         mod = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(mod)
         dest, summary = mod.write_grouped(rows, {"pass": n_pass, "fail": n_fail, "blocked_divine_name": n_blocked}, checkpoint.get("spent_usd"), dest=OUT_FAILS)
-        also = Path("/workspace/shared/al-heb/overnight-2026-11-10") / ("PRACTICAL-FAILS-FOR-" + "CL" + "AUDE.md")
+        also = Path("/workspace/shared/al-heb/overnight-2026-11-10/PRACTICAL-FAILS-FOR-REVIEW.md")
         also.write_text(dest.read_text())
         print(f"grouped fails {summary} -> {dest} and {also}", file=sys.stderr)
     except Exception as e:
@@ -680,7 +680,7 @@ def write_outputs(items, results_by_key, checkpoint, stt_note=""):
         print(json.dumps({
         "pass": n_pass, "fail": n_fail, "blocked": n_blocked,
         "spent_usd": checkpoint.get("spent_usd"),
-        "out": str(OUT_JSON), "fails_packet": str(OUT_FAILS),
+        "out": str(OUT_JSON), "fails_for_review": str(OUT_FAILS),
     }, ensure_ascii=False))
 
 

@@ -4,7 +4,7 @@ Status: DRAFT. The 764 pose SVGs under `docs/drafts/animation-poses/` have not b
 
 ## The contract (short form)
 
-Full text: `docs/drafts/SUPER-COMMAND-ANIMATIONS-6H.md`.
+The rules are enforced by `tools/anim/check_poses.mjs`.
 
 - 142 items in 8 batch folders (`batch-001` .. `batch-008`, 100 files each, last one 64), each with a `batch-NNN.json` record, plus `state.json`.
 - Letters (27 items, 7 poses): times 0, 400, 800, 1300, 1800, 2200, 2600 ms; k6 eases out, the rest ease in and out; k7 equals k5 and is the still frame.

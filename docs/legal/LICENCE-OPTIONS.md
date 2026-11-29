@@ -50,7 +50,7 @@ Audio: 87 synthetic word clips from an outside generator are in the repo as of 2
 
 | Option | Notes |
 |---|---|
-| Human voices under a signed total buyout (term sheet: `docs/voices/buyout-contract-terms.md`) | Cleanest for a sale; the sheet excludes cloning and AI training unless priced separately; needs counsel in the talent's jurisdiction |
+| Human voices under a signed total buyout (term sheet: `docs/voices/buyout-contract-terms.md`) | Cleanest for a sale; the sheet excludes cloning and voice-model training unless priced separately; needs counsel in the talent's jurisdiction |
 | Synthetic speech | Obtain the provider's redistribution and commercial terms in writing first (not found) |
 | Donated recordings | Use a signed rights grant (`docs/voices/donor-rights-grant.md`); a lawyer should confirm it is enough for a sale |
 

@@ -33,7 +33,7 @@ def main(out_root):
     r7 = os.path.join(HERE, 'round7-candidates.json')
     for c in (json.load(open(r7)) if os.path.exists(r7) else []):
         if c['orig'] in base:
-            src = os.path.join('/home/claude/work/r7', c['file'])
+            src = os.path.join(os.path.expanduser('~/work/r7'), c['file'])
             os.makedirs(os.path.join(out_root, os.path.dirname(c['file'])), exist_ok=True)
             shutil.copy(src, os.path.join(out_root, c['file']))
             o = dict(base[c['orig']]); o.update({'file': c['file'], 'orig': c['orig'], 'take': 'r7', 'branch': c['branch']})

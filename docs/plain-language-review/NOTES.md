@@ -7,7 +7,7 @@ Rules for every rewrite:
 - Short, plain sentences. One idea per sentence where you can.
 - Common words. Literal labels (a button says what it does).
 - Do not add warmth, personality, jokes, or contractions for their own sake.
-- Still remove AI tells (not-X-but-Y, staged openers, repeated closers, sales phrasing, em-dash habit, over-titled names).
+- Still remove formula tells (not-X-but-Y, staged openers, repeated closers, sales phrasing, em-dash habit, over-titled names).
 - Still rewrite close-paraphrase synagogue passages. Keep facts and citations.
 - Keep Hebrew, transliterations, teaching facts, keys and ids unchanged.
 - Keep the library Title Case gate passing. Do not weaken tests.
@@ -22,7 +22,7 @@ Reviewed: 9 November 2026, America/Toronto
 Review tree: `/workspace/aleph-human-review/repo` (detached worktree of `origin/main`, do not commit or push from this tree)  
 Commit: `e074ceae005a372cc20674ab7004db727707c1d5` (9 November 2026, 17:13 America/Toronto)  
 Message: "Word takes workflow: push the takes in batches of 300"  
-Guide: Wikipedia [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing). That is the checklist used below.
+Guide: a public checklist of the signs of formulaic writing. That is the checklist used below.
 
 ## Why this branch
 
@@ -35,7 +35,7 @@ The two local clones named in the brief are older side branches and should be le
 
 Remote fetch is configured only for `main` (`+refs/heads/main:refs/remotes/origin/main`). A `git fetch --prune origin` was run against remotes; `ls-remote` was used to confirm other branch tips without checking them out.
 
-## Checklist used (humanizer / Wikipedia)
+## Checklist used 
 
 Act on a single sighting of the first five. Weaker patterns need company.
 
@@ -50,7 +50,7 @@ Act on a single sighting of the first five. Weaker patterns need company.
 9. Stacked qualifiers (weak alone)
 10. Hyphenated pairs after the noun (weak alone)
 11. Passive voice with a missing subject (weak alone)
-12. Overused AI words: delve, journey, seamless, unlock, elevate, empower, tapestry, testament, landscape, vibrant, pivotal, robust, enhance, foster, underscore, showcase, intricate, moreover, furthermore, crucial, …
+12. Overused stock words: delve, journey, seamless, unlock, elevate, empower, tapestry, testament, landscape, vibrant, pivotal, robust, enhance, foster, underscore, showcase, intricate, moreover, furthermore, crucial, …
 13. Inflated significance ("marking a pivotal moment", "a new chapter opened")
 14. Vague connection ("associated with", "linked to") without saying how
 15. Shallow -ing riders (highlighting, symbolizing, reflecting, showcasing)
@@ -60,7 +60,7 @@ Act on a single sighting of the first five. Weaker patterns need company.
 19. Bold labels as decoration
 20. Title-case headings, emoji bullets, decorative arrows
 21. Curly quotation marks (weak alone)
-22. Chatbot residue ("Great question!", "I hope this helps", "Would you like…?" in the writer's voice)
+22. Canned-reply residue ("Great question!", "I hope this helps", "Would you like…?" in the writer's voice)
 23. Knowledge-limit disclaimers
 24. Heading restated in the first sentence
 25. Writing about the document instead of the subject
@@ -74,13 +74,13 @@ House voice for rewrites: plain, warm, contracted where it fits, varied sentence
 |---|---|---|
 | Automated string extraction, all JSON/JS including the 5,000-word dictionary | 374,756 | Saved as `inventory-raw-all-strings.csv`. Not a useful review set. |
 | Focused user-facing inventory (UI, lessons, articles, synagogue stories, games, first-day, onboarding, awards, legal pages, festivals, letter stories, README, manifest, index, offline) | 31,171 strings in 559 files | `inventory.csv` |
-| Automated AI-marker flags in that focused set | 341 | Many are false positives (literal "journey"/"unlock"/"harness", Title Case required by tests, game Title Case, typographic dashes in labels). See `flagged-user-facing.csv`. |
+| Automated stock-phrase flags in that focused set | 341 | Many are false positives (literal "journey"/"unlock"/"harness", Title Case required by tests, game Title Case, typographic dashes in labels). See `flagged-user-facing.csv`. |
 | Strings a person should actually change | about 90–120 | Concentrated in synagogue write-ups, game titles, a handful of library sentences, chrome consistency (Aleph vs ALEF), repeated Awards closers, and dash-heavy UI labels. |
 | Plagiarism searches | 12 distinctive passages, plus the 12 library articles scanned for unique phrases | **5 close-paraphrase hits**, all in `data/synagogues/canada.json`, each already citing the source. No exact-phrase hits in the library articles, About page, or README. **Not exhaustive.** |
 
 No CAIA, CQF, CU Boulder, or Brown University wording turned up in text files. Toronto already appears correctly (synagogue city names, `America/Toronto` on the certificate).
 
-This repo has already had a plain-language pass (see `docs/review/COPY-AUDIT.md`, 4 November 2026) and a ten-check gate on library articles (`tools/content/check-articles.mjs`). A lot of the learner chrome is already unusually honest and concrete. The remaining AI tell is not "this whole app reads like a chatbot." It is a smaller set of leftover patterns, plus synagogue pages that still follow their sources too closely.
+This repo has already had a plain-language pass (see `docs/review/COPY-AUDIT.md`, 4 November 2026) and a ten-check gate on library articles (`tools/content/check-articles.mjs`). A lot of the learner chrome is already unusually honest and concrete. The remaining tell is not "this whole app reads like a chatbot." It is a smaller set of leftover patterns, plus synagogue pages that still follow their sources too closely.
 
 ---
 
@@ -187,7 +187,7 @@ Do not add new stock words. Do not invent historical claims. Keep citations.
 
 ### A10. Synagogue pages (`data/synagogues/canada.json`) — highest priority
 
-Twenty-seven congregation write-ups. They are sourced (good) but several openers still track the source sentence-for-sentence, and a few use brochure or AI openers ("A new chapter in … opened", "The story begins with", "in the heart of downtown", "standard-bearer", "served as").
+Twenty-seven congregation write-ups. They are sourced (good) but several openers still track the source sentence-for-sentence, and a few use brochure or formula openers ("A new chapter in … opened", "The story begins with", "in the heart of downtown", "standard-bearer", "served as").
 
 This is also the plagiarism hotspot. See section D. Rewrite every story in your own word order. Keep names, dates, addresses, and numbers. Keep the `sources` lists. Do not drop a fact to dodge a phrase; change the sentence.
 
@@ -221,7 +221,7 @@ Short tags are mostly fine ("Hear a letter, tap it before it hides"). The game *
 | | `Typewriter Conveyor Belt` | Fine-ish; still long. | `Typewriter Belt` or keep. |
 | | `The Israeli Flea Market Barter` | Brochure. | `Flea Market` or `Shuk Barter` |
 | | `Submarine Sonar Vowels` | Fine if you like the joke. | Optional `Sonar Vowels` |
-| | `Hebrew Rhyme Laboratory` | "Laboratory" is a common AI game name. | `Rhyme Lab` |
+| | `Hebrew Rhyme Laboratory` | "Laboratory" is an overused game name. | `Rhyme Lab` |
 | | `Cipher Decryption Grid` | Two words for the same idea. | `Cipher Grid` |
 | | `The Karaoke Beat Matcher` | | `Karaoke Beat` |
 | | `The Museum Curator` | Fine. | Optional keep. |
@@ -232,7 +232,7 @@ If tests or art keys look up the old titles, update the tests and any visible he
 
 ### A12. Letter memory stories (`data/letters/memory-chain.json`)
 
-The stories are short mnemonics ("A bungalow with a ball inside: B! Bayit is a house."). That formula repeats 27 times (uniform rhythm, §7 at set scale). They do not read like chatbot essays. Do not flatten the teaching hook.
+The stories are short mnemonics ("A bungalow with a ball inside: B! Bayit is a house."). That formula repeats 27 times (uniform rhythm, §7 at set scale). They do not read like formula essays. Do not flatten the teaching hook.
 
 Optional light variation: keep the hook word and the Hebrew example, but don't force every story into `Sound! Word is meaning.` A few can be one calm sentence. Do not change the sound facts or the example words. Tradition-specific transliterations (`bayis`, `cholov`, etc.) stay.
 
@@ -250,11 +250,11 @@ Reflection prompts in `prompts.json` should be read for §3/§4 ("What really ma
 
 Chrome in these areas was recently rewritten in `main` and is mostly plain. Watch for leftover preview-banner legalese on learner pages (a prior commit moved draft notes to About, Terms, and Credits). Do not put review-status jargon back on learner screens.
 
-Rimon the mascot (`src/shell/rimon-speech.js`) shouts in all caps (`GREAT JOB!`, `YOU ARE AWESOME!`). That is arcade pep, not essay prose. Leave it unless John wants a quieter mascot. Do not replace it with "You're doing an amazing job on your learning journey."
+Rimon the mascot (`src/shell/rimon-speech.js`) shouts in all caps (`GREAT JOB!`, `YOU ARE AWESOME!`). That is arcade pep, not formula prose. Leave it unless John wants a quieter mascot. Do not replace it with "You're doing an amazing job on your learning journey."
 
 ### A15. README and other public repo docs
 
-`README.md` is a private-repo status document, already packed with specific counts and hedges. It is not chatbot fluff. Light issues only:
+`README.md` is a private-repo status document, already packed with specific counts and hedges. It is not filler. Light issues only:
 
 | Location | Current | Issue | Suggested rewrite |
 |---|---|---|---|
@@ -276,7 +276,7 @@ Already in good shape from the November audit. Only small consistency items:
 | Location | Current | Issue | Suggested rewrite |
 |---|---|---|---|
 | `src/shell/i18n.js` `nav.vocab` | `Dictionary — 5,000 words` | Em dash. | `Dictionary (5,000 words)` |
-| `nav.israel` | `Sound like a local` | Slightly salesy, but it is a clear promise and not a stock AI phrase. Optional. | `Everyday Hebrew in Israel` |
+| `nav.israel` | `Sound like a local` | Slightly salesy, but it is a clear promise and not a stock phrase. Optional. | `Everyday Hebrew in Israel` |
 | `nav.roles` / `nav.soundgap` / `nav.fade` / `nav.ladder` / `nav.dottile` / `nav.syllablechips` | Internal widget names | Still unclear to a newcomer (already marked "decide" in COPY-AUDIT). | Prefer a verb: `Practice sounds English doesn't have` for Sound gap, etc. Confirm with John before a mass rename; tests and search index these labels. |
 | Book player | `▶ Listen — Noa` / `Listen — Ari` | Dash. | `Listen (Noa)` |
 | Books shelf | `Start here — …` | Dash. | `Start here: …` |
@@ -291,7 +291,7 @@ Do not invent new exclamation-heavy CTAs ("Unlock your potential", "Start your j
 
 Covered above in A8–A13. Priority order for the edits:
 
-1. Rewrite `data/synagogues/canada.json` stories (plagiarism + sales/AI openers).
+1. Rewrite `data/synagogues/canada.json` stories (plagiarism + sales/formula openers).
 2. Library article sentences listed in A9 (and heading policy decision).
 3. Game titles in A11.
 4. Chrome consistency (Aleph spelling, dashes, Awards repeated closer, on-ramp closer).
@@ -357,7 +357,7 @@ False friends the automated scan over-counted (do not "fix" these unless the Eng
 - Full English of Torah, siddur, and JPS 1917 (quoted source text).
 - Every intermediate lesson JSON (`data/curriculum/lessons-intermediate/`) beyond titles, goals, and a sample.
 - Internal docs under `docs/` other than noting they exist (COPY-AUDIT, launch copy). Those are not learner-facing.
-- Running AI detectors (Originality, GPTZero, etc.). Humanizer itself says detectors still flag much of its output; the job here is to remove tells, not to chase a score.
+- Running writing-detector services. Detectors still flag a good share of carefully edited text; the job here is to remove tells, not to chase a score.
 - A live re-run of `tools/content/check-sources.mjs` against the cited web pages.
 
 Existing clones and this worktree were not modified for copy, and nothing was committed or pushed.

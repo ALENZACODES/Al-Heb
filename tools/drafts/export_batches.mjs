@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Writes input batches for an outside drafting assistant: docs/drafts/batches/batch-NN-<kind>.csv  (columns: id,kind,group,he)
+// Writes input batches for outside drafting: docs/drafts/batches/batch-NN-<kind>.csv  (columns: id,kind,group,he)
 // Source: data/tts/soundwords.israeli.json (the widest id list). Order: letters, vowels, syllables, prayer lines, prayer words, then words.
 //   node tools/drafts/export_batches.mjs          write the files
 //   node tools/drafts/export_batches.mjs --check  exit 1 if the files are stale

@@ -1,6 +1,6 @@
 """Four-listener check of the uncertain Israeli word and sentence clips (Kaggle, CPU).
 
-Listeners: openai Whisper large-v3, ivrit-ai Whisper large-v3-turbo (Hebrew fine-tune), Meta MMS-1B-all (Hebrew adapter),
+Listeners: Whisper large-v3, ivrit-ai Whisper large-v3-turbo (Hebrew fine-tune), Meta MMS-1B-all (Hebrew adapter),
 Meta SeamlessM4T v2 large. Scoring is the repo's own: check_lib.score for single words, scan_lines.compare for sentences
 (spelling-only differences allowed, the divine name accepted).
 

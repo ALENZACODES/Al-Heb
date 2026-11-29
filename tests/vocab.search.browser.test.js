@@ -3,6 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
 import { join, dirname } from 'node:path';
+import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { createAppServer } from '../tools/serve.mjs';
 
@@ -41,7 +42,7 @@ test('browser: #/vocab search for Hi leads with the shalom greeting, then the sh
     assert.equal(await second.getAttribute('data-match'), 'translit');
     assert.match(await second.innerText(), /she, it/);
     assert.equal(await page.locator('#vc-list li').filter({ hasText: 'this, this one' }).count(), 0);
-    await page.screenshot({ path: '/opt/cursor/artifacts/vocab-hi-after.png', fullPage: false });
+    await page.screenshot({ path: join(tmpdir(), 'vocab-hi-after.png'), fullPage: false });
     const ref = await page.evaluate(async () => {
       const t = await (await fetch('precache-manifest.js')).text();
       return (t.match(/ALEF_VERSION = "([^"]+)"/) || [])[1] || '';

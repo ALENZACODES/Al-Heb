@@ -33,6 +33,7 @@ const FEATURE_WORDS = {
   morning: 'prayer morning modeh ani god verse',
   festivals: 'holidays jewish year festival',
   listen: 'hear hearing cantor music songs',
+  cookbook: 'cookbook cookbooks recipe recipes food foods cooking kosher kashrut challah bagel bagels lox brisket shabbat dinner sephardic mizrahi ashkenazi hechsher certification marks',
   synagogues: 'synagogue synagogues temple shul congregation congregations canada canadian reform toronto montreal vancouver ottawa calgary edmonton winnipeg victoria hamilton directory',
 };
 

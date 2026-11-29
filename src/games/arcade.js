@@ -11,7 +11,7 @@ import { isAudioFree } from '../shell/audiofree.js';
 import { quietNow } from '../shell/comfort.js';
 import { uiEnglish } from '../shell/names.js';
 import { playRecordedClip, hasRecordedClip } from './engine.js';
-import { recordScore } from './scores.js';
+import { recordScore, SCORES_KEY } from './scores.js';
 import { ARCADE_KEY, LEVELS, BADGES, applyResult, applyArcade, emptyRecord, seededRandom, seedFrom, dayKey, bestLine, starsFor, mistakesLine } from './arcade.model.js';
 import { ARCADE_GAMES, HANUKKAH_GAMES } from './arcade.catalog.js';
 import { roundMode, afterRound, tournamentRandom } from './round-extras.js';
@@ -99,7 +99,7 @@ export async function createArcade(root, ctx, spec) {
   const titleEl = h('h1', { id: 'view-title', tabindex: '-1' }, spec.title + ' ', heSpan(spec.titleHe));
   const levelBar = h('div', { class: 'arc-levels', role: 'group', 'aria-label': 'Level' });
   const hudScore = h('span', { class: 'arc-hud-item' }, 'Score 0');
-  const hudBest = h('span', { class: 'arc-hud-item muted' });
+  const hudBest = h('span', { class: 'arc-hud-item arc-hud-best muted' });
   const hudLives = h('span', { class: 'arc-hud-item' });
   const hudTime = h('span', { class: 'arc-hud-item', role: 'timer', 'aria-live': 'off' });
   // Rimon on the board reacts to right and wrong answers (25 Nov 2026 critique, item 8). Art: cast/rimon-cheer.png and
@@ -118,7 +118,8 @@ export async function createArcade(root, ctx, spec) {
       clearTimeout(reactTimer); reactTimer = setTimeout(() => { reactImg.hidden = true; }, 1100);
     } catch { /* no picture */ }
   };
-  const hud = h('div', { class: 'arc-hud' }, hudScore, ' · ', hudBest, ' · ', hudLives, ' ', hudTime, reactImg); // separators: copied or read as text the HUD said "Score 13No best yet" (25 Nov audit)
+  const sep = () => h('span', { class: 'arc-sep' }, ' · '); // in elements so a phone round can drop one with the best score
+  const hud = h('div', { class: 'arc-hud' }, hudScore, sep(), hudBest, sep(), hudLives, ' ', hudTime, reactImg); // separators: copied or read as text the HUD said "Score 13No best yet" (25 Nov audit)
   const status = h('p', { class: 'arc-status', role: 'status', 'aria-live': 'polite' }, 'Loading…');
   const board = h('div', { class: 'arc-board', id: `arc-${spec.id}-board` });
   const controls = h('div', { class: 'arc-controls' });
@@ -177,10 +178,12 @@ export async function createArcade(root, ctx, spec) {
         h('span', { class: 'visually-hidden' }, `${locked ? `, level ${l}, locked` : `, ${lv?.stars || 0} of 3 stars`}`), h('span', { class: 'arc-level-stars', 'aria-hidden': 'true' }, stars));
     }));
     quickBtn.textContent = `Start level ${level}`;
+    // One "best" on the page and in the Games Library (review 5: the page said "No best yet" beside a Library best, and the number
+    // fell when a new level opened). The game's best across every level and every round leads; this level's own best follows it.
     const best = record.levels?.[level]?.best || 0;
-    // A level not played yet still shows the learner's real best (the Games Library shows the same number), never "No best yet" beside a saved score.
-    const overall = Math.max(0, ...Object.values(record.levels || {}).map((v) => Number(v?.best) || 0));
-    hudBest.textContent = best ? `Best L${level}: ${best}` : overall ? `Best so far: ${overall} (level ${level} not played yet)` : 'No best yet';
+    let overall = best;
+    try { for (const lv of Object.values(record.levels || {})) overall = Math.max(overall, Number(lv?.best) || 0); overall = Math.max(overall, Number(ctx?.store?.get?.(SCORES_KEY)?.[spec.id]?.best) || 0); } catch { /* the level's own best stands */ }
+    hudBest.textContent = !overall ? 'No best yet' : best && best !== overall ? `Best: ${overall} · level ${level}: ${best}` : best ? `Best: ${overall}` : `Best: ${overall} · level ${level}: none yet`;
   }
   function renderStreak() {
     const a = get(ARCADE_KEY);
@@ -279,7 +282,10 @@ export async function createArcade(root, ctx, spec) {
     /** Keyboard: handler(key, event) for arrows (as 'up','down','left','right'), 'enter', 'space', or the raw key. */
     keys(handler) { keyHandlers.add(handler); if (inRound) roundKeys.add(handler); return () => keyHandlers.delete(handler); },
     /** Direction pad buttons plus tap zones on the board (release events only). */
-    dpad(onDir) {
+    dpad(rawDir) {
+      // Pad, keys and board taps all go through this one gate: a direction counts only while a round is running and not paused
+      // (review 5: after a round ended the pad still moved the piece while the arrow keys did nothing).
+      const onDir = (d) => { if (!alive || !startedAt || paused) return; rawDir(d); };
       const btn = (dir, label) => h('button', { type: 'button', class: `btn arc-dpad-${dir}`, 'aria-label': label, onclick: () => onDir(dir) }, { up: '▲', down: '▼', left: '◀', right: '▶' }[dir]);
       controls.replaceChildren(h('div', { class: 'arc-dpad', role: 'group', 'aria-label': 'Move' }, btn('up', 'Move up'), h('div', { class: 'arc-dpad-mid' }, btn('left', 'Move left'), btn('right', 'Move right')), btn('down', 'Move down')));
       if (boardTap) board.removeEventListener('click', boardTap);
@@ -407,10 +413,10 @@ export async function createArcade(root, ctx, spec) {
     if (e.target && /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
     const map = { ArrowUp: 'up', ArrowDown: 'down', ArrowLeft: 'left', ArrowRight: 'right', w: 'up', s: 'down', a: 'left', d: 'right', ' ': 'space', Enter: 'enter' };
     if (e.key === 'Escape') { setPaused(!paused); e.preventDefault(); return; }
-    const k = map[e.key] || e.key;
+    const k = map[e.key] || (typeof e.key === 'string' && e.key.length === 1 ? map[e.key.toLowerCase()] : undefined) || e.key; // W A S D with Caps Lock on, too
     let used = false;
     for (const fn of keyHandlers) { try { if (fn(k, e) !== false) used = true; } catch { /* handler error must not kill the page */ } }
-    if (used && (k in map || map[e.key])) e.preventDefault();
+    if (used && (k in map || map[e.key] || ['up', 'down', 'left', 'right'].includes(k))) e.preventDefault();
   }
   window.addEventListener('keydown', onKey);
   renderLevels(); renderStreak();

@@ -52,7 +52,7 @@ test("zone sanity: the four real transitions exist, and Jerusalem has none on th
 });
 
 for (const c of CASES) {
-  test(`${c.tz} ${c.date} (${c.kind}): five consecutive study days around the change count 5, keys stay consecutive`, () => withTZ(c.tz, () => {
+  test(`${c.tz} ${c.date} (${c.kind}): five consecutive days around the change count every study day (Shabbat rests), keys stay consecutive`, () => withTZ(c.tz, () => {
     const d = device();
     let t = at(S.addDaysISO(c.date, -2), 12);
     d.open(t);
@@ -61,11 +61,14 @@ for (const c of CASES) {
       t = at(day, 12); d.open(t);
       const end = d.study(t, 300);
       assert.equal(S.dayKey(end), day);
-      assert.equal(d.shown(end).activeToday, true, day);
+      // Shabbat is a rest day for everyone (28 Nov 2026 rule): studying on it neither adds a day nor breaks the run
+      if (S.isRestDay(day)) { assert.equal(d.shown(end).activeToday, false, day); assert.equal(d.shown(end).restToday, true, day); }
+      else assert.equal(d.shown(end).activeToday, true, day);
     }
+    const days = [-2, -1, 0, 1, 2].map((n) => S.addDaysISO(c.date, n)), studyDays = days.filter((x) => !S.isRestDay(x));
     const p = d.shown(at(S.addDaysISO(c.date, 2), 23, 0));
-    assert.equal(p.count, 5); assert.equal(p.broken, false);
-    assert.deepEqual(d.rec().doneDates, [-2, -1, 0, 1, 2].map((n) => S.addDaysISO(c.date, n)));
+    assert.equal(p.count, studyDays.length); assert.equal(p.broken, false);
+    assert.deepEqual(d.rec().doneDates, studyDays);
   }));
 
   test(`${c.tz} ${c.date}: elapsed engaged seconds are real seconds on the ${c.hoursInDay} h day (2 h of study from 00:30 = 7200 s, day key unchanged)`, () => withTZ(c.tz, () => {
@@ -143,13 +146,13 @@ test("Shabbat rest day beside the change: Toronto Fri 30 Oct done, Sat 31 Oct re
   const t = at("2026-11-01", 9); d.open(t); const end = d.study(t, 300);
   assert.equal(d.shown(end).count, 2);
 }));
-test("Jerusalem: Thu 26 + Fri 27 Mar (spring forward, 23 h Friday) done, Sat 28 rest, Sun 29 done -> 3 with rest mode on; with it off the Saturday is a missed day", () => withTZ("Asia/Jerusalem", () => {
+test("Jerusalem: Thu 26 + Fri 27 Mar (spring forward, 23 h Friday) done, Sat 28 rest, Sun 29 done -> 3; the old freeze setting changes nothing", () => withTZ("Asia/Jerusalem", () => {
   const base = { count: 2, best: 2, last: "2026-03-27", doneDates: ["2026-03-26", "2026-03-27"] };
   const on = device({ record: v2({ ...base, freeze: true }), prefs: { observant: true }, cal: { observance: "israel" } });
   const t = at("2026-03-29", 9); on.open(t); const end = on.study(t, 300);
   assert.equal(on.shown(end).count, 3);
   const off = device({ record: v2({ ...base, freeze: false }), prefs: { observant: false, freeze: false } });
-  assert.equal(off.shown(at("2026-03-29", 9)).broken, true);
+  assert.equal(off.shown(at("2026-03-29", 9)).broken, false, 'the old freeze setting is no longer read: Shabbat rests for everyone');
 }));
 test("Jerusalem: Fri 23 Oct done, Sat 24 rest, Sun 25 Oct (fall back, 25 h) done -> 2", () => withTZ("Asia/Jerusalem", () => {
   const d = device({ record: v2({ count: 1, best: 1, last: "2026-10-23", doneDates: ["2026-10-23"], freeze: true }), prefs: { observant: true }, cal: { observance: "israel" } });

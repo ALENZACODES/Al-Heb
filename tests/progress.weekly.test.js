@@ -15,12 +15,12 @@ const card = (id, o) => [id, { id, kind: 'word', state: 'review', stability: 3, 
 test('empty store: a week of zeros, nothing invented', () => {
   const w = weeklySummary(snap(() => {}), NOW);
   assert.equal(w.days.length, 7); assert.equal(w.from, '2026-11-04'); assert.equal(w.to, '2026-11-10');
-  assert.deepEqual([w.engagedDays, w.minutesAtLeast, w.newWordsAtLeast, w.cardsReviewed, w.reads, w.lessons, w.streak.count, w.rest.total], [0, 0, 0, 0, 0, 0, 0, 0]);
+  assert.deepEqual([w.engagedDays, w.minutesAtLeast, w.newWordsAtLeast, w.cardsReviewed, w.reads, w.lessons, w.streak.count, w.rest.total], [0, 0, 0, 0, 0, 0, 0, 1]); // the one rest day is Shabbat, 7 Nov: on the calendar, not invented
   assert.deepEqual(w.series, new Array(WEEKS).fill(0)); assert.equal(w.seriesTotal, 0);
 });
 
 test('minutes are a floor: 5 minutes per past day that reached the goal plus today\'s seconds so far', () => {
-  const s = snap((st) => st.set('streak', rec({ count: 3, best: 3, last: '2026-11-09', doneDates: ['2026-11-07', '2026-11-08', '2026-11-09'], todayDate: '2026-11-10', todaySeconds: 125 })));
+  const s = snap((st) => st.set('streak', rec({ count: 3, best: 3, last: '2026-11-09', doneDates: ['2026-11-06', '2026-11-08', '2026-11-09'], todayDate: '2026-11-10', todaySeconds: 125 })));
   const w = weeklySummary(s, NOW);
   assert.equal(w.engagedDays, 3); assert.equal(w.todaySeconds, 125);
   assert.equal(w.minutesAtLeast, Math.floor((3 * GOAL_SECONDS + 125) / 60)); assert.equal(w.minutesAtLeast, 17);
@@ -34,19 +34,19 @@ test('minutes are a floor: 5 minutes per past day that reached the goal plus tod
 test('days outside the 7-day window do not count; a v1 record (no day list) still gives a week', () => {
   const s = snap((st) => st.set('streak', rec({ count: 2, best: 2, last: '2026-11-09', doneDates: ['2026-10-01', '2026-11-03', '2026-11-08', '2026-11-09'] })));
   assert.equal(weeklySummary(s, NOW).engagedDays, 2);
-  const v1 = snap((st) => st.set('streak', { count: 3, best: 3, last: '2026-11-09' })); // 7, 8, 9 Nov
-  assert.equal(weeklySummary(v1, NOW).engagedDays, 3);
+  const v1 = snap((st) => st.set('streak', { count: 3, best: 3, last: '2026-11-09' })); // 7, 8, 9 Nov: the 7th is Shabbat, a rest day on every screen
+  assert.equal(weeklySummary(v1, NOW).engagedDays, 2);
 });
 
-test('rest days honored: Shabbat counts when the freeze setting is on, never when it is off, and declared days are counted apart', () => {
+test('rest days honored: Shabbat is counted whatever the old freeze setting says, and declared days are counted apart', () => {
   const base = { count: 1, best: 1, last: '2026-11-08', doneDates: ['2026-11-08'] }; // Sat 7 Nov is Shabbat, Sun 8 done
   const on = weeklySummary(snap((st) => st.set('streak', rec({ ...base, freeze: true }))), NOW);
   assert.equal(on.rest.shabbat, 1); assert.equal(on.rest.total, 1);
   assert.match(weeklySentences(on).rest, /^1 rest day honored \(1 Shabbat\)$/);
   const off = weeklySummary(snap((st) => st.set('streak', rec(base))), NOW);
-  assert.equal(off.rest.total, 0); assert.equal(weeklySentences(off).rest, 'no rest days in this week');
+  assert.equal(off.rest.total, 1); assert.match(weeklySentences(off).rest, /^1 rest day honored \(1 Shabbat\)$/);
   const declared = weeklySummary(snap((st) => { st.set('streak', rec({ ...base, frozenDates: ['2026-11-05'] })); }), NOW);
-  assert.deepEqual([declared.rest.declared, declared.rest.shabbat], [1, 0]);
+  assert.deepEqual([declared.rest.declared, declared.rest.shabbat], [1, 1]);
   assert.match(weeklySentences(declared).rest, /1 you declared/);
   // Progress's own rest days are honored too
   const viaProgress = weeklySummary(snap((st) => { st.set('streak', rec(base)); st.set('progress.state', { rest: ['2026-11-06'], goal: null }); }), NOW);
@@ -60,9 +60,10 @@ test('Yom Tov on a weekday is reported as Yom Tov, not Shabbat', () => {
   assert.match(weeklySentences(w).rest, /1 Yom Tov/);
 });
 
-test('a day with real activity beats a rest day: it shows as engaged, not as a rest day', () => {
-  const w = weeklySummary(snap((st) => st.set('streak', rec({ count: 1, best: 1, last: '2026-11-07', doneDates: ['2026-11-07'], freeze: true }))), NOW); // studied on Shabbat
-  assert.equal(w.engagedDays, 1); assert.equal(w.rest.shabbat, 0);
+test('Shabbat is a rest day even in an old record that counted it as studied: one rule on every screen (28 Nov 2026)', () => {
+  const w = weeklySummary(snap((st) => st.set('streak', rec({ count: 1, best: 1, last: '2026-11-07', doneDates: ['2026-11-07'], freeze: true }))), NOW); // studied on Shabbat, before the rule
+  assert.equal(w.engagedDays, 0); assert.equal(w.rest.shabbat, 1);
+  assert.equal(w.days.find((d) => d.date === '2026-11-07').state, 'frozen');
 });
 
 test('reviews, new words, reads and lessons in the last 7 days only (boundaries inclusive of today and day -6)', () => {

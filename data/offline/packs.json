@@ -164,7 +164,7 @@
     ],
     [
      "src/curriculum/chunks.js",
-     4454,
+     4648,
      1
     ],
     [
@@ -254,7 +254,12 @@
     ],
     [
      "src/curriculum/learn.view.js",
-     18809,
+     19413,
+     1
+    ],
+    [
+     "src/curriculum/lesson-place.js",
+     3257,
      1
     ],
     [
@@ -264,7 +269,7 @@
     ],
     [
      "src/curriculum/lesson.view.js",
-     22179,
+     22642,
      1
     ],
     [
@@ -339,7 +344,7 @@
     ],
     [
      "src/curriculum/streak.js",
-     11181,
+     11843,
      1
     ],
     [
@@ -394,7 +399,7 @@
     ],
     [
      "src/lib/counts.js",
-     25605,
+     25518,
      1
     ],
     [
@@ -454,7 +459,7 @@
     ],
     [
      "src/shell/audio-labels.js",
-     5323,
+     5935,
      1
     ],
     [
@@ -519,7 +524,7 @@
     ],
     [
      "src/shell/plain-copy.js",
-     3289,
+     3463,
      1
     ],
     [
@@ -701,7 +706,7 @@
     ],
     [
      "src/audiolab/ui.js",
-     10883,
+     10974,
      0
     ],
     [
@@ -741,7 +746,7 @@
     ],
     [
      "src/curriculum/streak.js",
-     11181,
+     11843,
      1
     ],
     [
@@ -756,7 +761,7 @@
     ],
     [
      "src/lib/counts.js",
-     25605,
+     25518,
      1
     ],
     [
@@ -816,7 +821,7 @@
     ],
     [
      "src/shell/audio-labels.js",
-     5323,
+     5935,
      1
     ],
     [
@@ -1088,7 +1093,7 @@
     ],
     [
      "src/curriculum/streak.js",
-     11181,
+     11843,
      1
     ],
     [
@@ -1128,7 +1133,7 @@
     ],
     [
      "src/lib/counts.js",
-     25605,
+     25518,
      1
     ],
     [
@@ -1178,7 +1183,7 @@
     ],
     [
      "src/shell/audio-labels.js",
-     5323,
+     5935,
      1
     ],
     [
@@ -1213,7 +1218,7 @@
     ],
     [
      "src/shell/plain-copy.js",
-     3289,
+     3463,
      1
     ],
     [

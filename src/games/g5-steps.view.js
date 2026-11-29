@@ -24,8 +24,8 @@ const spec = {
 function setup(A) {
   const T = track(A), cfg = A.cfg, rnd = A.rnd;
   const prompt = A.h('p', { class: 'arc-prompt', 'aria-live': 'polite' });
-  const list = A.h('ol', { class: 'g5-grid', 'aria-label': 'The fifteen steps' });
-  const tray = A.h('div', { class: 'g5-grid', role: 'group', 'aria-label': 'Cards' });
+  const list = A.h('ol', { class: 'g5-grid g5-steps-list', 'aria-label': 'The fifteen steps' });
+  const tray = A.h('div', { class: 'g5-grid g5-steps-tray', role: 'group', 'aria-label': 'Cards' });
   const after = A.h('p', { class: 'muted', 'aria-live': 'polite' });
   A.board.replaceChildren(host(A, 'rimon', 'Kadesh, Urchatz... what comes next?'), prompt, list, tray, after,
     draftNote(A, 'The fifteen traditional steps the app\'s Pesach article mentions. Step names other than matzah, maror and Hallel await a teacher\'s check.'));

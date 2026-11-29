@@ -20,15 +20,15 @@ test('one label table: recorded / tts / missing, anything unknown is missing', (
 });
 
 test('synthetic statuses: honest per-tradition wording, never the human label', () => {
-  const SEPH = 'Sephardi voice';
+  const SEPH = 'Sephardi pronunciation, Israeli voice'; // review 5: the caption names the voice that actually speaks
   assert.equal(fileLabel('synthetic-unreviewed', 'sephardi'), SEPH);
   assert.equal(statusLabel('synthetic-unreviewed', 'sephardi', 'tts-respelled'), SEPH);
-  assert.equal(fileLabel('synthetic-unreviewed', 'ashkenazi'), 'Ashkenazi voice');
+  assert.equal(fileLabel('synthetic-unreviewed', 'ashkenazi'), 'Ashkenazi pronunciation, Israeli voice');
   assert.equal(fileLabel('synthetic-unreviewed', 'israeli'), 'Israeli voice');
   assert.equal(fileLabel('synthetic-unreviewed', 'israeli', 'tts-respelled'), 'Israeli voice', 'a known source wins over the tradition default');
   assert.equal(fileLabel('synthetic-unreviewed', 'sephardi', 'tts-respelled:mock'), SEPH);
   assert.equal(fileLabel('synthetic-unreviewed'), 'Israeli voice');
-  assert.equal(fileLabel('synthetic-reviewed', 'sephardi'), 'Sephardi voice');
+  assert.equal(fileLabel('synthetic-reviewed', 'sephardi'), SEPH);
   for (const t of [undefined, 'israeli', 'sephardi', 'ashkenazi']) for (const st of ['synthetic-unreviewed', 'synthetic-reviewed']) {
     const l = fileLabel(st, t); assert.match(l, / voice$/); assert.notEqual(l, STATUS_LABELS.recorded);
   }
@@ -74,7 +74,7 @@ test('outside-synthetic clips: honest label, no claim about how they were made, 
     assert.match(l, / voice$/);
     assert.doesNotMatch(l, /respelling|pointed Hebrew/); assert.notEqual(l, STATUS_LABELS.recorded);
   }
-  assert.equal(fileLabel('synthetic-unreviewed', 'sephardi', 'outside-synthetic'), 'Sephardi voice');
+  assert.equal(fileLabel('synthetic-unreviewed', 'sephardi', 'outside-synthetic'), 'Sephardi pronunciation, computer voice');
 });
 
 test('plays-israeli: a Sephardi or Ashkenazi row with no clip of its own is labelled as the Israeli voice and counted apart from missing', async () => {

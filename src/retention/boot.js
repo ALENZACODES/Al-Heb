@@ -19,6 +19,7 @@ import { monthProgress, monthView } from './month.js';
 import { welcomeBack, isComebackDay, recapDue, recapSeen, lastWeek, markLogin, loginView, comebackView } from './recap.js';
 import { read as readCounts, xpToday, lessonsFinished, lessonsFinishedToday, weekDays } from '../lib/counts.js';
 import { owedToday, lessonIdOfHash } from '../lib/learner.js';
+import { restDay } from '../lib/restday.js';
 import { booksFinished } from '../lib/counts.js';
 
 const STREAK_KEY = 'streak';
@@ -89,6 +90,7 @@ export function retention(ctx, g = globalThis) {
    * @returns {string[]} the lesson ids paid now
    */
   function reconcile(t = now(), skipId = '') {
+    if (restDay(t, streakRaw()).rest) return []; // a rest day: nothing is counted (src/lib/restday.js)
     let owed = [];
     try { owed = owedToday(readCounts(store).completed, load(store, t).xp.recentIds, t).filter((id) => id !== skipId); } catch { owed = []; }
     if (!owed.length) return [];
@@ -100,11 +102,14 @@ export function retention(ctx, g = globalThis) {
     update(() => st.rec);
     return out.paid;
   }
+  let restSaidOn = '';
   function touch() { const t = now(); if (t - lastTouch < 60000) return; lastTouch = t; update((r) => logSession(r, t)); scheduler?.arm(); }
 
   /** A lesson's end card appeared. Returns what to show, or null when this finish was already paid. */
   function lessonFinished(detail = {}) {
     const t = now(), before = streakRaw(), here = g.location?.hash || '';
+    // A rest day (src/lib/restday.js): the lesson itself is saved by the lesson page; no XP, quests, gems or streak day are counted.
+    { const rd = restDay(t, before); if (rd.rest) { if (restSaidOn !== dayKey(t)) { restSaidOn = dayKey(t); say(`Today is ${rd.name}, a rest day. Your lesson is saved; no XP, quests or streak day are counted today.`); } return null; } }
     let rec = load(store, t), awardId = `quick|${detail.lessonId}|${dayKey(t)}`;
     { const lid = lessonIdOfHash(here); if (lid && !detail.quick && rec.xp.recentIds.includes(`recon|${lid}|${dayKey(t)}`)) return null; } // already counted from the lesson record
     const isRound = /^Round\b/.test(String(detail.title || ''));
@@ -166,6 +171,7 @@ export function retention(ctx, g = globalThis) {
   }
   function reviewRated(detail = {}) {
     const t = now(); touch();
+    if (restDay(t, streakRaw()).rest) return; // reviews are saved by the review page; a rest day counts no XP or quests
     let res = award(get(), { awardId: `review|${t}|${++seq}`, kind: 'review', amount: XP.review, now: t });
     const p = practiceCard(res.rec, Number(detail.rating) >= 3, t); let rec = p.rec;
     if (p.roundDone && p.xpEarned) rec = award(rec, { awardId: `refill|${t}|${seq}`, kind: 'refill', amount: XP.refillRound, now: t }).rec;
@@ -176,6 +182,7 @@ export function retention(ctx, g = globalThis) {
   }
   function gameFinished(detail = {}) {
     if (!(Number(detail.stars) >= 1)) return;
+    if (restDay(now(), streakRaw()).rest) return; // a rest day counts no XP or quests
     const t = now(); const res = award(get(), { awardId: `game|${t}|${++seq}`, kind: 'game', amount: XP.game, now: t });
     update(() => logSession(res.rec, t));
     questStep({ game: 1, xp: res.paid });

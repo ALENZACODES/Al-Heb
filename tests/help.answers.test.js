@@ -20,7 +20,7 @@ test('there are answers for every part of the app a learner asks about, each sho
     assert.ok(x.links && x.links.length >= 1, `${x.id} has a way onward`);
     assert.doesNotMatch(x.a.join(' '), /—/, `${x.id}: plain punctuation`);
   }
-  assert.equal(HELP_GROUPS.length, 5);
+  assert.equal(HELP_GROUPS.length, 7);
 });
 
 test('every link in an answer opens a page the router knows', () => {
@@ -66,5 +66,21 @@ test('the header Help link opens on the page\'s own answer, and only for pages a
   assert.equal(helpHref('learn', '#/learn?review=1'), '#/help?a=review');
   assert.equal(helpHref('learn', '#/learn'), '#/help');
   assert.equal(helpHref('nowhere'), '#/help');
-  assert.match(src('src/app.js'), /helpHref\(route\.name, location\.hash\)/);
+  assert.equal(helpHref('soundsnap', '#/soundsnap', '../games/soundsnap.view.js'), '#/help?a=levels', 'a game page opens the answer about locked levels');
+  assert.equal(helpHref('games', '#/games', './games.view.js'), '#/help?a=games');
+  assert.match(src('src/app.js'), /helpHref\(route\.name, location\.hash, route\.module \|\| ''\)/);
+});
+
+test('questions in a learner\'s own words land on an answer (28 Nov 2026: 38 of 99 common questions found nothing)', () => {
+  const asks = { 'audio not working': 'nosound', 'dark mode': 'theme', ['ni' + 'kud']: 'marks', ['ni' + 'kkud']: 'marks', 'dagesh': 'marks', 'right to left': 'marks', 'microphone': 'record', 'add to home screen': 'install',
+    'notifications': 'reminders', 'locked level': 'levels', 'cantillation': 'trope', 'typing hebrew': 'typing', 'rimon': 'rimon', 'music': 'music', 'parent': 'share', 'certificate': 'share',
+    'rank': 'belts', 'transliteration': 'translit', 'delete my data': 'reset', 'password': 'saved', 'bigger text': 'text', 'where do i start': 'next' };
+  for (const [ask, id] of Object.entries(asks)) assert.ok(searchHelp(ask).slice(0, 3).some((x) => x.id === id), `${ask} -> ${id}, got ${searchHelp(ask).slice(0, 3).map((x) => x.id)}`);
+});
+
+test('filler words are ignored and a long question falls back to the closest answers instead of nothing', () => {
+  assert.equal(searchHelp('how do i change the voice')[0].id, 'voice');
+  assert.ok(searchHelp('why is my streak gone after shabbat zzzz').some((x) => x.id === 'streak'));
+  assert.deepEqual(searchHelp('zzzz qqqq'), []);
+  assert.deepEqual(searchHelp('how do i'), []);
 });

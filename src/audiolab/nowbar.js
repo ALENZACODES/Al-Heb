@@ -102,8 +102,12 @@ export function installNowBar({ audio, settings, doc = globalThis.document, win 
   // Hear it and Trace it buttons. With showAfterMs set (the app passes 1200), the bar appears only for a sound still playing after
   // that long; a short clip is over before it would have shown.
   let revealTimer = 0;
+  // On a game page the bar stays away (review 5: it covered the pad and the answer buttons on at least eight games while a word was
+  // spoken). A game's sounds are a second or two long and the game has its own controls.
+  const onGame = () => { try { return doc.body?.dataset?.gameRoute === '1'; } catch { return false; } };
   function reveal() {
     revealTimer = 0; if (!cur) return;
+    if (onGame()) { bar.hidden = true; doc.body.classList.remove('alef-nowbar-on'); return; }
     const wasHidden = bar.hidden;
     bar.hidden = false; doc.body.classList.add('alef-nowbar-on'); draw();
     if (wasHidden) clearOf();

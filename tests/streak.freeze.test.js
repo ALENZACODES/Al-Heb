@@ -131,9 +131,9 @@ for (const tz of ZONES) {
     go("2026-09-22"); assert.equal(d.shown(at("2026-09-22", 9)).count, 7);
     // skip Wed 23 Sep (ordinary): Thursday is broken
     assert.equal(d.shown(at("2026-09-24", 8)).count, 0); assert.equal(d.shown(at("2026-09-24", 8)).broken, true);
-    // and with freeze OFF the same Yom Kippur gap breaks the chain
+    // the old freeze setting is no longer read (28 Nov 2026 rule): switched off, the same Yom Kippur gap still rests
     const e = device({ record: v2({ count: 6, best: 6, last: "2026-09-20" }), prefs: { observant: true, freeze: false } });
-    e.open(at("2026-09-22", 8)); assert.equal(e.shown(at("2026-09-22", 8)).count, 0);
+    e.open(at("2026-09-22", 8)); assert.equal(e.shown(at("2026-09-22", 8)).count, 6);
   }));
 }
 

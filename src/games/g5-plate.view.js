@@ -29,7 +29,8 @@ function setup(A) {
   const plate = A.h('div', { class: 'g5-plate', dir: 'ltr', role: 'group', 'aria-label': 'The seder plate' });
   const tray = A.h('div', { class: 'g5-grid', role: 'group', 'aria-label': 'Foods to place' });
   const after = A.h('p', { class: 'muted', 'aria-live': 'polite' });
-  A.board.replaceChildren(host(A, 'noa', 'Pick a food, then its place.'), prompt, plate, tray, after,
+  const guide = host(A, 'noa', 'Pick a food, then its place.');
+  A.board.replaceChildren(guide, prompt, plate, tray, after,
     draftNote(A, 'The foods and three of their meanings are from the app\'s article Pesach and the Seder. The layout and the other meanings await a teacher\'s check.'));
   loadData(A.ctx, g5Data('seder')).then((d) => {
     if (!T.live()) return;
@@ -37,7 +38,10 @@ function setup(A) {
     let p = 0;
     const hint = (it) => (cfg.hints === 'short' ? it.means.split(/[,:]/)[0] : it.means);
     const round = () => {
-      if (p >= cfg.plates) { T.end({ won: true }); return; }
+      if (p >= cfg.plates) {
+        A.board.replaceChildren(plate);
+        T.end({ won: true }); return;
+      }
       p += 1;
       const placedIds = new Set();
       let chosen = null;
@@ -62,7 +66,9 @@ function setup(A) {
         b.setAttribute('aria-pressed', 'true');
         A.announce(`${it.tr} picked. Now tap its place.`);
       }, 'arc-choice g5-word', { 'aria-pressed': 'false' })));
-      prompt.textContent = `Plate ${p} of ${cfg.plates}: set the plate.`;
+      after.textContent = '';
+      prompt.textContent = p === 1 ? `Plate 1 of ${cfg.plates}: set the plate.` : `Plate ${p} of ${cfg.plates} — set it again from memory.`;
+      A.announce(prompt.textContent);
       if (cfg.study) {
         prompt.textContent = `Plate ${p} of ${cfg.plates}: study the plate.`;
         drawPlate(true); tray.replaceChildren();

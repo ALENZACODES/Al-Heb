@@ -53,7 +53,7 @@ function setup(A) {
       if (res === 'again') { A.announce(`${B.get(k).en} is already in.`); return; }
       if (res !== 'add') { grade(A, false, { wrong: res === 'without' ? `They said bli ${B.get(k).en}: without it!` : `Nobody asked for ${B.get(k).en}.` }); return; }
       inPita.push(k); grade(A, true, { right: `${B.get(k).en} in.` }); drawPita();
-      if (order.want.every((x) => inPita.includes(x))) { say(A, B.get('f.pita')); A.announce('Served! Next customer.'); order = null; T.later(700, next); }
+      if (order.want.every((x) => inPita.includes(x))) { say(A, B.get('f.pita')); order = null; ticket.replaceChildren(); pita.replaceChildren(); A.announce(n < ROUNDS ? 'Served! Next customer.' : 'Last customer served.'); T.later(700, next); }
     };
     stations.replaceChildren(...shuffle(TOPPINGS, rnd).map((k) => A.h('button', { type: 'button', class: 'arc-choice', onclick: () => tap(k) }, word(k, { en: !!cfg.en }))));
     const next = () => {

@@ -1823,7 +1823,8 @@
 "key":"f.cabbage",
 "src":"words:h3f1b7fcb",
 "he":"כְּרוּב",
-"en":"cabbage; cherub",
+"en":"cabbage",
+"sourceEn":"cabbage; cherub",
 "tr":"keruv",
 "clip":{
 "kind":"word",

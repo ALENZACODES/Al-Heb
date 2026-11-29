@@ -7,10 +7,10 @@ export const STORE_KEY = 'games.letterchomp.v1';
 
 const spec = {
   id: 'letterchomp', title: 'Letter Chomp', titleHe: 'אוֹכֵל אוֹתִיּוֹת',
-  blurb: 'Guide Rimon through the maze to collect every copy of the target letter. Watch for similar letters and roaming erasers.',
-  howTo: ['Move one square per press with the arrow keys, W A S D or the pad below, or tap the maze on the side you want to go.', 'Take your time: the erasers step only when Rimon steps.', 'Eat only the target letter. A look-alike costs points and a life.', 'You start with three lives. If an eraser reaches Rimon, you lose one.', 'Clear every target letter to finish the level.'],
+  blurb: 'Guide Rimon through the maze to collect every copy of the target letter. Look-alike letters cost points. Erasers (✕) cost a life if they touch you. Level 1 lets you practise the letters before the erasers arrive.',
+  howTo: ['Move one square per press with the arrow keys, W A S D or the pad below, or tap the maze on the side you want to go.', 'Take your time: the erasers step only when Rimon steps.', 'Eat only the target letter. A look-alike costs points, and from level 2 it also costs a life.', 'You start with three lives. If an eraser reaches Rimon, you lose one.', 'Clear every target letter to finish the level.'],
   levels: [
-    { name: 'Aleph to He', size: 9, targets: 5, decoys: 3, erasers: 1, speed: 1000, eraserEvery: 3, chase: 0.45, letters: ['alef', 'bet', 'gimel', 'dalet', 'he'] },
+    { name: 'Aleph to He', size: 9, targets: 4, decoys: 2, erasers: 0, speed: 1000, letters: ['alef', 'bet', 'gimel', 'dalet', 'he'] },
     { name: 'Vav to Yod', size: 9, targets: 6, decoys: 4, erasers: 1, speed: 880, eraserEvery: 2, chase: 0.55, letters: ['vav', 'zayin', 'chet', 'tet', 'yod'] },
     { name: 'Kaf to Ayin', size: 11, targets: 7, decoys: 5, erasers: 2, speed: 780, letters: ['kaf', 'lamed', 'mem', 'nun', 'samekh', 'ayin'] },
     { name: 'Pe to Tav', size: 11, targets: 8, decoys: 6, erasers: 2, speed: 680, letters: ['pe', 'tsadi', 'qof', 'resh', 'shin', 'tav'] },
@@ -75,7 +75,7 @@ function setup(A) {
     if (it) {
       items.delete(key);
       if (it.kind === 'target') { remaining--; A.addScore(10); A.sfx('collect'); A.announce(`${target.name}! ${remaining} left.`); }
-      else { A.addScore(-5); A.sfx('miss'); A.announce(`Poison: that was ${it.letter.name}, a look-alike of ${target.name}.`); if (A.miss()) return; }
+      else { A.addScore(-5); A.sfx('miss'); A.announce(`Poison: that was ${it.letter.name}, a look-alike of ${target.name}.`); if (A.level === 1) A.slip(); else if (A.miss()) return; }
     }
     if (remaining === 0) { draw(); A.finish({ won: true }); return; }
   };
@@ -114,10 +114,10 @@ function setup(A) {
     // A press against a wall still passes the turn, so a cornered Rimon is never stuck waiting for an eraser that cannot move.
     const bumped = `${player.r},${player.c}` === from;
     lastSaid = ''; step();
-    if (bumped && !/caught/i.test(lastSaid)) A.announce('A wall is in the way, and the erasers took their turn. Try another direction.');
+    if (bumped && !/caught/i.test(lastSaid)) A.announce('A wall is in the way. Try another direction.');
   });
   draw();
-  A.announce('Your move: the erasers step only when Rimon steps.');
+  A.announce(A.level === 1 ? 'Find the matching letters. No erasers on this level.' : 'Your move: the erasers step only when Rimon steps.');
 }
 
 export const mount = mountArcade(spec, setup);

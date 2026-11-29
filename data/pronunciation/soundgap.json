@@ -117,7 +117,7 @@
      "b": {
       "he": "חֶבֶל",
       "translit": "chevel",
-      "gloss": "rope"
+      "gloss": "rope, cord; region, district"
      },
      "kind": "minimal",
      "israeliSame": false,
@@ -249,7 +249,7 @@
      "b": {
       "he": "עוֹר",
       "translit": "or",
-      "gloss": "skin"
+      "gloss": "skin; leather"
      },
      "kind": "homophone",
      "israeliSame": true,
@@ -467,7 +467,7 @@
      "b": {
       "he": "שׁוֹר",
       "translit": "shor",
-      "gloss": "ox"
+      "gloss": "ox, bull"
      },
      "kind": "minimal",
      "israeliSame": false,
@@ -542,7 +542,7 @@
      "a": {
       "he": "כֵּן",
       "translit": "ken",
-      "gloss": "yes"
+      "gloss": "yes; so, thus"
      },
      "b": {
       "he": "קֵן",
@@ -565,7 +565,7 @@
      "b": {
       "he": "קוֹל",
       "translit": "kol",
-      "gloss": "voice"
+      "gloss": "voice; sound"
      },
      "kind": "homophone",
      "israeliSame": true,

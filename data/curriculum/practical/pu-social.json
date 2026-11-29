@@ -58,7 +58,7 @@
    "id": "i-49-w4",
    "source": "data/curriculum/lessons.json#I-49.words[3]",
    "he": "סִיסְמָה",
-   "en": "password",
+   "en": "slogan; password",
    "translit": "sisemah",
    "review": "needs-native-review: lesson word, not native-checked",
    "listen": {
@@ -335,7 +335,7 @@
      "id": "i-49-w4",
      "source": "data/curriculum/lessons.json#I-49.words[3]",
      "he": "סִיסְמָה",
-     "en": "password",
+     "en": "slogan; password",
      "translit": "sisemah",
      "review": "needs-native-review: lesson word, not native-checked",
      "listen": {

@@ -37,7 +37,7 @@ test('every bank word is a simple pointed word whose letters all have stroke dat
       assert.ok(l.print.strokes.length && l.cursive.strokes.length, id);
     }
     assert.ok(['lesson', 'vocab', 'prayerwords'].includes(w.src));
-    assert.ok(['course-data', 'wiktionary', 'wiktionary-needs-review'].includes(w.pointing));
+    assert.ok(['course-data', 'dictionary', 'dictionary-needs-review'].includes(w.pointing));
   }
 });
 

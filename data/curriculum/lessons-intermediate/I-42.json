@@ -108,7 +108,7 @@
   },
   {
    "he": "אִמָּא",
-   "en": "mother",
+   "en": "mum, mom",
    "translit": null,
    "pronunciation": {
     "israeli": "ima"
@@ -120,7 +120,7 @@
   },
   {
    "he": "אַבָּא",
-   "en": "father",
+   "en": "dad, father",
    "translit": null,
    "pronunciation": {
     "israeli": "aba"
@@ -147,7 +147,7 @@
   },
   {
    "he": "חָמוּד",
-   "en": "cute, sweet, charming",
+   "en": "cute, sweet",
    "translit": null,
    "pronunciation": {
     "israeli": "chamud"

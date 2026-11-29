@@ -108,7 +108,7 @@
   },
   {
    "he": "לַח",
-   "en": "humid",
+   "en": "damp, moist",
    "translit": null,
    "pronunciation": {
     "israeli": "lach"
@@ -156,7 +156,7 @@
   },
   {
    "he": "סְתָו",
-   "en": "autumn",
+   "en": "autumn, fall",
    "translit": null,
    "pronunciation": {
     "israeli": "setav"
@@ -335,7 +335,7 @@
     },
     {
      "he": "סְתָו",
-     "en": "autumn"
+     "en": "autumn, fall"
     }
    ]
   },
@@ -354,7 +354,7 @@
    "id": "I-24-e11",
    "type": "recall",
    "he": "לַח",
-   "en": "humid"
+   "en": "damp, moist"
   },
   {
    "id": "I-24-e12",

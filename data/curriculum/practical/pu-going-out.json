@@ -36,7 +36,7 @@
    "id": "i-38-w2",
    "source": "data/curriculum/lessons.json#I-38.words[1]",
    "he": "חָמוּד",
-   "en": "cute, sweet, charming",
+   "en": "cute, sweet",
    "translit": "chamud",
    "review": "native-speaker-needed: pointing and register",
    "listen": {
@@ -313,7 +313,7 @@
      "id": "i-38-w2",
      "source": "data/curriculum/lessons.json#I-38.words[1]",
      "he": "חָמוּד",
-     "en": "cute, sweet, charming",
+     "en": "cute, sweet",
      "translit": "chamud",
      "review": "native-speaker-needed: pointing and register",
      "listen": {

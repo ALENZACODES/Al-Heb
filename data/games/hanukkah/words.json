@@ -153,7 +153,7 @@
    "id": "hf1772ec6",
    "he": "מִקְדָּשׁ",
    "translit": "mikdash",
-   "en": "temple",
+   "en": "temple, sanctuary",
    "tags": [
     "story"
    ],
@@ -187,7 +187,7 @@
    "id": "hc5b0c1a0",
    "he": "מַתָּנָה",
    "translit": "matanah",
-   "en": "gift",
+   "en": "gift, present",
    "tags": [
     "party"
    ],
@@ -198,7 +198,7 @@
    "id": "h05ccc01b",
    "he": "מַטְבֵּעַ",
    "translit": "matbe'a",
-   "en": "coin",
+   "en": "coin; currency",
    "tags": [
     "party",
     "dreidel"
@@ -233,7 +233,7 @@
    "id": "h81fd04d9",
    "he": "חַג",
    "translit": "chag",
-   "en": "holiday",
+   "en": "holiday, festival",
    "tags": [
     "party"
    ],
@@ -255,7 +255,7 @@
    "id": "hf16db4f8",
    "he": "שִׁיר",
    "translit": "shir",
-   "en": "song",
+   "en": "song; poem",
    "tags": [
     "party"
    ],
@@ -345,7 +345,7 @@
    "id": "h0986ff35",
    "he": "חָמִים",
    "translit": "chamim",
-   "en": "warm",
+   "en": "warm, cosy",
    "tags": [
     "temp"
    ],
@@ -477,7 +477,7 @@
    "id": "h1029f2b7",
    "he": "כָּרִית",
    "translit": "karit",
-   "en": "pillow",
+   "en": "pillow, cushion",
    "tags": [
     "room"
    ],
@@ -544,7 +544,7 @@
    "id": "h99a3ea8b",
    "he": "אָסוּר",
    "translit": "asur",
-   "en": "forbidden",
+   "en": "forbidden, not allowed",
    "tags": [
     "ui"
    ],
@@ -566,7 +566,7 @@
    "id": "h87abbddd",
    "he": "תּוֹר",
    "translit": "tor",
-   "en": "a turn",
+   "en": "turn; queue, line; turtledove",
    "tags": [
     "ui"
    ],
@@ -799,7 +799,7 @@
    "id": null,
    "he": "כָּתֹם",
    "translit": "katom",
-   "en": "orange",
+   "en": "orange (colour)",
    "tags": [
     "colour"
    ],
@@ -948,7 +948,7 @@
    "max": 3,
    "he": "חָמִים",
    "translit": "chamim",
-   "en": "warm",
+   "en": "warm, cosy",
    "parts": [
     "chamim"
    ]

@@ -7,7 +7,7 @@
     "id": "h4aa6ad2a",
     "he": "בֵּן",
     "translit": "ben",
-    "en": "son",
+    "en": "son; boy",
     "gender": "m"
    },
    {
@@ -21,7 +21,7 @@
     "id": "h9c8ddecf",
     "he": "בַּיִת",
     "translit": "bayit",
-    "en": "house",
+    "en": "house, home",
     "gender": "m"
    },
    {
@@ -35,14 +35,14 @@
     "id": "hd4a691d3",
     "he": "דָּבָר",
     "translit": "davar",
-    "en": "thing",
+    "en": "thing; word, matter",
     "gender": "m"
    },
    {
     "id": "hf1ccd0e6",
     "he": "אֱלוֹהַּ",
     "translit": "eloah",
-    "en": "a god",
+    "en": "a god; God",
     "gender": "m"
    },
    {
@@ -63,7 +63,7 @@
     "id": "hf5a50e5d",
     "he": "אִי",
     "translit": "i",
-    "en": "an island",
+    "en": "island",
     "gender": "m"
    },
    {
@@ -77,21 +77,21 @@
     "id": "h65a05fb2",
     "he": "שֵׁם",
     "translit": "shem",
-    "en": "a name",
+    "en": "name",
     "gender": "m"
    },
    {
     "id": "h020c4fa8",
     "he": "עַם",
     "translit": "am",
-    "en": "a nation, a people",
+    "en": "people, nation",
     "gender": "m"
    },
    {
     "id": "h1414a3a2",
     "he": "עֶבֶד",
     "translit": "eved",
-    "en": "a slave, a serf",
+    "en": "slave, servant",
     "gender": "m"
    },
    {
@@ -105,7 +105,7 @@
     "id": "ha39cf3c9",
     "he": "עוֹלָם",
     "translit": "olam",
-    "en": "world",
+    "en": "world; eternity",
     "gender": "m"
    },
    {
@@ -119,21 +119,21 @@
     "id": "h0a70642a",
     "he": "אַבָּא",
     "translit": "aba",
-    "en": "father",
+    "en": "dad, father",
     "gender": "m"
    },
    {
     "id": "h8f6944f1",
     "he": "רֶגַע",
     "translit": "rega",
-    "en": "a moment",
+    "en": "moment",
     "gender": "m"
    },
    {
     "id": "h36fae7b2",
     "he": "אֶדֶן",
     "translit": "eden",
-    "en": "base, pedestal, socket",
+    "en": "base, socket (as in the Tabernacle)",
     "gender": "m"
    },
    {
@@ -147,7 +147,7 @@
     "id": "h4fed6814",
     "he": "רֹאשׁ",
     "translit": "rosh",
-    "en": "head",
+    "en": "head; top, chief",
     "gender": "m"
    },
    {
@@ -161,14 +161,14 @@
     "id": "hc6cdec2b",
     "he": "דּוֹד",
     "translit": "dod",
-    "en": "uncle",
+    "en": "uncle; beloved",
     "gender": "m"
    },
    {
     "id": "h6a0c1de1",
     "he": "קֹדֶשׁ",
     "translit": "kodesh",
-    "en": "sanctity, holiness",
+    "en": "holiness; something holy",
     "gender": "m"
    },
    {
@@ -182,7 +182,7 @@
     "id": "hfe4ebf2c",
     "he": "אָדָם",
     "translit": "adam",
-    "en": "a man, a human",
+    "en": "person, human being; Adam",
     "gender": "m"
    },
    {
@@ -196,21 +196,21 @@
     "id": "hddb7aae9",
     "he": "אָדוֹן",
     "translit": "adon",
-    "en": "lord",
+    "en": "sir, mister; lord, master",
     "gender": "m"
    },
    {
     "id": "h6b853dd5",
     "he": "אֱלֹהִים",
     "translit": "elohim",
-    "en": "a god",
+    "en": "God",
     "gender": "m"
    },
    {
     "id": "h5f11d31e",
     "he": "טוּב",
     "translit": "tuv",
-    "en": "goodness, virtue",
+    "en": "goodness",
     "gender": "m"
    },
    {
@@ -224,7 +224,7 @@
     "id": "h0073b076",
     "he": "פַּרְעֹה",
     "translit": "par'oh",
-    "en": "pharaoh",
+    "en": "Pharaoh",
     "gender": "m"
    },
    {
@@ -238,7 +238,7 @@
     "id": "hb9aef784",
     "he": "אֵל",
     "translit": "el",
-    "en": "god",
+    "en": "a god; God",
     "gender": "m"
    },
    {
@@ -259,28 +259,28 @@
     "id": "h2d1e4a74",
     "he": "סוֹף",
     "translit": "sof",
-    "en": "an end, a finish",
+    "en": "end",
     "gender": "m"
    },
    {
     "id": "h15d39df8",
     "he": "עֹלָה",
     "translit": "olah",
-    "en": "fully burnt offering",
+    "en": "immigrant to Israel (one who goes up)",
     "gender": "m"
    },
    {
     "id": "h2b39dcf2",
     "he": "בַּד",
     "translit": "bad",
-    "en": "fabric, cloth, linen",
+    "en": "cloth, fabric; pole, branch",
     "gender": "m"
    },
    {
     "id": "h21e009ad",
     "he": "אַף",
     "translit": "af",
-    "en": "nose",
+    "en": "nose; anger",
     "gender": "m"
    },
    {
@@ -294,42 +294,42 @@
     "id": "hc7113076",
     "he": "דַּבָּר",
     "translit": "dabar",
-    "en": "leader",
+    "en": "spokesperson, leader",
     "gender": "m"
    },
    {
     "id": "hd2fac0d2",
     "he": "עֵץ",
     "translit": "etz",
-    "en": "tree",
+    "en": "tree; wood",
     "gender": "m"
    },
    {
     "id": "h640d9686",
     "he": "קוֹל",
     "translit": "kol",
-    "en": "voice",
+    "en": "voice; sound",
     "gender": "m"
    },
    {
     "id": "h72ac53a6",
     "he": "צֹאן",
     "translit": "tzon",
-    "en": "sheep, flock of sheep",
+    "en": "flock; sheep and goats",
     "gender": "m"
    },
    {
     "id": "hf95173f3",
     "he": "מִשְׁפָּט",
     "translit": "mishpat",
-    "en": "a trial",
+    "en": "sentence; trial, judgment",
     "gender": "m"
    },
    {
     "id": "h0c96b2f5",
     "he": "בָּחוּר",
     "translit": "bachur",
-    "en": "guy, boy",
+    "en": "young man, guy",
     "gender": "m"
    },
    {
@@ -343,28 +343,28 @@
     "id": "h7439bf9d",
     "he": "מְכָל",
     "translit": "mekhol",
-    "en": "container, bin",
+    "en": "container, tank",
     "gender": "m"
    },
    {
     "id": "h386e6ad7",
     "he": "קְרָב",
     "translit": "kerav",
-    "en": "battle, war",
+    "en": "battle, fight",
     "gender": "m"
    },
    {
     "id": "h2f9c8fe9",
     "he": "זֶרַע",
     "translit": "zera",
-    "en": "seed",
+    "en": "seed; offspring",
     "gender": "m"
    },
    {
     "id": "hea4f6fcc",
     "he": "חֵן",
     "translit": "chen",
-    "en": "charm, grace, likeability",
+    "en": "grace, charm",
     "gender": "m"
    },
    {
@@ -378,35 +378,35 @@
     "id": "h729919fd",
     "he": "נַעַר",
     "translit": "na'ar",
-    "en": "non-infant child",
+    "en": "boy, youth",
     "gender": "m"
    },
    {
     "id": "h44d68d1e",
     "he": "חֹק",
     "translit": "chok",
-    "en": "law, statute",
+    "en": "law",
     "gender": "m"
    },
    {
     "id": "he1a5e616",
     "he": "בֶּגֶד",
     "translit": "beged",
-    "en": "clothing, garment",
+    "en": "garment, piece of clothing",
     "gender": "m"
    },
    {
     "id": "he22b4a86",
     "he": "שַׂר",
     "translit": "sar",
-    "en": "captain, commander",
+    "en": "minister; prince, chief",
     "gender": "m"
    },
    {
     "id": "hf94d4d72",
     "he": "אֵד",
     "translit": "ed",
-    "en": "a vapour, a fume",
+    "en": "mist, vapour",
     "gender": "m"
    },
    {
@@ -420,35 +420,35 @@
     "id": "he9d6c9ab",
     "he": "כַּר",
     "translit": "kar",
-    "en": "cushion",
+    "en": "pillow; meadow",
     "gender": "m"
    },
    {
     "id": "h69a35691",
     "he": "פַּר",
     "translit": "par",
-    "en": "bull, ox",
+    "en": "bull",
     "gender": "m"
    },
    {
     "id": "hc086f897",
     "he": "מֹתֶק",
     "translit": "motek",
-    "en": "sweetness",
+    "en": "sweetness; sweetie",
     "gender": "m"
    },
    {
     "id": "h779cc60c",
     "he": "מַטֶּה",
     "translit": "mateh",
-    "en": "stick, staff, wand",
+    "en": "staff, rod; headquarters; tribe",
     "gender": "m"
    },
    {
     "id": "hb8cb40c1",
     "he": "גִּדּוּל",
     "translit": "gidul",
-    "en": "growing, growth",
+    "en": "growth; crop; tumour",
     "gender": "m"
    },
    {
@@ -462,21 +462,21 @@
     "id": "h1c9d2f5e",
     "he": "יָחִיד",
     "translit": "yachid",
-    "en": "individual",
+    "en": "individual; single one",
     "gender": "m"
    },
    {
     "id": "he1477da0",
     "he": "גֵּר",
     "translit": "ger",
-    "en": "foreigner, stranger",
+    "en": "stranger, sojourner; convert",
     "gender": "m"
    },
    {
     "id": "h5b57ed79",
     "he": "בָּשָׂר",
     "translit": "basar",
-    "en": "flesh, meat",
+    "en": "meat; flesh",
     "gender": "m"
    },
    {
@@ -490,7 +490,7 @@
     "id": "h277eae86",
     "he": "עֹל",
     "translit": "ol",
-    "en": "a yoke",
+    "en": "yoke",
     "gender": "m"
    }
   ],
@@ -499,14 +499,14 @@
     "id": "hd82a3079",
     "he": "אֶרֶץ",
     "translit": "eretz",
-    "en": "country, land",
+    "en": "land, country; earth",
     "gender": "f"
    },
    {
     "id": "h1a3574d3",
     "he": "יָד",
     "translit": "yad",
-    "en": "arm",
+    "en": "hand; arm",
     "gender": "f"
    },
    {
@@ -520,56 +520,56 @@
     "id": "he3b1acbd",
     "he": "עִיר",
     "translit": "ir",
-    "en": "city",
+    "en": "city, town",
     "gender": "f"
    },
    {
     "id": "h00fd9c4f",
     "he": "פַּעַם",
     "translit": "pa'am",
-    "en": "a time",
+    "en": "time, occasion; once",
     "gender": "f"
    },
    {
     "id": "h9d6352ee",
     "he": "עַיִן",
     "translit": "ayin",
-    "en": "eye",
+    "en": "eye; spring (of water)",
     "gender": "f"
    },
    {
     "id": "h788c5f0a",
     "he": "עֶצֶם",
     "translit": "etzem",
-    "en": "bone",
+    "en": "bone; object, essence",
     "gender": "f"
    },
    {
     "id": "hb5913147",
     "he": "נֶפֶשׁ",
     "translit": "nefesh",
-    "en": "a soul, psyche",
+    "en": "soul; a living being",
     "gender": "f"
    },
    {
     "id": "h720b8d19",
     "he": "אַמָּה",
     "translit": "amah",
-    "en": "forearm",
+    "en": "cubit (a Biblical length); forearm",
     "gender": "f"
    },
    {
     "id": "hcb31fc0d",
     "he": "בַּת",
     "translit": "bat",
-    "en": "daughter",
+    "en": "daughter; girl",
     "gender": "f"
    },
    {
     "id": "h5ae20314",
     "he": "דֶּרֶךְ",
     "translit": "derekh",
-    "en": "a road, a path, a way",
+    "en": "way, road",
     "gender": "f"
    },
    {
@@ -597,21 +597,21 @@
     "id": "h1306c935",
     "he": "אִמָּא",
     "translit": "ima",
-    "en": "mother",
+    "en": "mum, mom",
     "gender": "f"
    },
    {
     "id": "h4640fc14",
     "he": "שָׁעָה",
     "translit": "sha'ah",
-    "en": "hour",
+    "en": "hour; time",
     "gender": "f"
    },
    {
     "id": "h5385f0f3",
     "he": "סִבָּה",
     "translit": "sibah",
-    "en": "cause",
+    "en": "reason, cause",
     "gender": "f"
    },
    {
@@ -639,28 +639,28 @@
     "id": "hd08812d6",
     "he": "עֵת",
     "translit": "et",
-    "en": "a time",
+    "en": "time, season",
     "gender": "f"
    },
    {
     "id": "h6fd09fff",
     "he": "דֵּעָה",
     "translit": "de'ah",
-    "en": "opinion, point of view",
+    "en": "opinion",
     "gender": "f"
    },
    {
     "id": "h39b463af",
     "he": "בְּרִית",
     "translit": "berit",
-    "en": "covenant, alliance",
+    "en": "covenant",
     "gender": "f"
    },
    {
     "id": "h2d90f840",
     "he": "אֲדָמָה",
     "translit": "adamah",
-    "en": "earth, soil, land",
+    "en": "ground, soil; land",
     "gender": "f"
    },
    {
@@ -681,21 +681,21 @@
     "id": "hdf8bcf60",
     "he": "תׇּכְנִית",
     "translit": "tokhnit",
-    "en": "a program, a plan",
+    "en": "plan, programme",
     "gender": "f"
    },
    {
     "id": "h08f064b2",
     "he": "חַטָּאת",
     "translit": "chatat",
-    "en": "a sin",
+    "en": "sin; sin offering",
     "gender": "f"
    },
    {
     "id": "h16b7af50",
     "he": "תּוֹרָה",
     "translit": "torah",
-    "en": "instruction, teaching",
+    "en": "Torah; teaching",
     "gender": "f"
    },
    {
@@ -723,21 +723,21 @@
     "id": "h75485886",
     "he": "מְלָאכָה",
     "translit": "melakhah",
-    "en": "sending, commission",
+    "en": "work, craft",
     "gender": "f"
    },
    {
     "id": "hbe4076c4",
     "he": "כִי",
     "translit": "khi",
-    "en": "chi",
+    "en": "(not a common word; a rare spelling)",
     "gender": "f"
    },
    {
     "id": "h80d6f3f0",
     "he": "פָּרָה",
     "translit": "parah",
-    "en": "cow, heifer",
+    "en": "cow",
     "gender": "f"
    },
    {
@@ -758,14 +758,14 @@
     "id": "h4646b41c",
     "he": "כַּף",
     "translit": "kaf",
-    "en": "palm, paw",
+    "en": "spoon; palm of the hand",
     "gender": "f"
    },
    {
     "id": "h7e5cc0c5",
     "he": "עֲבוֹדָה",
     "translit": "avodah",
-    "en": "worship, service",
+    "en": "work, job; worship",
     "gender": "f"
    },
    {
@@ -779,7 +779,7 @@
     "id": "h08e1b712",
     "he": "תְּמוּנָה",
     "translit": "temunah",
-    "en": "photograph, photo, picture",
+    "en": "picture, photo",
     "gender": "f"
    },
    {
@@ -793,14 +793,14 @@
     "id": "h34d7be76",
     "he": "שָׂפָה",
     "translit": "safah",
-    "en": "lip",
+    "en": "language; lip; edge, shore",
     "gender": "f"
    },
    {
     "id": "hc1aff898",
     "he": "רָחֵל",
     "translit": "rachel",
-    "en": "ewe",
+    "en": "ewe (female sheep); Rachel",
     "gender": "f"
    }
   ]
@@ -833,7 +833,7 @@
   {
    "he": "בַּיִת",
    "translit": "bayit",
-   "en": "house",
+   "en": "house, home",
    "plural": "בָּתִּים",
    "pluralTranslit": "batim",
    "ending": "im"
@@ -857,7 +857,7 @@
   {
    "he": "חָתוּל",
    "translit": "chatul",
-   "en": "cat",
+   "en": "(rare word, of uncertain meaning)",
    "plural": "חֲתוּלִים",
    "pluralTranslit": "chatulim",
    "ending": "im"
@@ -921,7 +921,7 @@
   {
    "he": "עִיר",
    "translit": "ir",
-   "en": "city",
+   "en": "city, town",
    "plural": "עָרִים",
    "pluralTranslit": "arim",
    "ending": "im"
@@ -1073,7 +1073,7 @@
   {
    "he": "עֵץ",
    "translit": "etz",
-   "en": "tree",
+   "en": "tree; wood",
    "plural": "עֵצִים",
    "pluralTranslit": "etzim",
    "ending": "im"
@@ -1097,7 +1097,7 @@
   {
    "he": "שִׁיר",
    "translit": "shir",
-   "en": "song",
+   "en": "song; poem",
    "plural": "שִׁירִים",
    "pluralTranslit": "shirim",
    "ending": "im"
@@ -1113,7 +1113,7 @@
   {
    "he": "שָׁעָה",
    "translit": "sha'ah",
-   "en": "hour",
+   "en": "hour; time",
    "plural": "שָׁעוֹת",
    "pluralTranslit": "sha'ot",
    "ending": "ot"
@@ -1177,7 +1177,7 @@
   {
    "he": "חַג",
    "translit": "chag",
-   "en": "holiday",
+   "en": "holiday, festival",
    "plural": "חַגִּים",
    "pluralTranslit": "chagim",
    "ending": "im"

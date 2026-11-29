@@ -65,7 +65,7 @@ export function applyFilters(entries, sel) {
   return applyRanked(entries, sel).map((x) => x.entry);
 }
 
-export const ATTRIBUTION = 'Word ranking derived from the OpenSubtitles-based FrequencyWords lists by Hermit Dave (CC BY-SA 4.0); lemmas, glosses and vocalisation derived from Wiktionary contributors (CC BY-SA 4.0), via Wiktextract/kaikki.org. Changes were made (filtering, re-ranking, topic assignment, gloss shortening). This vocabulary data is shared under CC BY-SA 4.0.';
+export const ATTRIBUTION = 'Word meanings were written for Aleph by John Khan. Word ranking derived from the OpenSubtitles-based FrequencyWords lists by Hermit Dave (CC BY-SA 4.0). Example sentences: Tatoeba contributors (CC BY 2.0 FR), credited with each sentence.';
 export const DRAFT_NOTICE = '';
 
 const CSS = `
@@ -305,7 +305,7 @@ export function mount(root, ctx) {
         base ? el('button', { type: 'button', class: 'btn secondary', 'aria-label': `Show the main word ${base.gloss}`, onclick: () => showWord(base) }, ...label(base)) : `(open "${ALL_WORDS_LABEL}" to see it).`));
     }
     if (Array.isArray(e.forms) && e.forms.length) {
-      out.push(el('div', { class: 'vc-meta' }, el('span', {}, 'Forms (from Wiktionary, may be incomplete): '),
+      out.push(el('div', { class: 'vc-meta' }, el('span', {}, 'Forms: '),
         el('span', { class: 'vc-forms' }, ...e.forms.filter((f, i, a) => a.findIndex((g) => g.pointed === f.pointed && g.label === f.label) === i).map((f) => el('span', {}, heText(f.pointed || f.he, ''), ` ${f.label}`)))));
     }
     if (hasTag(e, 'rare-sense')) out.push(el('p', { class: 'vc-meta' }, 'Rare sense: this spelling is mostly used for a different, more common word.'));

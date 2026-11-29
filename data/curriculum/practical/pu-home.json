@@ -94,7 +94,7 @@
    "id": "i-44-w7",
    "source": "data/curriculum/lessons.json#I-44.words[6]",
    "he": "קִיר",
-   "en": "wall",
+   "en": "wall (of a room)",
    "translit": "kir",
    "review": "needs-native-review: lesson word, not native-checked",
    "listen": {
@@ -142,7 +142,7 @@
    "id": "i-44-w11",
    "source": "data/curriculum/lessons.json#I-44.words[10]",
    "he": "עֶזְרָה",
-   "en": "help",
+   "en": "court (of the Temple)",
    "translit": "ezrah",
    "review": "needs-native-review: lesson word, not native-checked",
    "listen": {
@@ -429,7 +429,7 @@
      "id": "i-44-w7",
      "source": "data/curriculum/lessons.json#I-44.words[6]",
      "he": "קִיר",
-     "en": "wall",
+     "en": "wall (of a room)",
      "translit": "kir",
      "review": "needs-native-review: lesson word, not native-checked",
      "listen": {
@@ -535,7 +535,7 @@
      "id": "i-44-w11",
      "source": "data/curriculum/lessons.json#I-44.words[10]",
      "he": "עֶזְרָה",
-     "en": "help",
+     "en": "court (of the Temple)",
      "translit": "ezrah",
      "review": "needs-native-review: lesson word, not native-checked",
      "listen": {

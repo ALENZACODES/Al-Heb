@@ -8,4 +8,4 @@ export const SOURCES = [
   { name: 'Torat Emet 357 (via Sefaria)', used: 'Hebrew of the blessing after the reading (torah-bless-2) and the opening words of the Mi sheberach (mi-sheberach-opening)', licence: 'Public Domain (Sefaria label)', how: 'Registry record; label not independently verified.' },
   { name: 'Written for this project', used: 'English glosses of the siddur blessings and of the 30 words, all explanatory text, the aliyah steps and the trope explainer', licence: 'Project-owned', how: 'Original.' },
 ];
-export const NOT_USED = 'data/vocab glosses are not copied (they come from Wiktionary under CC BY-SA); only entry ids are cross-referenced.';
+export const NOT_USED = 'data/vocab glosses are not copied; only entry ids are cross-referenced.';

@@ -49,7 +49,7 @@ export const GAMES = Object.freeze([
 
 /** Practical entry labels, not CEFR equivalences or claims of verified mastery. */
 export const LEVEL_BY_GAME = Object.freeze({
-  wordfinder: 1,
+  wordfinder: 2,
   archbuilder: 1,
   vowelcatcher: 2,
   pinball: 2,

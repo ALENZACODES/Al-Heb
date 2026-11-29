@@ -13,31 +13,31 @@
    "id": "h36d595e4",
    "he": "אַתָּה",
    "translit": "atah",
-   "en": "you, thou"
+   "en": "you (to one man)"
   },
   "at": {
    "id": "h2ba0b3bf",
    "he": "אַתְּ",
    "translit": "at",
-   "en": "you, thou"
+   "en": "you (to one woman)"
   },
   "hu": {
    "id": "h1ef19acb",
    "he": "הוּא",
    "translit": "hu",
-   "en": "he"
+   "en": "he; it"
   },
   "hi": {
    "id": "h0b842943",
    "he": "הִיא",
    "translit": "hi",
-   "en": "she, it"
+   "en": "she; it"
   }
  },
  "pairs": [
   {
    "id": "h3542cfc1",
-   "en": "a (male) student, pupil, disciple",
+   "en": "student, pupil",
    "m": {
     "he": "תַּלְמִיד",
     "translit": "talmid"
@@ -49,7 +49,7 @@
   },
   {
    "id": "h2280b9b6",
-   "en": "a (male) friend",
+   "en": "friend; member",
    "m": {
     "he": "חָבֵר",
     "translit": "chaver"
@@ -73,7 +73,7 @@
   },
   {
    "id": "h5fa9ade9",
-   "en": "old person",
+   "en": "old man, elder",
    "m": {
     "he": "זָקֵן",
     "translit": "zaken"
@@ -85,7 +85,7 @@
   },
   {
    "id": "hd4d192c8",
-   "en": "an agent",
+   "en": "agent",
    "m": {
     "he": "סוֹכֵן",
     "translit": "sokhen"
@@ -97,7 +97,7 @@
   },
   {
    "id": "h4e4b99b1",
-   "en": "a president",
+   "en": "president; leader, prince",
    "m": {
     "he": "נָשִׂיא",
     "translit": "nasi"
@@ -109,7 +109,7 @@
   },
   {
    "id": "hd522984d",
-   "en": "infant, baby (male)",
+   "en": "baby",
    "m": {
     "he": "תִּינוֹק",
     "translit": "tinok"
@@ -121,7 +121,7 @@
   },
   {
    "id": "h8123d4c2",
-   "en": "sick person",
+   "en": "sick person, patient",
    "m": {
     "he": "חוֹלֶה",
     "translit": "choleh"
@@ -133,7 +133,7 @@
   },
   {
    "id": "h59a7d1fc",
-   "en": "hero",
+   "en": "hero; mighty man",
    "m": {
     "he": "גִּבּוֹר",
     "translit": "gibor"
@@ -157,7 +157,7 @@
   },
   {
    "id": "hc8e03f62",
-   "en": "medical doctor, physician",
+   "en": "doctor, physician",
    "m": {
     "he": "רוֹפֵא",
     "translit": "rofe"
@@ -169,7 +169,7 @@
   },
   {
    "id": "hc8c1466c",
-   "en": "teacher, instructor, educator (a man who teaches)",
+   "en": "teacher",
    "m": {
     "he": "מוֹרֶה",
     "translit": "moreh"
@@ -193,7 +193,7 @@
   },
   {
    "id": "h1999d835",
-   "en": "Jew, Jewish person",
+   "en": "Jew; Jewish",
    "m": {
     "he": "יְהוּדִי",
     "translit": "yehudi"
@@ -217,7 +217,7 @@
   },
   {
    "id": "h1d63cb27",
-   "en": "a (male) player",
+   "en": "actor; player",
    "m": {
     "he": "שַׂחְקָן",
     "translit": "sachkan"
@@ -229,7 +229,7 @@
   },
   {
    "id": "h4d76dd5a",
-   "en": "a (male) friend",
+   "en": "friend",
    "m": {
     "he": "יָדִיד",
     "translit": "yadid"
@@ -241,7 +241,7 @@
   },
   {
    "id": "h26e6f8c5",
-   "en": "partner, affiliate, copartner",
+   "en": "partner",
    "m": {
     "he": "שֻׁתָּף",
     "translit": "shutaf"
@@ -253,7 +253,7 @@
   },
   {
    "id": "hd53e0a60",
-   "en": "a relative, a family member",
+   "en": "relative",
    "m": {
     "he": "קָרוֹב",
     "translit": "karov"
@@ -269,7 +269,7 @@
    "id": "h9c8ddecf",
    "he": "בַּיִת",
    "translit": "bayit",
-   "en": "house",
+   "en": "house, home",
    "gender": "m",
    "kind": "masculine-with-feminine-ending",
    "rank": 48
@@ -278,7 +278,7 @@
    "id": "h00fd9c4f",
    "he": "פַּעַם",
    "translit": "pa'am",
-   "en": "a time",
+   "en": "time, occasion; once",
    "gender": "f",
    "kind": "feminine-without-feminine-ending",
    "rank": 61
@@ -287,7 +287,7 @@
    "id": "h1a3574d3",
    "he": "יָד",
    "translit": "yad",
-   "en": "arm",
+   "en": "hand; arm",
    "gender": "f",
    "kind": "feminine-without-feminine-ending",
    "rank": 74
@@ -296,7 +296,7 @@
    "id": "h788c5f0a",
    "he": "עֶצֶם",
    "translit": "etzem",
-   "en": "bone",
+   "en": "bone; object, essence",
    "gender": "f",
    "kind": "feminine-without-feminine-ending",
    "rank": 82
@@ -341,7 +341,7 @@
    "id": "h1306c935",
    "he": "אִמָּא",
    "translit": "ima",
-   "en": "mother",
+   "en": "mum, mom",
    "gender": "f",
    "kind": "feminine-without-feminine-ending",
    "rank": 180
@@ -350,7 +350,7 @@
    "id": "hf1ccd0e6",
    "he": "אֱלוֹהַּ",
    "translit": "eloah",
-   "en": "a god",
+   "en": "a god; God",
    "gender": "m",
    "kind": "masculine-with-feminine-ending",
    "rank": 183
@@ -359,7 +359,7 @@
    "id": "h5ae20314",
    "he": "דֶּרֶךְ",
    "translit": "derekh",
-   "en": "a road, a path, a way",
+   "en": "way, road",
    "gender": "f",
    "kind": "feminine-without-feminine-ending",
    "rank": 209
@@ -368,7 +368,7 @@
    "id": "h9d6352ee",
    "he": "עַיִן",
    "translit": "ayin",
-   "en": "eye",
+   "en": "eye; spring (of water)",
    "gender": "f",
    "kind": "feminine-without-feminine-ending",
    "rank": 216
@@ -377,7 +377,7 @@
    "id": "he3b1acbd",
    "he": "עִיר",
    "translit": "ir",
-   "en": "city",
+   "en": "city, town",
    "gender": "f",
    "kind": "feminine-without-feminine-ending",
    "rank": 224
@@ -404,7 +404,7 @@
    "id": "h19702c85",
    "he": "מִקְוֶה",
    "translit": "mikveh",
-   "en": "mikveh",
+   "en": "ritual bath (mikveh); gathering of water",
    "gender": "m",
    "kind": "masculine-with-feminine-ending",
    "rank": 369
@@ -422,7 +422,7 @@
    "id": "h6b43040f",
    "he": "צֶוֶת",
    "translit": "tzevet",
-   "en": "crew, squad, team",
+   "en": "team, staff, crew",
    "gender": "m",
    "kind": "masculine-with-feminine-ending",
    "rank": 454
@@ -431,7 +431,7 @@
    "id": "hd49bc59a",
    "he": "הוֹרֶה",
    "translit": "horeh",
-   "en": "parent (mother or father)",
+   "en": "parent",
    "gender": "m",
    "kind": "masculine-with-feminine-ending",
    "rank": 467
@@ -440,7 +440,7 @@
    "id": "h8123d4c2",
    "he": "חוֹלֶה",
    "translit": "choleh",
-   "en": "sick person",
+   "en": "sick person, patient",
    "gender": "m",
    "kind": "masculine-with-feminine-ending",
    "rank": 480
@@ -449,7 +449,7 @@
    "id": "hcfc3bd6e",
    "he": "אֵם",
    "translit": "em",
-   "en": "mother, feminine originator or codifier",
+   "en": "mother",
    "gender": "f",
    "kind": "feminine-without-feminine-ending",
    "rank": 482
@@ -467,7 +467,7 @@
    "id": "hd82a3079",
    "he": "אֶרֶץ",
    "translit": "eretz",
-   "en": "country, land",
+   "en": "land, country; earth",
    "gender": "f",
    "kind": "feminine-without-feminine-ending",
    "rank": 493
@@ -485,7 +485,7 @@
    "id": "hf9047f4b",
    "he": "כּוֹס",
    "translit": "kos",
-   "en": "cup",
+   "en": "cup, glass",
    "gender": "f",
    "kind": "feminine-without-feminine-ending",
    "rank": 734
@@ -494,7 +494,7 @@
    "id": "hea59fdfe",
    "he": "שֵׁרוּת",
    "translit": "sherut",
-   "en": "a service",
+   "en": "service",
    "gender": "m",
    "kind": "masculine-with-feminine-ending",
    "rank": 775
@@ -503,7 +503,7 @@
    "id": "h22100765",
    "he": "אוֹת",
    "translit": "ot",
-   "en": "a sign, an omen",
+   "en": "sign; letter of the alphabet",
    "gender": "m",
    "kind": "masculine-with-feminine-ending",
    "rank": 781
@@ -512,7 +512,7 @@
    "id": "hb082296c",
    "he": "קֶרֶן",
    "translit": "keren",
-   "en": "horn",
+   "en": "horn; ray, beam; fund",
    "gender": "f",
    "kind": "feminine-without-feminine-ending",
    "rank": 808
@@ -530,7 +530,7 @@
    "id": "h8359d19c",
    "he": "סָבְתָא",
    "translit": "saveta",
-   "en": "grandmother",
+   "en": "grandma",
    "gender": "f",
    "kind": "feminine-without-feminine-ending",
    "rank": 854
@@ -539,7 +539,7 @@
    "id": "h4646b41c",
    "he": "כַּף",
    "translit": "kaf",
-   "en": "palm, paw",
+   "en": "spoon; palm of the hand",
    "gender": "f",
    "kind": "feminine-without-feminine-ending",
    "rank": 855
@@ -548,7 +548,7 @@
    "id": "hc8c1466c",
    "he": "מוֹרֶה",
    "translit": "moreh",
-   "en": "teacher, instructor, educator (a man who teaches)",
+   "en": "teacher",
    "gender": "m",
    "kind": "masculine-with-feminine-ending",
    "rank": 882
@@ -557,7 +557,7 @@
    "id": "he078c9e6",
    "he": "מַשְׁקֶה",
    "translit": "mashkeh",
-   "en": "drink (a beverage)",
+   "en": "drink, beverage",
    "gender": "m",
    "kind": "masculine-with-feminine-ending",
    "rank": 883
@@ -584,7 +584,7 @@
    "id": "h817ec28c",
    "he": "צִפּוֹר",
    "translit": "tzipor",
-   "en": "a bird of any kind",
+   "en": "bird",
    "gender": "f",
    "kind": "feminine-without-feminine-ending",
    "rank": 974
@@ -602,7 +602,7 @@
    "id": "h15d39df8",
    "he": "עֹלָה",
    "translit": "olah",
-   "en": "fully burnt offering",
+   "en": "immigrant to Israel (one who goes up)",
    "gender": "m",
    "kind": "masculine-with-feminine-ending",
    "rank": 1010
@@ -611,7 +611,7 @@
    "id": "hf811b45d",
    "he": "אֵת",
    "translit": "et",
-   "en": "shovel",
+   "en": "shovel, spade",
    "gender": "m",
    "kind": "masculine-with-feminine-ending",
    "rank": 1069
@@ -629,7 +629,7 @@
    "id": "h2056d9ad",
    "he": "קָצֶה",
    "translit": "katzeh",
-   "en": "tip, end",
+   "en": "edge, end",
    "gender": "m",
    "kind": "masculine-with-feminine-ending",
    "rank": 1121
@@ -638,7 +638,7 @@
    "id": "he5f2eb9c",
    "he": "מֻמְחֶה",
    "translit": "mumcheh",
-   "en": "a (male) expert",
+   "en": "expert",
    "gender": "m",
    "kind": "masculine-with-feminine-ending",
    "rank": 1353
@@ -647,7 +647,7 @@
    "id": "hb5913147",
    "he": "נֶפֶשׁ",
    "translit": "nefesh",
-   "en": "a soul, psyche",
+   "en": "soul; a living being",
    "gender": "f",
    "kind": "feminine-without-feminine-ending",
    "rank": 1375
@@ -656,7 +656,7 @@
    "id": "hb5d32923",
    "he": "קַרְקַע",
    "translit": "karka",
-   "en": "earth, soil",
+   "en": "ground, soil; land",
    "gender": "f",
    "kind": "feminine-without-feminine-ending",
    "rank": 1395
@@ -665,7 +665,7 @@
    "id": "hac94b307",
    "he": "שָׂדֶה",
    "translit": "sadeh",
-   "en": "field (wide space for crops)",
+   "en": "field",
    "gender": "m",
    "kind": "masculine-with-feminine-ending",
    "rank": 1425
@@ -692,7 +692,7 @@
    "id": "hadd284cb",
    "he": "חוֹזֶה",
    "translit": "chozeh",
-   "en": "seer (prophet)",
+   "en": "contract; seer, prophet",
    "gender": "m",
    "kind": "masculine-with-feminine-ending",
    "rank": 1520
@@ -701,7 +701,7 @@
    "id": "he0949da8",
    "he": "לָשׁוֹן",
    "translit": "lashon",
-   "en": "tongue",
+   "en": "tongue; language",
    "gender": "f",
    "kind": "feminine-without-feminine-ending",
    "rank": 1532
@@ -710,7 +710,7 @@
    "id": "ha406f533",
    "he": "צְפִיָּה",
    "translit": "tzefiyah",
-   "en": "a watch, a viewing",
+   "en": "expectation; viewing, watching",
    "gender": "m",
    "kind": "masculine-with-feminine-ending",
    "rank": 1572
@@ -719,7 +719,7 @@
    "id": "he19222ad",
    "he": "יָמִין",
    "translit": "yamin",
-   "en": "right",
+   "en": "right (side); right hand",
    "gender": "f",
    "kind": "feminine-without-feminine-ending",
    "rank": 1638
@@ -746,7 +746,7 @@
    "id": "h93f568f7",
    "he": "שֶׂה",
    "translit": "seh",
-   "en": "lamb, kid (young of Caprinae)",
+   "en": "lamb, young sheep or goat",
    "gender": "m",
    "kind": "masculine-with-feminine-ending",
    "rank": 1823
@@ -773,7 +773,7 @@
    "id": "hc13caa96",
    "he": "בּוֹנֶה",
    "translit": "boneh",
-   "en": "beaver",
+   "en": "builder",
    "gender": "m",
    "kind": "masculine-with-feminine-ending",
    "rank": 1980
@@ -782,7 +782,7 @@
    "id": "h3c89e275",
    "he": "פֶּחָה",
    "translit": "pechah",
-   "en": "governor",
+   "en": "governor (Biblical)",
    "gender": "m",
    "kind": "masculine-with-feminine-ending",
    "rank": 2057
@@ -791,7 +791,7 @@
    "id": "h792555ac",
    "he": "צִוּוּת",
    "translit": "tzivut",
-   "en": "staffing",
+   "en": "team work, teaming up",
    "gender": "m",
    "kind": "masculine-with-feminine-ending",
    "rank": 2077
@@ -827,7 +827,7 @@
    "id": "hcb15c69d",
    "he": "גָּדֵר",
    "translit": "gader",
-   "en": "fence, hedge, wall",
+   "en": "fence",
    "gender": "f",
    "kind": "feminine-without-feminine-ending",
    "rank": 2237
@@ -836,7 +836,7 @@
    "id": "h048d4c5e",
    "he": "צוֹפֶה",
    "translit": "tzofeh",
-   "en": "a watchman, a lookout",
+   "en": "viewer, spectator; scout",
    "gender": "m",
    "kind": "masculine-with-feminine-ending",
    "rank": 2305
@@ -854,7 +854,7 @@
    "id": "h06f78f5d",
    "he": "בֶּטֶן",
    "translit": "beten",
-   "en": "abdomen, belly",
+   "en": "belly, stomach",
    "gender": "f",
    "kind": "feminine-without-feminine-ending",
    "rank": 2372
@@ -863,7 +863,7 @@
    "id": "hb037fcb8",
    "he": "צֵלָע",
    "translit": "tzela",
-   "en": "rib (of the body)",
+   "en": "rib; side",
    "gender": "f",
    "kind": "feminine-without-feminine-ending",
    "rank": 2380
@@ -872,7 +872,7 @@
    "id": "h81887b78",
    "he": "צִפֹּרֶן",
    "translit": "tziporen",
-   "en": "claw, nail (fingernail or toenail)",
+   "en": "fingernail",
    "gender": "f",
    "kind": "feminine-without-feminine-ending",
    "rank": 2408
@@ -881,7 +881,7 @@
    "id": "h3d80f391",
    "he": "מַחַט",
    "translit": "machat",
-   "en": "a needle",
+   "en": "needle",
    "gender": "f",
    "kind": "feminine-without-feminine-ending",
    "rank": 2450
@@ -899,7 +899,7 @@
    "id": "h178c96ba",
    "he": "רְאוֹת",
    "translit": "re'ot",
-   "en": "view, vision",
+   "en": "sight, seeing",
    "gender": "m",
    "kind": "masculine-with-feminine-ending",
    "rank": 2558
@@ -926,7 +926,7 @@
    "id": "hbc3cffd5",
    "he": "תּוּת",
    "translit": "tut",
-   "en": "strawberry",
+   "en": "strawberry; mulberry",
    "gender": "m",
    "kind": "masculine-with-feminine-ending",
    "rank": 2838
@@ -944,7 +944,7 @@
    "id": "h1209204e",
    "he": "עִמּוּת",
    "translit": "imut",
-   "en": "confrontation, conflict",
+   "en": "confrontation",
    "gender": "m",
    "kind": "masculine-with-feminine-ending",
    "rank": 2877
@@ -953,7 +953,7 @@
    "id": "h2852c2ca",
    "he": "מַעֲשֶׂה",
    "translit": "ma'aseh",
-   "en": "deed, action, act",
+   "en": "deed, act; story",
    "gender": "m",
    "kind": "masculine-with-feminine-ending",
    "rank": 2941
@@ -962,7 +962,7 @@
    "id": "hc17d26a5",
    "he": "יוֹרֶה",
    "translit": "yoreh",
-   "en": "a (male) shooter",
+   "en": "first rain (of autumn)",
    "gender": "m",
    "kind": "masculine-with-feminine-ending",
    "rank": 2956
@@ -971,7 +971,7 @@
    "id": "he0fc258b",
    "he": "עֵז",
    "translit": "ez",
-   "en": "female goat, she-goat",
+   "en": "goat (female)",
    "gender": "f",
    "kind": "feminine-without-feminine-ending",
    "rank": 2968

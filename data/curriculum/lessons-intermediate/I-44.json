@@ -84,7 +84,7 @@
   },
   {
    "he": "קִיר",
-   "en": "wall",
+   "en": "wall (of a room)",
    "translit": null,
    "pronunciation": {
     "israeli": "kir"
@@ -135,7 +135,7 @@
   },
   {
    "he": "עֶזְרָה",
-   "en": "help",
+   "en": "court (of the Temple)",
    "translit": null,
    "pronunciation": {
     "israeli": "ezrah"
@@ -191,7 +191,7 @@
     },
     {
      "he": "קִיר",
-     "en": "wall"
+     "en": "wall (of a room)"
     },
     {
      "he": "מְקָרֵר",
@@ -328,7 +328,7 @@
    "id": "I-44-e14",
    "type": "recall",
    "he": "קִיר",
-   "en": "wall"
+   "en": "wall (of a room)"
   }
  ],
  "note": "'Plumber', 'leak', 'air-conditioner' and 'to fix' have no pointed token in the sources; the feminine and plural forms of 'broken' are not in the sources, so only the masculine form is used."

@@ -136,7 +136,7 @@
    "id": "i-16-w6",
    "source": "data/curriculum/lessons.json#I-16.words[5]",
    "he": "סִיסְמָה",
-   "en": "password",
+   "en": "slogan; password",
    "translit": "sisemah",
    "review": "needs-native-review: lesson word, not native-checked",
    "listen": {
@@ -576,7 +576,7 @@
      "id": "i-16-w6",
      "source": "data/curriculum/lessons.json#I-16.words[5]",
      "he": "סִיסְמָה",
-     "en": "password",
+     "en": "slogan; password",
      "translit": "sisemah",
      "review": "needs-native-review: lesson word, not native-checked",
      "listen": {

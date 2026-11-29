@@ -12,7 +12,7 @@
    "id": "ha3cf2c46",
    "he": "הִוָּה",
    "translit": "hivah",
-   "en": "to constitute",
+   "en": "to be, to make up (something)",
    "kind": "word",
    "audioId": "ha3cf2c46",
    "source": "data/vocab/words.json"
@@ -21,7 +21,7 @@
    "id": "h2cd963e3",
    "he": "הָיָה",
    "translit": "hayah",
-   "en": "to be",
+   "en": "to be; was",
    "kind": "word",
    "audioId": "r07-w3",
    "source": "data/vocab/words.json"
@@ -30,7 +30,7 @@
    "id": "h5aed8aaa",
    "he": "יָכֹל",
    "translit": "yakhol",
-   "en": "can, to be able to",
+   "en": "to be able to, can",
    "kind": "word",
    "audioId": "h5aed8aaa",
    "source": "data/vocab/words.json"
@@ -39,7 +39,7 @@
    "id": "h28ecb454",
    "he": "רָאָה",
    "translit": "ra'ah",
-   "en": "to see, to have vision",
+   "en": "to see",
    "kind": "word",
    "audioId": "h28ecb454",
    "source": "data/vocab/words.json"
@@ -66,7 +66,7 @@
    "id": "h22a20328",
    "he": "כִּוֵּן",
    "translit": "kiven",
-   "en": "to direct (as traffic)",
+   "en": "to aim, to direct",
    "kind": "word",
    "audioId": "h22a20328",
    "source": "data/vocab/words.json"
@@ -75,7 +75,7 @@
    "id": "h8e3fbf43",
    "he": "שָׁם",
    "translit": "sham",
-   "en": "to assess, appraise",
+   "en": "to put (a short form of the verb)",
    "kind": "word",
    "audioId": "soundgap-samekh-sin-2-b",
    "source": "data/vocab/words.json"
@@ -84,7 +84,7 @@
    "id": "h8d0e13f2",
    "he": "בָּרַר",
    "translit": "barar",
-   "en": "to select, to pick, to sort",
+   "en": "to choose, to pick out",
    "kind": "word",
    "audioId": "h8d0e13f2",
    "source": "data/vocab/words.json"
@@ -102,7 +102,7 @@
    "id": "h13c6683f",
    "he": "הֵכִיל",
    "translit": "hekhil",
-   "en": "to contain",
+   "en": "to contain, to hold",
    "kind": "word",
    "audioId": "h13c6683f",
    "source": "data/vocab/words.json"
@@ -111,7 +111,7 @@
    "id": "h95fec412",
    "he": "אָבַל",
    "translit": "aval",
-   "en": "to bewail",
+   "en": "to mourn",
    "kind": "word",
    "audioId": "h95fec412",
    "source": "data/vocab/words.json"

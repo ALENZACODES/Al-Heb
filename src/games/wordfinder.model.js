@@ -37,7 +37,9 @@ export function nextRound(words, progress = {}, topic = TOPIC_FIRST, count = ROU
     topic === TOPIC_ALL ? words : words.filter((w) => w.theme === topic);
   if (!pool.length) return [];
   const known = new Set(progress?.found || []);
-  const newWords = pool.filter((w) => !known.has(w.id));
+  // Shortest words first (two letters, then three, then longer), so a first-time learner never starts on a long word.
+  const letters = (w) => (String(w.he).match(/[\u05D0-\u05EA]/g) || []).length;
+  const newWords = pool.filter((w) => !known.has(w.id)).map((w, i) => [w, i]).sort((a, b) => letters(a[0]) - letters(b[0]) || a[1] - b[1]).map(([w]) => w);
   const review = pool.filter((w) => known.has(w.id));
   return [...newWords.slice(0, count), ...shuffled(review, rng).slice(0, Math.max(0, count - newWords.length))];
 }
@@ -51,9 +53,9 @@ export function choiceWords(words, correct, count = 3, rng = Math.random) {
 }
 
 export const LEVEL_DESCRIPTIONS = Object.freeze([
-  'Never learned Hebrew? Start with shapes, sounds, everyday words.',
-  'Recognise letters, names and their vowel marks.',
-  'Match short words and meaning with help.',
+  'Never learned Hebrew? Start here with single letters: their shapes, names and sounds.',
+  'Vowel marks, then your first short words of two and three letters.',
+  'Match short words and their meanings, with help.',
   'Read short phrases and familiar patterns.',
   'Understand common words in context.',
   'Build sentences and respond with less help.',

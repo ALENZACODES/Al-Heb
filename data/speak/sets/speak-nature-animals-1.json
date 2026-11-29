@@ -21,7 +21,7 @@
    "id": "hf5a50e5d",
    "he": "אִי",
    "translit": "i",
-   "en": "an island",
+   "en": "island",
    "kind": "word",
    "audioId": "hf5a50e5d",
    "source": "data/vocab/words.json"
@@ -30,7 +30,7 @@
    "id": "hc91c0d80",
    "he": "הַר",
    "translit": "har",
-   "en": "mountain (mass of earth and rock)",
+   "en": "mountain",
    "kind": "word",
    "audioId": "i-40-w3",
    "source": "data/vocab/words.json"
@@ -66,7 +66,7 @@
    "id": "h2d90f840",
    "he": "אֲדָמָה",
    "translit": "adamah",
-   "en": "earth, soil, land",
+   "en": "ground, soil; land",
    "kind": "word",
    "audioId": "h2d90f840",
    "source": "data/vocab/words.json"
@@ -84,7 +84,7 @@
    "id": "h80d6f3f0",
    "he": "פָּרָה",
    "translit": "parah",
-   "en": "cow, heifer",
+   "en": "cow",
    "kind": "word",
    "audioId": "h80d6f3f0",
    "source": "data/vocab/words.json"

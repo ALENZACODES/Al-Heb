@@ -12,7 +12,7 @@
    "id": "h19eb6a83",
    "he": "שָׁמַר",
    "translit": "shamar",
-   "en": "to guard",
+   "en": "to guard, to keep",
    "kind": "word",
    "audioId": "h19eb6a83",
    "source": "data/vocab/words.json"
@@ -21,7 +21,7 @@
    "id": "h5ea1ecdf",
    "he": "הוֹרִיד",
    "translit": "horid",
-   "en": "to take down, to bring down, to lower",
+   "en": "to take down, to lower; to download",
    "kind": "word",
    "audioId": "h5ea1ecdf",
    "source": "data/vocab/words.json"
@@ -39,7 +39,7 @@
    "id": "hffaabf04",
    "he": "רֶשֶׁת",
    "translit": "reshet",
-   "en": "a net",
+   "en": "net; network; chain (of stores)",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -48,7 +48,7 @@
    "id": "hb7990b70",
    "he": "דִּוּוּחַ",
    "translit": "divuach",
-   "en": "a news report",
+   "en": "report",
    "kind": "word",
    "audioId": "hb7990b70",
    "source": "data/vocab/words.json"
@@ -66,7 +66,7 @@
    "id": "he6d29dfd",
    "he": "פָּתוּחַ",
    "translit": "patuach",
-   "en": "Open",
+   "en": "open",
    "kind": "word",
    "audioId": "i-21-w13",
    "source": "data/vocab/words.json"
@@ -84,7 +84,7 @@
    "id": "he6ac4494",
    "he": "נָתוּן",
    "translit": "natun",
-   "en": "datum, data",
+   "en": "given; a fact, a piece of data",
    "kind": "word",
    "audioId": "he6ac4494",
    "source": "data/vocab/words.json"
@@ -102,7 +102,7 @@
    "id": "h8de48734",
    "he": "דַּף",
    "translit": "daf",
-   "en": "a sheet of paper",
+   "en": "page, sheet",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -111,7 +111,7 @@
    "id": "h96056f0f",
    "he": "גִּרְסָה",
    "translit": "girsah",
-   "en": "version, variant, reading",
+   "en": "version",
    "kind": "word",
    "audioId": "h96056f0f",
    "source": "data/vocab/words.json"

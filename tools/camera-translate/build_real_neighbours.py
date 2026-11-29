@@ -123,7 +123,7 @@ def main():
     OUT.write_text(json.dumps({
         'schema': 1,
         'note': 'Real Hebrew word forms that sit one letter (or two look-alike letters) from a word in the sign list. The Camera Translator never treats one of these as a misreading of a listed word unless the result forms a listed phrase with the word beside it. Built by tools/camera-translate/build_real_neighbours.py; do not edit by hand.',
-        'licence': 'Derived from data/vocab (Wiktionary via kaikki.org, Tatoeba examples) and from FrequencyWords 2018 Hebrew (hermitdave, from OpenSubtitles2018). CC BY-SA 4.0. See data/vocab/LICENSE-NOTES.md.',
+        'licence': 'Word forms from data/vocab (meanings written for Aleph) and from FrequencyWords 2018 Hebrew (hermitdave, from OpenSubtitles2018, CC BY-SA 4.0). See data/vocab/LICENSE-NOTES.md.',
         'signVocabularySha': vocab_sha, 'frequencyListSha256': freq_sha, 'fromRepoDataOnly': repo_count, 'count': len(words), 'words': words,
     }, ensure_ascii=False, indent=1), encoding='utf-8')
     print(f'{len(words)} real word forms sit beside a listed word ({repo_count} from the repo data alone); written to {OUT.relative_to(ROOT)}')

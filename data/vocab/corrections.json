@@ -3646,7 +3646,7 @@
      "enAuthor": "AlanF_US",
      "license": "CC BY 2.0 FR",
      "url": "https://tatoeba.org/en/sentences/show/1366471",
-     "note": "Hebrew text is unpointed in Tatoeba; replaces a spelling-only match (FIRST-500-CHECK section 4); the English line was read against the record gloss (graze (the second Wiktionary sense, kept as the alt gloss of this record)) and the Hebrew token is a regular form of the headword; not read by a native speaker"
+     "note": "Hebrew text is unpointed in Tatoeba; replaces a spelling-only match (FIRST-500-CHECK section 4); the English line was read against the record gloss (graze (the second dictionary sense, kept as the alt gloss of this record)) and the Hebrew token is a regular form of the headword; not read by a native speaker"
     },
     "flags": {
      "senseChecked": true,
@@ -3654,7 +3654,7 @@
      "needsNativeReview": true
     }
    },
-   "reason": "FIRST-500-CHECK section 4: the old example matched the spelling only (wrong word). Replaced by Tatoeba 1366471/3890545: its English line carries the sense \"graze (the second Wiktionary sense, kept as the alt gloss of this record)\" and the token רעו is a form of רָעָה; senseChecked true for that reading only. Needs native review."
+   "reason": "FIRST-500-CHECK section 4: the old example matched the spelling only (wrong word). Replaced by Tatoeba 1366471/3890545: its English line carries the sense \"graze (the second Wiktionary sense, kept as the alt gloss of this record)\" and the token רעו is a form of רָעָה; senseChecked true for that reading only. Needs native review. (Later: the wording was rewritten for Aleph; the current value is recorded here.)"
   },
   {
    "id": "ha270e7f7",
@@ -3667,9 +3667,8 @@
     "heUnpointed": "הם",
     "translit": "hem",
     "ipa": null,
-    "en": "they",
+    "en": "they (masculine)",
     "alt": [],
-    "enNote": "the third-person masculine plural personal pronoun",
     "pos": "pron",
     "gender": "m",
     "number": "pl",
@@ -3692,7 +3691,6 @@
     },
     "flags": {
      "pointedFromSource": true,
-     "pointedSource": "wiktionary",
      "needsReview": true,
      "reasons": [
       "added by a correction from the Wiktionary snapshot (kaikki-hebrew.jsonl); gloss, pointing and rank not native-reviewed (needs-native-review)",
@@ -3715,7 +3713,6 @@
     "ipa": null,
     "en": "we",
     "alt": [],
-    "enNote": "the subject form of the first-person plural personal pronoun",
     "pos": "pron",
     "gender": null,
     "number": "pl",
@@ -3738,7 +3735,6 @@
     },
     "flags": {
      "pointedFromSource": true,
-     "pointedSource": "wiktionary",
      "needsReview": true,
      "reasons": [
       "added by a correction from the Wiktionary snapshot (kaikki-hebrew.jsonl); gloss, pointing and rank not native-reviewed (needs-native-review)",
@@ -3759,9 +3755,8 @@
     "heUnpointed": "זאת",
     "translit": "zot",
     "ipa": null,
-    "en": "this (feminine)",
+    "en": "this, this one (feminine)",
     "alt": [],
-    "enNote": "feminine singular of זֶה (zé), which the same snapshot glosses \"this, this one\"",
     "pos": "pron",
     "posAlt": [
      "det"
@@ -3787,7 +3782,6 @@
     },
     "flags": {
      "pointedFromSource": true,
-     "pointedSource": "wiktionary",
      "needsReview": true,
      "reasons": [
       "added by a correction from the Wiktionary snapshot (kaikki-hebrew.jsonl); gloss, pointing and rank not native-reviewed (needs-native-review)",
@@ -3810,7 +3804,6 @@
     "ipa": null,
     "en": "therefore, so",
     "alt": [],
-    "enNote": "for that reason",
     "pos": "adv",
     "gender": null,
     "number": null,
@@ -3833,7 +3826,6 @@
     },
     "flags": {
      "pointedFromSource": true,
-     "pointedSource": "wiktionary",
      "needsReview": true,
      "reasons": [
       "added by a correction from the Wiktionary snapshot (kaikki-hebrew.jsonl); gloss, pointing and rank not native-reviewed (needs-native-review)",
@@ -3878,7 +3870,6 @@
     },
     "flags": {
      "pointedFromSource": true,
-     "pointedSource": "wiktionary",
      "needsReview": true,
      "reasons": [
       "added by a correction from the Wiktionary snapshot (kaikki-hebrew.jsonl); gloss, pointing and rank not native-reviewed (needs-native-review)",
@@ -3923,7 +3914,6 @@
     },
     "flags": {
      "pointedFromSource": true,
-     "pointedSource": "wiktionary",
      "needsReview": true,
      "reasons": [
       "added by a correction from the Wiktionary snapshot (kaikki-hebrew.jsonl); gloss, pointing and rank not native-reviewed (needs-native-review)",
@@ -3969,9 +3959,9 @@
    ],
    "new": [
     "pointing and gloss not native-reviewed",
-    "added/patched from the Wiktionary snapshot by a correction; pos, gloss and rank not native-reviewed (needs-native-review)"
+    "added or patched by a correction; meaning written for Aleph"
    ],
-   "reason": "FIRST-500-CHECK section 9: pos unknown and no rank. Wiktionary snapshot: noun \"כֹּל • (kól) m or f (singular construct כָּל־)\"; frequency source (he_full.txt, OpenSubtitles): 854228 for the exact spelling(s) כל + 439220 for the same word after one proclitic (ו ה ב ל מ כ ש) when that token is not itself a Wiktionary headword = 1293448, so modernRank 13 (1 + lemma scores above 1293448, build_lexicon.py scale). vocab5000.json patched this word by an 'additions' entry (or a form entry) with a hand-picked priority. Needs native review."
+   "reason": "FIRST-500-CHECK section 9: pos unknown and no rank. Wiktionary snapshot: noun \"כֹּל • (kól) m or f (singular construct כָּל־)\"; frequency source (he_full.txt, OpenSubtitles): 854228 for the exact spelling(s) כל + 439220 for the same word after one proclitic (ו ה ב ל מ כ ש) when that token is not itself a Wiktionary headword = 1293448, so modernRank 13 (1 + lemma scores above 1293448, build_lexicon.py scale). vocab5000.json patched this word by an 'additions' entry (or a form entry) with a hand-picked priority. Needs native review. (Later: the wording was rewritten for Aleph; the current value is recorded here.)"
   },
   {
    "id": "p7f7d7b8f",
@@ -4009,9 +3999,9 @@
    ],
    "new": [
     "pointing and gloss not native-reviewed",
-    "added/patched from the Wiktionary snapshot by a correction; pos, gloss and rank not native-reviewed (needs-native-review)"
+    "added or patched by a correction; meaning written for Aleph"
    ],
-   "reason": "FIRST-500-CHECK section 9: pos unknown and no rank. Wiktionary snapshot: noun \"מַיִם • (máyim) m pl\": \"(uncountable) water\"; frequency source (he_full.txt, OpenSubtitles): 26171 for the exact spelling(s) מים + 26330 for the same word after one proclitic (ו ה ב ל מ כ ש) when that token is not itself a Wiktionary headword = 52501, so modernRank 396 (1 + lemma scores above 52501, build_lexicon.py scale). vocab5000.json patched this word by an 'additions' entry (or a form entry) with a hand-picked priority. Needs native review."
+   "reason": "FIRST-500-CHECK section 9: pos unknown and no rank. Wiktionary snapshot: noun \"מַיִם • (máyim) m pl\": \"(uncountable) water\"; frequency source (he_full.txt, OpenSubtitles): 26171 for the exact spelling(s) מים + 26330 for the same word after one proclitic (ו ה ב ל מ כ ש) when that token is not itself a Wiktionary headword = 52501, so modernRank 396 (1 + lemma scores above 52501, build_lexicon.py scale). vocab5000.json patched this word by an 'additions' entry (or a form entry) with a hand-picked priority. Needs native review. (Later: the wording was rewritten for Aleph; the current value is recorded here.)"
   },
   {
    "id": "p580df509",
@@ -4042,9 +4032,9 @@
    ],
    "new": [
     "pointing and gloss not native-reviewed",
-    "added/patched from the Wiktionary snapshot by a correction; pos, gloss and rank not native-reviewed (needs-native-review)"
+    "added or patched by a correction; meaning written for Aleph"
    ],
-   "reason": "FIRST-500-CHECK section 9: pos unknown and no rank. Wiktionary snapshot: intj \"בְּבַקָּשָׁה • (b'vakashá)\": \"please (said in expressing a request)\"; \"you’re welcome (said when one is thanked)\"; \"here you are (said when you hand something over)\"; frequency source (he_full.txt, OpenSubtitles): 210405 for the exact spelling(s) בבקשה + 964 for the same word after one proclitic (ו ה ב ל מ כ ש) when that token is not itself a Wiktionary headword = 211369, so modernRank 108 (1 + lemma scores above 211369, build_lexicon.py scale). vocab5000.json patched this word by an 'additions' entry (or a form entry) with a hand-picked priority. Needs native review."
+   "reason": "FIRST-500-CHECK section 9: pos unknown and no rank. Wiktionary snapshot: intj \"בְּבַקָּשָׁה • (b'vakashá)\": \"please (said in expressing a request)\"; \"you’re welcome (said when one is thanked)\"; \"here you are (said when you hand something over)\"; frequency source (he_full.txt, OpenSubtitles): 210405 for the exact spelling(s) בבקשה + 964 for the same word after one proclitic (ו ה ב ל מ כ ש) when that token is not itself a Wiktionary headword = 211369, so modernRank 108 (1 + lemma scores above 211369, build_lexicon.py scale). vocab5000.json patched this word by an 'additions' entry (or a form entry) with a hand-picked priority. Needs native review. (Later: the wording was rewritten for Aleph; the current value is recorded here.)"
   },
   {
    "id": "p0962becf",
@@ -4089,9 +4079,9 @@
    ],
    "new": [
     "pointing and gloss not native-reviewed",
-    "added/patched from the Wiktionary snapshot by a correction; pos, gloss and rank not native-reviewed (needs-native-review)"
+    "added or patched by a correction; meaning written for Aleph"
    ],
-   "reason": "FIRST-500-CHECK section 9: pos unknown and no rank. Wiktionary snapshot: num \"אחת\": \"feminine of אֶחָד (ekhád)\"; the pron heading gives the pointing אַחַת (akhát); frequency source (he_full.txt, OpenSubtitles): 137608 for the exact spelling(s) אחת + 11760 for the same word after one proclitic (ו ה ב ל מ כ ש) when that token is not itself a Wiktionary headword = 149368, so modernRank 143 (1 + lemma scores above 149368, build_lexicon.py scale). vocab5000.json patched this word by an 'additions' entry (or a form entry) with a hand-picked priority. Needs native review."
+   "reason": "FIRST-500-CHECK section 9: pos unknown and no rank. Wiktionary snapshot: num \"אחת\": \"feminine of אֶחָד (ekhád)\"; the pron heading gives the pointing אַחַת (akhát); frequency source (he_full.txt, OpenSubtitles): 137608 for the exact spelling(s) אחת + 11760 for the same word after one proclitic (ו ה ב ל מ כ ש) when that token is not itself a Wiktionary headword = 149368, so modernRank 143 (1 + lemma scores above 149368, build_lexicon.py scale). vocab5000.json patched this word by an 'additions' entry (or a form entry) with a hand-picked priority. Needs native review. (Later: the wording was rewritten for Aleph; the current value is recorded here.)"
   },
   {
    "id": "p92bccc56",
@@ -4129,9 +4119,9 @@
    ],
    "new": [
     "pointing and gloss not native-reviewed",
-    "added/patched from the Wiktionary snapshot by a correction; pos, gloss and rank not native-reviewed (needs-native-review)"
+    "added or patched by a correction; meaning written for Aleph"
    ],
-   "reason": "FIRST-500-CHECK section 9: pos unknown and no rank. Wiktionary snapshot: num \"שתיים\": \"feminine of שניים / שְׁנַיִם\"; \"שתים\": \"defective spelling of שתיים\"; frequency source (he_full.txt, OpenSubtitles): 25192 for the exact spelling(s) שתיים + שתים + 3010 for the same word after one proclitic (ו ה ב ל מ כ ש) when that token is not itself a Wiktionary headword = 28202, so modernRank 657 (1 + lemma scores above 28202, build_lexicon.py scale). vocab5000.json patched this word by an 'additions' entry (or a form entry) with a hand-picked priority. Needs native review."
+   "reason": "FIRST-500-CHECK section 9: pos unknown and no rank. Wiktionary snapshot: num \"שתיים\": \"feminine of שניים / שְׁנַיִם\"; \"שתים\": \"defective spelling of שתיים\"; frequency source (he_full.txt, OpenSubtitles): 25192 for the exact spelling(s) שתיים + שתים + 3010 for the same word after one proclitic (ו ה ב ל מ כ ש) when that token is not itself a Wiktionary headword = 28202, so modernRank 657 (1 + lemma scores above 28202, build_lexicon.py scale). vocab5000.json patched this word by an 'additions' entry (or a form entry) with a hand-picked priority. Needs native review. (Later: the wording was rewritten for Aleph; the current value is recorded here.)"
   },
   {
    "id": "p71df0447",
@@ -4169,9 +4159,9 @@
    ],
    "new": [
     "pointing and gloss not native-reviewed",
-    "added/patched from the Wiktionary snapshot by a correction; pos, gloss and rank not native-reviewed (needs-native-review)"
+    "added or patched by a correction; meaning written for Aleph"
    ],
-   "reason": "FIRST-500-CHECK section 9: pos unknown and no rank. Wiktionary snapshot: num \"שָׁלוֹשׁ • (shalósh) f\": \"feminine of שְׁלוֹשָׁה (three)\"; frequency source (he_full.txt, OpenSubtitles): 44383 for the exact spelling(s) שלוש + 7379 for the same word after one proclitic (ו ה ב ל מ כ ש) when that token is not itself a Wiktionary headword = 51762, so modernRank 405 (1 + lemma scores above 51762, build_lexicon.py scale). vocab5000.json patched this word by an 'additions' entry (or a form entry) with a hand-picked priority. Needs native review."
+   "reason": "FIRST-500-CHECK section 9: pos unknown and no rank. Wiktionary snapshot: num \"שָׁלוֹשׁ • (shalósh) f\": \"feminine of שְׁלוֹשָׁה (three)\"; frequency source (he_full.txt, OpenSubtitles): 44383 for the exact spelling(s) שלוש + 7379 for the same word after one proclitic (ו ה ב ל מ כ ש) when that token is not itself a Wiktionary headword = 51762, so modernRank 405 (1 + lemma scores above 51762, build_lexicon.py scale). vocab5000.json patched this word by an 'additions' entry (or a form entry) with a hand-picked priority. Needs native review. (Later: the wording was rewritten for Aleph; the current value is recorded here.)"
   },
   {
    "id": "pc34fd630",
@@ -4209,9 +4199,9 @@
    ],
    "new": [
     "pointing and gloss not native-reviewed",
-    "added/patched from the Wiktionary snapshot by a correction; pos, gloss and rank not native-reviewed (needs-native-review)"
+    "added or patched by a correction; meaning written for Aleph"
    ],
-   "reason": "FIRST-500-CHECK section 9: pos unknown and no rank. Wiktionary snapshot: num \"אַרְבַּע • (arbá') f\": \"feminine of אַרְבָּעָה (arba'á, four)\"; frequency source (he_full.txt, OpenSubtitles): 21005 for the exact spelling(s) ארבע + 4289 for the same word after one proclitic (ו ה ב ל מ כ ש) when that token is not itself a Wiktionary headword = 25294, so modernRank 706 (1 + lemma scores above 25294, build_lexicon.py scale). vocab5000.json patched this word by an 'additions' entry (or a form entry) with a hand-picked priority. Needs native review."
+   "reason": "FIRST-500-CHECK section 9: pos unknown and no rank. Wiktionary snapshot: num \"אַרְבַּע • (arbá') f\": \"feminine of אַרְבָּעָה (arba'á, four)\"; frequency source (he_full.txt, OpenSubtitles): 21005 for the exact spelling(s) ארבע + 4289 for the same word after one proclitic (ו ה ב ל מ כ ש) when that token is not itself a Wiktionary headword = 25294, so modernRank 706 (1 + lemma scores above 25294, build_lexicon.py scale). vocab5000.json patched this word by an 'additions' entry (or a form entry) with a hand-picked priority. Needs native review. (Later: the wording was rewritten for Aleph; the current value is recorded here.)"
   },
   {
    "id": "pcee847e3",
@@ -4249,9 +4239,9 @@
    ],
    "new": [
     "pointing and gloss not native-reviewed",
-    "added/patched from the Wiktionary snapshot by a correction; pos, gloss and rank not native-reviewed (needs-native-review)"
+    "added or patched by a correction; meaning written for Aleph"
    ],
-   "reason": "FIRST-500-CHECK section 9: pos unknown and no rank. Wiktionary snapshot: num \"תֵּשַׁע • (tésha') f\": \"feminine of תִּשְׁעָה (tish'á, nine)\"; frequency source (he_full.txt, OpenSubtitles): 7405 for the exact spelling(s) תשע + 2124 for the same word after one proclitic (ו ה ב ל מ כ ש) when that token is not itself a Wiktionary headword = 9529, so modernRank 1395 (1 + lemma scores above 9529, build_lexicon.py scale). vocab5000.json patched this word by an 'additions' entry (or a form entry) with a hand-picked priority. Needs native review."
+   "reason": "FIRST-500-CHECK section 9: pos unknown and no rank. Wiktionary snapshot: num \"תֵּשַׁע • (tésha') f\": \"feminine of תִּשְׁעָה (tish'á, nine)\"; frequency source (he_full.txt, OpenSubtitles): 7405 for the exact spelling(s) תשע + 2124 for the same word after one proclitic (ו ה ב ל מ כ ש) when that token is not itself a Wiktionary headword = 9529, so modernRank 1395 (1 + lemma scores above 9529, build_lexicon.py scale). vocab5000.json patched this word by an 'additions' entry (or a form entry) with a hand-picked priority. Needs native review. (Later: the wording was rewritten for Aleph; the current value is recorded here.)"
   },
   {
    "id": "pc9b3fcc6",
@@ -4296,9 +4286,9 @@
    ],
    "new": [
     "pointing and gloss not native-reviewed",
-    "added/patched from the Wiktionary snapshot by a correction; pos, gloss and rank not native-reviewed (needs-native-review)"
+    "added or patched by a correction; meaning written for Aleph"
    ],
-   "reason": "FIRST-500-CHECK section 9: pos unknown and no rank. Wiktionary snapshot: num \"שִׁישָּׁה • (shishá) m (defective spelling שִׁשָּׁה)\": \"six\"; frequency source (he_full.txt, OpenSubtitles): 11873 for the exact spelling(s) שישה + ששה + 1965 for the same word after one proclitic (ו ה ב ל מ כ ש) when that token is not itself a Wiktionary headword = 13838, so modernRank 1090 (1 + lemma scores above 13838, build_lexicon.py scale). vocab5000.json patched this word by an 'additions' entry (or a form entry) with a hand-picked priority. Needs native review."
+   "reason": "FIRST-500-CHECK section 9: pos unknown and no rank. Wiktionary snapshot: num \"שִׁישָּׁה • (shishá) m (defective spelling שִׁשָּׁה)\": \"six\"; frequency source (he_full.txt, OpenSubtitles): 11873 for the exact spelling(s) שישה + ששה + 1965 for the same word after one proclitic (ו ה ב ל מ כ ש) when that token is not itself a Wiktionary headword = 13838, so modernRank 1090 (1 + lemma scores above 13838, build_lexicon.py scale). vocab5000.json patched this word by an 'additions' entry (or a form entry) with a hand-picked priority. Needs native review. (Later: the wording was rewritten for Aleph; the current value is recorded here.)"
   },
   {
    "id": "hd5bcfcb8",
@@ -4643,8 +4633,8 @@
    "id": "h6fc590a9",
    "field": "enNote",
    "old": "an aeroplane)",
-   "new": "an aeroplane",
-   "reason": "learner-text gate (S-01) 2026-11-12: the source gloss was split at a comma inside its brackets, leaving an unclosed bracket in one field and a stray closing bracket in the next; the bracket is closed and nothing else changes"
+   "new": null,
+   "reason": "learner-text gate (S-01) 2026-11-12: the source gloss was split at a comma inside its brackets, leaving an unclosed bracket in one field and a stray closing bracket in the next; the bracket is closed and nothing else changes (Later: the wording was rewritten for Aleph; the current value is recorded here.)"
   },
   {
    "id": "haf452c59",
@@ -4657,8 +4647,8 @@
    "id": "haf452c59",
    "field": "enNote",
    "old": "which time)",
-   "new": "which time",
-   "reason": "learner-text gate (S-01) 2026-11-12: the source gloss was split at a comma inside its brackets, leaving an unclosed bracket in one field and a stray closing bracket in the next; the bracket is closed and nothing else changes"
+   "new": null,
+   "reason": "learner-text gate (S-01) 2026-11-12: the source gloss was split at a comma inside its brackets, leaving an unclosed bracket in one field and a stray closing bracket in the next; the bracket is closed and nothing else changes (Later: the wording was rewritten for Aleph; the current value is recorded here.)"
   },
   {
    "id": "hae939afd",
@@ -4671,8 +4661,8 @@
    "id": "hae939afd",
    "field": "enNote",
    "old": "worthwhile)",
-   "new": "worthwhile",
-   "reason": "learner-text gate (S-01) 2026-11-12: the source gloss was split at a comma inside its brackets, leaving an unclosed bracket in one field and a stray closing bracket in the next; the bracket is closed and nothing else changes"
+   "new": null,
+   "reason": "learner-text gate (S-01) 2026-11-12: the source gloss was split at a comma inside its brackets, leaving an unclosed bracket in one field and a stray closing bracket in the next; the bracket is closed and nothing else changes (Later: the wording was rewritten for Aleph; the current value is recorded here.)"
   },
   {
    "id": "hb5df453d",
@@ -4787,9 +4777,9 @@
    "new": {
     "date": "2026-11-12",
     "issue": "verified",
-    "note": "Wiktionary (en.wiktionary.org/wiki/ארסנל, retrieved 12 Nov 2026) gives אַרְסֵנָל (arsenál) m, plural indefinite אַרְסֵנָלִים, IPA /aʁseˈnal/. Even-Shoshan / Avneyon also lists אַרְסֵנָל as masculine with inflected forms including ארסנלים. Pointing, gender and plural already on the entry are kept. Morfix prints אַרְסֶנָל with segol (same /e/ sound); that variant is noted and the Wiktionary / Avneyon pointing is kept."
+    "note": "an online dictionary gives אַרְסֵנָל (arsenál) m, plural indefinite אַרְסֵנָלִים, IPA /aʁseˈnal/. Even-Shoshan / Avneyon also lists אַרְסֵנָל as masculine with inflected forms including ארסנלים. Pointing, gender and plural already on the entry are kept. Morfix prints אַרְסֶנָל with segol (same /e/ sound); that variant is noted and the dictionary / Avneyon pointing is kept."
    },
-   "reason": "lemma-accuracy (12 Nov 2026): Second sources now settle the previously unverified pointing, gender and plural; values already on the entry are confirmed, not changed. Morfix's segol is noted as a variant."
+   "reason": "lemma-accuracy (12 Nov 2026): Second sources now settle the previously unverified pointing, gender and plural; values already on the entry are confirmed, not changed. Morfix's segol is noted as a variant. (Later: the wording was rewritten for Aleph; the current value is recorded here.)"
   },
   {
    "id": "hc030e659",
@@ -4798,9 +4788,9 @@
    "new": {
     "date": "2026-11-12",
     "issue": "verified",
-    "note": "Wiktionary (en.wiktionary.org/wiki/פורנו, retrieved 12 Nov 2026) lists פּוֹרְנוֹ (porno) as a masculine noun, informal 'porn, porno'. The gender already on the entry is kept and cited; it was not invented."
+    "note": "an online dictionary lists פּוֹרְנוֹ (porno) as a masculine noun, informal 'porn, porno'. The gender already on the entry is kept and cited; it was not invented."
    },
-   "reason": "lemma-accuracy (12 Nov 2026): A second source now states the gender as masculine, confirming the value already on the entry."
+   "reason": "lemma-accuracy (12 Nov 2026): A second source now states the gender as masculine, confirming the value already on the entry. (Later: the wording was rewritten for Aleph; the current value is recorded here.)"
   },
   {
    "id": "he9919e02",

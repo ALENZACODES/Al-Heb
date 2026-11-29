@@ -155,7 +155,7 @@
    "id": "cafe-11",
    "source": "data/corpus/phrasebook.json",
    "he": "בִּירָה",
-   "en": "beer",
+   "en": "beer; capital city",
    "translit": "bira",
    "review": "native-speaker-needed: pointing and register",
    "listen": {
@@ -491,7 +491,7 @@
    "id": "i-13-w7",
    "source": "data/curriculum/lessons.json#I-13.words[6]",
    "he": "סֻכָּר",
-   "en": "sugar",
+   "en": "sugar (rare form)",
    "translit": "sukar",
    "review": "needs-native-review: lesson word, not native-checked",
    "listen": {
@@ -1374,7 +1374,7 @@
      "id": "cafe-11",
      "source": "data/corpus/phrasebook.json",
      "he": "בִּירָה",
-     "en": "beer",
+     "en": "beer; capital city",
      "translit": "bira",
      "review": "native-speaker-needed: pointing and register",
      "listen": {
@@ -2000,7 +2000,7 @@
      "id": "i-13-w7",
      "source": "data/curriculum/lessons.json#I-13.words[6]",
      "he": "סֻכָּר",
-     "en": "sugar",
+     "en": "sugar (rare form)",
      "translit": "sukar",
      "review": "needs-native-review: lesson word, not native-checked",
      "listen": {

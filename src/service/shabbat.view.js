@@ -39,7 +39,7 @@ const CSS = `
 :root.alef-shabbat-quiet .site-nav, :root.alef-shabbat-quiet .sound-bar, :root.alef-shabbat-quiet #alef-companions, :root.alef-shabbat-quiet .fine-print { display: none !important; }
 `;
 const MODES = [['week', 'This Shabbat'], ['map', 'Service Map'], ['follow', 'Follow Along'], ['join', 'Join In'], ['home', 'Home Rituals']];
-const JUMP_LABEL = { 'shema-1': 'The Sh\'ma', 'torah-barchu': 'Barchu', 'mi-chamocha-1': 'Mi Chamocha', 'kaddish-1': 'Kaddish' };
+const JUMP_LABEL = { 'shema-1': 'The Shema', 'torah-barchu': 'Barchu', 'mi-chamocha-1': 'Mi Chamocha', 'kaddish-1': 'Kaddish' };
 
 async function storeGet(store, k, d) { try { const v = store.get(k, d); return (v && typeof v.then === 'function' ? await v : v) ?? d; } catch { return d; } }
 

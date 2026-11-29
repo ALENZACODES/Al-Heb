@@ -26,7 +26,7 @@
   },
   {
    "he": "חַג",
-   "en": "holiday",
+   "en": "holiday, festival",
    "translit": null,
    "pronunciation": {
     "israeli": "chag",
@@ -122,7 +122,7 @@
   },
   {
    "he": "מִצְוָה",
-   "en": "commandment",
+   "en": "commandment; good deed",
    "translit": null,
    "pronunciation": {
     "israeli": "mitzvah",
@@ -297,11 +297,11 @@
     },
     {
      "he": "חַג",
-     "en": "holiday"
+     "en": "holiday, festival"
     },
     {
      "he": "מִצְוָה",
-     "en": "commandment"
+     "en": "commandment; good deed"
     },
     {
      "he": "שִׂמְחָה",
@@ -337,7 +337,7 @@
    "id": "I-30-e13",
    "type": "recall",
    "he": "חַג",
-   "en": "holiday"
+   "en": "holiday, festival"
   },
   {
    "id": "I-30-e14",

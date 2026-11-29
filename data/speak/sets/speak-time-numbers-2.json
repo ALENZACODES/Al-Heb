@@ -21,7 +21,7 @@
    "id": "h78cf1c7a",
    "he": "צָעִיר",
    "translit": "tza'ir",
-   "en": "Young (in the early part of life or growth)",
+   "en": "young",
    "kind": "word",
    "audioId": "h78cf1c7a",
    "source": "data/vocab/words.json"
@@ -30,7 +30,7 @@
    "id": "h50241e1c",
    "he": "בֹּקֶר",
    "translit": "boker",
-   "en": "a morning, dawn",
+   "en": "morning",
    "kind": "word",
    "audioId": "plene-o-defective",
    "source": "data/vocab/words.json"
@@ -39,7 +39,7 @@
    "id": "h25aa368e",
    "he": "צׇהֳרַיִם",
    "translit": "tzohorayim",
-   "en": "Noon, midday",
+   "en": "noon, midday",
    "kind": "word",
    "audioId": "h25aa368e",
    "source": "data/vocab/words.json"
@@ -48,7 +48,7 @@
    "id": "h7bd1602a",
    "he": "הִצְבִּיעַ",
    "translit": "hitzbi'a",
-   "en": "to point at (using one's finger)",
+   "en": "to point; to vote",
    "kind": "word",
    "audioId": "h7bd1602a",
    "source": "data/vocab/words.json"
@@ -66,7 +66,7 @@
    "id": "h6e9422b7",
    "he": "מָעוֹן",
    "translit": "ma'on",
-   "en": "day care center, crèche",
+   "en": "home, dwelling; day-care centre",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -75,7 +75,7 @@
    "id": "h3fb7b29c",
    "he": "סְגָן",
    "translit": "segan",
-   "en": "a (male) deputy, a (male) second-in-command",
+   "en": "deputy, vice; lieutenant",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -102,7 +102,7 @@
    "id": "hc7cf1a80",
    "he": "כָּעֵת",
    "translit": "ka'et",
-   "en": "now, for the time being, at this point in time, as of now",
+   "en": "now (formal)",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"

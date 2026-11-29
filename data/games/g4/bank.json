@@ -813,7 +813,7 @@
 "key":"s.closed",
 "src":"phrasebook:shop-17",
 "he":"סָגוּר",
-"en":"closed",
+"en":"closed, shut",
 "tr":"sagur",
 "clip":{
 "kind":"word",
@@ -884,7 +884,7 @@
 "key":"s.forbidden",
 "src":"words:h99a3ea8b",
 "he":"אָסוּר",
-"en":"forbidden",
+"en":"forbidden, not allowed",
 "tr":"asur",
 "clip":{
 "kind":"word",
@@ -1077,7 +1077,7 @@
 "key":"s.mall",
 "src":"words:hc5d5122c",
 "he":"קַנְיוֹן",
-"en":"shopping mall",
+"en":"shopping mall; canyon",
 "tr":"kanyon",
 "clip":{
 "kind":"word",
@@ -1823,7 +1823,7 @@
 "key":"f.cabbage",
 "src":"words:h3f1b7fcb",
 "he":"כְּרוּב",
-"en":"cabbage",
+"en":"cabbage; cherub",
 "tr":"keruv",
 "clip":{
 "kind":"word",
@@ -1881,7 +1881,7 @@
 "key":"f.beer",
 "src":"phrasebook:cafe-11",
 "he":"בִּירָה",
-"en":"beer",
+"en":"beer; capital city",
 "tr":"bira",
 "clip":{
 "kind":"word",
@@ -1939,7 +1939,7 @@
 "key":"f.sugar",
 "src":"lessons:I-13:6",
 "he":"סֻכָּר",
-"en":"sugar",
+"en":"sugar (rare form)",
 "clip":{
 "kind":"word",
 "id":"i-13-w7"
@@ -2051,7 +2051,7 @@
 "key":"m.cash",
 "src":"lessons:il09:0",
 "he":"מְזֻמָּן",
-"en":"cash",
+"en":"invited guest",
 "review":"lesson word, not native-checked"
 },
 {
@@ -2352,7 +2352,7 @@
 "key":"w.humid",
 "src":"lessons:I-24:8",
 "he":"לַח",
-"en":"humid",
+"en":"damp, moist",
 "clip":{
 "kind":"word",
 "id":"i-24-w9"
@@ -2429,7 +2429,7 @@
 "key":"w.scarf",
 "src":"words:h56b7692f",
 "he":"צָעִיף",
-"en":"scarf",
+"en":"scarf, veil",
 "tr":"tza'if",
 "clip":{
 "kind":"word",
@@ -2857,7 +2857,7 @@
 "key":"ph.after",
 "src":"lessons:I-14:11",
 "he":"אַחֲרֵי",
-"en":"after",
+"en":"after; behind",
 "clip":{
 "kind":"word",
 "id":"i-14-w12"

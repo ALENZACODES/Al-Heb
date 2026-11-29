@@ -25,9 +25,9 @@ test('browser: #/vocab search for Hi leads with the shalom greeting, then the sh
     await page.addInitScript(() => localStorage.setItem('alef:settings', JSON.stringify({ onboarded: true, voice: 'f', congregation: 'sephardi' })));
     await page.goto(base + '#/vocab', { waitUntil: 'domcontentloaded' });
     await page.waitForSelector('#vc-search', { timeout: 30000 });
-    await page.waitForFunction(() => /Showing \d+ of \d+ words/.test(document.body.innerText), null, { timeout: 30000 });
+    await page.waitForFunction(() => /Showing \d+ of (all )?[\d,]+ words/.test(document.body.innerText), null, { timeout: 30000 });
     const before = await page.locator('#vc-status').innerText();
-    assert.match(before, /Showing 40 of \d+ words/);
+    assert.match(before, /Showing 40 of (all )?[\d,]+ words/);
     await page.fill('#vc-search', 'Hi');
     await page.waitForFunction(() => /English greeting match/.test(document.getElementById('vc-status')?.textContent || ''));
     const status = await page.locator('#vc-status').innerText();
@@ -40,7 +40,7 @@ test('browser: #/vocab search for Hi leads with the shalom greeting, then the sh
     assert.match(await first.innerText(), /English greeting/);
     const second = page.locator('#vc-list li').nth(1);
     assert.equal(await second.getAttribute('data-match'), 'translit');
-    assert.match(await second.innerText(), /she, it/);
+    assert.match(await second.innerText(), /she; it/);
     assert.equal(await page.locator('#vc-list li').filter({ hasText: 'this, this one' }).count(), 0);
     await page.screenshot({ path: join(tmpdir(), 'vocab-hi-after.png'), fullPage: false });
     const ref = await page.evaluate(async () => {

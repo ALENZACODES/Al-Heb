@@ -12,7 +12,7 @@
    "id": "h5fa9ade9",
    "he": "זָקֵן",
    "translit": "zaken",
-   "en": "old person",
+   "en": "old man, elder",
    "kind": "word",
    "audioId": "h5fa9ade9",
    "source": "data/vocab/words.json"
@@ -21,7 +21,7 @@
    "id": "hd53e0a60",
    "he": "קָרוֹב",
    "translit": "karov",
-   "en": "a relative, a family member",
+   "en": "relative",
    "kind": "word",
    "audioId": "il11-w4",
    "source": "data/vocab/words.json"
@@ -30,7 +30,7 @@
    "id": "hd522984d",
    "he": "תִּינוֹק",
    "translit": "tinok",
-   "en": "infant, baby (male)",
+   "en": "baby",
    "kind": "word",
    "audioId": "i-42-w4",
    "source": "data/vocab/words.json"
@@ -39,7 +39,7 @@
    "id": "h17825deb",
    "he": "אִידִיוֹט",
    "translit": "idivot",
-   "en": "a (male) idiot",
+   "en": "idiot",
    "kind": "word",
    "audioId": "h17825deb",
    "source": "data/vocab/words.json"
@@ -48,7 +48,7 @@
    "id": "h565b3652",
    "he": "דּוֹקְטוֹר",
    "translit": "doketor",
-   "en": "doctor",
+   "en": "doctor (title)",
    "kind": "word",
    "audioId": "h565b3652",
    "source": "data/vocab/words.json"
@@ -57,7 +57,7 @@
    "id": "h0cc80aed",
    "he": "טַף",
    "translit": "taf",
-   "en": "babies, infants, small children",
+   "en": "little children",
    "kind": "word",
    "audioId": "h0cc80aed",
    "source": "data/vocab/words.json"
@@ -66,7 +66,7 @@
    "id": "hefbbc2c7",
    "he": "זוֹנָה",
    "translit": "zonah",
-   "en": "female prostitute (who has sex for pay)",
+   "en": "prostitute",
    "kind": "word",
    "audioId": "hefbbc2c7",
    "source": "data/vocab/words.json"
@@ -75,7 +75,7 @@
    "id": "h0e0f6333",
    "he": "צָבַע",
    "translit": "tzava",
-   "en": "painted",
+   "en": "to paint, to colour, to dye",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -93,7 +93,7 @@
    "id": "h2334782c",
    "he": "זוּג",
    "translit": "zug",
-   "en": "pair, couple, twosome",
+   "en": "pair, couple",
    "kind": "word",
    "audioId": "h2334782c",
    "source": "data/vocab/words.json"
@@ -111,7 +111,7 @@
    "id": "h3e763177",
    "he": "תִּינֹקֶת",
    "translit": "tinoket",
-   "en": "baby, infant (female)",
+   "en": "baby girl",
    "kind": "word",
    "audioId": "h3e763177",
    "source": "data/vocab/words.json"

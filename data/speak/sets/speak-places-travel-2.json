@@ -12,7 +12,7 @@
    "id": "hd82a3079",
    "he": "אֶרֶץ",
    "translit": "eretz",
-   "en": "country, land",
+   "en": "land, country; earth",
    "kind": "word",
    "audioId": "r24-w2",
    "source": "data/vocab/words.json"
@@ -21,7 +21,7 @@
    "id": "h13673f80",
    "he": "צָדַק",
    "translit": "tzadak",
-   "en": "to be right",
+   "en": "to be right, to be just",
    "kind": "word",
    "audioId": "h13673f80",
    "source": "data/vocab/words.json"
@@ -30,7 +30,7 @@
    "id": "hdf8bcf60",
    "he": "תׇּכְנִית",
    "translit": "tokhnit",
-   "en": "a program, a plan",
+   "en": "plan, programme",
    "kind": "word",
    "audioId": "hdf8bcf60",
    "source": "data/vocab/words.json"
@@ -48,7 +48,7 @@
    "id": "hc5d024c3",
    "he": "קָרוֹב",
    "translit": "karov",
-   "en": "close, near",
+   "en": "near, close; soon",
    "kind": "word",
    "audioId": "il11-w4",
    "source": "data/vocab/words.json"
@@ -57,7 +57,7 @@
    "id": "h0a99b68d",
    "he": "זְכוּת",
    "translit": "zekhut",
-   "en": "a right, a legal right, a moral right",
+   "en": "right, privilege; merit",
    "kind": "word",
    "audioId": "h0a99b68d",
    "source": "data/vocab/words.json"
@@ -66,7 +66,7 @@
    "id": "h90377d47",
    "he": "שֶׁקֶל",
    "translit": "shekel",
-   "en": "shekel, the name of Israel's currency unit since 24 February 1980",
+   "en": "shekel (Israeli money)",
    "kind": "word",
    "audioId": "il05-w4",
    "source": "data/vocab/words.json"
@@ -102,7 +102,7 @@
    "id": "hf524a1ad",
    "he": "אוֹטוֹבּוּס",
    "translit": "otobus",
-   "en": "a bus (vehicle)",
+   "en": "bus",
    "kind": "word",
    "audioId": "il10-w2",
    "source": "data/vocab/words.json"

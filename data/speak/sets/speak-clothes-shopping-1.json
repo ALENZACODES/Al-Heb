@@ -21,7 +21,7 @@
    "id": "h4a2ee830",
    "he": "שִׁנָּה",
    "translit": "shinah",
-   "en": "to change, to alter",
+   "en": "to change (something)",
    "kind": "word",
    "audioId": "h4a2ee830",
    "source": "data/vocab/words.json"
@@ -30,7 +30,7 @@
    "id": "he1a5e616",
    "he": "בֶּגֶד",
    "translit": "beged",
-   "en": "clothing, garment",
+   "en": "garment, piece of clothing",
    "kind": "word",
    "audioId": "i-41-w11",
    "source": "data/vocab/words.json"
@@ -39,7 +39,7 @@
    "id": "heb070da2",
    "he": "קָנָה",
    "translit": "kanah",
-   "en": "to buy, to purchase",
+   "en": "to buy",
    "kind": "word",
    "audioId": "heb070da2",
    "source": "data/vocab/words.json"
@@ -66,7 +66,7 @@
    "id": "h8f0ac707",
    "he": "הֶחְלִיף",
    "translit": "hechlif",
-   "en": "to swap, exchange, change",
+   "en": "to change, to replace, to swap",
    "kind": "word",
    "audioId": "h8f0ac707",
    "source": "data/vocab/words.json"
@@ -75,7 +75,7 @@
    "id": "hbb8f0628",
    "he": "לָבַשׁ",
    "translit": "lavash",
-   "en": "to wear (an article of clothing)",
+   "en": "to wear, to put on",
    "kind": "word",
    "audioId": "hbb8f0628",
    "source": "data/vocab/words.json"
@@ -84,7 +84,7 @@
    "id": "h0a5c0fc2",
    "he": "תָּלָה",
    "translit": "talah",
-   "en": "to hang (clothing, curtains, a shelf, etc.), as on a hook or hanger",
+   "en": "to hang",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -111,7 +111,7 @@
    "id": "h88af0fba",
    "he": "אַרְגָּמָן",
    "translit": "argaman",
-   "en": "Tyrian purple, or a garment dyed with it",
+   "en": "purple (cloth)",
    "kind": "word",
    "audioId": "h88af0fba",
    "source": "data/vocab/words.json"

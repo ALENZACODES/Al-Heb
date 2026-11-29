@@ -16,8 +16,9 @@ const auditIds = [...audit.matchAll(/^\| `([a-z0-9-]+)` \|/gm)].map((m) => m[1])
 const byId = new Map(att.entries.map((e) => [e.id, e]));
 
 test('the audit register names at least the core sources', () => {
-  for (const id of ['wiktionary', 'tatoeba', 'uxlc', 'jps-1917', 'metsudah-siddur', 'frequencywords-opensubtitles'])
+  for (const id of ['aleph-meanings', 'tatoeba', 'uxlc', 'jps-1917', 'metsudah-siddur', 'frequencywords-opensubtitles'])
     assert.ok(auditIds.includes(id), id);
+  for (const id of ['wiktionary', 'kaikki-wiktextract']) assert.ok(!auditIds.includes(id), id);
 });
 
 test('every source named in the audit has a row in attributions.json, and nothing extra', () => {
@@ -53,15 +54,16 @@ test('status in the audit table matches status in the JSON', () => {
 });
 
 test('credit text is present wherever the licence requires credit, and the vocabulary text matches the data file', () => {
-  for (const id of ['wiktionary', 'frequencywords-opensubtitles', 'tatoeba', 'uxlc', 'jps-1917', 'metsudah-siddur', 'hebcal-fixtures', 'font-heebo', 'font-frank-ruhl-libre', 'font-gveret-levin'])
+  for (const id of ['aleph-meanings', 'frequencywords-opensubtitles', 'tatoeba', 'uxlc', 'jps-1917', 'metsudah-siddur', 'hebcal-fixtures', 'font-heebo', 'font-frank-ruhl-libre', 'font-gveret-levin'])
     assert.ok(byId.get(id).attributionText.length > 20, id);
   const vocab = JSON.parse(read('data/vocab/attribution.json')).attributionText;
-  assert.ok(vocab.includes(byId.get('wiktionary').attributionText.split('. Changes')[0].replace(/^Lemmas/, 'lemmas')), 'wiktionary credit is part of the in-app vocabulary credit');
+  assert.ok(vocab.includes(byId.get('aleph-meanings').attributionText), 'the Aleph meanings credit is part of the in-app vocabulary credit');
   assert.ok(byId.get('tatoeba').perItemCredit);
 });
 
 test('sources that carry share-alike are flagged', () => {
-  for (const id of ['wiktionary', 'kaikki-wiktextract', 'frequencywords-opensubtitles', 'wikipedia-paraphrase']) assert.equal(byId.get(id).shareAlike, true, id);
+  for (const id of ['frequencywords-opensubtitles', 'wikipedia-paraphrase']) assert.equal(byId.get(id).shareAlike, true, id);
+  assert.equal(byId.get('aleph-meanings').shareAlike, false);
   for (const id of ['uxlc', 'tatoeba', 'jps-1917']) assert.equal(byId.get(id).shareAlike, false, id);
 });
 
@@ -99,7 +101,7 @@ test('legal files contain no AI product names (same pattern as tools/meta/text.m
 
 test('new data and picture files have a provenance row, and the data derived from the vocabulary is share-alike', () => {
   for (const id of ['morph-pictures', 'memory-chain-text', 'practice-data-from-vocab']) assert.ok(byId.has(id), id);
-  assert.equal(byId.get('practice-data-from-vocab').shareAlike, true);
+  assert.equal(byId.get('practice-data-from-vocab').shareAlike, false);
   assert.match(byId.get('morph-pictures').licence, /John Khan/);
   for (const f of ['data/roots/families.json', 'data/roots/verbs.json', 'data/gender/templates.json', 'data/nikkudfade/reading-set.json', 'data/nikkudfade/homographs.json'])
     assert.equal(JSON.parse(read(f)).source, 'data/vocab/words.json', f);

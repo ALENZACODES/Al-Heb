@@ -21,7 +21,7 @@
    "id": "h24a8e217",
    "he": "תַּבְנִית",
    "translit": "tavnit",
-   "en": "form, pattern, template",
+   "en": "pattern, template, form",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -30,7 +30,7 @@
    "id": "h362d4313",
    "he": "תְּהוֹם",
    "translit": "tehom",
-   "en": "abyss, void, deep, depth",
+   "en": "abyss, the deep",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -39,7 +39,7 @@
    "id": "h303e5d4a",
    "he": "רִיב",
    "translit": "riv",
-   "en": "fight (occasion of fighting), quarrel, conflict",
+   "en": "quarrel, dispute",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -48,7 +48,7 @@
    "id": "h7fdafb92",
    "he": "יַשְׁבָן",
    "translit": "yashvan",
-   "en": "buttocks",
+   "en": "bum, buttocks (slang)",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -57,7 +57,7 @@
    "id": "hc17d26a5",
    "he": "יוֹרֶה",
    "translit": "yoreh",
-   "en": "a (male) shooter",
+   "en": "first rain (of autumn)",
    "kind": "word",
    "audioId": "yigdal-w41",
    "source": "data/vocab/words.json"
@@ -75,7 +75,7 @@
    "id": "hba3a74f8",
    "he": "נָתִיב",
    "translit": "nativ",
-   "en": "lane, path, route",
+   "en": "path, lane",
    "kind": "word",
    "audioId": "i-39-w8",
    "source": "data/vocab/words.json"
@@ -84,7 +84,7 @@
    "id": "h8ccd0ca9",
    "he": "שְׁבִיל",
    "translit": "shevil",
-   "en": "a trail, a path",
+   "en": "path, trail",
    "kind": "word",
    "audioId": "i-40-w5",
    "source": "data/vocab/words.json"
@@ -93,7 +93,7 @@
    "id": "he17731aa",
    "he": "מֵיְל",
    "translit": "meyl",
-   "en": "Mail, e-mail",
+   "en": "email",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -102,7 +102,7 @@
    "id": "ha62f5b0b",
    "he": "נֶשֶׁר",
    "translit": "nesher",
-   "en": "griffon vulture",
+   "en": "eagle, vulture",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -111,7 +111,7 @@
    "id": "hef54fd5e",
    "he": "רִנָּה",
    "translit": "rinah",
-   "en": "singing",
+   "en": "joyful song",
    "kind": "word",
    "audioId": "shir-hamaalot-w14",
    "source": "data/vocab/words.json"

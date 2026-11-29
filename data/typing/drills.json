@@ -16,13 +16,13 @@
    "id": "ha3cf2c46",
    "he": "הוה",
    "pointed": "הִוָּה",
-   "en": "to constitute"
+   "en": "to be, to make up (something)"
   },
   {
    "id": "h8e3e6f50",
    "he": "לא",
    "pointed": "לֹא",
-   "en": "not"
+   "en": "no; not"
   },
   {
    "id": "h7c9d2ffe",
@@ -40,7 +40,7 @@
    "id": "hc6c367ff",
    "he": "עבד",
    "pointed": "עָבַד",
-   "en": "to work, labor"
+   "en": "to work"
   },
   {
    "id": "h51ed2ee5",
@@ -52,7 +52,7 @@
    "id": "h4aa6ad2a",
    "he": "בן",
    "pointed": "בֵּן",
-   "en": "son"
+   "en": "son; boy"
   },
   {
    "id": "h4692cd32",
@@ -64,25 +64,25 @@
    "id": "h81e8c0d1",
    "he": "הלך",
    "pointed": "הָלַךְ",
-   "en": "to walk, go, especially on foot"
+   "en": "to walk, to go"
   },
   {
    "id": "h788c5f0a",
    "he": "עצם",
    "pointed": "עֶצֶם",
-   "en": "bone"
+   "en": "bone; object, essence"
   },
   {
    "id": "h2cd963e3",
    "he": "היה",
    "pointed": "הָיָה",
-   "en": "to be"
+   "en": "to be; was"
   },
   {
    "id": "h1a3574d3",
    "he": "יד",
    "pointed": "יָד",
-   "en": "arm"
+   "en": "hand; arm"
   },
   {
    "id": "hcb5a058a",
@@ -94,31 +94,31 @@
    "id": "hf28ba308",
    "he": "ידע",
    "pointed": "יָדַע",
-   "en": "to know (a fact)"
+   "en": "to know"
   },
   {
    "id": "h28a30a60",
    "he": "אמר",
    "pointed": "אָמַר",
-   "en": "to say, tell"
+   "en": "to say"
   },
   {
    "id": "hf63de22c",
    "he": "כן",
    "pointed": "כֵּן",
-   "en": "yes"
+   "en": "yes; so, thus"
   },
   {
    "id": "hd82a3079",
    "he": "ארץ",
    "pointed": "אֶרֶץ",
-   "en": "country, land"
+   "en": "land, country; earth"
   },
   {
    "id": "ha39cf3c9",
    "he": "עולם",
    "pointed": "עוֹלָם",
-   "en": "world"
+   "en": "world; eternity"
   },
   {
    "id": "h11b691b9",
@@ -130,7 +130,7 @@
    "id": "hdd2efa8e",
    "he": "עשה",
    "pointed": "עָשָׂה",
-   "en": "to do (to perform an action, to accomplish a thing)"
+   "en": "to do, to make"
   },
   {
    "id": "hcbafeb66",
@@ -148,13 +148,13 @@
    "id": "h5aed8aaa",
    "he": "יכל",
    "pointed": "יָכֹל",
-   "en": "can, to be able to"
+   "en": "to be able to, can"
   },
   {
    "id": "ha18100a8",
    "he": "יש",
    "pointed": "יֵשׁ",
-   "en": "there is or are"
+   "en": "there is, there are"
   },
   {
    "id": "h50cf3648",
@@ -166,13 +166,13 @@
    "id": "h2280b9b6",
    "he": "חבר",
    "pointed": "חָבֵר",
-   "en": "a (male) friend"
+   "en": "friend; member"
   },
   {
    "id": "h8f6944f1",
    "he": "רגע",
    "pointed": "רֶגַע",
-   "en": "a moment"
+   "en": "moment"
   },
   {
    "id": "h93bb64ad",
@@ -184,7 +184,7 @@
    "id": "hf5a50e5d",
    "he": "אי",
    "pointed": "אִי",
-   "en": "an island"
+   "en": "island"
   },
   {
    "id": "h66c2ffb6",
@@ -196,25 +196,25 @@
    "id": "hd4a691d3",
    "he": "דבר",
    "pointed": "דָּבָר",
-   "en": "thing"
+   "en": "thing; word, matter"
   },
   {
    "id": "h761c6cb9",
    "he": "זהב",
    "pointed": "זָהָב",
-   "en": "gold (metal)"
+   "en": "gold"
   },
   {
    "id": "h28ecb454",
    "he": "ראה",
    "pointed": "רָאָה",
-   "en": "to see, to have vision"
+   "en": "to see"
   },
   {
    "id": "h67c6be75",
    "he": "זה",
    "pointed": "זֶה",
-   "en": "this, this one"
+   "en": "this, this one (masculine)"
   },
   {
    "id": "hf07c1580",
@@ -232,7 +232,7 @@
    "id": "h36fae7b2",
    "he": "אדן",
    "pointed": "אֶדֶן",
-   "en": "base, pedestal, socket"
+   "en": "base, socket (as in the Tabernacle)"
   },
   {
    "id": "h645365e7",
@@ -244,13 +244,13 @@
    "id": "h7121d7fe",
    "he": "אז",
    "pointed": "אָז",
-   "en": "so, therefore, then, thus"
+   "en": "then, so"
   },
   {
    "id": "h19eb6a83",
    "he": "שמר",
    "pointed": "שָׁמַר",
-   "en": "to guard"
+   "en": "to guard, to keep"
   },
   {
    "id": "h8982ad83",
@@ -262,13 +262,13 @@
    "id": "h342fd0de",
    "he": "מקום",
    "pointed": "מָקוֹם",
-   "en": "place (location or position)"
+   "en": "place"
   },
   {
    "id": "hf1ccd0e6",
    "he": "אלוה",
    "pointed": "אֱלוֹהַּ",
-   "en": "a god"
+   "en": "a god; God"
   },
   {
    "id": "h103e7d27",
@@ -280,85 +280,85 @@
    "id": "hc06c43b6",
    "he": "טוב",
    "pointed": "טוֹב",
-   "en": "good, fair, fine"
+   "en": "good"
   },
   {
    "id": "h9c8ddecf",
    "he": "בית",
    "pointed": "בַּיִת",
-   "en": "house"
+   "en": "house, home"
   },
   {
    "id": "h1be0a47a",
    "he": "ספר",
    "pointed": "סִפֵּר",
-   "en": "to tell (a story), to narrate, to recount"
+   "en": "to tell (a story)"
   },
   {
    "id": "h131877e3",
    "he": "הכיר",
    "pointed": "הִכִּיר",
-   "en": "to recognize (a country or legal entity)"
+   "en": "to know (a person); to recognise"
   },
   {
    "id": "hddb5189f",
    "he": "שער",
    "pointed": "שַׁעַר",
-   "en": "gateway (entrance)"
+   "en": "gate"
   },
   {
    "id": "h6a0c1de1",
    "he": "קדש",
    "pointed": "קֹדֶשׁ",
-   "en": "sanctity, holiness"
+   "en": "holiness; something holy"
   },
   {
    "id": "h93f568f7",
    "he": "שה",
    "pointed": "שֶׂה",
-   "en": "lamb, kid (young of Caprinae)"
+   "en": "lamb, young sheep or goat"
   },
   {
    "id": "hdbd6764a",
    "he": "סדר",
    "pointed": "סִדֵּר",
-   "en": "to organize"
+   "en": "to arrange, to put in order"
   },
   {
    "id": "hc91c0d80",
    "he": "הר",
    "pointed": "הַר",
-   "en": "mountain (mass of earth and rock)"
+   "en": "mountain"
   },
   {
    "id": "hc81786d2",
    "he": "קרה",
    "pointed": "קָרָה",
-   "en": "to happen, occur, go on"
+   "en": "to happen"
   },
   {
    "id": "h0073b076",
    "he": "פרעה",
    "pointed": "פַּרְעֹה",
-   "en": "pharaoh"
+   "en": "Pharaoh"
   },
   {
    "id": "hb91b24f9",
    "he": "מר",
    "pointed": "מַר",
-   "en": "bitter (having an acrid taste)"
+   "en": "bitter"
   },
   {
    "id": "hbb24a2a3",
    "he": "שחק",
    "pointed": "שִׂחֵק",
-   "en": "to play"
+   "en": "to play (a game); to act"
   },
   {
    "id": "h67e9e6f3",
    "he": "הודה",
    "pointed": "הוֹדָה",
-   "en": "to admit, acknowledge, confess"
+   "en": "to thank; to admit"
   },
   {
    "id": "h8f42d584",
@@ -370,19 +370,19 @@
    "id": "h9d6352ee",
    "he": "עין",
    "pointed": "עַיִן",
-   "en": "eye"
+   "en": "eye; spring (of water)"
   },
   {
    "id": "h64c48ca3",
    "he": "כאן",
    "pointed": "כָּאן",
-   "en": "here, at this place"
+   "en": "here"
   },
   {
    "id": "ha1f4dcc0",
    "he": "חכם",
    "pointed": "חָכַם",
-   "en": "to be wise, become wise, learn"
+   "en": "to be wise, to grow wise"
   },
   {
    "id": "h215beb3e",
@@ -406,7 +406,7 @@
    "id": "hb5913147",
    "he": "נפש",
    "pointed": "נֶפֶשׁ",
-   "en": "a soul, psyche"
+   "en": "soul; a living being"
   },
   {
    "id": "h24f17330",
@@ -418,7 +418,7 @@
    "id": "he1a5e616",
    "he": "בגד",
    "pointed": "בֶּגֶד",
-   "en": "clothing, garment"
+   "en": "garment, piece of clothing"
   },
   {
    "id": "he945f31c",
@@ -430,19 +430,19 @@
    "id": "h2d1e4a74",
    "he": "סוף",
    "pointed": "סוֹף",
-   "en": "an end, a finish"
+   "en": "end"
   },
   {
    "id": "hef6e1613",
    "he": "איש",
    "pointed": "אִישׁ",
-   "en": "a man, adult male human being"
+   "en": "man; person"
   },
   {
    "id": "h9ea65725",
    "he": "רק",
    "pointed": "רַק",
-   "en": "only"
+   "en": "only, just"
   },
   {
    "id": "h35a8fcbe",
@@ -454,13 +454,13 @@
    "id": "h5d62592f",
    "he": "שמע",
    "pointed": "שָׁמַע",
-   "en": "to hear, to be able to hear"
+   "en": "to hear; to listen"
   },
   {
    "id": "h39d32f55",
    "he": "שם",
    "pointed": "שָׂם",
-   "en": "to put, place"
+   "en": "to put, to place"
   },
   {
    "id": "hcfccb5de",
@@ -484,43 +484,43 @@
    "id": "hfaefa59a",
    "he": "קבל",
    "pointed": "קִבֵּל",
-   "en": "to receive, to get"
+   "en": "to receive, to get; to accept"
   },
   {
    "id": "he3b1acbd",
    "he": "עיר",
    "pointed": "עִיר",
-   "en": "city"
+   "en": "city, town"
   },
   {
    "id": "h00fd9c4f",
    "he": "פעם",
    "pointed": "פַּעַם",
-   "en": "a time"
+   "en": "time, occasion; once"
   },
   {
    "id": "hdcd31646",
    "he": "אולי",
    "pointed": "אוּלַי",
-   "en": "maybe"
+   "en": "maybe, perhaps"
   },
   {
    "id": "h8ff6123b",
    "he": "קרא",
    "pointed": "קָרָא",
-   "en": "to read"
+   "en": "to read; to call"
   },
   {
    "id": "h4fed6814",
    "he": "ראש",
    "pointed": "רֹאשׁ",
-   "en": "head"
+   "en": "head; top, chief"
   },
   {
    "id": "h2b39dcf2",
    "he": "בד",
    "pointed": "בַּד",
-   "en": "fabric, cloth, linen"
+   "en": "cloth, fabric; pole, branch"
   },
   {
    "id": "habcfc77f",
@@ -532,19 +532,19 @@
    "id": "h1b96f9f4",
    "he": "אהב",
    "pointed": "אָהַב",
-   "en": "to love"
+   "en": "to love; to like"
   },
   {
    "id": "h0fde2ff0",
    "he": "צבא",
    "pointed": "צָבָא",
-   "en": "a military (armed forces)"
+   "en": "army"
   },
   {
    "id": "h22a20328",
    "he": "כון",
    "pointed": "כִּוֵּן",
-   "en": "to direct (as traffic)"
+   "en": "to aim, to direct"
   },
   {
    "id": "hd6219bc1",
@@ -556,19 +556,19 @@
    "id": "he943571e",
    "he": "אשה",
    "pointed": "אִשָּׁה",
-   "en": "woman (an adult female human)"
+   "en": "woman; wife"
   },
   {
    "id": "h7d05bcca",
    "he": "על",
    "pointed": "עַל",
-   "en": "on, on top of"
+   "en": "on, upon; about"
   },
   {
    "id": "h04c271fe",
    "he": "גם",
    "pointed": "גַּם",
-   "en": "also, too, additionally"
+   "en": "also, too"
   },
   {
    "id": "hf1da5ea6",
@@ -580,13 +580,13 @@
    "id": "h448b5d1a",
    "he": "ירה",
    "pointed": "יָרָה",
-   "en": "to flow as water (that is, to rain)"
+   "en": "to shoot"
   },
   {
    "id": "h4f9b4058",
    "he": "לקח",
    "pointed": "לָקַח",
-   "en": "to take (grasp with the hands)"
+   "en": "to take"
   },
   {
    "id": "hd8a5c2cf",
@@ -598,43 +598,43 @@
    "id": "h7439bf9d",
    "he": "מכל",
    "pointed": "מְכָל",
-   "en": "container, bin"
+   "en": "container, tank"
   },
   {
    "id": "h9f3ab68a",
    "he": "חיב",
    "pointed": "חַיָּב",
-   "en": "obligated, required, bound, must"
+   "en": "must, obliged; owing"
   },
   {
    "id": "h640d9686",
    "he": "קול",
    "pointed": "קוֹל",
-   "en": "voice"
+   "en": "voice; sound"
   },
   {
    "id": "hac94b307",
    "he": "שדה",
    "pointed": "שָׂדֶה",
-   "en": "field (wide space for crops)"
+   "en": "field"
   },
   {
    "id": "h29e4f547",
    "he": "די",
    "pointed": "דַּי",
-   "en": "enough, sufficient, adequate"
+   "en": "enough"
   },
   {
    "id": "h8d0e13f2",
    "he": "ברר",
    "pointed": "בָּרַר",
-   "en": "to select, to pick, to sort"
+   "en": "to choose, to pick out"
   },
   {
    "id": "h1ef19acb",
    "he": "הוא",
    "pointed": "הוּא",
-   "en": "he"
+   "en": "he; it"
   },
   {
    "id": "heaa07285",
@@ -646,19 +646,19 @@
    "id": "h720b8d19",
    "he": "אמה",
    "pointed": "אַמָּה",
-   "en": "forearm"
+   "en": "cubit (a Biblical length); forearm"
   },
   {
    "id": "h524e52f1",
    "he": "מצב",
    "pointed": "מַצָּב",
-   "en": "a shape, a situation, a state"
+   "en": "situation, condition"
   },
   {
    "id": "hb4ccc0e9",
    "he": "עדה",
    "pointed": "עֵדָה",
-   "en": "a group (as in ethnic group)"
+   "en": "community, congregation"
   },
   {
    "id": "h821319f2",
@@ -670,55 +670,55 @@
    "id": "heb070da2",
    "he": "קנה",
    "pointed": "קָנָה",
-   "en": "to buy, to purchase"
+   "en": "to buy"
   },
   {
    "id": "h5ad6806e",
    "he": "עזר",
    "pointed": "עָזַר",
-   "en": "to help, to assist"
+   "en": "to help"
   },
   {
    "id": "ha7e901e9",
    "he": "ירא",
    "pointed": "יָרֵא",
-   "en": "to fear, be afraid"
+   "en": "to fear, to be afraid"
   },
   {
    "id": "h0902557b",
    "he": "הגיד",
    "pointed": "הִגִּיד",
-   "en": "to tell, say"
+   "en": "to tell, to say"
   },
   {
    "id": "h81024165",
    "he": "מאוד",
    "pointed": "מְאוֹד",
-   "en": "very, quite"
+   "en": "very"
   },
   {
    "id": "h5ae20314",
    "he": "דרך",
    "pointed": "דֶּרֶךְ",
-   "en": "a road, a path, a way"
+   "en": "way, road"
   },
   {
    "id": "hd2fac0d2",
    "he": "עץ",
    "pointed": "עֵץ",
-   "en": "tree"
+   "en": "tree; wood"
   },
   {
    "id": "h5385f0f3",
    "he": "סבה",
    "pointed": "סִבָּה",
-   "en": "cause"
+   "en": "reason, cause"
   },
   {
    "id": "h320463c0",
    "he": "חזר",
    "pointed": "חָזַר",
-   "en": "to return"
+   "en": "to return, to come back"
   },
   {
    "id": "h32c69c06",
@@ -730,55 +730,55 @@
    "id": "he6287163",
    "he": "זבח",
    "pointed": "זָבַח",
-   "en": "to slaughter, to kill"
+   "en": "to offer a sacrifice"
   },
   {
    "id": "h5cae87cc",
    "he": "בטח",
    "pointed": "בָּטַח",
-   "en": "to rely on, to have faith in, to depend on"
+   "en": "to trust"
   },
   {
    "id": "he15e52d3",
    "he": "טלפון",
    "pointed": "טֶלֶפוֹן",
-   "en": "telephone, phone"
+   "en": "telephone"
   },
   {
    "id": "h29ebe493",
    "he": "קשה",
    "pointed": "קָשֶׁה",
-   "en": "hard (resistant to pressure)"
+   "en": "hard, difficult"
   },
   {
    "id": "h1c9d2f5e",
    "he": "יחיד",
    "pointed": "יָחִיד",
-   "en": "individual"
+   "en": "individual; single one"
   },
   {
    "id": "hf95a2330",
    "he": "נסה",
    "pointed": "נִסָּה",
-   "en": "to try, to attempt"
+   "en": "to try"
   },
   {
    "id": "h35fcbc75",
    "he": "נצח",
    "pointed": "נִצֵּחַ",
-   "en": "to win (in a game, an election, or the like)"
+   "en": "to win, to defeat; to conduct (music)"
   },
   {
    "id": "hea4f6fcc",
    "he": "חן",
    "pointed": "חֵן",
-   "en": "charm, grace, likeability"
+   "en": "grace, charm"
   },
   {
    "id": "h14635975",
    "he": "עוד",
    "pointed": "עוֹד",
-   "en": "again, once more"
+   "en": "more, still, another"
   },
   {
    "id": "h890d1505",
@@ -802,25 +802,25 @@
    "id": "h68843f80",
    "he": "אל",
    "pointed": "אֶל",
-   "en": "to, towards, into"
+   "en": "to, toward"
   },
   {
    "id": "hf94d4d72",
    "he": "אד",
    "pointed": "אֵד",
-   "en": "a vapour, a fume"
+   "en": "mist, vapour"
   },
   {
    "id": "h69ab7cef",
    "he": "הצטער",
    "pointed": "הִצְטַעֵר",
-   "en": "to be sorry, remorseful"
+   "en": "to be sorry, to regret"
   },
   {
    "id": "h72ac53a6",
    "he": "צאן",
    "pointed": "צֹאן",
-   "en": "sheep, flock of sheep"
+   "en": "flock; sheep and goats"
   },
   {
    "id": "hfa746c05",
@@ -838,7 +838,7 @@
    "id": "h3fbb59c8",
    "he": "קדם",
    "pointed": "קָדַם",
-   "en": "to precede, to come before"
+   "en": "to come before, to precede"
   },
   {
    "id": "h3c9f9b9b",
@@ -856,13 +856,13 @@
    "id": "h1797f84f",
    "he": "צר",
    "pointed": "צָר",
-   "en": "to shape"
+   "en": "to besiege; to press hard on"
   },
   {
    "id": "hb7b6cc8b",
    "he": "כי",
    "pointed": "כִּי",
-   "en": "because, for, since"
+   "en": "because; that"
   },
   {
    "id": "hf4b5a979",
@@ -874,7 +874,7 @@
    "id": "hb5f05782",
    "he": "בקש",
    "pointed": "בִּקֵּשׁ",
-   "en": "to ask for, request"
+   "en": "to ask for, to request"
   },
   {
    "id": "hba98874f",
@@ -886,13 +886,13 @@
    "id": "h58023e1f",
    "he": "חל",
    "pointed": "חָל",
-   "en": "to apply (of a law, method, etc.)"
+   "en": "to fall on (a date); to apply"
   },
   {
    "id": "hbbbfa9a7",
    "he": "סרט",
    "pointed": "סֶרֶט",
-   "en": "ribbon"
+   "en": "film, movie; ribbon"
   },
   {
    "id": "h9034f8b8",
@@ -910,7 +910,7 @@
    "id": "h0a70642a",
    "he": "אבא",
    "pointed": "אַבָּא",
-   "en": "father"
+   "en": "dad, father"
   },
   {
    "id": "hf14f89e0",
@@ -934,7 +934,7 @@
    "id": "he9d6c9ab",
    "he": "כר",
    "pointed": "כַּר",
-   "en": "cushion"
+   "en": "pillow; meadow"
   },
   {
    "id": "hfb819565",
@@ -946,37 +946,37 @@
    "id": "h9dabc184",
    "he": "ברך",
    "pointed": "בֵּרֵךְ",
-   "en": "to bless"
+   "en": "to bless; to greet"
   },
   {
    "id": "h352b83f7",
    "he": "כה",
    "pointed": "כֹּה",
-   "en": "thus, in this way"
+   "en": "so, thus; here"
   },
   {
    "id": "h0fc2ca76",
    "he": "התחיל",
    "pointed": "הִתְחִיל",
-   "en": "to start, to begin"
+   "en": "to begin, to start"
   },
   {
    "id": "hfd3118ed",
    "he": "הגיע",
    "pointed": "הִגִּיעַ",
-   "en": "to arrive, to get, to reach"
+   "en": "to arrive, to reach"
   },
   {
    "id": "h0f231144",
    "he": "אם",
    "pointed": "אִם",
-   "en": "if, whether"
+   "en": "if"
   },
   {
    "id": "h69a35691",
    "he": "פר",
    "pointed": "פַּר",
-   "en": "bull, ox"
+   "en": "bull"
   },
   {
    "id": "hd83852fd",
@@ -988,31 +988,31 @@
    "id": "hadfa84bd",
    "he": "קל",
    "pointed": "קַל",
-   "en": "light (of low weight)"
+   "en": "easy; light (not heavy)"
   },
   {
    "id": "h2d58afb3",
    "he": "חי",
    "pointed": "חַי",
-   "en": "to live (to be alive, to have life)"
+   "en": "to live, to be alive"
   },
   {
    "id": "hf8c8316a",
    "he": "שלום",
    "pointed": "שָׁלוֹם",
-   "en": "peace"
+   "en": "peace; hello, goodbye"
   },
   {
    "id": "hc086f897",
    "he": "מתק",
    "pointed": "מֹתֶק",
-   "en": "sweetness"
+   "en": "sweetness; sweetie"
   },
   {
    "id": "he0448a86",
    "he": "פה",
    "pointed": "פֹּה",
-   "en": "here, this place, at this place, in this place"
+   "en": "here"
   },
   {
    "id": "h6b636d7b",
@@ -1024,31 +1024,31 @@
    "id": "hc6cdec2b",
    "he": "דוד",
    "pointed": "דּוֹד",
-   "en": "uncle"
+   "en": "uncle; beloved"
   },
   {
    "id": "h7e5cc0c5",
    "he": "עבודה",
    "pointed": "עֲבוֹדָה",
-   "en": "worship, service"
+   "en": "work, job; worship"
   },
   {
    "id": "h13c6683f",
    "he": "הכיל",
    "pointed": "הֵכִיל",
-   "en": "to contain"
+   "en": "to contain, to hold"
   },
   {
    "id": "hba22ae3e",
    "he": "חסד",
    "pointed": "חֶסֶד",
-   "en": "loving kindness, benevolence, goodness"
+   "en": "kindness, loving-kindness"
   },
   {
    "id": "h139c94a9",
    "he": "שהה",
    "pointed": "שָׁהָה",
-   "en": "to stay, spend (time)"
+   "en": "to stay, to linger"
   },
   {
    "id": "h85ac8666",
@@ -1060,7 +1060,7 @@
    "id": "hddb7aae9",
    "he": "אדון",
    "pointed": "אָדוֹן",
-   "en": "lord"
+   "en": "sir, mister; lord, master"
   },
   {
    "id": "he53d1d1d",
@@ -1078,13 +1078,13 @@
    "id": "hd0a91fd4",
    "he": "ממש",
    "pointed": "מַמָּשׁ",
-   "en": "really, very, truly"
+   "en": "really, truly"
   },
   {
    "id": "h13673f80",
    "he": "צדק",
    "pointed": "צָדַק",
-   "en": "to be right"
+   "en": "to be right, to be just"
   },
   {
    "id": "hce5d4d38",
@@ -1102,7 +1102,7 @@
    "id": "hc30c99f6",
    "he": "חכה",
    "pointed": "חִכָּה",
-   "en": "to wait, wait for"
+   "en": "to wait"
   },
   {
    "id": "h10798813",
@@ -1114,7 +1114,7 @@
    "id": "ha4595016",
    "he": "שוטר",
    "pointed": "שׁוֹטֵר",
-   "en": "policeman, cop"
+   "en": "police officer"
   },
   {
    "id": "he5c23387",
@@ -1138,43 +1138,43 @@
    "id": "h3676c260",
    "he": "נשא",
    "pointed": "נָשָׂא",
-   "en": "to lift"
+   "en": "to carry, to lift"
   },
   {
    "id": "hfe4ebf2c",
    "he": "אדם",
    "pointed": "אָדָם",
-   "en": "a man, a human"
+   "en": "person, human being; Adam"
   },
   {
    "id": "h3e375762",
    "he": "רע",
    "pointed": "רַע",
-   "en": "bad"
+   "en": "bad, evil"
   },
   {
    "id": "hde82cf75",
    "he": "הטה",
    "pointed": "הִטָּה",
-   "en": "to tilt, slant"
+   "en": "to tilt, to bend; to turn aside"
   },
   {
    "id": "h6554536b",
    "he": "פלשתי",
    "pointed": "פְּלִשְׁתִּי",
-   "en": "a Philistine"
+   "en": "Philistine"
   },
   {
    "id": "h3b32dc48",
    "he": "גוי",
    "pointed": "גּוֹי",
-   "en": "gentile (a non-Jewish person), goy"
+   "en": "nation; a non-Jew"
   },
   {
    "id": "h95fec412",
    "he": "אבל",
    "pointed": "אָבַל",
-   "en": "to bewail"
+   "en": "to mourn"
   }
  ],
  "lines": [

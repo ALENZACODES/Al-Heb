@@ -36,7 +36,7 @@
    "id": "i-20-w2",
    "source": "data/curriculum/lessons.json#I-20.words[1]",
    "he": "רוֹפֵא",
-   "en": "medical doctor, physician",
+   "en": "doctor, physician",
    "translit": "rofe",
    "review": "native-speaker-needed: pointing and register",
    "listen": {
@@ -376,7 +376,7 @@
      "id": "i-20-w2",
      "source": "data/curriculum/lessons.json#I-20.words[1]",
      "he": "רוֹפֵא",
-     "en": "medical doctor, physician",
+     "en": "doctor, physician",
      "translit": "rofe",
      "review": "native-speaker-needed: pointing and register",
      "listen": {

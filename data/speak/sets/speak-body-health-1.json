@@ -12,7 +12,7 @@
    "id": "h1a3574d3",
    "he": "יָד",
    "translit": "yad",
-   "en": "arm",
+   "en": "hand; arm",
    "kind": "word",
    "audioId": "anchor-yod",
    "source": "data/vocab/words.json"
@@ -30,7 +30,7 @@
    "id": "h9d6352ee",
    "he": "עַיִן",
    "translit": "ayin",
-   "en": "eye",
+   "en": "eye; spring (of water)",
    "kind": "word",
    "audioId": "anchor-ayin",
    "source": "data/vocab/words.json"
@@ -39,7 +39,7 @@
    "id": "h4fed6814",
    "he": "רֹאשׁ",
    "translit": "rosh",
-   "en": "head",
+   "en": "head; top, chief",
    "kind": "word",
    "audioId": "r09-w3",
    "source": "data/vocab/words.json"
@@ -48,7 +48,7 @@
    "id": "h720b8d19",
    "he": "אַמָּה",
    "translit": "amah",
-   "en": "forearm",
+   "en": "cubit (a Biblical length); forearm",
    "kind": "word",
    "audioId": "h720b8d19",
    "source": "data/vocab/words.json"
@@ -93,7 +93,7 @@
    "id": "h21e009ad",
    "he": "אַף",
    "translit": "af",
-   "en": "nose",
+   "en": "nose; anger",
    "kind": "word",
    "audioId": "r16-w2",
    "source": "data/vocab/words.json"
@@ -102,7 +102,7 @@
    "id": "hbea3a906",
    "he": "יָשַׁן",
    "translit": "yashan",
-   "en": "to sleep, to be asleep",
+   "en": "to sleep",
    "kind": "word",
    "audioId": "hbea3a906",
    "source": "data/vocab/words.json"
@@ -111,7 +111,7 @@
    "id": "h32a7c780",
    "he": "נָגַע",
    "translit": "naga",
-   "en": "to touch, lay a hand on",
+   "en": "to touch",
    "kind": "word",
    "audioId": "h32a7c780",
    "source": "data/vocab/words.json"

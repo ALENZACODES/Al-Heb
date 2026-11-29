@@ -142,7 +142,7 @@
    "id": "i-50-w12",
    "source": "data/curriculum/lessons.json#I-50.words[11]",
    "he": "סְלִיחָה",
-   "en": "forgiveness, pardon",
+   "en": "forgiveness; excuse me, sorry",
    "translit": "selichah",
    "review": "needs-native-review: lesson word, not native-checked",
    "listen": {
@@ -556,7 +556,7 @@
      "id": "i-50-w12",
      "source": "data/curriculum/lessons.json#I-50.words[11]",
      "he": "סְלִיחָה",
-     "en": "forgiveness, pardon",
+     "en": "forgiveness; excuse me, sorry",
      "translit": "selichah",
      "review": "needs-native-review: lesson word, not native-checked",
      "listen": {

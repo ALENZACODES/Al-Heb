@@ -221,7 +221,7 @@
    "id": "i-46-w9",
    "source": "data/curriculum/lessons.json#I-46.words[8]",
    "he": "רוֹפֵא",
-   "en": "medical doctor, physician",
+   "en": "doctor, physician",
    "translit": "rofe",
    "review": "needs-native-review: lesson word, not native-checked",
    "listen": {
@@ -317,7 +317,7 @@
    "id": "il18-w6",
    "source": "data/curriculum/lessons.json#il18.words[5]",
    "he": "עֶזְרָה",
-   "en": "help",
+   "en": "court (of the Temple)",
    "translit": null,
    "review": "needs-native-review: lesson word, not native-checked",
    "listen": {
@@ -945,7 +945,7 @@
      "id": "i-46-w9",
      "source": "data/curriculum/lessons.json#I-46.words[8]",
      "he": "רוֹפֵא",
-     "en": "medical doctor, physician",
+     "en": "doctor, physician",
      "translit": "rofe",
      "review": "needs-native-review: lesson word, not native-checked",
      "listen": {
@@ -1099,7 +1099,7 @@
      "id": "il18-w6",
      "source": "data/curriculum/lessons.json#il18.words[5]",
      "he": "עֶזְרָה",
-     "en": "help",
+     "en": "court (of the Temple)",
      "translit": null,
      "review": "needs-native-review: lesson word, not native-checked",
      "listen": {

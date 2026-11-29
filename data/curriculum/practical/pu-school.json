@@ -120,7 +120,7 @@
    "id": "i-42-w9",
    "source": "data/curriculum/lessons.json#I-42.words[8]",
    "he": "אִמָּא",
-   "en": "mother",
+   "en": "mum, mom",
    "translit": "ima",
    "review": "native-speaker-needed: pointing and register",
    "listen": {
@@ -132,7 +132,7 @@
    "id": "i-42-w10",
    "source": "data/curriculum/lessons.json#I-42.words[9]",
    "he": "אַבָּא",
-   "en": "father",
+   "en": "dad, father",
    "translit": "aba",
    "review": "native-speaker-needed: pointing and register",
    "listen": {
@@ -156,7 +156,7 @@
    "id": "i-42-w12",
    "source": "data/curriculum/lessons.json#I-42.words[11]",
    "he": "חָמוּד",
-   "en": "cute, sweet, charming",
+   "en": "cute, sweet",
    "translit": "chamud",
    "review": "native-speaker-needed: pointing and register",
    "listen": {
@@ -455,7 +455,7 @@
      "id": "i-42-w9",
      "source": "data/curriculum/lessons.json#I-42.words[8]",
      "he": "אִמָּא",
-     "en": "mother",
+     "en": "mum, mom",
      "translit": "ima",
      "review": "native-speaker-needed: pointing and register",
      "listen": {
@@ -467,7 +467,7 @@
      "id": "i-42-w10",
      "source": "data/curriculum/lessons.json#I-42.words[9]",
      "he": "אַבָּא",
-     "en": "father",
+     "en": "dad, father",
      "translit": "aba",
      "review": "native-speaker-needed: pointing and register",
      "listen": {
@@ -549,7 +549,7 @@
      "id": "i-42-w12",
      "source": "data/curriculum/lessons.json#I-42.words[11]",
      "he": "חָמוּד",
-     "en": "cute, sweet, charming",
+     "en": "cute, sweet",
      "translit": "chamud",
      "review": "native-speaker-needed: pointing and register",
      "listen": {

@@ -166,6 +166,7 @@ export function mount(root, ctx) {
     h('p', { class: 'small muted' }, 'About the voices and what is still being built: ', h('a', { href: '#/about' }, 'About Aleph'), '.'),
     h('p', { class: 'small muted' }, h('a', { href: '#/privacy', id: 's-privacy-link' }, 'Privacy'), ' · ', h('a', { href: '#/terms', id: 's-terms-link' }, 'Terms & sources'), '.'),
     h('p', { class: 'small muted' }, h('a', { href: '#/packs', id: 's-packs-link' }, 'Language packs'), ': optional downloads that work on this device. See, download or delete them.'),
+    h('p', { class: 'small muted' }, h('a', { href: '#/profiles', id: 's-profiles-link' }, 'Profiles'), ': more than one person learning on this device, or a guest.'),
     status, // right under the backup buttons so a confirmation is visible without scrolling
     radioGroup('voice', 'settings.voice'),
     h('div', { class: 'teacher-row', id: 's-teachers' },

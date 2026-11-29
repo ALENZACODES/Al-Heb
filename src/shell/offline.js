@@ -105,6 +105,8 @@ export const ON_DEMAND_GROUPS = Object.freeze([
   { id: "od-words", label: "Word notes for every lesson (tap a Hebrew word)", test: /^(src\/words\/|assets\/vendor\/_alef-tools\/morph@|assets\/css\/words\.css$)/, approxMB: 1.2 },
   // alef-tools lane 7 (12 Nov): the Language Packs page and the pack downloader. Code only: a pack itself is downloaded on that page, on request.
   { id: "od-packs", label: "Language Packs page and the pack downloader (the packs themselves are downloaded on that page)", test: /^(src\/settings\/|data\/packs\/|assets\/vendor\/_alef-tools\/)/, approxMB: 0.05 },
+  // together lane (12 Nov, R1 to R10): profiles, Study Hall, challenge codes, buddy pairing, gifts and ratings (page code)
+  { id: "od-together", label: "Profiles, Study Hall, Challenge A Friend, Buddy Pairing, Gift A Lesson and My Ratings (page code)", test: /^src\/together\//, approxMB: 0.08 },
   { id: "od-sync", label: "Move to another device, your certificate and the offline pack lists", test: /^(src\/sync\/|data\/offline\/)/, approxMB: 0.08 }, // lane 4 (12 Nov)
   // lane 6 (12 Nov round 2): Reading Without Vowels, the placement check page, trope families and per-aliyah practice (route code)
   { id: "od-bridge-trope-placement", label: "Reading without vowels, the placement check, trope families and aliyah practice (route code)", test: /^src\/(bridge\/|placement\/(placement\.view|model|loader)\.js$|trope\/(families|practice\.view)\.js$)/, approxMB: 0.07 },

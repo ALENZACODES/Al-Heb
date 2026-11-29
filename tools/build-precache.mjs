@@ -105,6 +105,9 @@ const ON_DEMAND_PREFIXES = ['data/vocab/', 'data/roots/', 'data/knownwords/', 'd
   'src/grammar/', 'src/speak/dss.model.js',
   // alef-tools lane 7 (12 Nov): the Language packs page (#/packs), the Shabbat-safe check and the list of packs, fetched on first open.
   'src/settings/', 'data/packs/',
+  // together lane (12 Nov, R1 to R10): Profiles, Study Hall, Challenge A Friend, Buddy Pairing, Gift A Lesson, My Ratings: fetched on first open.
+  // (src/shell/profile-slots.js and src/shell/together-routes.js are the only installed files of the lane.)
+  'src/together/',
   // lane games-books (12 Nov): This Week's Parashah, Torah Search (its 0.7 MB letters-only index) and the Verse Notebook, fetched on first open.
   'src/torahstudy/', 'data/torahstudy/'];
 const ON_DEMAND_FILES = new Set([

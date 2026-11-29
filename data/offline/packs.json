@@ -534,7 +534,7 @@
     ],
     [
      "src/shell/nav-model.js",
-     13410,
+     13565,
      1
     ],
     [
@@ -599,7 +599,12 @@
     ],
     [
      "src/shell/router.js",
-     51046,
+     51263,
+     1
+    ],
+    [
+     "src/shell/together-routes.js",
+     872,
      1
     ],
     [

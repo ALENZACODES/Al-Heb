@@ -116,6 +116,10 @@ const ON_DEMAND_PREFIXES = ['data/vocab/', 'data/roots/', 'data/knownwords/', 'd
   // (Word by Word and Cross-References live in src/torahstudy/ above.)
   'src/chant/'];
 const ON_DEMAND_FILES = new Set([
+  // Loaded by the Torah reader or when a learner chooses a photo to scan.
+  'src/photo/preprocess.js', 'src/photo/match-prayer.js', 'src/photo/word-card.js',
+  'src/torahreader/finger-follow.js', 'src/torahreader/loader.js',
+  'src/photo/engines/tesseract-browser.js', 'src/photo/engines/local-server.js', 'src/photo/engines/index.js', 'src/photo/engines/mock.js',
   // Word-id aliases (26 Nov): lets the dictionary page (on demand itself) find Block J pictures under their older word ids.
   // Only word pictures use it, and those pictures are on demand too, so it is fetched on first use (about 18 KB).
   'data/img/word-aliases.json',

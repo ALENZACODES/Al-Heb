@@ -32,7 +32,8 @@ export function winStep(p, data, stepId) {
   const step = Math.min(i + 1, data.steps.length);
   const nxt = data.steps[step];
   const done = data.steps.every((s) => wins.includes(s.id));
-  return { ...p, wins, step, done: p.done || done, next: nxt ? { n: step + 1, title: nxt.title, minutes: nxt.minutes } : null };
+  const readWords = data.steps[i].kind === 'word' ? [...new Set([...(p.readWords || []), stepId])] : p.readWords;
+  return { ...p, readWords, wins, step, done: p.done || done, next: nxt ? { n: step + 1, title: nxt.title, minutes: nxt.minutes } : null };
 }
 export const recordAnswer = (p, qid, good) => ({ ...p, answers: { ...p.answers, [qid]: !!good } });
 

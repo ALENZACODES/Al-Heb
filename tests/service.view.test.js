@@ -164,7 +164,19 @@ test('F8 ring: each service shows the one ring with the agreed denominators', as
   const { root, ctx } = mk({ init: { 'service.practice': { v: 1, lines: { 'shabbat-morning': { 'shema-1': '2026-11-12' } } } } });
   await mount(root, ctx);
   const ring = root.querySelector('[data-order="shabbat-morning"] .sv-ring');
-  assert.match(ring.textContent, /Lines read 1 of 53, words known 0 of 507, prayers followed 0 of 28/);
+  assert.match(ring.textContent, /Lines read 1 of 53, words known 0 of 507, prayers followed 1 of 28/);
   assert.match(root.querySelector('[data-order="friday-night"] .sv-ring').textContent, /of 32,.* of 303,.* of 17/);
   assert.match(root.querySelector('[data-order="weekday-morning"] .sv-ring').textContent, /of 37,.* of 353,.* of 23/);
+});
+
+test('following Mah Tovu is counted once in both follow mode and the service ring', async () => {
+  const { root, ctx } = mk();
+  await mount(root, ctx);
+  await root.querySelector('[data-follow="shabbat-morning"]').click();
+  assert.match(root.querySelector('.sv-card').textContent, /Mah Tovu/i);
+  await root.querySelector('#sv-mark').click();
+  assert.match(root.querySelector('.sv-follow-count').textContent, /1 of 28/);
+  await root.querySelector('#sv-next').click();
+  await root.querySelector('[data-mode="coverage"]').click();
+  assert.match(root.querySelector('[data-order="shabbat-morning"] .sv-ring').textContent, /prayers followed 1 of 28/);
 });

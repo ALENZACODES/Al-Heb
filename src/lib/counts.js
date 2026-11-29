@@ -298,12 +298,17 @@ const SERVICE_PRACTICE_KEY = 'service.practice', SERVICE_COMPANION_KEY = 'servic
 export const SERVICE_KEYS = Object.freeze({ practice: SERVICE_PRACTICE_KEY, companion: SERVICE_COMPANION_KEY });
 /** Lines, distinct words and prayers Aleph holds for one service (null for an unknown service). */
 export const serviceTotals = (orderId) => { const t = obj(TOTALS.service)[orderId]; return t && typeof t === 'object' ? t : null; };
+/** Pair each service prayer with its number of lines so older line-tutor marks also count. */
+export function servicePrayers(order, texts) {
+  const byId = texts instanceof Map ? texts : new Map((texts || []).map((entry) => [entry.id, entry]));
+  return (order?.items || []).map(({ id }) => ({ id, lines: String(byId.get(id)?.he || '').split('\n').filter((line) => line.trim()).length }));
+}
 /**
  * The one ring for a service: lines read, words known and prayers followed, each over the service's own total, and the ring as the
  * mean of the three shares, rounded down. The parts are the learner's own marks (self-checked), not a measurement of reading.
  * @param {string} orderId @param {any} practice service.practice record @param {any} companion service.companion record
  * @param {Record<string,any>} [cards] srs.cards (a 'line:<id>' card counts as practising that prayer, as on the Companion)
- * @param {string[]} [itemIds] the service's prayer ids (data/service/orders.json; every caller already holds the orders)
+ * @param {Array<string|{id:string,lines:number}>} [itemIds] the service's prayer ids (data/service/orders.json; every caller already holds the orders)
  */
 export function serviceRing(orderId, practice, companion, cards, itemIds = []) {
   const t = serviceTotals(orderId);
@@ -315,7 +320,12 @@ export function serviceRing(orderId, practice, companion, cards, itemIds = []) {
   // leave this at 0 (review 3), because only the Companion's mark and line cards were read.
   const viaLadder = Object.entries(obj(p.ladder)).filter(([, m]) => obj(m).follow).map(([id]) => id);
   const done = new Set([...Object.keys(obj(obj(companion).practised)), ...Object.keys(obj(cards)).filter((k) => k.startsWith('line:')).map((k) => k.slice(5)), ...viaLadder]);
-  const prayers = cap([...new Set(Array.isArray(itemIds) ? itemIds : [])].filter((id) => done.has(id)).length, t.prayers);
+  const marked = obj(obj(p.lines)[orderId]);
+  const prayers = cap((itemIds || []).filter((item) => {
+    const id = typeof item === 'string' ? item : item.id;
+    if (done.has(id) || marked[id]) return true;
+    return item.lines > 1 && Array.from({ length: item.lines }, (_, i) => marked[`${id}#${i + 1}`]).every(Boolean);
+  }).length, t.prayers);
   const share = (a, b) => (b ? a / b : 0);
   const pct = Math.floor(((share(lines, t.lines) + share(words, t.words) + share(prayers, t.prayers)) / 3) * 100);
   return { orderId, title: t.title, pct, lines: { have: lines, of: t.lines }, words: { have: words, of: t.words }, prayers: { have: prayers, of: t.prayers }, gaps: t.gaps,

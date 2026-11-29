@@ -10,7 +10,7 @@ import { congregationOf } from '../pronunciation/forTradition.js';
 import { loadCorpus } from '../corpus/corpus.js';
 import { loadJSON } from '../curriculum/data.js';
 import { readSnapshot } from '../progress/model.js';
-import { serviceRing, SERVICE_KEYS } from '../lib/counts.js';
+import { serviceRing, servicePrayers, SERVICE_KEYS } from '../lib/counts.js';
 import { loadServiceData, ORDER_IDS } from './model.js';
 import { translit, practisedIds, REVIEW_LABEL } from './companion.model.js';
 import {
@@ -82,7 +82,7 @@ export async function mount(root, ctx) {
 
   // ---------- F8: one ring per service ----------
   function ringCard() {
-    const r = serviceRing(st.order, rec, companion, cards, S.orders.orders[st.order].items.map((x) => x.id));
+    const r = serviceRing(st.order, rec, companion, cards, servicePrayers(S.orders.orders[st.order], S.byId));
     if (!r) return null;
     return h('section', { class: 'card', 'aria-labelledby': 'pp-ring-h', 'data-ring': `${st.order}:${r.pct}` },
       h('h2', { id: 'pp-ring-h' }, `${r.title}: Your Service Ring`),

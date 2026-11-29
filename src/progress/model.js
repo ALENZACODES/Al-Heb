@@ -454,7 +454,9 @@ const cap = (x) => x.charAt(0).toUpperCase() + x.slice(1);
  * @param {Snapshot} s @param {{ladder?:any}} d
  */
 export function firstDayInfo(s, d) {
-  const readWords = Array.isArray(s.firstday.readWords) ? s.firstday.readWords.filter((w) => typeof w === 'string') : [];
+  const words = Array.isArray(s.firstday.readWords) ? s.firstday.readWords.filter((w) => typeof w === 'string') : [];
+  // Older five-step records kept the word's win without adding it to the preview's word list.
+  const readWords = [...new Set(s.firstday.wins?.includes('shav') ? [...words, 'shav'] : words)];
   const answers = obj(s.firstdayLadder.answers);
   const steps = d.ladder && Array.isArray(d.ladder.steps) ? d.ladder.steps.length : 0;
   const ladder = steps ? unpointedScore(d.ladder, answers) : { right: 0, total: 0, pct: 0 };

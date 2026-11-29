@@ -6,7 +6,8 @@ import { showName } from '../games/tg-core.js';
 import { loadCorpus } from '../corpus/corpus.js';
 import { loadProgressData } from '../progress/data.js';
 import { readSnapshot, readableNow } from '../progress/model.js';
-import { serviceRing, SERVICE_KEYS } from '../lib/counts.js';
+import { withStage } from './practice.model.js';
+import { dayKey, serviceRing, servicePrayers, SERVICE_KEYS } from '../lib/counts.js';
 import {
   loadServiceData, coverage, coverageSentence, buildCards, clipFor, lineClipFor, audioCoverage, audioCoverageAll, ORDER_IDS, FOLLOW_IDS, TRADITIONS, TRADITION_LABELS,
   MARKER_LABELS, VARIES, DRAFT_NOTICE, COVERAGE_NOTE,
@@ -87,7 +88,7 @@ export async function mount(root, ctx) {
           return a.lines ? h('p', { class: 'small', 'data-sv-audio': `${a.withClip}/${a.lines}` }, `Sound: ${a.withClip} of ${a.lines} lines have a clip you can play, in Ari's and Noa's synthetic voices (${a.pct}%).`) : null; })(),
         h('p', { class: 'small' }, `Words: ${c.wordsFull} of ${c.words} different words in these lines are ready to read (${c.wordsPct}%). Whole texts: ${c.textsFull} of ${c.texts}.`),
         (() => { // CODER-100 F8: the one service ring (same denominators as Progress and Prayer Practice, from the counts module)
-          let r = null; try { r = serviceRing(oid, store.get(SERVICE_KEYS.practice, null), store.get(SERVICE_KEYS.companion, null), readSnapshot(store).cards, o.items.map((x) => x.id)); } catch { r = null; }
+          let r = null; try { r = serviceRing(oid, store.get(SERVICE_KEYS.practice, null), store.get(SERVICE_KEYS.companion, null), readSnapshot(store).cards, servicePrayers(o, S.byId)); } catch { r = null; }
           return r ? h('p', { class: 'small sv-ring', 'data-ring': `${oid}:${r.pct}` }, `Your service ring: ${r.pct}%. Lines read ${r.lines.have} of ${r.lines.of}, words known ${r.words.have} of ${r.words.of}, prayers followed ${r.prayers.have} of ${r.prayers.of} (your own marks). `, h('a', { href: `#/prayer-practice?order=${oid}` }, 'Practise in Prayer Practice')) : null; })(),
         c.almost ? h('p', { class: 'small' }, `${c.almost} more ${c.almost === 1 ? 'line is' : 'lines are'} exactly one sign away.`) : null,
         h('p', { class: 'small muted' }, `The percentage covers only the texts Aleph holds. ${c.gaps} typical ${c.gaps === 1 ? 'part is' : 'parts are'} not in Aleph yet, so it does not cover the whole service.`),
@@ -139,13 +140,24 @@ export async function mount(root, ctx) {
       marks,
       audioButton(h, ctx, { kind: clip ? clip.kind : playKind, id: clip ? clip.id : c.id, tradition: st.tradition, text: c.he.join(' '), label: 'Play', buttonId: 'sv-play' }));
 
+    const scope = S.orders.orders[st.order];
+    const ring = serviceRing(st.order, store.get(SERVICE_KEYS.practice), store.get(SERVICE_KEYS.companion), store.get('srs.cards'), servicePrayers(scope, S.byId));
+    const isMarked = !!store.get(SERVICE_KEYS.practice, {})?.ladder?.[c.id]?.follow;
+    const recordFollow = () => {
+      const rec = store.get(SERVICE_KEYS.practice, {});
+      if (!rec?.ladder?.[c.id]?.follow) store.set(SERVICE_KEYS.practice, withStage(rec, c.id, 'follow', true, dayKey(Date.now())));
+      live.textContent = `You followed ${c.moment}.`;
+    };
     const nav = h('div', { class: 'sv-row' },
+      h('button', { type: 'button', class: 'btn secondary', id: 'sv-mark', disabled: isMarked ? true : null,
+        onclick: () => { recordFollow(); render('sv-card'); } }, isMarked ? 'Prayer followed' : 'I followed this prayer'),
       h('button', { type: 'button', class: 'btn secondary', id: 'sv-prev', disabled: st.i === 0 ? true : null, onclick: () => go(-1) }, 'Previous'),
-      h('button', { type: 'button', class: 'btn', id: 'sv-next', disabled: st.i === cards.length - 1 ? true : null, onclick: () => go(1) }, 'Next'));
+      h('button', { type: 'button', class: 'btn', id: 'sv-next', disabled: st.i === cards.length - 1 ? true : null, onclick: () => { recordFollow(); go(1); } }, 'Mark followed and go to next prayer'));
     return [
       h('div', { class: 'sv-row', role: 'group', 'aria-label': 'Service' }, ...orderBtns),
       h('div', { class: 'sv-row' }, h('label', { for: 'sv-tradition' }, 'Pronunciation '), sel, toggle),
       card, nav, live,
+      h('p', { class: 'small sv-follow-count' }, `Prayers followed: ${ring.prayers.have} of ${ring.prayers.of} in ${scope.title}.`),
       h('p', { class: 'small muted' }, 'Transliteration is an approximation of the selected tradition, not a recording. Arrow keys also turn cards when the card is focused.'),
     ];
   }

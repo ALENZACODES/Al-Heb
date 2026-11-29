@@ -59,6 +59,8 @@ async function check() {
     const otherDocument = await other.evaluate(() => performance.timeOrigin);
     // An exercise in the other tab may have unsaved input when the learner accepts here.
     await other.evaluate(() => { document.body.dataset.busy = 'true'; });
+    // The pending-banner check starts with the old page listening for updates.
+    await page.waitForFunction(() => typeof window.alef?.update?.state === 'function');
     published = true;
     await page.evaluate(async () => (await navigator.serviceWorker.getRegistration()).update());
     const reload = page.locator('#alef-update-reload');

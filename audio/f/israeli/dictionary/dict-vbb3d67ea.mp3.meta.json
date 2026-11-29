@@ -1,16 +1,17 @@
 {
  "status": "tts",
  "source": "tts:google",
- "engine": "google",
+ "engine": "google-cloud-tts",
  "voiceId": "he-IL-Wavenet-A",
  "tradition": "israeli",
  "inputText": "נִהְיָה",
- "inputSha256": "8bccf97fde83518fab760ec8c411dc24cfbfe1819ac4baa38d48056e141ebaba",
  "ingestedAt": "2026-11-09T01:21:46.993Z",
  "licence": "customer-owned",
  "note": "Synthetic voice; licence customer-owned under the vendor terms (docs/audio/CONTRACT.md); redistribution clearance still needs counsel",
  "renderedAt": "2026-11-09T01:21:46.993Z",
  "redistributionCleared": false,
  "spokenText": "נִהְיָה",
- "normalized": true
+ "normalized": true,
+ "take": "r12-w",
+ "checkedBy": "Hebrew-trained sound check (renikud), match 0.8; round 12"
 }

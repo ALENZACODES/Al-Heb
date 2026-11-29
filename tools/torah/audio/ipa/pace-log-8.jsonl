@@ -798,3 +798,53 @@
 {"id": "torah-numbers-34-4", "voice": "m", "syllables": 51, "takes": [6.3, 5.7, 5.7, 6.3], "kept": 5.7, "tempo": 0.85, "after": 4.85}
 {"id": "torah-numbers-34-10", "voice": "m", "syllables": 19, "takes": [5.76, 5.76, 5.65, 6.42], "kept": 5.65, "tempo": 0.85, "after": 4.8}
 {"id": "torah-numbers-34-16", "voice": "m", "syllables": 11, "takes": [4.87], "kept": 4.87, "tempo": 0.945, "after": 4.62}
+{"id": "torah-numbers-34-22", "voice": "m", "syllables": 13, "takes": [5.46, 5.6, 5.24, 5.24], "kept": 5.24, "tempo": 0.878, "after": 4.61}
+{"id": "torah-numbers-34-28", "voice": "m", "syllables": 17, "takes": [5.74, 5.59, 6.91, 5.48], "kept": 5.48, "tempo": 0.85, "after": 4.7}
+{"id": "torah-numbers-35-5", "voice": "m", "syllables": 71, "takes": [5.31, 5.24, 5.31, 5.24], "kept": 5.24, "tempo": 0.878, "after": 4.59}
+{"id": "torah-numbers-35-11", "voice": "m", "syllables": 31, "takes": [5.78, 4.56], "kept": 4.56, "tempo": 1.009, "after": 4.59}
+{"id": "torah-numbers-35-17", "voice": "m", "syllables": 28, "takes": [5.02, 4.95], "kept": 4.95, "tempo": 0.929, "after": 4.78}
+{"id": "torah-numbers-35-23", "voice": "m", "syllables": 36, "takes": [4.75], "kept": 4.75, "tempo": 0.968, "after": 4.59}
+{"id": "torah-numbers-35-29", "voice": "m", "syllables": 23, "takes": [5.96, 4.91], "kept": 4.91, "tempo": 0.937, "after": 4.62}
+{"id": "torah-numbers-36-1", "voice": "m", "syllables": 56, "takes": [6.35, 5.7, 5.7, 5.81], "kept": 5.7, "tempo": 0.85, "after": 4.83}
+{"id": "torah-numbers-36-7", "voice": "m", "syllables": 37, "takes": [5.99, 5.07, 6.05, 6.42], "kept": 5.07, "tempo": 0.907, "after": 4.71}
+{"id": "torah-numbers-36-13", "voice": "m", "syllables": 37, "takes": [5.85, 5.29, 4.68], "kept": 4.68, "tempo": 0.983, "after": 4.62}
+{"id": "torah-deuteronomy-1-6", "voice": "m", "syllables": 26, "takes": [6.19, 5.28, 5.6, 5.6], "kept": 5.28, "tempo": 0.871, "after": 4.58}
+{"id": "torah-deuteronomy-1-12", "voice": "m", "syllables": 18, "takes": [5.56, 7.2, 6.25, 7.03], "kept": 5.56, "tempo": 0.85, "after": 4.71}
+{"id": "torah-deuteronomy-1-18", "voice": "m", "syllables": 21, "takes": [6.29, 5.5, 5.22, 6.33], "kept": 5.22, "tempo": 0.881, "after": 4.59}
+{"id": "torah-deuteronomy-1-24", "voice": "m", "syllables": 25, "takes": [6.01, 5.41, 5.41, 6.28], "kept": 5.41, "tempo": 0.85, "after": 4.77}
+{"id": "torah-deuteronomy-1-30", "voice": "m", "syllables": 36, "takes": [5.52, 5.52, 5.96, 5.52], "kept": 5.52, "tempo": 0.85, "after": 4.81}
+{"id": "torah-deuteronomy-1-36", "voice": "m", "syllables": 41, "takes": [6.35, 5.98, 6.35, 5.42], "kept": 5.42, "tempo": 0.85, "after": 4.58}
+{"id": "torah-deuteronomy-1-42", "voice": "m", "syllables": 40, "takes": [5.7, 5.85, 4.75], "kept": 4.75, "tempo": 0.968, "after": 4.6}
+{"id": "torah-deuteronomy-2-2", "voice": "m", "syllables": 10, "takes": [5.62, 5.21, 5.05, 5.62], "kept": 5.05, "tempo": 0.911, "after": 4.63}
+{"id": "torah-deuteronomy-2-8", "voice": "m", "syllables": 49, "takes": [5.26, 5.11, 5.11, 4.97], "kept": 4.97, "tempo": 0.926, "after": 4.61}
+{"id": "torah-deuteronomy-2-14", "voice": "m", "syllables": 62, "takes": [4.75], "kept": 4.75, "tempo": 0.968, "after": 4.6}
+{"id": "torah-deuteronomy-2-20", "voice": "m", "syllables": 33, "takes": [5.83, 5.27, 5.56, 4.4], "kept": 4.4, "tempo": 1.045, "after": 4.61}
+{"id": "torah-deuteronomy-2-26", "voice": "m", "syllables": 25, "takes": [5.41, 6.01, 5.39, 6.01], "kept": 5.39, "tempo": 0.853, "after": 4.63}
+{"id": "torah-deuteronomy-2-32", "voice": "m", "syllables": 21, "takes": [5.9, 5.36, 5.41, 5.8], "kept": 5.36, "tempo": 0.858, "after": 4.61}
+{"id": "torah-deuteronomy-3-1", "voice": "m", "syllables": 36, "takes": [5.52, 5.37, 4.59], "kept": 4.59, "tempo": 1.002, "after": 4.6}
+{"id": "torah-deuteronomy-3-7", "voice": "m", "syllables": 16, "takes": [6.35, 6.4, 6.2, 5.97], "kept": 5.97, "tempo": 0.85, "after": 5.06}
+{"id": "torah-deuteronomy-3-13", "voice": "m", "syllables": 47, "takes": [5.37, 6.56, 6.62, 5.73], "kept": 5.37, "tempo": 0.857, "after": 4.59}
+{"id": "torah-deuteronomy-3-19", "voice": "m", "syllables": 35, "takes": [4.79], "kept": 4.79, "tempo": 0.96, "after": 4.61}
+{"id": "torah-deuteronomy-3-25", "voice": "m", "syllables": 33, "takes": [5.71, 5.67, 5.67, 5.67], "kept": 5.67, "tempo": 0.85, "after": 4.82}
+{"id": "torah-deuteronomy-4-2", "voice": "m", "syllables": 47, "takes": [5.8, 5.41, 5.58, 5.41], "kept": 5.41, "tempo": 0.85, "after": 4.6}
+{"id": "torah-deuteronomy-4-8", "voice": "m", "syllables": 36, "takes": [4.36], "kept": 4.36, "tempo": 1.055, "after": 4.58}
+{"id": "torah-deuteronomy-4-14", "voice": "m", "syllables": 43, "takes": [4.6], "kept": 4.6, "tempo": 1.0, "after": 4.61}
+{"id": "torah-deuteronomy-4-20", "voice": "m", "syllables": 34, "takes": [5.8, 6.39, 5.8, 6.39], "kept": 5.8, "tempo": 0.85, "after": 4.91}
+{"id": "torah-deuteronomy-4-26", "voice": "m", "syllables": 64, "takes": [5.8, 5.99, 5.45, 5.45], "kept": 5.45, "tempo": 0.85, "after": 4.64}
+{"id": "torah-deuteronomy-4-32", "voice": "m", "syllables": 68, "takes": [6.6, 5.6, 4.54], "kept": 4.54, "tempo": 1.013, "after": 4.59}
+{"id": "torah-deuteronomy-4-38", "voice": "m", "syllables": 38, "takes": [5.56, 7.09, 7.06, 4.77], "kept": 4.77, "tempo": 0.964, "after": 4.6}
+{"id": "torah-deuteronomy-4-44", "voice": "m", "syllables": 17, "takes": [5.21, 5.59, 5.21, 5.15], "kept": 5.15, "tempo": 0.893, "after": 4.62}
+{"id": "torah-deuteronomy-5-1", "voice": "m", "syllables": 56, "takes": [4.93], "kept": 4.93, "tempo": 0.933, "after": 4.59}
+{"id": "torah-deuteronomy-5-7", "voice": "m", "syllables": 15, "takes": [6.52, 6.52, 6.25, 6.52], "kept": 6.25, "tempo": 0.85, "after": 5.32}
+{"id": "torah-deuteronomy-5-13", "voice": "m", "syllables": 16, "takes": [5.97, 6.35, 6.67, 5.59], "kept": 5.59, "tempo": 0.85, "after": 4.73}
+{"id": "torah-deuteronomy-5-19", "voice": "m", "syllables": 57, "takes": [5.96, 6.29, 5.96, 6.45], "kept": 5.96, "tempo": 0.85, "after": 5.05}
+{"id": "torah-deuteronomy-5-25", "voice": "m", "syllables": 53, "takes": [5.59, 5.59, 5.52, 5.97], "kept": 5.52, "tempo": 0.85, "after": 4.68}
+{"id": "torah-deuteronomy-6-1", "voice": "m", "syllables": 46, "takes": [5.42, 5.09, 5.42, 5.12], "kept": 5.09, "tempo": 0.904, "after": 4.63}
+{"id": "torah-deuteronomy-6-7", "voice": "m", "syllables": 37, "takes": [5.84, 5.66, 5.54, 6.09], "kept": 5.54, "tempo": 0.85, "after": 4.68}
+{"id": "torah-deuteronomy-6-13", "voice": "m", "syllables": 23, "takes": [7.28, 6.85, 7.1, 7.28], "kept": 6.85, "tempo": 0.85, "after": 6.12}
+{"id": "torah-deuteronomy-6-19", "voice": "m", "syllables": 20, "takes": [5.81, 6.54, 6.99, 5.95], "kept": 5.81, "tempo": 0.85, "after": 4.95}
+{"id": "torah-deuteronomy-6-25", "voice": "m", "syllables": 35, "takes": [5.68, 5.99, 6.32, 5.68], "kept": 5.68, "tempo": 0.85, "after": 4.83}
+{"id": "torah-deuteronomy-7-6", "voice": "m", "syllables": 47, "takes": [6.73, 6.1, 5.79, 6.73], "kept": 5.79, "tempo": 0.85, "after": 4.94}
+{"id": "torah-deuteronomy-7-12", "voice": "m", "syllables": 55, "takes": [5.58, 5.41, 6.26, 5.42], "kept": 5.41, "tempo": 0.85, "after": 4.7}
+{"id": "torah-deuteronomy-7-18", "voice": "m", "syllables": 29, "takes": [5.16, 4.74], "kept": 4.74, "tempo": 0.97, "after": 4.6}
+{"id": "torah-deuteronomy-7-24", "voice": "m", "syllables": 40, "takes": [5.67, 5.83, 5.45, 5.83], "kept": 5.45, "tempo": 0.85, "after": 4.63}

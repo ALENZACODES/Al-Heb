@@ -288,7 +288,8 @@ async function show(match, ctxBase, { quiet = false } = {}) {
       if (!title.parentNode) root.prepend(title);
       if (route.name === 'letter' && glyph && params?.id && rosterById[params.id]) glyph.textContent = rosterById[params.id].he;
     } else {
-      root.replaceChildren();
+      const readingStart = root.querySelector('[data-reading-start]');
+      if (readingStart?.dataset.readingStart !== location.hash) root.replaceChildren();
     }
     // M-05 loading contract: a content-shaped placeholder (or, on a repeat visit, an inert snapshot of the page) until the view
     // adds content; it comes back if the view empties the region while it waits for data. Never a blank main.

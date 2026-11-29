@@ -129,7 +129,7 @@ export function mount(root, ctx) {
   let torah = null, torahManifest = [], chapterData = null, chapterKey = '', weekPortion = undefined, calendarPrefsRaw = null;
   let chapterPlay = null, targetVerse = null;
   let chapterRequest = 0, chapterActive = false;
-  let studyRequest, manifestRequest, loadingChapter = false;
+  let studyRequest, manifestRequest, loadingChapter = false, indexUnavailable = false;
   function loadStudy() {
     return studyRequest ||= loadAll(load).then((result) => { data = result; }, () => { error = true; }).then(render);
   }
@@ -583,7 +583,12 @@ export function mount(root, ctx) {
 
   function renderHome() {
     const out = [el('p', { class: 'trd-home-intro' }, 'The whole Torah, Hebrew and English side by side. All five books, every chapter.')];
-    if (!torah) { out.push(el('p', { class: 'trd-error', role: 'alert' }, 'The Torah text could not be loaded. Check your connection and reload.')); return out; }
+    if (!torah) {
+      out.push(el('div', { class: 'trd-bar' }, ...TORAH_BOOKS.map((b) =>
+        el('a', { href: `#/torahreader?book=${b.id}&chapter=1` }, `Read ${b.en}`))));
+      if (indexUnavailable) out.push(el('button', { class: 'trd-error', onclick: () => globalThis.location.reload() }, 'The Torah index could not be loaded. Retry'));
+      return out;
+    }
     out.push(el('div', { class: 'trd-card trd-listen-all' }, el('h2', {}, 'Listen to the whole Torah'),
       el('p', {}, 'The English reading from Genesis 1 to the end of Deuteronomy, one chapter after another, in the voice you chose (Ari or Noa).'),
       el('button', { type: 'button', class: 'trd-listen-all-btn', onclick: () => listenFromStart() }, 'Start at Genesis 1')));
@@ -914,9 +919,10 @@ export function mount(root, ctx) {
     if (q.verse != null) { const vn = Number(q.verse); if (Number.isInteger(vn) && vn >= 1) targetVerse = vn; }
     const indexReady = Promise.all([loadTorahIndex(load), storeGet(ctx, CAL_PREFS_KEY, null)]).then(([index, prefs]) => {
       torah = index; calendarPrefsRaw = prefs; computeWeek();
-    }).catch(() => {});
+    }).catch(() => { indexUnavailable = true; });
     const studying = state.screen === 'study' || state.screen === 'legend';
     const contentReady = studying ? loadStudy() : state.screen === 'chapter' ? ensureChapter() : null;
+    if (state.screen === 'home') render();
     await indexReady;
     render();
     await contentReady;

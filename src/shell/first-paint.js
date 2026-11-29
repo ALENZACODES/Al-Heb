@@ -7,6 +7,8 @@
   var title = 'Aleph';
   var glyph = '';
   if (hash === '/learn') title = 'Lessons';
+  else if (hash === '/torahreader') title = 'Torah reader';
+  else if (hash === '/books') title = 'Little books';
   else if (hash === '/sounds') title = 'Vowels and sounds';
   else if (hash.indexOf('/letters/') === 0) {
     var id = hash.slice('/letters/'.length);
@@ -21,6 +23,34 @@
   h1.tabIndex = -1;
   h1.textContent = glyph ? title + ' ' + glyph : title;
   main.replaceChildren(h1);
+  if (hash === '/torahreader' || hash === '/books') {
+    var link = document.createElement('a');
+    link.href = hash === '/books' ? '#/book/1' : '#/torahreader?book=genesis&chapter=1';
+    link.textContent = hash === '/books' ? 'Open the first beginner book' : 'Read Genesis 1';
+    var section = document.createElement('section');
+    section.className = 'alef-skeleton';
+    section.dataset.readingStart = location.hash;
+    section.append(h1);
+    main.append(section);
+    section.append(link);
+    if (!location.hash.includes('?')) {
+      var books = hash === '/books';
+      fetch(books ? 'data/books/index.json' : 'data/corpus/torah/index.json', { signal: AbortSignal.timeout(4500) })
+        .then(function (response) { return response.ok ? response.json() : null; })
+        .then(function (catalogue) {
+          if (!section.isConnected || !Array.isArray(catalogue?.books)) return;
+          var list = document.createElement('ul');
+          var rows = books ? catalogue.books.filter(function (book) { return book.level === 'Beginner 1'; }) : catalogue.books;
+          rows.forEach(function (book) {
+            var item = document.createElement('li'), entry = document.createElement('a');
+            entry.href = books ? '#/book/' + book.id : '#/torahreader?book=' + book.id + '&chapter=1';
+            entry.textContent = books ? book.titleEn : 'Read ' + book.en;
+            item.append(entry); list.append(item);
+          });
+          if (list.children.length) section.replaceChildren(h1, list);
+        }).catch(function () { /* The first reading link works without the index. */ });
+    }
+  }
   if (glyph) {
     var big = document.createElement('span');
     big.className = 'alef-first-glyph';

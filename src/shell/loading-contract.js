@@ -69,6 +69,15 @@ export function rememberPage(root, path) {
  * @param {HTMLElement} root @param {{title?: string, path?: string, keep?: (n: Node) => boolean}} opt
  */
 export function holdMain(root, { title, path, keep = () => false } = {}) {
+  let timer = null, slowNote = null;
+  const clearWait = () => { clearTimeout(timer); timer = null; slowNote?.remove(); slowNote = null; };
+  const offerRetry = () => {
+    if (slowNote || !isBlank(root, keep) && root.getAttribute('aria-busy') !== 'true') return;
+    slowNote = h('div', { class: 'alef-skeleton-note', role: 'status' },
+      'This page is taking longer to open. ', h('button', { class: 'btn secondary', onclick: () => globalThis.location.reload() }, 'Retry page'));
+    root.append(slowNote);
+  };
+  timer = setTimeout(offerRetry, 4800);
   const paint = () => {
     const snap = path ? snapshotFor(path) : null;
     root.append(...(snap ? [snap, h('p', { class: 'visually-hidden alef-skeleton-note', role: 'status' }, `Loading ${title || 'this page'}…`)] : placeholder(title)));
@@ -82,7 +91,7 @@ export function holdMain(root, { title, path, keep = () => false } = {}) {
       const hasPh = [...root.children].some(isPlaceholder);
       const blank = isBlank(root, keep);
       if (blank) { if (!hasPh) paint(); }
-      else { if (hasPh) drop(); if (mounted) mo?.disconnect(); } // the page has content and the view is mounted: the contract is met
+      else { if (hasPh && (!slowNote || mounted)) drop(); if (mounted) { clearWait(); mo?.disconnect(); } } // the page has content and the view is mounted: the contract is met
     } finally { mo?.takeRecords?.(); busy = false; }
   };
   mo = typeof MutationObserver === 'function' ? new MutationObserver(check) : null;
@@ -91,7 +100,7 @@ export function holdMain(root, { title, path, keep = () => false } = {}) {
     /** The view's mount() has returned (it may still be loading data): drop the placeholder only if the page shows content. */
     viewMounted() { mounted = true; check(); },
     /** Stop watching (next navigation). */
-    release() { mo?.disconnect(); },
+    release() { clearWait(); mo?.disconnect(); },
   };
 }
 

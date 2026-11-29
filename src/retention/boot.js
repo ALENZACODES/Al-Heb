@@ -7,7 +7,7 @@ import { calmOn, streakVisible } from '../shell/comfort.js';
 import { load, save, RETENTION_KEY } from './state.js';
 import { dayKey, deviceZone, localAt, addDaysISO } from './clock.js';
 import { applyRollover, completeLessonDay, afterDayCompleted, streakStatus, weekDots, freezeNoteSeen, freezeNoteShown as markFreezeNote } from './streak.js';
-import { award, lessonPayout, todayXp, XP, lessonAward, unlockedBy, grantMysteries, MYSTERIES } from './xp.js';
+import { award, lessonPayout, todayXp, XP, lessonAward, unlockedBy, grantMysteries, MYSTERIES, reconcileLessons } from './xp.js';
 import { applyShopLook, grantEarnedOutfits } from './gems.js';
 import { heartsOn, loseHeart, practiceCard, refillByTime, startLesson, canStartLesson, isLessonHash, heartCount, HEARTS } from './hearts.js';
 import { settle, leagueOn, leagueView } from './leagues.js';
@@ -18,6 +18,8 @@ import { questProgress, questView, questsOn, expeditionProgress, expeditionView,
 import { monthProgress, monthView } from './month.js';
 import { welcomeBack, isComebackDay, recapDue, recapSeen, lastWeek, markLogin, loginView, comebackView } from './recap.js';
 import { read as readCounts, xpToday, lessonsFinished, lessonsFinishedToday, weekDays } from '../lib/counts.js';
+import { owedToday, lessonIdOfHash } from '../lib/learner.js';
+import { booksFinished } from '../lib/counts.js';
 
 const STREAK_KEY = 'streak';
 let api = null;
@@ -74,9 +76,29 @@ export function retention(ctx, g = globalThis) {
     if (out.streak !== raw && out.streak) { muteStreakSub = true; try { store.set(STREAK_KEY, out.streak); } finally { muteStreakSub = false; } }
     const wb = welcomeBack(refillByTime(s.rec, t), t); // a week or more away: full hearts, and Home offers a small first step
     update(() => markLogin(wb.rec, t));
+    reconcile(t);
     lastCount = projectStreak(streakRaw(), t).count;
     quietOpt.mode = normalizeRecord(streakRaw()).mode;
     return { events: wb.back ? [...out.events, 'welcome_back'] : out.events, result: s.result };
+  }
+  /**
+   * One fact, one record: a lesson finished today (curriculum.progress) makes today count for the streak and earns its XP even
+   * when the end card's event never reached this code (the First 10 Minutes page finishes lesson 1 with no end card at all).
+   * Runs at boot, at midnight, when the page comes back into view and on every page change; the lesson on screen is left to its
+   * own end card (skipId), so a watched finish keeps its accuracy bonus.
+   * @returns {string[]} the lesson ids paid now
+   */
+  function reconcile(t = now(), skipId = '') {
+    let owed = [];
+    try { owed = owedToday(readCounts(store).completed, load(store, t).xp.recentIds, t).filter((id) => id !== skipId); } catch { owed = []; }
+    if (!owed.length) return [];
+    const before = streakRaw(), out = reconcileLessons(load(store, t), owed, t);
+    if (!out.paid.length) return [];
+    const after = completeLessonDay(before, t);
+    if (after !== before) { muteStreakSub = true; try { store.set(STREAK_KEY, after); } finally { muteStreakSub = false; } }
+    const st = afterDayCompleted(before, after, out.rec, t);
+    update(() => st.rec);
+    return out.paid;
   }
   function touch() { const t = now(); if (t - lastTouch < 60000) return; lastTouch = t; update((r) => logSession(r, t)); scheduler?.arm(); }
 
@@ -84,6 +106,7 @@ export function retention(ctx, g = globalThis) {
   function lessonFinished(detail = {}) {
     const t = now(), before = streakRaw(), here = g.location?.hash || '';
     let rec = load(store, t), awardId = `quick|${detail.lessonId}|${dayKey(t)}`;
+    { const lid = lessonIdOfHash(here); if (lid && !detail.quick && rec.xp.recentIds.includes(`recon|${lid}|${dayKey(t)}`)) return null; } // already counted from the lesson record
     const isRound = /^Round\b/.test(String(detail.title || ''));
     if (isRound) awardId = `round|${here}|${detail.ms ?? ''}|${dayKey(t)}`; // each round of a longer lesson pays once
     else if (!detail.quick) { // the same end card again (here or in another tab), or a third run of one lesson today: nothing to pay
@@ -105,12 +128,12 @@ export function retention(ctx, g = globalThis) {
     scheduler?.arm();
     const q = questStep({ xp: pay.xp, lesson: partial ? 0 : 1, sharp: !partial && Number(detail.accuracy) >= 0.9 ? 1 : 0, combo: bestRun });
     const afterPay = load(store, t);
-    const found = grantMysteries(afterPay, { perfect: afterPay.perfectLessons || 0, books: readCounts(store).booksFinished }, t);
+    const found = grantMysteries(afterPay, { perfect: afterPay.perfectLessons || 0, books: booksFinished(readCounts(store).books) }, t);
     if (found.rec !== afterPay) { update(() => found.rec); for (const id of found.opened) { const item = MYSTERIES.find((x) => x.id === id); if (item) say(`You found ${item.title}. +${found.gems / found.opened.length} gems.`); } }
     const saved2 = load(store, t);
     const lg = leagueOn(saved2, { calm: calm() }) && saved2.league.joined ? leagueView(saved2, t) : null;
     return { month: q.month, unlocked: unlockedBy(saved2, lessonsBefore, saved2.lessonsFinished), league: lg && !lg.closed ? { rank: lg.you.rank, tier: lg.tier.en, toPromote: lg.toPromote } : null,
-      quests: q.done, chest: q.chest, xp: pay.xp, parts: pay.parts, gems: pay.gems + st.gems + q.gems, goalCrossed: pay.goalCrossed, first: pay.first, todayBefore, todayAfter: todayXp(saved, t), goal: saved.goal,
+      quests: q.done, chest: q.chest, xp: pay.xp, parts: pay.parts, gems: pay.gems + st.gems + q.gems, gemParts: { lesson: pay.gems, streak: st.gems, quests: q.gems }, goalCrossed: pay.goalCrossed, first: pay.first, todayBefore, todayAfter: todayXp(saved, t), goal: saved.goal,
       streak: { count: st.count, grew: st.grew, milestone: st.milestone }, heartsEmpty: heartsOn(saved, { calm: calm() }) && heartCount(saved, t) <= 0, calm: calm() };
   }
   /** The 3-minute lesson (?quick=1): after four parts in one sitting the day counts and XP is paid; the lesson's place is already saved. */
@@ -173,6 +196,7 @@ export function retention(ctx, g = globalThis) {
   /** A page was shown. Gate a NEW lesson at zero hearts; a lesson already under way is never interrupted. */
   function routeShown() {
     const hash = g.location?.hash || '';
+    try { reconcile(now(), lessonIdOfHash(hash)); } catch { /* the next page change tries again */ }
     try { // settle the XP and lesson quests against today's counts, only when one is reached but not yet paid
       const r = get(), lv = live();
       if (questsOn(r, { calm: calm() }) && r.quests?.day === dayKey(now()) && r.quests.items.some((i) => !i.paid && ((i.id === 'xp' && lv.xpToday >= i.n) || (i.id === 'lesson' && lv.lessonsToday >= i.n)))) questStep({});
@@ -213,7 +237,7 @@ export function retention(ctx, g = globalThis) {
     return p;
   }
 
-  api = { get, update, streakRaw, calm, rollover, lessonFinished, partShown, weekDots: () => weekDays(streakRaw(), get(), now(), readCounts(store).rest), freezeNoteShown: () => { if (!freezeNoteShown) { freezeNoteShown = true; save(store, (r) => markFreezeNote(r, now()), now()); } }, answered, reviewRated, gameFinished, streakChanged, routeShown, armNotifications, turnOnReminders,
+  api = { get, update, streakRaw, calm, rollover, reconcile, lessonFinished, partShown, weekDots: () => weekDays(streakRaw(), get(), now(), readCounts(store).rest), freezeNoteShown: () => { if (!freezeNoteShown) { freezeNoteShown = true; save(store, (r) => markFreezeNote(r, now()), now()); } }, answered, reviewRated, gameFinished, streakChanged, routeShown, armNotifications, turnOnReminders,
     status: () => streakStatus(streakRaw(), get(), now()), streakShown: () => streakVisible(ctx), heartsShown: () => heartsOn(get(), { calm: calm() }), leagueShown: () => leagueOn(get(), { calm: calm() }),
     setStreak: (v) => { muteStreakSub = true; try { store.set(STREAK_KEY, v); } finally { muteStreakSub = false; } lastCount = projectStreak(v, now()).count; emit(); },
     rearm: () => scheduler?.arm(), quietOpt: () => quietOpt, say, ctx, revealed,

@@ -103,7 +103,7 @@ function classify(cl, opts = {}) {
       if (c.isLast && c.vowel === 'patach' && c.ch === 'ה' && c.dagesh && hasPrev && ['tzere', 'cholam', 'chirik', 'shuruk'].includes(prevBase.vowel)) c.furtive = true;
       prevBase = c;
     } else if (c.role === 'silent') {
-      // silent letters do not become prevBase for vowel decisions, but a silent alef can carry nothing
+      // silent letters do not become prevBase for vowel decisions, but a silent aleph can carry nothing
     }
   }
   const base = cl.filter((c) => c.role === 'cons');

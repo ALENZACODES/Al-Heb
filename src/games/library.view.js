@@ -4,7 +4,8 @@
 // Above the list: today's daily challenge (D3), the level ladder's requirements and a recommended next game (D2), and the
 // tournament (D5). Every figure is from this device's saved scores or from the counts module; nothing is sent anywhere.
 import { h, heSpan } from '../shell/ui.js';
-import { GAMES_ALL, gamesProgress } from '../lib/counts.js';
+import { GAMES_ALL } from '../lib/counts.js';
+import { gamesRecord } from '../lib/learner.js';
 import { allGames, SECTIONS, SKILLS, SKILL_RULE } from './library.catalog.js';
 import { SCORES_KEY, readGameState, scoreLine, MASTERED_RULE } from './scores.js';
 import { LEVELS9, LEVEL_RULE, levelProgress, recommendNext } from './levels.js';
@@ -91,8 +92,7 @@ function ladderCard(games, states) {
 export function mount(root, ctx) {
   injectStyles();
   const games = allGames();
-  const states = statesFor(ctx, games);
-  const mine = gamesProgress(states);
+  const mine = gamesRecord(ctx?.store, games), states = mine.states; // src/lib/learner.js: the count Progress shows too
   let skill = '', state = 'all';
   const grid = h('ul', { class: 'gb-grid', 'aria-label': 'Games' });
   const shown = h('p', { class: 'muted', role: 'status', 'aria-live': 'polite' });

@@ -81,7 +81,9 @@ export function mountSpeechBubble(host,{doc=document,now=()=>new Date(),streak=n
     if(bubble.hidden)return;
     const rect=host.getBoundingClientRect(),width=bubble.offsetWidth,height=bubble.offsetHeight;
     // Phones: sit just above Rimon at the right edge (compact), never across the middle of the screen where lessons and tracing are.
-    if(innerWidth<=600){bubble.classList.add('rimon-bubble-phone');bubble.style.left=Math.max(8,innerWidth-width-8)+'px';bubble.style.top=Math.max(8,rect.top-height-8)+'px';return;}
+    // Wider screens too, whenever a bubble beside Rimon would lie over the page column (28 Nov 2026: at 1280px it covered the Awards text).
+    let mainRight=0;try{mainRight=doc.getElementById?.('main')?.getBoundingClientRect?.().right||0;}catch{mainRight=0;}
+    if(innerWidth<=600 || rect.left-width-10<mainRight){bubble.classList.add('rimon-bubble-phone');bubble.style.left=Math.max(8,innerWidth-width-8)+'px';bubble.style.top=Math.max(8,rect.top-height-8)+'px';return;}
     bubble.classList.remove('rimon-bubble-phone');
     bubble.style.left=Math.max(8,Math.min(innerWidth-width-8,rect.left-width-10))+'px';
     const safeBottom=innerWidth<=600?80:8;

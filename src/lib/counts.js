@@ -65,6 +65,21 @@ export function minutesGoal(streakRaw, goalRaw, now = Date.now()) {
   return { min, goal, pct, met, text: `${min} of ${goal} minutes today`, short: `${min}/${goal}` };
 }
 
+/**
+ * Today's three goals in one sentence, in one fixed order, for any screen that shows more than one of them (28 Nov 2026 review:
+ * minutes, XP and review cards were each called "the daily goal" on a different page). Parts without a value are left out.
+ * @param {{minutes?:{min:number,goal:number}|null, xp?:{xp:number,goal:number}|null, cards?:{cards:number,target:number}|null}} p
+ */
+export function todayLine(p = {}) {
+  const parts = [];
+  if (p.minutes && p.minutes.goal) parts.push(`${nat(p.minutes.min)} of ${p.minutes.goal} minutes`);
+  if (p.xp && p.xp.goal) parts.push(`${nat(p.xp.xp)} of ${p.xp.goal} XP`);
+  if (p.cards && p.cards.target) parts.push(`${nat(p.cards.cards)} of ${p.cards.target} review cards`);
+  return parts.length ? `Today: ${parts.join(' · ')}.` : '';
+}
+/** What each of the three goals is, in one line each, for the note under todayLine. */
+export const GOAL_GLOSSARY = 'Minutes are time spent studying (the ring in the header). XP is earned by lessons, reviews and games. Review cards are flashcards you rated today. Each goal is set on its own and none of them is needed for the others.';
+
 // ---------- streak ----------
 /** The streak as every screen shows it. @returns {{count:number, best:number, activeToday:boolean, restToday:boolean, broken:boolean}} */
 export function streakNow(streakRaw, now = Date.now(), extraRest) {
@@ -101,7 +116,8 @@ export function weekDays(streakRaw, ret, now = Date.now(), extraRest) {
       else if (d.date === today && isRestDay(d.date, mode)) state = 'rest';
     }
     const what = { done: 'done', freeze: 'covered by a streak freeze', travel: 'travel day', rest: 'rest day', today: 'today, not done yet', open: 'no lesson' }[state];
-    return { date: d.date, weekday: d.weekday, state, restKind: d.restKind || null, label: `${WEEKDAY[d.weekday]}: ${what}` };
+    return { date: d.date, weekday: d.weekday, state, restKind: d.restKind || null, studiedOnRest: d.studiedOnRest || null,
+      label: `${WEEKDAY[d.weekday]}: ${what}${state === 'done' && d.studiedOnRest ? ' (a rest day: your study still counted)' : ''}` };
   });
 }
 

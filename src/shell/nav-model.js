@@ -28,7 +28,7 @@ export const SECTION_ROUTES = {
     'israel', 'israelsec', 'israelunits', 'israelunit', 'intermediate', 'intermediatelesson', 'practical', 'practicalunit', 'practicalpage', 'grammar', 'grammartopic', 'typing', 'classtrack', 'classtrackweek', 'classtrackmode',
     'soundgap', 'vowelboard', 'niqquddial', 'dottile', 'syllablechips', 'nikkud-fade', 'roots', 'gender-drill', 'scheduler', 'known-words',
     // Brain Lab (daily drills) and the Library (articles, letter videos), with their detail pages
-    'lab', 'labgame', 'library', 'libraryarticle',
+    'lab', 'labgame', 'library', 'libraryarticle', 'pictures',
     // Retention: weekly practice league and the streak-freeze shop
     'league', 'shop',
     // games hub and every game (owner 'games'), arcade included
@@ -135,15 +135,17 @@ export function tabs(routes, available) {
 
 /**
  * Which control is current for a route name: 'page' when the tab's own target is the page, 'true' when the page is elsewhere in the
- * same section; home has no section tab. Preview pages (reached from the More sheet) and More-section pages mark More.
+ * same section; home has no section tab. More-section pages mark More, and so does a preview page whose section has no tab.
  * Returns {tab: sectionId|null, level: 'page'|'true'|null, more: boolean}. `tier` is the current route's tier ('v0' when omitted).
  */
 export function currentState(routeName, tabList, tier = 'v0') {
   if (!routeName || routeName === 'home') return { tab: null, level: null, more: false };
   const s = sectionOf(routeName);
-  if (s === 'more' || tier === 'preview') return { tab: null, level: null, more: true };
+  if (s === 'more') return { tab: null, level: null, more: true };
   const tab = tabList.find((x) => x.section.id === s);
-  if (!tab) return { tab: null, level: null, more: false };
+  // A preview page lights the tab of the section it belongs to (28 Nov 2026 walk: the prayer reader lit "More" while the Read tab
+  // that led to it stayed dark). Only a preview page whose section has no tab in the bar falls back to More.
+  if (!tab) return { tab: null, level: null, more: tier === 'preview' };
   return { tab: s, level: tab.route.name === routeName ? 'page' : 'true', more: false };
 }
 

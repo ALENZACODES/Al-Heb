@@ -55,6 +55,7 @@ export const ROUTES = [
   { name: 'speakhub', pattern: '/speak-home', module: './speak-hub.view.js', tier: 'v0', nav: 'nav.speak', title: 'Speak', owner: 'speak' },
   { name: 'games', pattern: '/games', module: '../games/games.view.js', title: 'Games', tier: 'v0', owner: 'games', quick: 'nav.games' },
   { name: 'library', pattern: '/library', module: '../library/library.view.js', title: 'Library', tier: 'v0', owner: 'library', quick: 'nav.route.library' },
+  { name: 'pictures', pattern: '/pictures', module: '../img/library.view.js', title: 'Picture library', tier: 'preview', owner: 'library', quick: 'nav.route.pictures' },
   { name: 'libraryarticle', pattern: '/library/:id', module: '../library/library.view.js', title: 'Library', tier: 'v0', owner: 'library', paramQuery: { id: 'article' } },
   { name: 'lab', pattern: '/lab', module: '../lab/lab.view.js', title: 'Brain Lab', tier: 'v0', owner: 'lab', quick: 'nav.route.lab' },
   { name: 'league', pattern: '/league', module: '../retention/league.view.js', title: 'League', owner: 'retention', quick: 'nav.route.league' },
@@ -296,13 +297,23 @@ export function parseHash(hash) {
 export function canonicalPath(path) {
   if (path === '/brainlab' || path.startsWith('/brainlab/')) return '/lab' + path.slice('/brainlab'.length);
   if (path === '/arcade' || path === '/arcade/') return '/games'; // the arcade is a section of the games page (25 Nov 2026 audit: #/arcade was "Page not found")
-  return path;
+  return PLAIN_NAMES[path] ? PLAIN_NAMES[path][0] : path;
 }
+/**
+ * The plain words a person types for a page that has another address (28 Nov 2026 walk: #/review was "Page Not Found" with two
+ * unrelated suggestions). Each maps to a real route, with the query that opens the right part of it.
+ * @type {Record<string, [string, Record<string,string>?]>}
+ */
+export const PLAIN_NAMES = Object.freeze({
+  '/review': ['/learn', { review: '1' }], '/reviews': ['/learn', { review: '1' }], '/lessons': ['/learn'], '/home': ['/'],
+  '/dictionary': ['/vocab'], '/words': ['/vocab'], '/flashcards': ['/vocab'], '/verbs': ['/roots', { mode: 'verbs' }],
+  '/prayers': ['/read'], '/siddur': ['/read'], '/alphabet': ['/letters'], '/stats': ['/progress'], '/profile': ['/progress'],
+});
 
 export function matchRoute(hash) {
   const parsed = parseHash(hash);
   const path = canonicalPath(parsed.path);
-  const query = parsed.query;
+  const query = PLAIN_NAMES[parsed.path]?.[1] ? { ...PLAIN_NAMES[parsed.path][1], ...parsed.query } : parsed.query;
   const segs = path.split('/').filter(Boolean);
   for (const route of ROUTES) {
     const ps = route.pattern.split('/').filter(Boolean);

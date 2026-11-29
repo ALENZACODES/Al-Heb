@@ -44,7 +44,7 @@
     ],
     [
      "data/curriculum/hints.json",
-     2080,
+     2081,
      1
     ],
     [
@@ -84,7 +84,7 @@
     ],
     [
      "data/letters/letters.json",
-     200160,
+     200161,
      1
     ],
     [
@@ -94,17 +94,17 @@
     ],
     [
      "data/letters/mnemonics.json",
-     29336,
+     29338,
      1
     ],
     [
      "data/pronunciation/consonants.json",
-     36860,
+     36877,
      1
     ],
     [
      "data/pronunciation/niqqud.json",
-     23181,
+     23182,
      1
     ],
     [
@@ -199,7 +199,7 @@
     ],
     [
      "src/curriculum/exercises.session.js",
-     24525,
+     24526,
      1
     ],
     [
@@ -254,7 +254,7 @@
     ],
     [
      "src/curriculum/learn.view.js",
-     17961,
+     18809,
      1
     ],
     [
@@ -294,7 +294,7 @@
     ],
     [
      "src/curriculum/progress.js",
-     5849,
+     6314,
      1
     ],
     [
@@ -339,7 +339,7 @@
     ],
     [
      "src/curriculum/streak.js",
-     10968,
+     11181,
      1
     ],
     [
@@ -354,7 +354,7 @@
     ],
     [
      "src/home/today.js",
-     15703,
+     16174,
      1
     ],
     [
@@ -394,7 +394,7 @@
     ],
     [
      "src/lib/counts.js",
-     24341,
+     25605,
      1
     ],
     [
@@ -429,7 +429,7 @@
     ],
     [
      "src/pronunciation/shva.js",
-     8367,
+     8369,
      1
     ],
     [
@@ -509,7 +509,7 @@
     ],
     [
      "src/shell/nav-model.js",
-     12792,
+     13041,
      1
     ],
     [
@@ -564,7 +564,7 @@
     ],
     [
      "src/shell/rimon-speech.js",
-     8907,
+     9200,
      1
     ],
     [
@@ -574,7 +574,7 @@
     ],
     [
      "src/shell/router.js",
-     49632,
+     50644,
      1
     ],
     [
@@ -716,7 +716,7 @@
     ],
     [
      "src/corpus/read.view.js",
-     38921,
+     39154,
      1
     ],
     [
@@ -741,7 +741,7 @@
     ],
     [
      "src/curriculum/streak.js",
-     10968,
+     11181,
      1
     ],
     [
@@ -756,7 +756,7 @@
     ],
     [
      "src/lib/counts.js",
-     24341,
+     25605,
      1
     ],
     [
@@ -791,7 +791,7 @@
     ],
     [
      "src/pronunciation/shva.js",
-     8367,
+     8369,
      1
     ],
     [
@@ -836,7 +836,7 @@
     ],
     [
      "src/shell/silent-reading.js",
-     3161,
+     3167,
      1
     ],
     [
@@ -903,7 +903,7 @@
     ],
     [
      "data/curriculum/hints.json",
-     2080,
+     2081,
      1
     ],
     [
@@ -923,7 +923,7 @@
     ],
     [
      "data/letters/letters.json",
-     200160,
+     200161,
      1
     ],
     [
@@ -933,17 +933,17 @@
     ],
     [
      "data/letters/mnemonics.json",
-     29336,
+     29338,
      1
     ],
     [
      "data/pronunciation/consonants.json",
-     36860,
+     36877,
      1
     ],
     [
      "data/pronunciation/niqqud.json",
-     23181,
+     23182,
      1
     ],
     [
@@ -1008,7 +1008,7 @@
     ],
     [
      "src/curriculum/exercises.session.js",
-     24525,
+     24526,
      1
     ],
     [
@@ -1053,7 +1053,7 @@
     ],
     [
      "src/curriculum/progress.js",
-     5849,
+     6314,
      1
     ],
     [
@@ -1088,7 +1088,7 @@
     ],
     [
      "src/curriculum/streak.js",
-     10968,
+     11181,
      1
     ],
     [
@@ -1128,7 +1128,7 @@
     ],
     [
      "src/lib/counts.js",
-     24341,
+     25605,
      1
     ],
     [
@@ -1158,7 +1158,7 @@
     ],
     [
      "src/pronunciation/shva.js",
-     8367,
+     8369,
      1
     ],
     [
@@ -1243,7 +1243,7 @@
     ],
     [
      "src/shell/rimon-speech.js",
-     8907,
+     9200,
      1
     ],
     [
@@ -1267,7 +1267,7 @@
  "letterPictures": {
   "alef": [
    "assets/letters/morph/alef.svg",
-   4870,
+   4871,
    1
   ],
   "ayin": [

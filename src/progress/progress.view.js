@@ -14,7 +14,7 @@ import { statModel } from '../shell/statbar.js';
 import { weekStripNode } from '../shell/weekstrip.js';
 import { DAILY_GOAL_KEY } from '../home/today.js';
 import { rankBadge } from '../curriculum/ranks.js';
-import { reviewsDue, wordsDue, SCOPE, LESSONS, count, KEYS, serviceRing, SERVICE_KEYS } from '../lib/counts.js';
+import { reviewsDue, wordsDue, SCOPE, LESSONS, count, KEYS, serviceRing, SERVICE_KEYS, todayLine, xpGoal, GOAL_GLOSSARY } from '../lib/counts.js';
 
 const CSS = `
 .pg { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--gap, 1rem); max-inline-size: 100%; overflow-wrap: anywhere; }
@@ -92,7 +92,7 @@ export async function mount(root, ctx) {
     const streakLine = st.count > 0
       ? `${plural(st.count, 'day', 'days')} in a row${st.restToday ? ' (resting today)' : st.activeToday ? ', including today' : ''}. Best so far: ${st.best}.`
       : st.restToday ? 'Resting today. Your streak is waiting for you.' : plain('progressNoStreak');
-    const goalLine = g.lessonsToday > 0 ? `Today's review goal is met: you finished ${plural(g.lessonsToday, 'lesson', 'lessons')}.`
+    const goalLine = g.lessonsToday > 0 ? `Today's review goal is met: you finished ${plural(g.lessonsToday, 'new lesson', 'new lessons')} today (a lesson you repeat is not counted twice).`
       : g.cards >= g.target ? `Today's review goal is met: ${plural(g.cards, 'card', 'cards')} reviewed.`
       : `${g.cards} of ${g.target} cards today. Any amount counts.`;
     const sel = h('select', { id: 'pg-goal', onchange: (e) => { try { setGoalTarget(store, Number(e.target.value)); status.textContent = `Review goal set to ${e.target.value} cards.`; renderToday('pg-goal'); } catch { status.textContent = 'Could not save the goal.'; } } },
@@ -106,6 +106,7 @@ export async function mount(root, ctx) {
     heroSlot.replaceChildren(...(hero ? [hero] : []));
     todaySection.replaceChildren(
       h('h2', { id: 'pg-h-today' }, 'Today'),
+      (() => { try { const line = todayLine({ minutes: sm ? { min: sm.todayMin, goal: sm.goalMin } : null, xp: xpGoal(store.get(KEYS.retention), t), cards: { cards: g.cards, target: g.target } }); return line ? h('p', { id: 'pg-today-line', title: GOAL_GLOSSARY }, h('strong', {}, line), ' ', h('span', { class: 'small muted' }, GOAL_GLOSSARY)) : null; } catch { return null; } })(),
       showStreak ? h('p', { class: 'pg-big' }, streakLine) : null,
       h('p', {}, goalLine),
       h('progress', { max: String(g.target), value: String(g.met ? g.target : Math.min(g.cards, g.target)), 'aria-label': 'Cards reviewed today' }),
@@ -137,11 +138,12 @@ export async function mount(root, ctx) {
     // 1b. games (25 Nov 2026 audit: Progress showed no game data at all). Same played / mastered rule and ledger as the Games
     // Library (src/games/scores.js), loaded on demand so the page does not wait for the game catalogue.
     const gamesSlot = h('section', { class: 'card', 'aria-labelledby': 'pg-h-games' }, h('h2', { id: 'pg-h-games' }, 'Games'), h('p', { class: 'small muted' }, 'Loading your game scores...'));
-    Promise.all([import('../games/library.catalog.js'), import('../games/scores.js')]).then(([cat, sc]) => {
+    Promise.all([import('../games/library.catalog.js'), import('../games/scores.js'), import('../lib/learner.js')]).then(([cat, sc, lr]) => {
       if (!alive) return;
-      const list = cat.allGames(); let led = {}; try { led = store.get(sc.SCORES_KEY) || {}; } catch { led = {}; }
-      const rows = list.map((g) => ({ g, st: sc.readGameState(store, g.id, led) })).filter((x) => x.st.played);
-      const mastered = rows.filter((x) => x.st.mastered).length, plays = rows.reduce((n, x) => n + x.st.plays, 0);
+      // One record for the games (src/lib/learner.js gamesRecord): the same played and mastered counts as the Games Library.
+      const list = cat.allGames(), rec = lr.gamesRecord(store, list), led = rec.ledger;
+      const rows = list.map((g) => ({ g, st: rec.states[g.id] })).filter((x) => x.st.played);
+      const mastered = rec.mastered, plays = rec.rounds;
       const recent = rows.filter((x) => led[x.g.id]?.lastAt).sort((a, b) => led[b.g.id].lastAt - led[a.g.id].lastAt).slice(0, 5);
       gamesSlot.replaceChildren(h('h2', { id: 'pg-h-games' }, 'Games'),
         rows.length ? h('p', {}, `${plural(rows.length, 'game', 'games')} played of ${list.length}, ${mastered} mastered, ${plural(plays, 'round', 'rounds')} in all.`)

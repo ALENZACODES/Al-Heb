@@ -1,7 +1,7 @@
 // Builds data/img/index.json: one compact index of every image id in every manifest.
 //   node tools/img/build_index.mjs           write data/img/index.json
 //   node tools/img/build_index.mjs --check   exit 1 if the file on disk differs from a fresh build
-// Sources: data/images/manifest.csv, block-j.csv, inter-pending.csv, generated-manifest.json (altText),
+// Sources: data/images/manifest.csv, block-j.csv, block-l.csv, inter-pending.csv, generated-manifest.json (altText),
 // and the variants actually present in assets/img/gen/ (<stem>.<edge>.webp).
 // Format (v1): { v, p:[alt prefixes], a:[aspects], g:{ "<kind>:<id>[:<variant>]": [idPrefix, [row, ...]] }, w:{ "<word id>": row }, x?:{ "<v id>": "<h id>" } }
 //   x = word-id aliases (dictionary list id -> the older id its picture is keyed on); see wordAliases(). On disk x lives in
@@ -83,7 +83,8 @@ export function loadSources(root = ROOT) {
   if (existsSync(dir)) for (const f of readdirSync(dir)) { const m = /^(.+)\.(\d+)\.webp$/.exec(f); if (m) (edges[m[1]] ??= []).push(+m[2]); }
   return {
     manifest: readCsv(root, 'data/images/manifest.csv'),
-    blockJ: readCsv(root, 'data/images/block-j.csv'),
+    // Block L (28 Nov 2026: a scene for each course lesson, 112 word pictures) is listed in the same columns as Block J.
+    blockJ: [...readCsv(root, 'data/images/block-j.csv'), ...readCsv(root, 'data/images/block-l.csv')],
     inter: readCsv(root, 'data/images/inter-pending.csv'),
     altText: gen.altText || {}, edges,
     dict: (readJson(root, 'data/vocab/words.json', {}).words || []).map((w) => ({ id: w.id, he: w.he, en: w.en })),
@@ -146,7 +147,9 @@ export function buildIndexFrom({ manifest = [], blockJ = [], inter = [], altText
   }
   const alts = new Map(); // first pass: choose alt text + prefix
   const split = (t) => { const i = t.indexOf('"'); const j = t.indexOf(': '); const k = i >= 0 && (j < 0 || i < j) ? i + 1 : j >= 0 ? j + 2 : 0; return [t.slice(0, k), t.slice(k)]; };
-  const altFor = (stem, r) => altText[stem] || r.alt || synthAlt(stem, r.set);
+  // On screen the first letter is always spelled Aleph; ids and older briefs spell it "alef".
+  const aleph = (t) => String(t).replace(/\balef\b/g, 'aleph').replace(/\bAlef\b/g, 'Aleph');
+  const altFor = (stem, r) => aleph(altText[stem] || r.alt || synthAlt(stem, r.set));
   const count = {};
   for (const [stem, r] of recs) { const a = altFor(stem, r); alts.set(stem, a); const p = split(a)[0]; if (p) count[p] = (count[p] || 0) + 1; }
   const prefixes = Object.keys(count).filter((p) => count[p] >= 3 && p.length >= 12).sort();

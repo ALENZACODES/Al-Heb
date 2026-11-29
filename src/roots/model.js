@@ -35,6 +35,31 @@ export function verbTable(verb) {
     notes: [PAST_NOTE, 'Only one form per tense is in the data: other persons, genders and plurals are not listed, and the app does not make them up.'], needsReview: !!verb?.needsReview };
 }
 
+/** Who each row of a full verb table is said by or to: Hebrew pronoun and plain English. */
+export const PERSON = Object.freeze({
+  '1s': ['אֲנִי', 'I'], '2ms': ['אַתָּה', 'you (to a man)'], '2fs': ['אַתְּ', 'you (to a woman)'], '3ms': ['הוּא', 'he'], '3fs': ['הִיא', 'she'],
+  '1p': ['אֲנַחְנוּ', 'we'], '2mp': ['אַתֶּם', 'you (to men or a mixed group)'], '2fp': ['אַתֶּן', 'you (to women)'], '2p': ['אַתֶּם / אַתֶּן', 'you (to a group)'], '3p': ['הֵם / הֵן', 'they'],
+});
+const PRESENT_WHO = Object.freeze({ ms: 'one man (I, you, he)', fs: 'one woman (I, you, she)', mp: 'men or a mixed group (we, you, they)', fp: 'women (we, you, they)' });
+const IMPERATIVE_WHO = Object.freeze({ ms: 'to a man', fs: 'to a woman', p: 'to a group' });
+export const FULL_TABLE_NOTE = 'All persons: written for Aleph as a draft and not yet checked by a Hebrew teacher. The headline forms agree with the word list. In everyday speech the future forms are also used to ask or tell someone to do something.';
+/**
+ * A full table (data/roots/conjugations.json row) as sections ready to draw: present, past, future, command, infinitive.
+ * @returns {{tense:string, label:string, gist:string, rows:{key:string, who:string, pronoun:string|null, he:string}[]}[]}
+ */
+export function fullTable(c) {
+  if (!c || !c.past) return [];
+  const persons = (forms) => Object.entries(forms || {}).map(([key, he]) => ({ key, who: PERSON[key]?.[1] || key, pronoun: PERSON[key]?.[0] || null, he }));
+  const out = [];
+  if (c.present) out.push({ tense: 'present', label: 'Present', gist: 'now, or usually: four forms, by who is doing it', rows: Object.entries(c.present).map(([key, he]) => ({ key, who: PRESENT_WHO[key] || key, pronoun: null, he })) });
+  else out.push({ tense: 'present', label: 'Present', gist: 'everyday Hebrew has no present form of this verb: "I am tired" is said with no verb at all', rows: [] });
+  out.push({ tense: 'past', label: 'Past', gist: 'it happened: the ending shows who did it', rows: persons(c.past) });
+  out.push({ tense: 'future', label: 'Future', gist: 'it will happen: the first letter shows who will do it', rows: persons(c.future) });
+  if (c.imperative) out.push({ tense: 'imperative', label: 'Command', gist: 'telling someone to do it', rows: Object.entries(c.imperative).map(([key, he]) => ({ key, who: IMPERATIVE_WHO[key] || key, pronoun: null, he })) });
+  if (c.infinitive) out.push({ tense: 'infinitive', label: 'To do it', gist: 'the form after "I want", "I can", "I need"', rows: [{ key: 'inf', who: 'to ' + String(c.en || '').replace(/^to /, ''), pronoun: null, he: c.infinitive }] });
+  return out;
+}
+
 /** Binyan order on the family page: the seven taught patterns, then any other label the data has, then verbs with none. */
 export const BINYAN_ORDER = Object.freeze(["pa'al", "nif'al", "pi'el", "pu'al", "hif'il", "huf'al", "hitpa'el", "hitpu'al"]);
 const binyanRank = (b) => { const i = BINYAN_ORDER.indexOf(b); return i >= 0 ? i : b ? 50 : 99; };

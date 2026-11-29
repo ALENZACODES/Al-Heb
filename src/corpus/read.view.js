@@ -62,7 +62,7 @@ const CSS = `
 .crp-lg{font-size:1.6em;line-height:1}
 .crp-lgnote{font-size:.9rem;margin:.25rem 0}
 .crp-tr{font-size:.95rem;color:var(--muted,#5a6656);direction:ltr}
-.crp-gl{font-size:.85rem;color:var(--muted,#5a6656);direction:ltr;max-inline-size:9rem}
+.crp-gl{font-size:.85rem;color:var(--muted,#5a6656);direction:ltr;max-inline-size:9rem}p.crp-gl{max-inline-size:40rem;font-size:.9rem}
 .crp-en{margin-block:.2rem 1rem;font-style:italic;direction:ltr}
 .crp-en-big{font-size:1.3rem;line-height:1.5;font-style:normal}
 .crp-letters{display:flex;gap:.4rem;flex-wrap:wrap;margin-block:.5rem}
@@ -217,8 +217,8 @@ export async function mount(root, ctx = /** @type {any} */ ({})) {
       el('label', {}, el('input', { type: 'checkbox', checked: state.translit ? '' : null, onchange: (e) => { state.translit = e.target.checked; render(); } }), 'Transliteration'),
       // Reading style right here (25 Nov 2026 critique: the prayers offered one tradition). It is the app-wide setting, so the change
       // follows the learner to every page; the settings subscription above redraws this one.
-      el('label', { for: 'crp-trad' }, 'Reading style'),
-      el('select', { id: 'crp-trad', onchange: (e) => { const v = e.target.value; let ok = false; try { ok = typeof ctx.settings?.set === 'function' && (ctx.settings.set({ congregation: v }) || []).length === 0; } catch { ok = false; } if (!ok) { state.tradOverride = v; render(); } } },
+      el('label', { for: 'crp-trad' }, 'Pronunciation style'),
+      el('select', { id: 'crp-trad', onchange: (e) => { const v = e.target.value; let ok = false; try { ok = typeof ctx.settings?.set === 'function' && (ctx.settings.set({ congregation: v }) || []).length === 0; } catch { ok = false; } if (!ok) { state.tradOverride = v; render(); } else { try { say(`Pronunciation style is now ${v[0].toUpperCase() + v.slice(1)} everywhere in Aleph. Settings shows the same choice.`); } catch { /* status line is optional */ } } } },
         ...[['sephardi', 'Sephardi'], ['ashkenazi', 'Ashkenazi'], ['israeli', 'Israeli']].map(([v, t]) => el('option', { value: v, selected: v === trad ? '' : null }, t))),
       el('label', {}, el('input', { type: 'checkbox', checked: state.english ? '' : null, onchange: (e) => { state.english = e.target.checked; render(); } }), 'English'),
       el('button', { type: 'button', class: 'crp-play', onclick: () => playAll(p) }, 'Play all'));

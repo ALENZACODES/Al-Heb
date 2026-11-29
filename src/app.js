@@ -5,6 +5,7 @@ import { store } from './store.js';
 import { createSettings } from './shell/settings.js';
 import { applyComfort, COMFORT_KEYS } from './shell/comfort.js';
 import { createRouter, ROUTES, loadRouteModule, availableRoutes, clearView, announceTitle } from './shell/router.js';
+import { helpHref } from './shell/help.route.js';
 import { clearTransient } from './shell/transient.js';
 import { watchOnline } from './shell/offline-badge.js';
 import { VIEW_FILES } from './shell/views.generated.js';
@@ -258,6 +259,8 @@ async function show(match, ctxBase, { quiet = false } = {}) {
   renderNav(route.name);
   try { statbar?.refresh(); } catch { /* the bar is decoration */ }
   document.title = route.name === 'home' ? 'Aleph' : `${titleCase(route.title)} - Aleph`;
+  // The header's Help link opens on this page's own answer when Help has one (28 Nov 2026).
+  try { const hl = document.querySelector('.hdr-help'); if (hl) hl.setAttribute('href', helpHref(route.name, location.hash)); } catch { /* the link keeps #/help */ }
   const ctx = { ...ctxBase, params, query, path, routeName: route.name };
   // A page opened before the picture list has loaded draws without pictures. Note which page asked for one, so boot can
   // redraw it once (quietly, and only if the learner has not touched it) when the list arrives.
@@ -322,7 +325,7 @@ async function show(match, ctxBase, { quiet = false } = {}) {
   if (route.name === 'letter' && params?.id && token === navToken) { // "Letter Bet - Aleph" rather than a generic title; falls back to the id, then to the route title
     let nm = '';
     try { const L = await (await fetch(new URL('../data/letters/letters.json', import.meta.url))).json(); nm = (Array.isArray(L) ? L : L.letters || []).find((x) => x.id === params.id)?.name || ''; } catch { /* keep the generic title */ }
-    if (token === navToken) document.title = `${route.title} ${nm || params.id.charAt(0).toUpperCase() + params.id.slice(1)} - Aleph`;
+    if (token === navToken) document.title = `${route.title} ${nm || (params.id === 'alef' ? 'Aleph' : params.id.charAt(0).toUpperCase() + params.id.slice(1))} - Aleph`;
   }
   // No preview note on pages: every page is presented as a finished part of Aleph.
   root.removeAttribute('aria-busy');
@@ -421,7 +424,7 @@ async function boot() {
   for (const b of document.querySelectorAll('.sound-rate')) b.setAttribute('aria-pressed', String(b.getAttribute('data-rate') === savedRate));
   import('./shell/audio-access.js').then((m) => { soundBar = m.wireSoundBar(audio); }).catch(() => {});
   import('./shell/play-state.js').then((m) => m.installPlayState({ audio })).catch(() => {}); // playing / finished / failed on every Listen and Play control (M-04)
-  import('./audiolab/nowbar.js').then((m) => m.installNowBar({ audio, settings })).catch(() => {}); // one playback bar: what plays, pause, speed, progress, stop
+  import('./audiolab/nowbar.js').then((m) => m.installNowBar({ audio, settings, showAfterMs: 1200 })).catch(() => {}); // one playback bar: what plays, pause, speed, progress, stop
   let router;
   let images = null;
   const resolveImages = () => loadImageResolver((u) => fetch(u).then((r) => {

@@ -7,7 +7,7 @@ import { LESSONS, SCOPE } from '../lib/counts.js';
 import { loadClassTrack, readCompleted, weekStatus, currentWeekIndex, newInWeek, readAloudTexts, commonErrors, validate, DRAFT } from './model.js';
 
 const CSS = `
-.ct { display: grid; gap: var(--gap, 1rem); }
+.ct { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--gap, 1rem); } /* minmax(0): a long line may not widen the page past a phone screen */
 .ct h2 { margin-block: 0 .5rem; font-size: 1.2rem; }
 .ct h3 { margin-block: .75rem .25rem; font-size: 1rem; }
 .ct ul, .ct ol { margin: 0; padding-inline-start: 1.25rem; }

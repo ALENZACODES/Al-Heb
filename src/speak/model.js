@@ -148,7 +148,7 @@ export function setSummary(attempts, setId) {
 // which Aleph has not verified for Hebrew: a "weak" sound may be the recognizer's weakness, not the learner's.
 
 export const SOUND_CLASSES = [
-  { id: 'alef-ayin', label: 'alef / ayin (glottal or silent)', letters: 'אע' },
+  { id: 'alef-ayin', label: 'aleph / ayin (glottal or silent)', letters: 'אע' },
   { id: 'bet-vet', label: 'bet / vet', letters: 'ב' },
   { id: 'het-khaf', label: 'het / khaf (throaty kh)', letters: 'חכ' },
   { id: 'he', label: 'he (h)', letters: 'ה' },

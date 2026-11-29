@@ -180,7 +180,7 @@ test('this week card: engaged days, floor minutes, streak, honored rest days and
   const sec = section(root, 'pg-h-week');
   assert.ok(sec);
   const t = (k) => sec.querySelector(`[data-w="${k}"]`).textContent;
-  assert.match(t('days'), /^3 of 7 days reached the daily goal$/);
+  assert.match(t('days'), /^3 of 7 days counted for your streak \(5 minutes of study, or a passed lesson\)$/);
   assert.match(t('minutes'), /^At least 16 minutes engaged$/); // two past days at 5 minutes + 400 s today = 16.7, floored
   assert.match(t('streak'), /^Streak: 3 days$/);
   assert.match(t('rest'), /^1 rest day honored \(1 Shabbat\)$/); // Sat 7 Nov, freeze on
@@ -238,5 +238,5 @@ test('F8 ring: Progress shows the same service ring as the Service page, for the
 
 test('Progress has a Games card built from the same played / mastered ledger as the Games Library (25 Nov audit)', () => {
   const src = readFileSync(new URL('../src/progress/progress.view.js', import.meta.url), 'utf8');
-  assert.match(src, /aria-labelledby': 'pg-h-games'/); assert.match(src, /sc\.readGameState\(store, g\.id, led\)/);
+  assert.match(src, /aria-labelledby': 'pg-h-games'/); assert.match(src, /lr\.gamesRecord\(store, list\)/); // src/lib/learner.js: the one games record (tests/learner.record.test.js checks the printed numbers)
 });

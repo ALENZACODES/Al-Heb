@@ -192,7 +192,7 @@ test('view: ?verb= opens the verb table with a Listen button only for forms that
   const played = [];
   const audio = { status: () => ({ source: 'file', path: clip.path, id: clip.id, voice: 'f', tradition: 'israeli' }), play: async (k, id, o) => { played.push([k, id, o]); return { source: 'file' }; }, stop() {} };
   const root = new N('main');
-  const un = V.mount(root, { store: memStore(), rootsData: data, query: { verb: v.id }, audio, clipLookup, settings: { get: (k) => (k === 'voice' ? 'f' : k === 'congregation' ? 'israeli' : undefined) } }); await tick(80);
+  const un = V.mount(root, { store: memStore(), rootsData: data, conjugations: { verbs: {} }, query: { verb: v.id }, audio, clipLookup, settings: { get: (k) => (k === 'voice' ? 'f' : k === 'congregation' ? 'israeli' : undefined) } }); await tick(80);
   const trs = root.queryAll('tbody tr');
   assert.deepEqual(trs.map((r) => r.attrs['data-form']), ['dictionary', 'infinitive', 'present', 'future']);
   assert.match(text(root), new RegExp(V.VERB_FORMS_NOTE.slice(0, 40)));

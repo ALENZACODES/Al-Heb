@@ -214,7 +214,7 @@ export function nonsenseFoils(word, syllables, n, rnd = Math.random) {
 // ---------- vowel helpers (letters not said as consonants) ----------
 /**
  * Indexes of letters in a pointed word that are not said as consonants: a vav carrying holam or shuruk after a letter
- * with no vowel, a yod after hiriq, tsere or segol, a final he with no point, and an alef with no vowel. Null when the
+ * with no vowel, a yod after hiriq, tsere or segol, a final he with no point, and an aleph with no vowel. Null when the
  * word has a pattern this rule set does not cover (ָיו, where a bare yod after kamatz is silent).
  */
 export function helperTargets(he) {

@@ -57,7 +57,7 @@ export function builderNode(ctx = {}) {
   const wordSelect = h('select', { 'aria-label': 'Choose a word', onchange: () => choose(words.find(w => w.id === wordSelect.value)) });
   const levelSelect = h('select', { 'aria-label': 'Builder level', onchange: () => { level=Number(levelSelect.value); drawChoices(); } },
     ...[1,2,3,4,5].map(n => h('option', { value: n }, 'Level ' + n)));
-  const voiceSelect = h('select', { 'aria-label': 'Builder voice', onchange: () => { voice=voiceSelect.value; stop(); ctx.settings?.set({voice}); } },
+  const voiceSelect = h('select', { 'aria-label': 'Builder voice', onchange: () => { voice=voiceSelect.value; stop(); } }, // the builder's own voice: the app-wide voice is changed in Settings (one owner for each shared setting)
     h('option',{value:'m'},'Ari'),h('option',{value:'f'},'Noa'));
   voiceSelect.value = voice;
   // The builder's own style only: it used to change the app-wide pronunciation setting without saying so, which is how a

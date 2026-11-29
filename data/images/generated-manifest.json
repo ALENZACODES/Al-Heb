@@ -2,7 +2,7 @@
   "version": 1,
   "note": "APPROVED generated images only (see docs/images/RIGHTS.md). Files live in assets/img/gen/. Built by tools/images/ingest.mjs; do not edit by hand.",
   "dir": "gen",
-  "count": 3344,
+  "count": 3560,
   "images": {
     "AWD_badge_01": {
       "w": 1024,
@@ -664,6 +664,456 @@
         }
       ]
     },
+    "BADGE_book-finisher": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "BADGE_book-finisher.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "BADGE_book-finisher.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "BADGE_cafe-master": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "BADGE_cafe-master.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "BADGE_cafe-master.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "BADGE_cantorial-fan": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "BADGE_cantorial-fan.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "BADGE_cantorial-fan.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "BADGE_early-bird": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "BADGE_early-bird.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "BADGE_early-bird.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "BADGE_first-day": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "BADGE_first-day.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "BADGE_first-day.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "BADGE_game-return": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "BADGE_game-return.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "BADGE_game-return.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "BADGE_game-session": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "BADGE_game-session.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "BADGE_game-session.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "BADGE_games-5": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "BADGE_games-5.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "BADGE_games-5.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "BADGE_goal-met": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "BADGE_goal-met.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "BADGE_goal-met.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "BADGE_letter-master": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "BADGE_letter-master.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "BADGE_letter-master.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "BADGE_market-master": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "BADGE_market-master.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "BADGE_market-master.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "BADGE_night-owl": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "BADGE_night-owl.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "BADGE_night-owl.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "BADGE_prayer-voice": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "BADGE_prayer-voice.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "BADGE_prayer-voice.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "BADGE_root-digger": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "BADGE_root-digger.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "BADGE_root-digger.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "BADGE_streak-100": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "BADGE_streak-100.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "BADGE_streak-100.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "BADGE_streak-14": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "BADGE_streak-14.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "BADGE_streak-14.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "BADGE_streak-180": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "BADGE_streak-180.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "BADGE_streak-180.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "BADGE_streak-2": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "BADGE_streak-2.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "BADGE_streak-2.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "BADGE_streak-3": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "BADGE_streak-3.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "BADGE_streak-3.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "BADGE_streak-30": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "BADGE_streak-30.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "BADGE_streak-30.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "BADGE_streak-365": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "BADGE_streak-365.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "BADGE_streak-365.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "BADGE_streak-4": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "BADGE_streak-4.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "BADGE_streak-4.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "BADGE_streak-5": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "BADGE_streak-5.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "BADGE_streak-5.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "BADGE_streak-6": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "BADGE_streak-6.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "BADGE_streak-6.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "BADGE_streak-7": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "BADGE_streak-7.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "BADGE_streak-7.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
     "BADGE_trad_01": {
       "w": 512,
       "h": 512,
@@ -827,6 +1277,42 @@
         {
           "edge": 1024,
           "file": "BADGE_trad_10.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "BADGE_word-collector": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "BADGE_word-collector.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "BADGE_word-collector.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "BADGE_yolo": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "BADGE_yolo.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "BADGE_yolo.1024.webp",
           "w": 1024,
           "h": 1024
         }
@@ -4978,6 +5464,24 @@
         }
       ]
     },
+    "FINALE_set_08": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "FINALE_set_08.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "FINALE_set_08.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
     "FINALE_set_09": {
       "w": 1536,
       "h": 1024,
@@ -6880,6 +7384,24 @@
         }
       ]
     },
+    "HEAD_two_02": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "HEAD_two_02.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "HEAD_two_02.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
     "HEAD_two_03": {
       "w": 512,
       "h": 293,
@@ -6889,6 +7411,24 @@
           "file": "HEAD_two_03.512.webp",
           "w": 512,
           "h": 293
+        }
+      ]
+    },
+    "HEAD_two_04": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "HEAD_two_04.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "HEAD_two_04.1600.webp",
+          "w": 1600,
+          "h": 914
         }
       ]
     },
@@ -58863,6 +59403,3354 @@
           "h": 1024
         }
       ]
+    },
+    "WL_014_say": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_014_say.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_014_say.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_016_do": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_016_do.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_016_do.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_020_know": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_020_know.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_020_know.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_024_want": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_024_want.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_024_want.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_028_country": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_028_country.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_028_country.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_030_good": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_030_good.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_030_good.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_031_day": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_031_day.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_031_day.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_045_come": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_045_come.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_045_come.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_051_organize": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_051_organize.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_051_organize.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_061_year": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_061_year.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_061_year.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_062_put": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_062_put.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_062_put.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_063_speak": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_063_speak.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_063_speak.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_064_time": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_064_time.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_064_time.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_068_thank": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_068_thank.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_068_thank.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_069_love": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_069_love.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_069_love.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_072_work": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_072_work.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_072_work.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_073_tell_a_story": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_073_tell_a_story.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_073_tell_a_story.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_076_friend": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_076_friend.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_076_friend.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_079_return": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_079_return.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_079_return.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_084_name": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_084_name.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_084_name.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_090_be_late": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_090_be_late.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_090_be_late.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_091_receive": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_091_receive.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_091_receive.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_094_people": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_094_people.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_094_people.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_096_cross": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_096_cross.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_096_cross.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_098_find": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_098_find.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_098_find.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_103_life": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_103_life.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_103_life.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_104_come_out": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_104_come_out.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_104_come_out.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_106_sort": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_106_sort.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_106_sort.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_110_help": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_110_help.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_110_help.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_111_world": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_111_world.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_111_world.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_113_child": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_113_child.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_113_child.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_115_father": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_115_father.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_115_father.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_118_try": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_118_try.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_118_try.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_130_hole": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_130_hole.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_130_hole.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_135_place": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_135_place.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_135_place.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_139_fear": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_139_fear.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_139_fear.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_143_ask_for": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_143_ask_for.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_143_ask_for.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_152_contain": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_152_contain.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_152_contain.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_164_feel": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_164_feel.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_164_feel.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_168_guard": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_168_guard.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_168_guard.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_172_change": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_172_change.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_172_change.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_176_man": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_176_man.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_176_man.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_182_be_silent": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_182_be_silent.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_182_be_silent.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_187_bad": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_187_bad.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_187_bad.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_196_first": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_196_first.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_196_first.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_204_remember": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_204_remember.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_204_remember.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_212_go_down": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_212_go_down.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_212_go_down.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_216_last": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_216_last.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_216_last.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_222_road": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_222_road.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_222_road.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_223_stop": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_223_stop.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_223_stop.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_231_throw": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_231_throw.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_231_throw.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_233_end": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_233_end.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_233_end.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_238_many": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_238_many.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_238_many.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_241_problem": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_241_problem.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_241_problem.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_246_fabric": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_246_fabric.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_246_fabric.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_251_outside": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_251_outside.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_251_outside.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_253_leader": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_253_leader.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_253_leader.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_255_succeed": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_255_succeed.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_255_succeed.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_257_voice": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_257_voice.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_257_voice.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_258_look_for": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_258_look_for.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_258_look_for.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_260_meet": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_260_meet.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_260_meet.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_261_bring": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_261_bring.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_261_bring.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_263_camp": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_263_camp.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_263_camp.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_265_community": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_265_community.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_265_community.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_266_correct": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_266_correct.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_266_correct.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_278_family": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_278_family.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_278_family.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_285_look_at": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_285_look_at.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_285_look_at.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_293_boy": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_293_boy.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_293_boy.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_303_container": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_303_container.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_303_container.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_304_use": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_304_use.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_304_use.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_306_small": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_306_small.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_306_small.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_312_seed": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_312_seed.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_312_seed.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_319_strength": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_319_strength.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_319_strength.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_320_soil": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_320_soil.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_320_soil.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_321_protect": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_321_protect.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_321_protect.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_330_check": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_330_check.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_330_check.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_335_clothing": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_335_clothing.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_335_clothing.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_338_move": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_338_move.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_338_move.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_339_lose": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_339_lose.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_339_lose.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_342_divide": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_342_divide.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_342_divide.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_343_grow": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_343_grow.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_343_grow.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_347_steam": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_347_steam.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_347_steam.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_348_gate": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_348_gate.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_348_gate.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_355_choose": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_355_choose.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_355_choose.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_361_ox": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_361_ox.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_361_ox.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_363_sweetness": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_363_sweetness.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_363_sweetness.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_364_staff": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_364_staff.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_364_staff.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_374_discover": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_374_discover.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_374_discover.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_378_take_off": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_378_take_off.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_378_take_off.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_379_plan": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_379_plan.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_379_plan.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_388_care_for": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_388_care_for.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_388_care_for.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_394_finish": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_394_finish.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_394_finish.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_395_rescue": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_395_rescue.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_395_rescue.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_400_stranger": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_400_stranger.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_400_stranger.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_402_meat": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_402_meat.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_402_meat.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_424_meal": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_424_meal.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_424_meal.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_425_lie_down": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_425_lie_down.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_425_lie_down.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_432_forget": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_432_forget.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_432_forget.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_441_peace": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_441_peace.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_441_peace.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_444_old_person": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_444_old_person.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_444_old_person.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_447_idea": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_447_idea.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_447_idea.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_448_mother": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_448_mother.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_448_mother.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_450_craft": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_450_craft.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_450_craft.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_457_dollar": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_457_dollar.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_457_dollar.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_465_visit": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_465_visit.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_465_visit.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_468_calculate": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_468_calculate.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_468_calculate.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_476_second": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_476_second.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_476_second.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_482_roll": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_482_roll.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_482_roll.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_487_lift": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_487_lift.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_487_lift.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_490_luck": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_490_luck.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_490_luck.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_500_promise": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_500_promise.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_500_promise.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "il01-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "il01-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "il01-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "il02-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "il02-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "il02-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "il03-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "il03-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "il03-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "il04-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "il04-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "il04-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "il05-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "il05-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "il05-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "il06-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "il06-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "il06-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "il07-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "il07-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "il07-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "il08-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "il08-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "il08-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "il09-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "il09-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "il09-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "il10-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "il10-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "il10-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "il11-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "il11-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "il11-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "il12-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "il12-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "il12-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "il13-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "il13-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "il13-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "il14-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "il14-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "il14-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "il15-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "il15-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "il15-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "il16-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "il16-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "il16-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "il17-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "il17-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "il17-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "il18-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "il18-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "il18-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "il19-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "il19-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "il19-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "il20-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "il20-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "il20-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "il21-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "il21-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "il21-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "il22-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "il22-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "il22-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "il23-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "il23-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "il23-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "il24-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "il24-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "il24-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r01-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r01-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r01-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r02-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r02-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r02-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r03-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r03-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r03-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r04-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r04-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r04-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r05-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r05-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r05-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r06-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r06-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r06-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r07-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r07-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r07-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r08-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r08-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r08-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r09-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r09-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r09-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r10-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r10-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r10-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r11-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r11-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r11-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r12-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r12-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r12-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r13-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r13-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r13-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r14-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r14-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r14-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r15-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r15-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r15-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r16-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r16-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r16-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r17-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r17-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r17-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r18-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r18-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r18-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r19-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r19-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r19-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r20-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r20-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r20-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r21-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r21-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r21-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r22-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r22-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r22-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r23-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r23-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r23-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r24-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r24-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r24-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r25-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r25-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r25-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r26-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r26-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r26-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r27-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r27-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r27-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r28-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r28-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r28-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r29-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r29-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r29-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r30-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r30-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r30-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r31-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r31-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r31-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r32-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r32-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r32-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r33-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r33-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r33-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r34-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r34-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r34-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r35-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r35-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r35-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r36-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r36-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r36-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r37-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r37-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r37-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r38-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r38-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r38-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r39-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r39-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r39-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r40-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r40-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r40-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r41-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r41-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r41-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r42-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r42-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r42-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r43-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r43-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r43-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r44-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r44-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r44-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r45-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r45-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r45-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r46-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r46-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r46-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r47-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r47-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r47-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r48-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r48-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r48-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r49-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r49-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r49-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r50-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r50-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r50-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "r51-img1": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "r51-img1.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "r51-img1.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
     }
   },
   "altText": {
@@ -58904,6 +62792,31 @@
     "BADGE_07_locked": "The attached badge as a greyed-out 'locked' version (desaturated, same shape).",
     "BADGE_08": "Round enamel-pin style level badge 8 of 8: a crown. Same ring and ribbon on every badge; colour progression cream > gold > blue > red across levels (level 8).",
     "BADGE_08_locked": "The attached badge as a greyed-out 'locked' version (desaturated, same shape).",
+    "BADGE_book-finisher": "Book Finisher medallion: a stack of books with a bookmark.",
+    "BADGE_cafe-master": "Cafe Master medallion: a coffee cup with an olive sprig.",
+    "BADGE_cantorial-fan": "Cantorial Fan medallion: a gramophone with a gold disc.",
+    "BADGE_early-bird": "Early Bird medallion: a bird on a branch at sunrise.",
+    "BADGE_first-day": "First Steps medallion: a footprint beside a sprouting seed.",
+    "BADGE_game-return": "Returned to a Practice Game medallion: a swallow flying back to its nest.",
+    "BADGE_game-session": "Practice Game Session medallion: a game board with round playing pieces.",
+    "BADGE_games-5": "Gamer medallion: a game controller with an olive branch.",
+    "BADGE_goal-met": "Daily Goal medallion: a sun over a full ring.",
+    "BADGE_letter-master": "Letter Master medallion: a golden flame.",
+    "BADGE_market-master": "Market Master medallion: a balance scale with fruit.",
+    "BADGE_night-owl": "Night Owl medallion: an owl under a crescent moon.",
+    "BADGE_prayer-voice": "Prayer Voice medallion: a dove over sound rings.",
+    "BADGE_root-digger": "Root Digger medallion: roots under a small tree.",
+    "BADGE_streak-100": "Hundred Days medallion: a full olive tree.",
+    "BADGE_streak-14": "Two Weeks medallion: a small olive tree.",
+    "BADGE_streak-180": "Half Year medallion: a crown over an olive branch.",
+    "BADGE_streak-2": "Day Two medallion: a sprout with two leaves.",
+    "BADGE_streak-3": "Day Three medallion: a seedling with three leaves.",
+    "BADGE_streak-30": "One Month medallion: a ripe pomegranate.",
+    "BADGE_streak-365": "One Year medallion: the Tree of Life.",
+    "BADGE_streak-4": "Day Four medallion: a young branch with four leaves.",
+    "BADGE_streak-5": "Day Five medallion: a branch with five leaves and one bud.",
+    "BADGE_streak-6": "Day Six medallion: a leafy shoot with six leaves.",
+    "BADGE_streak-7": "One Week medallion: an olive branch.",
     "BADGE_trad_01": "A single lit candle on blue (Israeli track start) (Traditions badges).",
     "BADGE_trad_02": "A shofar on cream (Ashkenazi track start) (Traditions badges).",
     "BADGE_trad_03": "A hand-held drum (tapuf-style frame drum) on terracotta (Sephardi track start) (Traditions badges).",
@@ -58914,6 +62827,8 @@
     "BADGE_trad_08": "A pomegranate split open with seeds (Traditions badges).",
     "BADGE_trad_09": "A crown over an open book (Traditions badges).",
     "BADGE_trad_10": "A gold sun rising over a gate (all three tracks complete) (Traditions badges).",
+    "BADGE_word-collector": "Word Collector medallion: an open book with rising leaves.",
+    "BADGE_yolo": "YOLO medallion: a shooting star over a wave.",
     "BG_cafe": "Background scene with no people: an Israeli cafe terrace.",
     "BG_jerusalem": "Background scene with no people: a Jerusalem stone courtyard at golden hour.",
     "BG_market": "Background scene with no people: a Carmel Market stall of fruit.",
@@ -59592,6 +63507,30 @@
     "ICON_vowels": "Simple single-colour line icon, charcoal (#2B2B2B) on transparent background, 512x512, thick rounded strokes, no text: vowels.",
     "ICON_woman_voice": "Simple single-colour line icon, charcoal (#2B2B2B) on transparent background, 512x512, thick rounded strokes, no text: woman voice.",
     "ICON_write": "Simple single-colour line icon, charcoal (#2B2B2B) on transparent background, 512x512, thick rounded strokes, no text: write.",
+    "il01-img1": "Two people meeting on a sunny city street, one waving, one with a hand on the heart.",
+    "il02-img1": "Friends chatting at a street kiosk, relaxed, one shrugging with a grin.",
+    "il03-img1": "Two students shaking hands on the first day of class, each wearing a blank name tag.",
+    "il04-img1": "Ten oranges in a row on a market stall, a child counting on fingers.",
+    "il05-img1": "A market stall with blank price tags and a few coins on the counter.",
+    "il06-img1": "A barista handing a cup of coffee across a cafe counter.",
+    "il07-img1": "A cafe table with bread, cheese, salad and a blank menu card.",
+    "il08-img1": "A shopper holding up a shirt and asking the shopkeeper, who points to its blank tag.",
+    "il09-img1": "Hands exchanging coins and a paper bag at a shop till.",
+    "il10-img1": "A taxi, a bus and a light-rail train at a busy city stop.",
+    "il11-img1": "A local pointing left for a tourist who holds a blank map at a street corner.",
+    "il12-img1": "A wall calendar with empty squares beside a clock that has marks but no numbers.",
+    "il13-img1": "Two neighbours chatting at a doorway, one holding a shopping bag.",
+    "il14-img1": "A family on a sofa: grandparents, parents, a brother and a sister.",
+    "il15-img1": "A split scene: hot sun on a beach on one side, rain on a city street on the other.",
+    "il16-img1": "One young man in three small scenes side by side: walking, eating, studying.",
+    "il17-img1": "A guest at a hotel desk receiving a key, a suitcase beside her.",
+    "il18-img1": "A confused tourist and a pharmacist kindly explaining with open hands.",
+    "il19-img1": "A photo album open to holiday photos of a beach, a meal and a mountain, with blank captions.",
+    "il20-img1": "Two friends pointing at a day on a blank wall calendar, a packed bag ready by the door.",
+    "il21-img1": "Two friends at a cafe with two different cakes, one giving a thumbs up, one thinking.",
+    "il22-img1": "A person smiling at a phone in the kitchen, a blank note stuck on the fridge.",
+    "il23-img1": "A person practising speaking in front of a mirror, one hand on the throat.",
+    "il24-img1": "Four friends talking and laughing around a street cafe table.",
     "J-0001": "Flat illustration for the Hebrew word meaning \"soldier\".",
     "J-0002": "Flat illustration for the Hebrew word meaning \"horseman\".",
     "J-0003": "Flat illustration for the Hebrew word meaning \"gong\".",
@@ -60321,7 +64260,7 @@
     "J-0727": "Extra scene for intermediate lesson I-48: a desk with a blank form on a clipboard, a pen in a hand, and a cup of tea at the corner.",
     "J-0728": "Extra scene for intermediate lesson I-49: a figure seen from behind taking a photo of a sunset over a city with a phone held up, the screen away from view.",
     "J-0729": "Extra scene for intermediate lesson I-50: a neighbourhood street before a holiday, with lit windows, strings of lights between balconies and neighbours greeting each other from a distance.",
-    "J-0730": "Alternate memory picture for the letter alef: a mime in a silent handstand with one hand over the mouth and a tiny audience clapping behind, in a stripe-free costume.",
+    "J-0730": "Alternate memory picture for the letter aleph: a mime in a silent handstand with one hand over the mouth and a tiny audience clapping behind, in a stripe-free costume.",
     "J-0731": "Alternate memory picture for the letter bet: a bed seen from the side: tall headboard on the right, mattress sticking out, open on the left.",
     "J-0732": "Alternate memory picture for the letter gimel: a stout camel walking forward with one front foot kicked out, wearing a woven saddle blanket.",
     "J-0733": "Alternate memory picture for the letter dalet: a wooden diving board overhanging a pool, held up by a single thick post.",
@@ -61462,6 +65401,57 @@
     "PRAY_track_08": "Square scene: a row of people bowing (Aleinu).",
     "PRAY_track_09": "Square scene: a shofar blown at sunrise.",
     "PRAY_track_10": "Square scene: a tent village seen from a hill at dawn (Mah Tovu).",
+    "r01-img1": "A traveller with a small bag walking back up a garden path to an open front door at sunset.",
+    "r02-img1": "A Friday-night table with two lit candles, a covered braided loaf and a wine cup; a girl helping to set the table.",
+    "r03-img1": "Two neighbours greeting each other over a low garden wall with raised hands; a dove sits on the wall.",
+    "r04-img1": "A quiet street at Friday dusk, warm candle light in every window, a family walking together.",
+    "r05-img1": "A grandfather resting his hands gently on the heads of two grandchildren at a Friday-night table.",
+    "r06-img1": "A child pointing happily to herself, holding a small wrapped gift.",
+    "r07-img1": "A father arriving home at the door, his child running to meet him.",
+    "r08-img1": "A cosy stone house at evening with a heart-shaped window and a lit lamp.",
+    "r09-img1": "A mother singing to her child on her lap; small birds singing on the windowsill.",
+    "r10-img1": "One child handing a flower to another child.",
+    "r11-img1": "A golden storybook crown resting on a red cushion, no person.",
+    "r12-img1": "A father and son planting a young tree together.",
+    "r13-img1": "A flock of birds flying back to one big tree at dusk.",
+    "r14-img1": "Sunrise over a calm sea, the first light of the day.",
+    "r15-img1": "Two cupped hands sheltering a small flame from the wind.",
+    "r16-img1": "A smiling child's face, friendly and close, in soft light.",
+    "r17-img1": "An old olive tree with leaves blowing in the wind and an owl on a branch.",
+    "r18-img1": "One big tree standing in the middle of a walled garden.",
+    "r19-img1": "A girl cupping her ear to listen, a hillside town behind her.",
+    "r20-img1": "Children dancing in a circle outdoors, one of them holding a closed book.",
+    "r21-img1": "A child looking at their own reflection in a still pond.",
+    "r22-img1": "A child in bed at night covering their eyes with one hand, a small night-light glowing.",
+    "r23-img1": "A hand pointing at one shiny gold coin among plain grey stones.",
+    "r24-img1": "A child with arms raised at a finish ribbon stretched across a path through green hills.",
+    "r25-img1": "Morning sun shining warm light onto a family's faces at an open window.",
+    "r26-img1": "A dove carrying an olive branch over a quiet valley at dawn.",
+    "r27-img1": "A family standing close together under one large white shawl held up like a tent, seen from behind, in warm light.",
+    "r28-img1": "Two hands holding a piece of bread above a laid table, about to eat.",
+    "r29-img1": "A quiet library desk with a pencil, a ruler and a blank notebook under a lamp.",
+    "r30-img1": "A hand holding a quill above a blank parchment sheet with only a few ink dots on it.",
+    "r31-img1": "A drum and a soft feather side by side on a table.",
+    "r32-img1": "An owl beside a stack of closed books and a small oil lamp.",
+    "r33-img1": "A path leading from a small house in the valley up to a far palace on a hill.",
+    "r34-img1": "A closed prayer book with a ribbon marker on a wooden stand, a hand resting on its cover.",
+    "r35-img1": "A child riding a bicycle alone for the first time, a parent letting go behind.",
+    "r36-img1": "A parent whispering to a child, a hand beside the mouth, in soft evening light.",
+    "r37-img1": "A parent and child walking along a road talking; behind them a house with a small case on its doorpost.",
+    "r38-img1": "People standing around a reading table covered with a plain embroidered cloth, seen from behind in a warm hall.",
+    "r39-img1": "A child waking up and stretching in bed as morning light comes through the window.",
+    "r40-img1": "Rows of tents in a desert valley at sunrise.",
+    "r41-img1": "A silver wine cup and a bunch of grapes on a white tablecloth beside two lit candles.",
+    "r42-img1": "Three old trees of different ages on a hill with their roots joined, a path leading up to them.",
+    "r43-img1": "A dry path between two walls of sea water, tiny figures crossing with tambourines, seen from far away.",
+    "r44-img1": "A congregation standing together, seen from behind, bowing slightly.",
+    "r45-img1": "One memorial candle burning in a glass on a windowsill at dusk.",
+    "r46-img1": "A night sky full of stars over a quiet desert, one small tent with a lamp inside.",
+    "r47-img1": "A family at the end of a meal: empty plates, bread crumbs, content faces.",
+    "r48-img1": "A sand timer beside an open blank-paged book on a desk.",
+    "r49-img1": "A runner crouched at the starting line of a track, focused.",
+    "r50-img1": "A child opening a big blank-paged book with curiosity, soft light rising from the pages.",
+    "r51-img1": "A folded brown martial-arts belt on a wooden bench beside a closed book.",
     "SCN_havdalah_01": "Wide 1792x1024 scene: cooking for Shabbat: pots on a stove and braided dough rising on a tray. Any other people are simple small figures with plain friendly faces. Any sign, screen, page, book.",
     "SCN_havdalah_02": "Wide 1792x1024 scene: a tidy-up before sundown with a broom and a basket of folded laundry. Any other people are simple small figures with plain friendly faces. Any sign, screen, page, book, label.",
     "SCN_havdalah_03": "Wide 1792x1024 scene: Ari and Noa on a balcony at dusk, the first three stars appearing. Any other people are simple small figures with plain friendly faces. Match character sheet(s) exactly. Any.",
@@ -62220,6 +66210,118 @@
     "VOC_weather_07": "One centred image: a beach. No people unless the item is an action.",
     "VOC_weather_08": "One centred image: a traffic jam. No people unless the item is an action.",
     "VOC_weather_09": "One centred image: a phone with a blank screen. No people unless the item is an action.",
-    "VOC_weather_10": "One centred image: a cup of tea with mint (nana). No people unless the item is an action."
+    "VOC_weather_10": "One centred image: a cup of tea with mint (nana). No people unless the item is an action.",
+    "WL_014_say": "A girl speaking to a friend, an empty speech bubble above her.",
+    "WL_016_do": "A child building a small wooden birdhouse with a hammer.",
+    "WL_020_know": "A pupil with a raised hand and a small glowing lightbulb above the head.",
+    "WL_024_want": "A child gazing at a cake in a bakery window.",
+    "WL_028_country": "A wide landscape of hills, fields and a small town seen from above.",
+    "WL_030_good": "A thumbs-up beside a bowl of ripe fruit.",
+    "WL_031_day": "A village under a bright daytime sky, the sun high.",
+    "WL_045_come": "A child running toward open arms at a doorway.",
+    "WL_051_organize": "A person arranging books neatly on a shelf.",
+    "WL_061_year": "One tree shown four times in a row: spring blossom, summer green, autumn gold, bare winter.",
+    "WL_062_put": "A hand placing a cup on a table.",
+    "WL_063_speak": "A woman talking on a phone, mouth open, friendly.",
+    "WL_064_time": "A wall clock with marks but no numbers beside a sand timer.",
+    "WL_068_thank": "One person handing flowers to another, who holds a hand on the heart.",
+    "WL_069_love": "A parent hugging a child, one small heart above them.",
+    "WL_070_city": "A city skyline with towers and a tram.",
+    "WL_072_work": "A carpenter sawing a plank at a workbench.",
+    "WL_073_tell_a_story": "A grandmother telling a story to children sitting around her.",
+    "WL_076_friend": "Two boys with arms over each other's shoulders.",
+    "WL_079_return": "A traveller with a suitcase walking back to a house door.",
+    "WL_084_name": "A blank name tag pinned to a shirt.",
+    "WL_090_be_late": "A man running after a bus that is pulling away.",
+    "WL_091_receive": "Two hands receiving a wrapped gift.",
+    "WL_094_people": "A crowd of varied people standing together, friendly.",
+    "WL_096_cross": "A child crossing a street on a striped crossing.",
+    "WL_098_find": "A happy girl finding a lost key under a sofa cushion.",
+    "WL_103_life": "A seedling in sunrise light with a butterfly landing on it.",
+    "WL_104_come_out": "A cat stepping out of a cardboard box.",
+    "WL_106_sort": "Hands sorting buttons by colour into small bowls.",
+    "WL_110_help": "A boy helping an old woman carry her shopping bags.",
+    "WL_111_world": "A globe on a stand with no labels.",
+    "WL_113_child": "A smiling boy with a backpack.",
+    "WL_115_father": "A father carrying a small child on his shoulders.",
+    "WL_118_try": "A child on tiptoe trying to reach a high shelf.",
+    "WL_130_hole": "A hole in the ground with a spade beside it.",
+    "WL_135_place": "A map pin standing on a plain blank map.",
+    "WL_139_fear": "A child peeking out from under a blanket at a shadow on the wall.",
+    "WL_143_ask_for": "A child with open hands asking a baker for a loaf.",
+    "WL_152_contain": "A glass jar full of marbles.",
+    "WL_164_feel": "A hand stroking a soft cat.",
+    "WL_168_guard": "A guard standing calmly at a gate.",
+    "WL_172_change": "A caterpillar and a butterfly on the same branch.",
+    "WL_176_man": "A man standing and waving.",
+    "WL_182_be_silent": "A girl holding one finger to her lips.",
+    "WL_187_bad": "A rotten apple with a worm, beside a thumbs-down.",
+    "WL_196_first": "A runner breaking the finish ribbon ahead of the others.",
+    "WL_204_remember": "A person with a string tied on one finger and a thought cloud showing a birthday cake.",
+    "WL_212_go_down": "A child walking down a staircase.",
+    "WL_216_last": "The last carriage of a train leaving a platform.",
+    "WL_222_road": "A winding road through hills.",
+    "WL_223_stop": "A raised open hand at a crossing with a red traffic light.",
+    "WL_231_throw": "A boy throwing a ball.",
+    "WL_233_end": "A finish ribbon lying on the ground past the finish line.",
+    "WL_238_many": "A big pile of oranges.",
+    "WL_241_problem": "A bicycle with a flat tyre, its rider scratching their head.",
+    "WL_246_fabric": "Rolls of colourful cloth on a shelf.",
+    "WL_251_outside": "A child playing in a garden seen through an open door.",
+    "WL_253_leader": "A hiking guide at the front of a group holding a plain flag.",
+    "WL_255_succeed": "A climber on a hilltop with both arms raised.",
+    "WL_257_voice": "A singer with soft curved sound lines coming from the mouth.",
+    "WL_258_look_for": "A boy with a magnifying glass looking under a bed.",
+    "WL_260_meet": "Two people shaking hands.",
+    "WL_261_bring": "A waiter bringing a tray of drinks.",
+    "WL_263_camp": "A tent beside a campfire at night.",
+    "WL_265_community": "Neighbours eating together at one long table outdoors.",
+    "WL_266_correct": "A large green tick on a blank sheet of paper.",
+    "WL_278_family": "Parents, two children and a grandmother together on a sofa.",
+    "WL_285_look_at": "A girl looking at a framed painting of simple shapes.",
+    "WL_293_boy": "A teenage boy with a skateboard.",
+    "WL_303_container": "A storage bin with its lid half open.",
+    "WL_304_use": "A hand using a screwdriver on a screw.",
+    "WL_306_small": "A tiny teacup beside a big teapot.",
+    "WL_312_seed": "A few seeds in an open palm.",
+    "WL_319_strength": "A strong person lifting a barbell.",
+    "WL_320_soil": "A spade standing in dark soil, an earthworm beside it.",
+    "WL_321_protect": "A hen sheltering her chicks under her wings.",
+    "WL_330_check": "A mechanic checking a car engine with a torch.",
+    "WL_335_clothing": "A shirt, trousers and a dress hanging on a washing line.",
+    "WL_338_move": "Two movers carrying a sofa.",
+    "WL_339_lose": "One glove left behind on a park bench.",
+    "WL_342_divide": "A pizza cut into equal slices.",
+    "WL_343_grow": "A child standing against a doorframe marked with short height lines.",
+    "WL_347_steam": "A kettle with steam rising.",
+    "WL_348_gate": "A wooden garden gate.",
+    "WL_355_choose": "A child choosing between two ice creams.",
+    "WL_361_ox": "An ox standing in a field.",
+    "WL_363_sweetness": "A jar of honey with a wooden dipper.",
+    "WL_364_staff": "A walking staff leaning on a rock.",
+    "WL_374_discover": "A child lifting a rock at the beach and finding a small crab.",
+    "WL_378_take_off": "A boy pulling off a muddy boot.",
+    "WL_379_plan": "A rolled plan sheet with only plain lines, a ruler and a pencil.",
+    "WL_388_care_for": "A girl feeding a kitten from a small bottle.",
+    "WL_394_finish": "A painter making the last brush stroke on a fence.",
+    "WL_395_rescue": "A firefighter carrying a cat down a ladder.",
+    "WL_400_stranger": "A traveller with a backpack and a blank map at the edge of a village.",
+    "WL_402_meat": "A roast on a serving platter.",
+    "WL_424_meal": "A table set with a full meal.",
+    "WL_425_lie_down": "A boy lying on the grass looking up at clouds.",
+    "WL_432_forget": "A man at a bus stop, hand on forehead, his bag left on a bench behind him.",
+    "WL_441_peace": "A white dove carrying an olive branch.",
+    "WL_444_old_person": "An old man with a cane and a warm smile.",
+    "WL_447_idea": "A glowing lightbulb above a child's head.",
+    "WL_448_mother": "A mother holding a baby.",
+    "WL_450_craft": "A potter shaping a bowl on a wheel.",
+    "WL_457_dollar": "A few green banknotes and coins with no writing or numbers on them.",
+    "WL_465_visit": "A girl with flowers ringing a doorbell.",
+    "WL_468_calculate": "A wooden abacus.",
+    "WL_476_second": "A silver medal on a ribbon with a blank face.",
+    "WL_482_roll": "A ball rolling down a grassy hill.",
+    "WL_487_lift": "A boy lifting a box above his head.",
+    "WL_490_luck": "A four-leaf clover.",
+    "WL_500_promise": "Two children hooking their little fingers together."
   }
 }

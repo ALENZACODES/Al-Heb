@@ -77,10 +77,12 @@ test("buildQueue: due only, lesson filter, cap, and confusables end up adjacent"
 test("streak: same day no change, next day +1, gap resets, display decays", () => {
   const day = (n) => new Date(2026, 10, 3 + n, 9).getTime();
   let s = recordActivity(null, day(0));
-  assert.deepEqual(s, { count: 1, best: 1, last: dayKey(day(0)) });
+  assert.deepEqual(s, { count: 1, best: 1, last: dayKey(day(0)), doneDates: [dayKey(day(0))] }); // the studied day is kept for the week strip and the Calendar
   assert.deepEqual(recordActivity(s, day(0) + 3600e3), s);
   s = recordActivity(s, day(1)); assert.equal(s.count, 2);
   s = recordActivity(s, day(2)); assert.equal(s.count, 3);
+  assert.deepEqual(s.doneDates, [dayKey(day(0)), dayKey(day(1)), dayKey(day(2))]);
+  assert.deepEqual(recordActivity({ count: 1, best: 1, last: dayKey(day(2)) }, day(2)).doneDates, [dayKey(day(2))], 'an older record without the list gains today');
   assert.deepEqual(currentStreak(s, day(2)), { count: 3, activeToday: true, best: 3 });
   assert.deepEqual(currentStreak(s, day(3)), { count: 3, activeToday: false, best: 3 });
   assert.equal(currentStreak(s, day(4)).count, 0);

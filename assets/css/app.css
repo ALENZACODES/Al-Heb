@@ -25,7 +25,7 @@ main:focus, h1:focus { outline: none; }
 h1[tabindex="-1"]:focus, h1[tabindex="-1"]:focus-visible { outline: none; }
 .skip-link { position: absolute; inset-inline-start: .5rem; inset-block-start: -12rem; background: var(--accent); color: var(--accent-fg); padding: .75rem 1rem; z-index: 100; border-radius: 8px; }
 .skip-link:focus { position: fixed; inset-block-start: .5rem; } /* fixed while focused, so it shows even when the page is scrolled */
-.visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; inset-inline-start: 0; } /* start edge: left where it fell, a hidden input past the screen edge made the Move page scroll sideways (28 Nov 2026) */
 .site-header { padding: 0 1rem; padding-inline: max(1rem, env(safe-area-inset-left)); display: flex; align-items: center; }
 .brand { font-weight: 700; font-size: 1.25rem; text-decoration: none; color: var(--fg); display: inline-flex; gap: .5rem; min-block-size: 44px; align-items: center; }
 .site-nav { border-block: 1px solid var(--border); background: var(--card); overflow-x: auto; }
@@ -519,11 +519,15 @@ details.draft-flag { background: none; border: 0; padding: 0; font-weight: inher
   line-height: 1.05;
 }
 .alef-continue-say {
-  font-size: 0.85rem;
-  line-height: 1.3;
-  max-inline-size: 14rem;
+  font-size: 0.95rem;
+  line-height: 1.35;
+  max-inline-size: 34rem;
 }
-.alef-plan-link { font-size: .8rem; line-height: 1.3; max-inline-size: 16rem; }
+.alef-plan-link { font-size: .9rem; line-height: 1.35; max-inline-size: 40rem; }
+/* Wide screens: the Lessons title was sized for a phone and filled a third of a desktop window. */
+@media (min-width: 900px) {
+  #main > #view-title.alef-learn-hero, .alef-learn > h1#view-title.alef-learn-hero { font-size: 4rem; line-height: 1.05; letter-spacing: -0.02em; }
+}
 .alef-first-glyph { display: block; font-family: var(--font-he); font-size: 6rem; line-height: 1.1; min-block-size: 10rem; inline-size: 100%; }
 .letter-meta { font-size: .8rem; line-height: 1.25; max-inline-size: 12rem; }
 .alef-medal,.alef-coin{display:block;flex:none;border-radius:50%;margin:0 auto .4rem;box-shadow:0 2px 6px #0b1a1240}
@@ -551,3 +555,36 @@ details.draft-flag { background: none; border: 0; padding: 0; font-weight: inher
 .site-header .hdr-help:hover, .site-header .hdr-help:focus-visible { background: rgba(232,201,122,.14); color: #ffe9a8; }
 .fd-gate { margin: 0; color: #ffe9a8; min-height: 1.2em; }
 .fd-why-picked, .fd-why-right { margin: .25rem 0 0; }
+
+/* Verb tables (Roots and verb families): pointed Hebrew large enough to read its vowels; every-person tables share one column grid. */
+.rt-verb td:nth-child(2) { font-size: 1.45rem; line-height: 1.5; white-space: nowrap; }
+.rt-full table { inline-size: 100%; table-layout: fixed; margin-block: .4rem 1rem; }
+.rt-full caption { text-align: start; padding-block: .3rem; }
+.rt-full th { inline-size: 46%; font-weight: var(--fw-medium, 500); text-align: start; }
+.rt-full td:nth-child(2) { inline-size: 26%; }
+.rt-core .btn { margin-block: .15rem; }
+
+/* A button followed by its sentence (the hubs do this a lot): the sentence starts on its own line under the button instead of
+   wrapping around it. Rows of several buttons are left alone. */
+#main p:has(> .btn:first-child):not(:has(> .btn ~ .btn)):not(.row) { display: flex; flex-direction: column; align-items: flex-start; gap: .35rem; }
+/* The letter a quick-check question asks about: large enough to study. */
+.alef-ex-card p > .alef-he.alef-big, .alef-ex-card p > span > .alef-he.alef-big { font-size: 4.5rem; line-height: 1.2; }
+
+/* Dictionary: search first, filters in a drawer under it. */
+.vc-filters { margin-block: .5rem; }
+.vc-filters > summary { cursor: pointer; min-block-size: 44px; display: flex; align-items: center; }
+
+/* Help answers (28 Nov 2026): one question per row, the answer folded under it. */
+.help-a { border-block-start: 1px solid var(--line, rgba(128,128,128,.35)); padding-block: .55rem; }
+.help-a:first-of-type { border-block-start: 0; }
+.help-a > summary { cursor: pointer; font-weight: 600; min-block-size: 2.75rem; display: flex; align-items: center; gap: .5rem; }
+.help-a > summary::before { content: '+'; inline-size: 1.2rem; text-align: center; flex: none; }
+.help-a[open] > summary::before { content: '−'; }
+.help-a > summary::-webkit-details-marker { display: none; }
+.help-a > summary { list-style: none; }
+.help-go { display: flex; flex-wrap: wrap; gap: .5rem; }
+#help-q { inline-size: 100%; }
+
+/* Tick boxes and round options: big enough to see at a glance on a phone (they were the browser's 13px). The label is the tap area. */
+main input[type="radio"], main input[type="checkbox"] { inline-size: 1.25rem; block-size: 1.25rem; flex: none; }
+.help-a-here { outline: 2px solid var(--accent, #d4a647); outline-offset: 4px; border-radius: 8px; }

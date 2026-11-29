@@ -133,7 +133,7 @@ export function mount(root, ctx = {}) {
       cleanups.push(() => input.removeEventListener('change', onChange));
       return { t, input, label: h('label', {}, input, ' ', TRADITION_LABELS[t]) };
     });
-    wrap.append(h('fieldset', {}, h('legend', {}, tr('soundgap.tradition', 'Pronunciation tradition')), radios.map((r) => r.label)));
+    wrap.append(h('fieldset', {}, h('legend', {}, tr('soundgap.tradition', 'Pronunciation style')), radios.map((r) => r.label)));
     tradListeners.push(() => { for (const r of radios) r.input.checked = r.t === tradition; });
 
     soundgap.gaps.forEach((gap) => {

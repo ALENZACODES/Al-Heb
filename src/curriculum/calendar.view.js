@@ -26,6 +26,7 @@ import { CALENDAR_CSS } from "./calendar.style.js";
 import { respell, congregationOf } from "../pronunciation/forTradition.js";
 import { markersFor, isImportant, markerChip, MARKER_KINDS, MARKER_LABEL, artAvailable, ART_BASE } from "./calendar.markers.js";
 import { yomTovDates } from "./streak.js";
+import { studiedDays } from "../lib/learner.js";
 import { el, heText, tr, storeGet, storeSet, STREAK_KEY as STREAK_RECORD_KEY } from "./dom.js";
 
 const finite = (v) => typeof v === "number" && Number.isFinite(v);
@@ -310,7 +311,7 @@ export function mount(root, ctx) {
       const { items, notes } = currentItems(exportDays);
       if (!items.length) { status = "Nothing to export: turn on at least one reminder type in Settings."; renderReminders(); return; }
       const text = toICS(items, { now: nowDate() });
-      const started = downloadICS(text, `alef-calendar-${isoDate(today().g)}.ics`);
+      const started = downloadICS(text, `aleph-calendar-${isoDate(today().g)}.ics`);
       status = `${started ? "Downloaded" : "Prepared"} ${items.length} events for ${exportDays} days.` + (notes.length ? ` ${notes[0]}` : "") + " Import the file into your phone's calendar; alarm behaviour depends on the calendar app.";
     } catch (e) { status = "Could not build the calendar file. Try again, or choose fewer days."; }
     renderReminders();
@@ -388,9 +389,9 @@ export function mount(root, ctx) {
   function renderMain() { if (!alive) return; renderToday(); renderAdd(); renderGrid(); renderReminders(); armNotifications(); }
 
   (async () => {
-    const [p, streak] = await Promise.all([storeGet(ctx, CAL_PREFS_KEY, null), storeGet(ctx, STREAK_RECORD_KEY, null)]);
+    const [p, streak, prog] = await Promise.all([storeGet(ctx, CAL_PREFS_KEY, null), storeGet(ctx, STREAK_RECORD_KEY, null), storeGet(ctx, "curriculum.progress", null)]);
     prefs = normalizePrefs(p);
-    doneDays = new Set(Array.isArray(streak?.doneDates) ? streak.doneDates.filter((x) => typeof x === "string") : []);
+    doneDays = studiedDays(streak, prog?.completed); // src/lib/learner.js: the streak's counted days plus every day a lesson was finished
     if (!alive) return;
     if (!loc()) settingsBox.setAttribute("open", "");
     renderMain();

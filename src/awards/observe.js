@@ -71,6 +71,21 @@ export function observeGames(store) {
     const plays = playsOf(raw);
     if (plays > 0) sessions.push({ key: game.key, title: game.title, plays, code: game.code, href: game.href });
   }
+  // Every other game: the shared ledger (games.scores.v1), the same record the Games Library and Progress count from. The page
+  // used to say "only these five games save a play count" long after every game did (28 Nov 2026).
+  const led = readKey(store, 'games.scores.v1', readErrors);
+  if (led && typeof led === 'object' && !Array.isArray(led)) {
+    const have = new Map(sessions.map((x) => [x.key, x]));
+    for (const [id, row] of Object.entries(led)) {
+      const plays = playsOf(row), key = `games.${id}.v1`;
+      if (plays < 1 || !/^[\w-]{1,40}$/.test(id)) continue;
+      const mine = have.get(key);
+      if (mine) { if (plays > mine.plays) mine.plays = plays; continue; }
+      const known = GAME_STORE_KEYS.find((x) => x.key === key);
+      const sess = { key, title: known?.title || id, plays, code: known?.code || 'none', href: known?.href || `#/${id}` };
+      sessions.push(sess); have.set(key, sess);
+    }
+  }
   return {
     sessions,
     anyPlay: sessions.length > 0,
@@ -227,7 +242,9 @@ export function observeStreak(store, now) {
     last: proj.last,
     doneDates: rec.doneDates,
     goalMinutes,
-    goalMet: proj.todaySeconds >= goalMinutes * 60,
+    // Measured study time only, the same seconds the header ring shows (src/lib/counts.js minutesToday). todaySeconds is raised to
+    // five minutes when a passed lesson completes the day, so it said "daily goal reached" beside a header still at 1 of 5 minutes.
+    goalMet: (proj.activeSeconds ?? proj.todaySeconds) >= goalMinutes * 60,
     readError,
   };
 }

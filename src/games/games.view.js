@@ -106,7 +106,8 @@ export function mount(root, ctx) {
   });
   const article = h('article', { class: 'card wf-games-hub' },
     h('h1', { id: 'view-title', tabindex: '-1' }, 'Hebrew Games ', heSpan('מִשְׂחָקִים')),
-    h('p', {}, `${hubSummary(items)} Completely new to Hebrew? Start at Level 1. Every level is open; you can play at your pace.`),
+    h('p', {}, `${hubSummary(items)} New to Hebrew? Begin with Level 1 and follow the levels below at your own pace.`),
+    ...sections,
     // D1: the one total, every section counted once (src/games/library.catalog.js via the counts module)
     h('p', { class: 'wf-lab-link gb-all-games' }, h('a', { class: 'btn', href: '#/game-library' }, 'Games Library'), ` All ${GAMES_ALL.total} games on this page in one list, each counted once: filter by skill, see what you have played and mastered, today's challenge and a tournament.`),
     h('p', { class: 'wf-lab-link' }, h('a', { class: 'btn', href: '#/lab' }, 'Brain Lab'), ' Three 45-second drills a day that get harder as you improve, with a score for each skill.'),
@@ -118,8 +119,7 @@ export function mount(root, ctx) {
     g3Section(), // lane g3
     g4Section(),
     g5Section(), // lane 5: holiday, Shabbat and prayer games
-    moreSection(), // lane games-books: builders, sprints, listening and two-player games
-    ...sections);
+    moreSection());
   root.replaceChildren(article);
   import('./library.view.js').then((m) => m.decorateHub(article, ctx)).catch(() => {}); // D4/D9: best and last score, state and practice link on each card
   // Card thumbnails from each game's own backdrop art, plus Rimon the mascot

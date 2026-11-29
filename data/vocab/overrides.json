@@ -399,6 +399,7 @@
   "vbd9a318d": {
    "rank": 99,
    "lemma": "שם",
+   "pointed": "שָׂם",
    "reason": "rare homograph sharing the spelling of שם (name, there, put)",
    "addTags": [
     "rare-sense"

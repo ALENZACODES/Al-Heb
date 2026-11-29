@@ -6,9 +6,9 @@
   "he": "א",
   "gematria": 1,
   "sound": {
-   "ipa": "ʔ",
+   "ipa": "ʔ or silent",
    "tradition": "israeli",
-   "en": "silent / a tiny glottal stop, like the pause in 'uh-oh'"
+   "en": "A brief catch between the parts of uh-oh, or no consonant."
   },
   "confusableWith": [],
   "print": {
@@ -559,7 +559,7 @@
   "sound": {
    "ipa": "b ~ v",
    "tradition": "israeli",
-   "en": "b with a dot (bet), v without (vet)"
+   "en": "With dagesh: b as in book. Without dagesh: v as in vine."
   },
   "confusableWith": [
    "kaf",
@@ -1151,7 +1151,7 @@
   "sound": {
    "ipa": "ɡ",
    "tradition": "israeli",
-   "en": "g as in go"
+   "en": "g as in go."
   },
   "confusableWith": [
    "nun"
@@ -1695,7 +1695,7 @@
   "sound": {
    "ipa": "d",
    "tradition": "israeli",
-   "en": "d as in door"
+   "en": "d as in day."
   },
   "confusableWith": [
    "resh",
@@ -2236,7 +2236,7 @@
   "sound": {
    "ipa": "h",
    "tradition": "israeli",
-   "en": "h as in hat"
+   "en": "h as in hat."
   },
   "confusableWith": [
    "chet",
@@ -2717,7 +2717,7 @@
   "sound": {
    "ipa": "v",
    "tradition": "israeli",
-   "en": "v as in van"
+   "en": "v as in vine."
   },
   "confusableWith": [
    "zayin",
@@ -2865,7 +2865,7 @@
   "sound": {
    "ipa": "z",
    "tradition": "israeli",
-   "en": "z as in zoo"
+   "en": "z as in zoo."
   },
   "confusableWith": [
    "vav",
@@ -3370,7 +3370,7 @@
   "sound": {
    "ipa": "χ",
    "tradition": "israeli",
-   "en": "throaty ch, like Bach"
+   "en": "A rough sound made near the uvula, like the end of Bach."
   },
   "confusableWith": [
    "he",
@@ -3947,7 +3947,7 @@
   "sound": {
    "ipa": "t",
    "tradition": "israeli",
-   "en": "t as in top"
+   "en": "t as in top."
   },
   "confusableWith": [],
   "print": {
@@ -4559,7 +4559,7 @@
   "sound": {
    "ipa": "j",
    "tradition": "israeli",
-   "en": "y as in yes"
+   "en": "y as in yes."
   },
   "confusableWith": [
    "vav",
@@ -4683,7 +4683,7 @@
   "sound": {
    "ipa": "k ~ χ",
    "tradition": "israeli",
-   "en": "k with a dot (kaf), throaty ch without (khaf)"
+   "en": "With dagesh: k as in key. Without dagesh: A rough sound made near the uvula, like the end of Bach."
   },
   "confusableWith": [
    "bet",
@@ -5266,7 +5266,7 @@
   "sound": {
    "ipa": "l",
    "tradition": "israeli",
-   "en": "l as in lamp"
+   "en": "l as in lip."
   },
   "confusableWith": [],
   "print": {
@@ -5663,7 +5663,7 @@
   "sound": {
    "ipa": "m",
    "tradition": "israeli",
-   "en": "m as in map"
+   "en": "m as in map."
   },
   "confusableWith": [],
   "print": {
@@ -6112,7 +6112,7 @@
   "sound": {
    "ipa": "n",
    "tradition": "israeli",
-   "en": "n as in net"
+   "en": "n as in net."
   },
   "confusableWith": [
    "gimel"
@@ -6478,7 +6478,7 @@
   "sound": {
    "ipa": "s",
    "tradition": "israeli",
-   "en": "s as in sun"
+   "en": "s as in sun."
   },
   "confusableWith": [
    "mem-final"
@@ -7295,9 +7295,9 @@
   "he": "ע",
   "gematria": 70,
   "sound": {
-   "ipa": "ʔ",
+   "ipa": "ʔ or silent",
    "tradition": "israeli",
-   "en": "silent in modern Israeli Hebrew (like aleph)"
+   "en": "A brief catch between the parts of uh-oh, or no consonant."
   },
   "confusableWith": [
    "tsadi"
@@ -7936,7 +7936,7 @@
   "sound": {
    "ipa": "p ~ f",
    "tradition": "israeli",
-   "en": "p with a dot (pe), f without (fe)"
+   "en": "With dagesh: p as in pen. Without dagesh: f as in fin."
   },
   "confusableWith": [
    "bet",
@@ -8852,7 +8852,7 @@
   "sound": {
    "ipa": "ts",
    "tradition": "israeli",
-   "en": "ts as in cats"
+   "en": "ts as at the end of cats, spoken together."
   },
   "confusableWith": [
    "ayin"
@@ -9603,7 +9603,7 @@
   "sound": {
    "ipa": "k",
    "tradition": "israeli",
-   "en": "k as in kite"
+   "en": "k as in key."
   },
   "confusableWith": [],
   "print": {
@@ -10055,9 +10055,9 @@
   "he": "ר",
   "gematria": 200,
   "sound": {
-   "ipa": "ʁ",
+   "ipa": "ʁ̞",
    "tradition": "israeli",
-   "en": "back-of-throat r, like French r"
+   "en": "Make a voiced r with the back of the tongue near the uvula."
   },
   "confusableWith": [
    "dalet",
@@ -10388,7 +10388,7 @@
   "sound": {
    "ipa": "ʃ",
    "tradition": "israeli",
-   "en": "sh as in ship (sin, dot on the left, is s)"
+   "en": "Right dot: sh as in ship. Left dot: s as in sun."
   },
   "confusableWith": [],
   "print": {
@@ -11341,7 +11341,7 @@
   "sound": {
    "ipa": "t",
    "tradition": "israeli",
-   "en": "t as in top"
+   "en": "With dagesh: t as in top. Without dagesh: t as in top."
   },
   "confusableWith": [
    "he",
@@ -11869,7 +11869,7 @@
   "sound": {
    "ipa": "k ~ χ",
    "tradition": "israeli",
-   "en": "same as kaf, only at the end of a word"
+   "en": "With dagesh: k as in key. Without dagesh: A rough sound made near the uvula, like the end of Bach."
   },
   "confusableWith": [
    "dalet",
@@ -12179,7 +12179,7 @@
   "sound": {
    "ipa": "m",
    "tradition": "israeli",
-   "en": "same as mem, only at the end of a word"
+   "en": "m as in map."
   },
   "confusableWith": [
    "samekh"
@@ -12861,7 +12861,7 @@
   "sound": {
    "ipa": "n",
    "tradition": "israeli",
-   "en": "same as nun, only at the end of a word"
+   "en": "n as in net."
   },
   "confusableWith": [
    "vav",
@@ -13012,7 +13012,7 @@
   "sound": {
    "ipa": "p ~ f",
    "tradition": "israeli",
-   "en": "same as pe, only at the end of a word"
+   "en": "With dagesh: p as in pen. Without dagesh: f as in fin."
   },
   "confusableWith": [
    "tsadi-final"
@@ -13678,7 +13678,7 @@
   "sound": {
    "ipa": "ts",
    "tradition": "israeli",
-   "en": "same as tsadi, only at the end of a word"
+   "en": "ts as at the end of cats, spoken together."
   },
   "confusableWith": [
    "pe-final"

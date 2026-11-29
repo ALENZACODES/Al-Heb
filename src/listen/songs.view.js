@@ -41,6 +41,11 @@ export const SONG_HEBREW = Object.freeze([
 
 const CSS = `
 .songs{max-inline-size:40rem;margin-inline:auto;display:grid;gap:1.25rem}
+.songs > h1::after{
+  content:"";display:block;margin-block-start:.6rem;inline-size:100%;
+  aspect-ratio:800/421;max-block-size:12rem;border-radius:.65rem;
+  background:#f7f3e8 url("assets/img/songs/balcony-musicians.webp") center 46%/cover no-repeat;
+}
 .songs article{display:grid;gap:.4rem;padding:.75rem 0;border-block-end:1px solid var(--line,#d7d0c4)}
 .songs .words{white-space:pre-line;margin:0}
 .songs .row{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
@@ -85,6 +90,7 @@ export function mount(root, ctx = {}) {
     h('p', {}, 'Songs made for Aleph, including modern arrangements of traditional public-domain melodies. Press play to listen; nothing starts by itself. If a lesson voice plays, the song pauses.'),
     status,
     ...songs,
+    h('p', {}, h('a', { href: 'docs/prayers/maoz-tzur.html' }, 'Read all six stanzas of Maoz Tzur in Hebrew, transliteration and English')),
     h('p', {}, h('a', { href: '#/games' }, 'Play a game with music'))));
   const unsub = player.subscribe((state) => {
     for (const [id, button] of buttons) {

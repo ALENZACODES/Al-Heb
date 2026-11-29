@@ -6,10 +6,10 @@ import { HELD_DEVICE, HELD_NONE } from './audio-access.js';
 import { HELD_PAGE } from '../books/book.view.js';
 
 export const HELD_URL = 'data/audio/held-recordings.json';
-export const HELD_INTRO = 'Some recordings are held for review: checks that listen for the words found mistakes in them, and no person has listened to them yet. Nothing is deleted. This list says what is held, why, and what you hear instead.';
+export const HELD_INTRO = 'These clips are held for review. Automated checks flagged possible word errors, and the clips are awaiting a human listener. Here is what you can hear while they are held.';
 export const HELD_WHY = 'Why: each failed at least 2 of 3 independent checks of the words it says.';
 export const HELD_INSTEAD = `What plays instead: where one of these would play, the screen says "${HELD_DEVICE}." If your device has no Hebrew voice it says "${HELD_NONE}." Brain Lab shows the written sound instead.`;
-export const NEWER_WHY = 'A newer recording was made for each of these prayer lines and did not pass the same checks, so the earlier recording still plays. None of them goes silent.';
+export const NEWER_WHY = 'For each prayer line below, the newer clip failed the word checks. The earlier clip still plays.';
 
 const and = (xs) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`);
 const plural = (n, one, many = one + 's') => `${n} ${n === 1 ? one : many}`;
@@ -19,7 +19,7 @@ const KIND_TITLE = { syllable: 'Syllables', word: 'Words', phrase: 'Phrases' };
 export function heldNodes(h, list) {
   const held = list?.held || [], newer = list?.newerHeld || [], books = list?.bookPages || [];
   const out = [h('p', {}, HELD_INTRO)];
-  out.push(h('h3', {}, `Held for review: ${plural(held.length, 'recording')}`), h('p', {}, HELD_WHY), h('p', {}, HELD_INSTEAD));
+  out.push(h('h3', {}, `Held for review: ${plural(held.length, 'clip')}`), h('p', {}, HELD_WHY), h('p', {}, HELD_INSTEAD));
   const kinds = [...new Set(held.map((x) => x.kind))];
   for (const k of kinds) {
     const items = held.filter((x) => x.kind === k);
@@ -29,7 +29,7 @@ export function heldNodes(h, list) {
         x.he ? h('span', { lang: 'he', dir: 'rtl', class: 'he' }, x.he) : null, x.he ? ' ' : null, x.en ? `${String(x.en).replace(/\bAlef\b/g, 'Aleph')}, ` : '', `${x.voiceName}'s voice`)))));
   }
   if (newer.length) {
-    out.push(h('h3', {}, `Newer takes held back: ${plural(list.counts?.newerHeld ?? newer.length, 'prayer recording')}`), h('p', {}, NEWER_WHY),
+    out.push(h('h3', {}, `Newer takes held back: ${plural(list.counts?.newerHeld ?? newer.length, 'prayer clip')}`), h('p', {}, NEWER_WHY),
       h('details', { class: 'held-group', 'data-held-kind': 'newer' }, h('summary', {}, `The prayers (${newer.length})`),
         h('ul', {}, ...newer.map((x) => h('li', { 'data-held-id': x.id }, `${x.title}, ${x.part}: ${and(x.voices)}`)))));
   }
@@ -50,6 +50,6 @@ export async function fillHeld(section, h, { fetchFn = globalThis.fetch } = {}) 
     const list = await r.json();
     section.replaceChildren(...[heading, ...heldNodes(h, list)].filter(Boolean));
   } catch {
-    section.replaceChildren(...[heading, h('p', { role: 'status' }, 'The list of held recordings did not load. Open About again while online to see it.')].filter(Boolean));
+    section.replaceChildren(...[heading, h('p', { role: 'status' }, 'Open About again while online to load the list of held clips.')].filter(Boolean));
   }
 }

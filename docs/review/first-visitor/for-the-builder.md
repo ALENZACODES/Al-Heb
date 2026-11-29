@@ -1,0 +1,18 @@
+# FOR THE BUILDER
+
+1. In the Letter Atlas, Sounds, memory cards, contrast drills and reading aids, resolve the selected letter, vowel or contextual variant directly against `data/pronunciation/reading-table.json`. Keep the full IPA diacritics and both alternatives, including Israeli resh [ʁ̞] and ayin [ʔ] or silence. The current Atlas strips diacritics in `firstSymbol`, overrides the soft kaf tile, and can show its mnemonic sound before the selected reading.
+2. In `src/pronunciation/transliterate.js` and consumers, reconcile the existing default Sephardi spelling and dialect flags with the reference profile, and keep liturgical word-level exceptions explicit. Three dialect profiles appear in the reference.
+3. In the Browse and Review cards in `src/vocab/vocab.view.js`, join the keyed `data/vocab/learner-examples-500.json` fields by existing dictionary ID. Show the example's Hebrew, transliteration, English and source, the marked Israeli headword reading for Israeli, and its host-word example for attached prefixes. Preserve tradition-specific display and the existing book/dialogue examples.
+4. In `src/shell/play-state.js` and `src/audiolab/nowbar.js`, replace `Playing: {control text}` with `Playing: {line} · {reading} reading · {actual named voice}`, using `Man (Ari)` or `Woman (Noa)` from the active file. For a device reading use `Playing: {line} · device Hebrew voice`. Preserve the existing real playback-event trigger.
+5. In `src/books/book.view.js`, replace `Playing: Listen (Ari).` / `Playing: Listen (Noa).` with `Playing: page {n} · Israeli reading · Man (Ari)` / `Playing: page {n} · Israeli reading · Woman (Noa)` when that is the file actually selected.
+6. In `src/service/service.view.js`, `src/service/shabbat.view.js` and `src/corpus/read.view.js`, replace the file-backed `Play line {n}` / `Play line` label with `Play line {n} · {reading} reading · {actual named voice}` / `Play line · {reading} reading · {actual named voice}`. For device-only playback name the device Hebrew voice. Obtain the resolved file or fallback before naming the voice.
+7. In `src/shell/audio-labels.js`, replace the fallback fragment `{fileName} voice; {tradition} reading shown in English letters` with `Israeli voice · {tradition} reading shown · {actual named voice}` for a verified Israeli file. For `{tradition} pronunciation, computer voice`, retain the unknown speaker as `{tradition} reading · computer voice`. Thread provenance through callers so that the full caption names the source and reader only once.
+8. Use the 12 rows in `duplicate-lines.csv` to reference their verified existing clip IDs in the lacking practical units, subject to voice, address and hold checks. AUDIO — NOT YOUR LANE beyond mapping.
+9. When an opening-count export is available, use its date range and prayer identifiers to run the completeness check on the actual 20 highest counts. The 20 editions checked here are listed by name.
+10. Refresh the existing offline content manifest using the project's established release process, then verify the new static readers, workbook downloads, new art and held-page labels on the deployed review build.
+
+11. In the full Games Library, order the default unfiltered list by its existing difficulty ladder while preserving skill filters, daily challenges and progress.
+
+12. Update the copy assertions in `tests/craft1112.held.test.js` (held clips and loading failure) and `tests/audio.labels.test.js` (named reader, reading and fallback), then run the release suite. Their current expectations still quote the retired wording.
+
+All Rights Reserved © 2026 John Khan.

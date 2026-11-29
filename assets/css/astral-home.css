@@ -124,8 +124,8 @@
   position: absolute; inset: 0; pointer-events: none;
   /* Preserve the original sky and olive-harvest materials. */
   background: linear-gradient(180deg,
-    rgba(31,58,95,.27) 0%, rgba(31,58,95,.07) 34%,
-    rgba(31,58,95,.03) 70%, rgba(43,43,43,.21) 100%);
+    rgba(30,70,52,.27) 0%, rgba(30,70,52,.07) 34%,
+    rgba(30,70,52,.03) 70%, rgba(43,43,43,.21) 100%);
 }
 .astral-harvest-halo {
   position: absolute; inset: 0; pointer-events: none; opacity: .62;
@@ -261,40 +261,16 @@
 }
 .show-portal-art {
   display: block; position: relative; aspect-ratio: 4/3; width: 100%;
-  background-image: linear-gradient(180deg,
-    rgba(31,58,95,.05) 30%,rgba(31,58,95,.20) 70%,rgba(31,58,95,.65) 100%),
-    url("../img/gen/HERO_home_heaven.1536x1024.webp");
+  background-color: #F6F1E7;
+  background-position: center;
   background-repeat: no-repeat;
-  background-size: cover, 220% auto;
+  background-size: cover;
 }
-.show-portal--clay .show-portal-art { background-position: center, 0% 70%; }
-.show-portal--wood .show-portal-art { background-position: center, 36% 25%; }
-.show-portal--harvest .show-portal-art { background-position: center, 67% 95%; }
-.show-portal--sky .show-portal-art { background-position: center, 100% 35%; }
-.show-portal--scroll .show-portal-art { background-position: center, 50% 8%; }
-/* Dedicated, text-free historical-artifact photography instead of repeated scenery. */
-.show-portal--clay .show-portal-art {
-  background-image: linear-gradient(180deg,rgba(31,58,95,.02) 28%,rgba(31,58,95,.22) 67%,rgba(31,58,95,.53) 100%),
-    url("../img/gen/PORTAL_words_clay.webp");
-  background-position: center, center;
-  background-size: cover, cover;
-}
-.show-portal--harvest .show-portal-art {
-  background-image: linear-gradient(180deg,rgba(31,58,95,.02) 28%,rgba(31,58,95,.24) 70%,rgba(31,58,95,.57) 100%),
-    url("../img/gen/PORTAL_games_shofar.webp");
-  background-position: center, center;
-  background-size: cover, cover;
-}
-/* The other three doorways crop the olive-harvest picture: the trunk, the carved menorah with its lamp, and Jerusalem at sunset.
-   (They used to crop the dark home hero, which left the cards blank.) */
-.show-portal--wood .show-portal-art, .show-portal--sky .show-portal-art, .show-portal--scroll .show-portal-art {
-  background-image: linear-gradient(180deg,rgba(31,58,95,.02) 28%,rgba(31,58,95,.22) 68%,rgba(31,58,95,.55) 100%),
-    url("../img/gen/HERO_olive_harvest_astral.900.webp");
-  background-size: cover, 230% auto;
-}
-.show-portal--wood .show-portal-art { background-position: center, 46% 12%; }
-.show-portal--sky .show-portal-art { background-position: center, 0% 62%; }
-.show-portal--scroll .show-portal-art { background-position: center, 100% 42%; }
+.show-portal--scroll .show-portal-art { background-image: url("../img/doorways/letters.webp"); }
+.show-portal--clay .show-portal-art { background-image: url("../img/doorways/words.webp"); }
+.show-portal--wood .show-portal-art { background-image: url("../img/doorways/books.webp"); }
+.show-portal--harvest .show-portal-art { background-image: url("../img/doorways/games.webp"); }
+.show-portal--sky .show-portal-art { background-image: url("../img/doorways/prayers.webp"); }
 .show-portal-copy {
   display: flex; flex: 1; flex-direction: column; gap: .38rem;
   padding: .8rem .8rem 1rem;
@@ -369,11 +345,6 @@
   .show-portal-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
 }
 @media (max-width: 600px) {
-  .show-portal-art {
-    background-image: linear-gradient(180deg,
-      rgba(31,58,95,.05) 30%,rgba(31,58,95,.2) 70%,rgba(31,58,95,.65)),
-      url("../img/gen/HERO_home_heaven.1024x1536.webp");
-  }
   .show-portal-grid { gap: .6rem; }
   .show-portal-copy { padding: .72rem; }
   .show-portal-note { font-size: .8rem; }

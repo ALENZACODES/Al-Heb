@@ -6,7 +6,7 @@
 // says "Playing" only after a playing event. That behavior is the unmerged contract
 // in PR #20, commit 8f37d4ba, file docs/audio/PLAYBACK-CONTRACT.md, on
 // the games-enrich-2026-11-06 branch. This screen does not set playbackRate itself.
-import { fileLabel, traditionCaption } from '../shell/audio-labels.js';
+import { fileLabel } from '../shell/audio-labels.js';
 import { playbackTradition, isAccentClip, isPlayableOwnClip, noOwnFile } from '../audio/player.js';
 import { t } from '../shell/i18n.js';
 
@@ -124,13 +124,13 @@ export function traditionLabel(tradition) {
  */
 export function clipCaption(clip) {
   if (!clip) return '';
-  const trad = clip.setting && clip.setting !== clip.tradition ? traditionCaption(clip.setting, clip.tradition) : traditionLabel(clip.tradition);
-  const who = [trad, voiceLabel(clip.voice)].filter(Boolean).join(', ');
+  const trad = traditionLabel(clip.setting || clip.tradition);
+  const who = [trad && `${trad} reading shown`, voiceLabel(clip.voice)].filter(Boolean).join(' · ');
   if (clip.status === 'tts' && clip.tradition !== 'israeli') {
-    return `${who}.`;
+    return `${fileLabel(clip.status, clip.tradition, clip.source)} · ${who}`;
   }
   const shared = fileLabel(clip.status, clip.tradition, clip.source);
-  return who ? `${shared} (${who}).` : shared;
+  return who ? `${shared} · ${who}` : shared;
 }
 
 export function unavailableLine(voice, tradition) {

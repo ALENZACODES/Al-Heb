@@ -1,0 +1,6021 @@
+{
+  "reading": "Israeli",
+  "stressKey": "Capitals mark the stressed syllable. Lowercase attached prefixes have no independent stress. Sentence spellings show connected reading.",
+  "entries": {
+    "v279bb5ac": {
+      "frequencyRank": 1,
+      "headword": "אֵת",
+      "transliteration": "ET",
+      "stress": "lexical",
+      "example": {
+        "he": "הַיֶּלֶד רָאָה אֶת הַיָּם.",
+        "transliteration": "ha-yeled raa et ha-yam.",
+        "english": "The boy saw the sea."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v32e7afd6": {
+      "frequencyRank": 2,
+      "headword": "לְ־",
+      "transliteration": "le",
+      "stress": "attached",
+      "example": {
+        "he": "הוּא נָתַן סֵפֶר לְדָנָה.",
+        "transliteration": "hu natan sefer le-DA-na.",
+        "english": "He gave Dana a book."
+      },
+      "source": "Original example written for ALEF",
+      "note": "An attached prefix takes its stress from the host word."
+    },
+    "vd21f2c8a": {
+      "frequencyRank": 3,
+      "headword": "זֶה",
+      "transliteration": "ZE",
+      "stress": "lexical",
+      "example": {
+        "he": "זֶה הַשָּׁבוּעַ הָרִאשׁוֹן שֶׁלָּהּ.",
+        "transliteration": "Zeh ha-shavu'a ha-rishon shelah.",
+        "english": "It is her first week."
+      },
+      "source": "book50:3"
+    },
+    "vddc86cbe": {
+      "frequencyRank": 4,
+      "headword": "לֹא",
+      "transliteration": "LO",
+      "stress": "lexical",
+      "example": {
+        "he": "\"סְלִיחָה, הַמַּחְשֵׁב לֹא עוֹבֵד.\"",
+        "transliteration": "\"Slichah, ha-machshev lo oved.\"",
+        "english": "\"Sorry, the computer isn't working.\""
+      },
+      "source": "book22:11"
+    },
+    "vaa2ad51d": {
+      "frequencyRank": 5,
+      "headword": "הֹוֶה",
+      "transliteration": "ho-VE",
+      "stress": "lexical",
+      "example": {
+        "he": "וְהוּא הָיָה וְהוּא הֹוֶה וְהוּא יִהְיֶה בְּתִפְאָרָה.",
+        "transliteration": "Ve-hu haya ve-hu hove ve-hu yihye be-tifara.",
+        "english": "He was, He is, and He will be in glory."
+      },
+      "source": "adon-olam-1 • time-forms line (normalised spelling)",
+      "note": "Literary and liturgical usage. Everyday Hebrew normally omits a present-tense copula."
+    },
+    "v17678fed": {
+      "frequencyRank": 6,
+      "headword": "אֲנִי",
+      "transliteration": "a-NI",
+      "stress": "lexical",
+      "example": {
+        "he": "אֲנִי יוֹשֵׁב בַּסָּלוֹן וְקוֹרֵא.",
+        "transliteration": "Ani yoshev ba-salon ve-koreh.",
+        "english": "I sit in the living room and read."
+      },
+      "source": "book5:9"
+    },
+    "v2ed1bdc1": {
+      "frequencyRank": 7,
+      "headword": "הָיָה",
+      "transliteration": "ha-YA",
+      "stress": "lexical",
+      "example": {
+        "he": "וְהוּא הָיָה וְהוּא הֹוֶה וְהוּא יִהְיֶה בְּתִפְאָרָה.",
+        "transliteration": "ve-hu haya ve-hu hove ve-hu yihye be-tifara.",
+        "english": "He was, He is, and He will be in glory."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vf4b7a96c": {
+      "frequencyRank": 8,
+      "headword": "אֲשֶׁר",
+      "transliteration": "a-SHER",
+      "stress": "lexical",
+      "example": {
+        "he": "זֶה הָאִישׁ אֲשֶׁר בָּנָה אֶת הַבַּיִת.",
+        "transliteration": "ze ha-ish asher bana et ha-bayit.",
+        "english": "This is the man who built the house."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v5194f3d5": {
+      "frequencyRank": 9,
+      "headword": "מָה",
+      "transliteration": "MA",
+      "stress": "lexical",
+      "example": {
+        "he": "\"אִמָּא, מָה אַתְּ אוֹמֶרֶת?\"",
+        "transliteration": "\"Ima, mah at omeret?\"",
+        "english": "\"Mom, what do you say?\""
+      },
+      "source": "book9:9"
+    },
+    "vd51f3086": {
+      "frequencyRank": 10,
+      "headword": "עַל",
+      "transliteration": "AL",
+      "stress": "lexical",
+      "example": {
+        "he": "הַלְּבָנָה מְאִירָה עַל הַבַּיִת.",
+        "transliteration": "Ha-levana mairah al ha-bayit.",
+        "english": "The moon shines upon the house."
+      },
+      "source": "book4:4"
+    },
+    "vd232f2bc": {
+      "frequencyRank": 11,
+      "headword": "הוּא",
+      "transliteration": "HU",
+      "stress": "lexical",
+      "example": {
+        "he": "\"הָאוֹטוֹבּוּס מְאַחֵר,\" הוּא אוֹמֵר.",
+        "transliteration": "\"Ha-otobus me'acher,\" hu omer.",
+        "english": "\"The bus is late,\" he says."
+      },
+      "source": "book11:6"
+    },
+    "vb499fc2c": {
+      "frequencyRank": 12,
+      "headword": "בֵּן",
+      "transliteration": "BEN",
+      "stress": "lexical",
+      "example": {
+        "he": "הַבֵּן שֶׁלּוֹ לֹא רוֹצֶה אֶת הַמַּאֲפִיָּה.",
+        "transliteration": "Ha-ben shelo lo rotzeh et ha-ma'afiyah.",
+        "english": "His son does not want the bakery."
+      },
+      "source": "book53:4"
+    },
+    "vcae66f69": {
+      "frequencyRank": 13,
+      "headword": "שֶׁל",
+      "transliteration": "SHEL",
+      "stress": "lexical",
+      "example": {
+        "he": "הַדִּירָה שֶׁל רוֹנִי קְטַנָּה.",
+        "transliteration": "Ha-dirah shel Roni ktanah.",
+        "english": "Roni's apartment is small."
+      },
+      "source": "book18:2"
+    },
+    "v60dee0ed": {
+      "frequencyRank": 14,
+      "headword": "אָמַר",
+      "transliteration": "a-MAR",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא אָמַר \"שָׁלוֹם\" לַכֹּל.",
+        "transliteration": "Hu amar \"shalom\" la-kol.",
+        "english": "He said \"shalom\" to everything."
+      },
+      "source": "book62:3"
+    },
+    "ve36e71c4": {
+      "frequencyRank": 15,
+      "headword": "כֵּן",
+      "transliteration": "KEN",
+      "stress": "lexical",
+      "example": {
+        "he": "כֵּן, זֶה הַסֵּפֶר שֶׁלִּי.",
+        "transliteration": "Ken, ze ha-sefer sheli.",
+        "english": "Yes, this is my book."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vd608df0d": {
+      "frequencyRank": 16,
+      "headword": "עָשָׂה",
+      "transliteration": "a-SA",
+      "stress": "lexical",
+      "example": {
+        "he": "אָבִי עָשָׂה שֻׁלְחָן מֵעֵץ.",
+        "transliteration": "avi asa shulkhan me-ets.",
+        "english": "My father made a table out of wood."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vf4f042e6": {
+      "frequencyRank": 17,
+      "headword": "יָכֹל",
+      "transliteration": "ya-KHOL",
+      "stress": "lexical",
+      "example": {
+        "he": "אֲנִי יָכֹל לִקְרֹא.",
+        "transliteration": "ani yakhol likro.",
+        "english": "I can read."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v620a2741": {
+      "frequencyRank": 18,
+      "headword": "כָּל",
+      "transliteration": "KOL",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא שׂוֹחֶה כָּל יוֹם.",
+        "transliteration": "Hu socheh kol yom.",
+        "english": "He swims every day."
+      },
+      "source": "book23:4"
+    },
+    "v07eb242e": {
+      "frequencyRank": 19,
+      "headword": "אֶל",
+      "transliteration": "EL",
+      "stress": "lexical",
+      "example": {
+        "he": "הַנַּעַר הָלַךְ אֶל הַיָּם.",
+        "transliteration": "ha-na'ar halakh el ha-yam.",
+        "english": "The young man walked toward the sea."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v1893dd32": {
+      "frequencyRank": 20,
+      "headword": "יָדַע",
+      "transliteration": "ya-DA",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא לֹא יָדַע מִלָּה.",
+        "transliteration": "Hu lo yada milah.",
+        "english": "He didn't know a word."
+      },
+      "source": "book62:2"
+    },
+    "v71d9b057": {
+      "frequencyRank": 21,
+      "headword": "רָאָה",
+      "transliteration": "ra-A",
+      "stress": "lexical",
+      "example": {
+        "he": "הַיֶּלֶד רָאָה אֶת הַיָּם.",
+        "transliteration": "ha-yeled raa et ha-yam.",
+        "english": "The boy saw the sea."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v8c35858a": {
+      "frequencyRank": 22,
+      "headword": "כִּי",
+      "transliteration": "KI",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא נִשְׁאַר כִּי יָרַד גֶּשֶׁם.",
+        "transliteration": "hu nish'ar ki yarad geshem.",
+        "english": "He stayed because it rained."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v3bc64373": {
+      "frequencyRank": 23,
+      "headword": "יֵשׁ",
+      "transliteration": "YESH",
+      "stress": "lexical",
+      "example": {
+        "he": "יֵשׁ פּוֹ תַּפּוּחַ אָדֹם.",
+        "transliteration": "Yesh po tapuach adom.",
+        "english": "There is a red apple here."
+      },
+      "source": "book3:2"
+    },
+    "v164a2595": {
+      "frequencyRank": 24,
+      "headword": "רָצָה",
+      "transliteration": "ra-TSA",
+      "stress": "lexical",
+      "example": {
+        "he": "דָּן רָצָה לִנְסֹעַ אוֹ לָלֶכֶת.",
+        "transliteration": "Dan ratsa linsoa o lalekhet.",
+        "english": "Dan wanted to travel by vehicle or go on foot."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v6a05938a": {
+      "frequencyRank": 25,
+      "headword": "אִם",
+      "transliteration": "IM",
+      "stress": "lexical",
+      "example": {
+        "he": "אִם יֵשׁ שֶׁמֶשׁ אֲנַחְנוּ יוֹצְאִים.",
+        "transliteration": "im yesh shemesh anakhnu yots'im.",
+        "english": "If it is sunny, we go out."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vb985a686": {
+      "frequencyRank": 26,
+      "headword": "בְּ־",
+      "transliteration": "be",
+      "stress": "attached",
+      "example": {
+        "he": "אֲנִי גָּר בְּחֵיפָה.",
+        "transliteration": "ani gar be-KHEI-fa.",
+        "english": "I live in Haifa."
+      },
+      "source": "Original example written for ALEF",
+      "note": "An attached prefix takes its stress from the host word."
+    },
+    "vad2b3c85": {
+      "frequencyRank": 27,
+      "headword": "אָז",
+      "transliteration": "AZ",
+      "stress": "lexical",
+      "example": {
+        "he": "קֹדֶם נֵשֵׁב וְאָז נֹאכַל.",
+        "transliteration": "kodem neshev ve-az nokhal.",
+        "english": "First we will sit down and then we will eat."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v11eca607": {
+      "frequencyRank": 28,
+      "headword": "אֶרֶץ",
+      "transliteration": "E-rets",
+      "stress": "lexical",
+      "example": {
+        "he": "זֹאת אֶרֶץ קְטַנָּה.",
+        "transliteration": "zot erets ktana.",
+        "english": "This is a small country."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v92efee6f": {
+      "frequencyRank": 29,
+      "headword": "אֲנַחְנוּ",
+      "transliteration": "a-NAKH-nu",
+      "stress": "lexical",
+      "example": {
+        "he": "אִם יֵשׁ שֶׁמֶשׁ אֲנַחְנוּ יוֹצְאִים.",
+        "transliteration": "im yesh shemesh anakhnu yots'im.",
+        "english": "If it is sunny, we go out."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vef77a8f6": {
+      "frequencyRank": 30,
+      "headword": "טוֹב",
+      "transliteration": "TOV",
+      "stress": "lexical",
+      "example": {
+        "he": "בֹּקֶר טוֹב, עֵץ שֶׁלִּי.",
+        "transliteration": "Boker tov, etz sheli.",
+        "english": "Good morning, my tree."
+      },
+      "source": "book2:4"
+    },
+    "v4b1f7879": {
+      "frequencyRank": 31,
+      "headword": "יוֹם",
+      "transliteration": "YOM",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא שׂוֹחֶה כָּל יוֹם.",
+        "transliteration": "Hu sokhe kol yom.",
+        "english": "He swims every day."
+      },
+      "source": "book23:4"
+    },
+    "vada97c79": {
+      "frequencyRank": 32,
+      "headword": "צָרִיךְ",
+      "transliteration": "tsa-RIKH",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא צָרִיךְ לָנוּחַ.",
+        "transliteration": "hu tsarikh lanuakh.",
+        "english": "He needs to rest."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v8ff23ccd": {
+      "frequencyRank": 33,
+      "headword": "הֵם",
+      "transliteration": "HEM",
+      "stress": "lexical",
+      "example": {
+        "he": "הֵם רוֹאִים אֶת הַשֶּׁמֶשׁ.",
+        "transliteration": "Hem ro’im et ha-shemesh.",
+        "english": "They see the sun."
+      },
+      "source": "book20:11 • English tightened"
+    },
+    "v74f8107b": {
+      "frequencyRank": 34,
+      "headword": "חָשַׁב",
+      "transliteration": "kha-SHAV",
+      "stress": "lexical",
+      "example": {
+        "he": "דָּן חָשַׁב עַל הַבְּעָיָה.",
+        "transliteration": "Dan khashav al ha-be'aya.",
+        "english": "Dan thought about the problem."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v0a377305": {
+      "frequencyRank": 35,
+      "headword": "בַּיִת",
+      "transliteration": "BA-yit",
+      "stress": "lexical",
+      "example": {
+        "he": "הַלְּבָנָה מְאִירָה עַל הַבַּיִת.",
+        "transliteration": "Ha-levana mairah al ha-bayit.",
+        "english": "The moon shines upon the house."
+      },
+      "source": "book4:4"
+    },
+    "va024982b": {
+      "frequencyRank": 36,
+      "headword": "הָלַךְ",
+      "transliteration": "ha-LAKH",
+      "stress": "lexical",
+      "example": {
+        "he": "הַנַּעַר הָלַךְ אֶל הַיָּם.",
+        "transliteration": "ha-na'ar halakh el ha-yam.",
+        "english": "The young man walked toward the sea."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v3b4c37d4": {
+      "frequencyRank": 37,
+      "headword": "כָּאן",
+      "transliteration": "KAN",
+      "stress": "lexical",
+      "example": {
+        "he": "אֲנִי כָּאן רַק הַיּוֹם.",
+        "transliteration": "ani kan rak ha-yom.",
+        "english": "I am here only today."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vfb675ce5": {
+      "frequencyRank": 38,
+      "headword": "הִיא",
+      "transliteration": "HI",
+      "stress": "lexical",
+      "example": {
+        "he": "הִיא יוֹשֶׁבֶת לְיַד הַחַלּוֹן.",
+        "transliteration": "Hi yoshevet le-yad ha-chalon.",
+        "english": "She sits by the window."
+      },
+      "source": "book17:10"
+    },
+    "va5110a5b": {
+      "frequencyRank": 39,
+      "headword": "יָם",
+      "transliteration": "YAM",
+      "stress": "lexical",
+      "example": {
+        "he": "הַיָּם שָׁקֵט הַיּוֹם.",
+        "transliteration": "Ha-yam shaket ha-yom.",
+        "english": "The sea is calm today."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v78a4fd6e": {
+      "frequencyRank": 40,
+      "headword": "רַק",
+      "transliteration": "RAK",
+      "stress": "lexical",
+      "example": {
+        "he": "אֲנִי כָּאן רַק הַיּוֹם.",
+        "transliteration": "ani kan rak ha-yom.",
+        "english": "I am here only today."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "ve7006170": {
+      "frequencyRank": 41,
+      "headword": "אֶחָד",
+      "transliteration": "e-KHAD",
+      "stress": "lexical",
+      "example": {
+        "he": "יוֹם אֶחָד הַקָּפֶה סָגוּר.",
+        "transliteration": "Yom echad ha-kafeh sagur.",
+        "english": "One day the café is closed."
+      },
+      "source": "book44:7"
+    },
+    "vacd2fb7e": {
+      "frequencyRank": 42,
+      "headword": "נָתַן",
+      "transliteration": "na-TAN",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא נָתַן סֵפֶר לְדָנָה.",
+        "transliteration": "hu natan sefer le-Dana.",
+        "english": "He gave Dana a book."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v3318c300": {
+      "frequencyRank": 44,
+      "headword": "שֶׂה",
+      "transliteration": "SE",
+      "stress": "lexical",
+      "example": {
+        "he": "יֵשׁ שֶׂה קָטָן בַּשָּׂדֶה.",
+        "transliteration": "yesh se katan ba-sade.",
+        "english": "There is a small lamb in the field."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v19c06ae3": {
+      "frequencyRank": 45,
+      "headword": "בָּא",
+      "transliteration": "BA",
+      "stress": "lexical",
+      "example": {
+        "he": "יוֹסִי בָּא בַּפַּעַם הָרִאשׁוֹנָה.",
+        "transliteration": "Yossi ba ba-pa'am ha-rishonah.",
+        "english": "Yossi comes for the first time."
+      },
+      "source": "book30:2"
+    },
+    "v34051491": {
+      "frequencyRank": 46,
+      "headword": "יוֹתֵר",
+      "transliteration": "yo-TER",
+      "stress": "lexical",
+      "example": {
+        "he": "אֲנִי רוֹצֶה יוֹתֵר זְמַן.",
+        "transliteration": "ani rotse yoter zman.",
+        "english": "I want more time."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v22b596b2": {
+      "frequencyRank": 47,
+      "headword": "דָּבָר",
+      "transliteration": "da-VAR",
+      "stress": "lexical",
+      "example": {
+        "he": "יֵשׁ לִי דָּבָר חָשׁוּב לוֹמַר.",
+        "transliteration": "yesh li davar khashuv lomar.",
+        "english": "I have something important to say."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "ve5fcfb70": {
+      "frequencyRank": 48,
+      "headword": "אוֹ",
+      "transliteration": "O",
+      "stress": "lexical",
+      "example": {
+        "he": "דָּן רָצָה לִנְסֹעַ אוֹ לָלֶכֶת.",
+        "transliteration": "Dan ratsa linsoa o lalekhet.",
+        "english": "Dan wanted to travel by vehicle or go on foot."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v3e03f25c": {
+      "frequencyRank": 49,
+      "headword": "יָד",
+      "transliteration": "YAD",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא הֵרִים יָד.",
+        "transliteration": "hu herim yad.",
+        "english": "He raised a hand."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v67b1e365": {
+      "frequencyRank": 50,
+      "headword": "אֵין",
+      "transliteration": "EYN",
+      "stress": "lexical",
+      "example": {
+        "he": "אֵין לִי זְמַן.",
+        "transliteration": "Ein li zman.",
+        "english": "I don't have time."
+      },
+      "source": "book13:5"
+    },
+    "v730818e7": {
+      "frequencyRank": 51,
+      "headword": "סִדֵּר",
+      "transliteration": "si-DER",
+      "stress": "lexical",
+      "example": {
+        "he": "אַבָּא סִדֵּר אֶת הַמִּטְבָּח.",
+        "transliteration": "aba sider et ha-mitbakh.",
+        "english": "Dad tidied the kitchen."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v52c63945": {
+      "frequencyRank": 52,
+      "headword": "כְּמוֹ",
+      "transliteration": "ke-MO",
+      "stress": "lexical",
+      "example": {
+        "he": "בֶּרְלִין מְרִיחָה כְּמוֹ בְּאֵר שֶׁבַע.",
+        "transliteration": "Berlin merichah kmo Be'er Sheva.",
+        "english": "Berlin smells like Be'er Sheva."
+      },
+      "source": "book54:12"
+    },
+    "v75c844b9": {
+      "frequencyRank": 53,
+      "headword": "אִישׁ",
+      "transliteration": "ISH",
+      "stress": "lexical",
+      "example": {
+        "he": "אִישׁ זָקֵן לֹא יָשֵׁן.",
+        "transliteration": "Ish zaken lo yashen.",
+        "english": "An old man can't sleep."
+      },
+      "source": "book34:7"
+    },
+    "v994abac9": {
+      "frequencyRank": 54,
+      "headword": "עַכְשָׁו",
+      "transliteration": "akh-SHAV",
+      "stress": "lexical",
+      "example": {
+        "he": "עַכְשָׁו כֻּלָּם עַל הַגַּג.",
+        "transliteration": "Achshav kulam al ha-gag.",
+        "english": "Now everyone is on the roof."
+      },
+      "source": "book35:10"
+    },
+    "v20f42f14": {
+      "frequencyRank": 55,
+      "headword": "זֹאת",
+      "transliteration": "ZOT",
+      "stress": "lexical",
+      "example": {
+        "he": "זֹאת אִשָּׁה שֶׁאֲנִי מַכִּירָה.",
+        "transliteration": "Zot isha she-ani makira.",
+        "english": "This is a woman I know."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vba8f5e67": {
+      "frequencyRank": 56,
+      "headword": "אִשָּׁה",
+      "transliteration": "i-SHA",
+      "stress": "lexical",
+      "example": {
+        "he": "זֹאת אִשָּׁה שֶׁאֲנִי מַכִּירָה.",
+        "transliteration": "Zot isha she-ani makira.",
+        "english": "This is a woman I know."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v959d6d65": {
+      "frequencyRank": 57,
+      "headword": "עַד",
+      "transliteration": "AD",
+      "stress": "lexical",
+      "example": {
+        "he": "הַחֲנוּת פְּתוּחָה עַד שֵׁשׁ.",
+        "transliteration": "ha-khanut ptukha ad shesh.",
+        "english": "The shop is open until six."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v56d52420": {
+      "frequencyRank": 58,
+      "headword": "כָּךְ",
+      "transliteration": "KAKH",
+      "stress": "lexical",
+      "example": {
+        "he": "כָּךְ זֶה עוֹבֵד.",
+        "transliteration": "kakh ze oved.",
+        "english": "This is how it works."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v351b7692": {
+      "frequencyRank": 59,
+      "headword": "קָרָה",
+      "transliteration": "ka-RA",
+      "stress": "lexical",
+      "example": {
+        "he": "מָה קָרָה עַכְשָׁו?",
+        "transliteration": "ma kara akhshav?",
+        "english": "What happened just now?"
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v519b7c89": {
+      "frequencyRank": 60,
+      "headword": "אֱלוֹהַּ",
+      "transliteration": "e-LO-ah",
+      "stress": "lexical",
+      "example": {
+        "he": "בַּשִּׁיר הַמְּשׁוֹרֵר פּוֹנֶה אֶל אֱלוֹהַּ.",
+        "transliteration": "ba-shir ha-meshorer pone el eloah.",
+        "english": "In the poem the poet addresses God."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v6066fa4f": {
+      "frequencyRank": 61,
+      "headword": "שָׁנָה",
+      "transliteration": "sha-NA",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא כָּתַב לִפְנֵי שָׁנָה.",
+        "transliteration": "Hu katav lifnei shanah.",
+        "english": "He wrote it a year ago."
+      },
+      "source": "book40:10"
+    },
+    "v5e03b9c5": {
+      "frequencyRank": 62,
+      "headword": "שָׂם",
+      "transliteration": "SAM",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא שָׂם סֵפֶר עַל הַמַּדָּף.",
+        "transliteration": "hu sam sefer al ha-madaf.",
+        "english": "He put a book on the shelf."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vec7d6c43": {
+      "frequencyRank": 63,
+      "headword": "דִּבֵּר",
+      "transliteration": "di-BER",
+      "stress": "lexical",
+      "example": {
+        "he": "הַמּוֹרֶה דִּבֵּר עִם הַיֶּלֶד.",
+        "transliteration": "ha-more diber im ha-yeled.",
+        "english": "The teacher spoke with the child."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v54fbcea9": {
+      "frequencyRank": 64,
+      "headword": "זְמַן",
+      "transliteration": "ZMAN",
+      "stress": "lexical",
+      "example": {
+        "he": "אֵין לִי זְמַן.",
+        "transliteration": "Ein li zman.",
+        "english": "I don't have time."
+      },
+      "source": "book13:5"
+    },
+    "v0940c2bf": {
+      "frequencyRank": 65,
+      "headword": "אָב",
+      "transliteration": "AV",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא אָב לִשְׁנֵי יְלָדִים.",
+        "transliteration": "Hu av lishnei yeladim.",
+        "english": "He is the father of two children."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v72c7ca2f": {
+      "frequencyRank": 66,
+      "headword": "אִי",
+      "transliteration": "I",
+      "stress": "lexical",
+      "example": {
+        "he": "הַסִּירָה הִגִּיעָה לְאִי קָטָן.",
+        "transliteration": "Ha-sira higi’a le-i katan.",
+        "english": "The boat reached a small island."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v695328c2": {
+      "frequencyRank": 67,
+      "headword": "פָּנִים",
+      "transliteration": "pa-NIM",
+      "stress": "lexical",
+      "example": {
+        "he": "יֵשׁ לָהּ פָּנִים מוּכָרוֹת.",
+        "transliteration": "yesh la panim mukarot.",
+        "english": "She has a familiar face."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "va4c25f3b": {
+      "frequencyRank": 68,
+      "headword": "הוֹדָה",
+      "transliteration": "ho-DA",
+      "stress": "lexical",
+      "example": {
+        "he": "הַיֶּלֶד הוֹדָה לַמּוֹרָה.",
+        "transliteration": "ha-yeled hoda la-mora.",
+        "english": "The child thanked the teacher."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vbdf8a9e5": {
+      "frequencyRank": 69,
+      "headword": "אָהַב",
+      "transliteration": "a-HAV",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא אָהַב לְצַיֵּר עֵצִים.",
+        "transliteration": "hu ahav letsayer etsim.",
+        "english": "He liked drawing trees."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vbd21bb15": {
+      "frequencyRank": 70,
+      "headword": "עִיר",
+      "transliteration": "IR",
+      "stress": "lexical",
+      "example": {
+        "he": "תֵּל אָבִיב עִיר גְּדוֹלָה.",
+        "transliteration": "Tel Aviv ir gdolah.",
+        "english": "Tel Aviv is a big city."
+      },
+      "source": "book18:1"
+    },
+    "vb0041ca0": {
+      "frequencyRank": 71,
+      "headword": "מִי",
+      "transliteration": "MI",
+      "stress": "lexical",
+      "example": {
+        "he": "מִי כּוֹתֵב מִכְתָּבִים הַיּוֹם?",
+        "transliteration": "Mi kotev michtavim ha-yom?",
+        "english": "Who writes letters today?"
+      },
+      "source": "book40:4"
+    },
+    "v202cf15c": {
+      "frequencyRank": 72,
+      "headword": "עָבַד",
+      "transliteration": "a-VAD",
+      "stress": "lexical",
+      "example": {
+        "he": "אָבִי עָבַד בְּגַן יְלָדִים.",
+        "transliteration": "avi avad be-gan yeladim.",
+        "english": "My father worked in a preschool."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v8efb16b1": {
+      "frequencyRank": 73,
+      "headword": "סִפֵּר",
+      "transliteration": "si-PER",
+      "stress": "lexical",
+      "example": {
+        "he": "סַבָּא סִפֵּר סִפּוּר עַל הַמִּדְבָּר.",
+        "transliteration": "saba siper sipur al ha-midbar.",
+        "english": "Grandpa told a story about the desert."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v02462aac": {
+      "frequencyRank": 74,
+      "headword": "מָן",
+      "transliteration": "MAN",
+      "stress": "lexical",
+      "example": {
+        "he": "בְּנֵי יִשְׂרָאֵל אָכְלוּ מָן בַּמִּדְבָּר.",
+        "transliteration": "bnei Yisra'el akhlu man ba-midbar.",
+        "english": "The Israelites ate manna in the wilderness."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vf1dc876d": {
+      "frequencyRank": 75,
+      "headword": "לָקַח",
+      "transliteration": "la-KAKH",
+      "stress": "lexical",
+      "example": {
+        "he": "חָבֵר לָקַח אֶת הַתִּיק.",
+        "transliteration": "khaver lakakh et ha-tik.",
+        "english": "A friend took the bag."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vb3239acd": {
+      "frequencyRank": 76,
+      "headword": "חָבֵר",
+      "transliteration": "kha-VER",
+      "stress": "lexical",
+      "example": {
+        "he": "חָבֵר לָקַח אֶת הַתִּיק.",
+        "transliteration": "khaver lakakh et ha-tik.",
+        "english": "A friend took the bag."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v2f871570": {
+      "frequencyRank": 77,
+      "headword": "עִם",
+      "transliteration": "IM",
+      "stress": "lexical",
+      "example": {
+        "he": "הַקּוֹף רוֹצֶה כּוֹבַע עִם שׁוֹקוֹלָד!",
+        "transliteration": "Ha-kof rotze kova im shokolad!",
+        "english": "The monkey wants a hat with chocolate!"
+      },
+      "source": "book1:4"
+    },
+    "v3bb3aed6": {
+      "frequencyRank": 78,
+      "headword": "סֵדֶר",
+      "transliteration": "SE-der",
+      "stress": "lexical",
+      "example": {
+        "he": "יֵשׁ סֵדֶר בַּחֶדֶר.",
+        "transliteration": "yesh seder ba-kheder.",
+        "english": "The room is in order."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v94bfdcc9": {
+      "frequencyRank": 79,
+      "headword": "חָזַר",
+      "transliteration": "kha-ZAR",
+      "stress": "lexical",
+      "example": {
+        "he": "דָּוִד חָזַר הַבַּיְתָה לְרֶגַע.",
+        "transliteration": "David khazar ha-bayta le-rega.",
+        "english": "David came home for a moment."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v51b2b119": {
+      "frequencyRank": 80,
+      "headword": "פַּעַם",
+      "transliteration": "PA-am",
+      "stress": "lexical",
+      "example": {
+        "he": "פַּעַם הָיָה כָּאן עֵץ.",
+        "transliteration": "Pa’am haya kan ets.",
+        "english": "There used to be a tree here."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v96987bb8": {
+      "frequencyRank": 81,
+      "headword": "הִנֵּה",
+      "transliteration": "hi-NE",
+      "stress": "lexical",
+      "example": {
+        "he": "הִנֵּה הָאוֹטוֹבּוּס!",
+        "transliteration": "Hineh ha-otobus!",
+        "english": "Here is the bus!"
+      },
+      "source": "book11:10"
+    },
+    "vdd04b337": {
+      "frequencyRank": 82,
+      "headword": "קָדַם",
+      "transliteration": "ka-DAM",
+      "stress": "lexical",
+      "example": {
+        "he": "הַחֹרֶף קָדַם לָאָבִיב.",
+        "transliteration": "ha-khoref kadam la-aviv.",
+        "english": "Winter came before spring."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v77a9813e": {
+      "frequencyRank": 83,
+      "headword": "מֵת",
+      "transliteration": "MET",
+      "stress": "lexical",
+      "example": {
+        "he": "הָעֵץ מֵת בַּקַּיִץ.",
+        "transliteration": "ha-ets met ba-kayits.",
+        "english": "The tree died in the summer."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v0bad4a2c": {
+      "frequencyRank": 84,
+      "headword": "שֵׁם",
+      "transliteration": "SHEM",
+      "stress": "lexical",
+      "example": {
+        "he": "מָה הַשֵּׁם שֶׁלְּךָ?",
+        "transliteration": "Ma ha-shem shelkha?",
+        "english": "What is your name?"
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vaa388829": {
+      "frequencyRank": 85,
+      "headword": "אוּלַי",
+      "transliteration": "u-LAI",
+      "stress": "lexical",
+      "example": {
+        "he": "אוּלַי נִפָּגֵשׁ מָחָר.",
+        "transliteration": "ulai nipagesh makhar.",
+        "english": "Maybe we will meet tomorrow."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v665229a4": {
+      "frequencyRank": 86,
+      "headword": "שָׁמַע",
+      "transliteration": "sha-MA",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא שָׁמַע קוֹל מֵרָחוֹק.",
+        "transliteration": "hu shama kol me-ra-KHOK.",
+        "english": "He heard a sound from far away."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vd5dede5a": {
+      "frequencyRank": 87,
+      "headword": "גַּם",
+      "transliteration": "GAM",
+      "stress": "lexical",
+      "example": {
+        "he": "יֵשׁ פּוֹ גַּם עִפָּרוֹן.",
+        "transliteration": "Yesh po gam iparon.",
+        "english": "There is also a pencil here."
+      },
+      "source": "book3:5"
+    },
+    "vb8f211db": {
+      "frequencyRank": 88,
+      "headword": "הִגִּיעַ",
+      "transliteration": "hi-GI-a",
+      "stress": "lexical",
+      "example": {
+        "he": "הָאוֹרֵחַ הִגִּיעַ בַּזְּמַן.",
+        "transliteration": "ha-oreakh higia ba-zman.",
+        "english": "The guest arrived on time."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v9473e338": {
+      "frequencyRank": 89,
+      "headword": "לִפְנֵי",
+      "transliteration": "lif-NEI",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא כָּתַב לִפְנֵי שָׁנָה.",
+        "transliteration": "Hu katav lifnei shanah.",
+        "english": "He wrote it a year ago."
+      },
+      "source": "book40:10"
+    },
+    "v47b4a97b": {
+      "frequencyRank": 90,
+      "headword": "אִחֵר",
+      "transliteration": "i-KHER",
+      "stress": "lexical",
+      "example": {
+        "he": "הָאוֹטוֹבּוּס אִחֵר וַעֲדַיִן לֹא הִגִּיעַ.",
+        "transliteration": "ha-otobus ikher va-adayin lo higi'a.",
+        "english": "The bus was late and still hasn't arrived."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v8c51cd09": {
+      "frequencyRank": 91,
+      "headword": "קִבֵּל",
+      "transliteration": "ki-BEL",
+      "stress": "lexical",
+      "example": {
+        "he": "אָחִי קִבֵּל עוֹד מִכְתָּב.",
+        "transliteration": "akhi kibel od mikhtav.",
+        "english": "My brother received another letter."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vab6cd0ee": {
+      "frequencyRank": 92,
+      "headword": "מִ־",
+      "transliteration": "mi",
+      "stress": "attached",
+      "example": {
+        "he": "הוּא שָׁמַע קוֹל מֵרָחוֹק.",
+        "transliteration": "hu shama kol me-ra-KHOK.",
+        "english": "He heard a sound from far away."
+      },
+      "source": "Original example written for ALEF",
+      "note": "An attached prefix takes its stress from the host word."
+    },
+    "ve433b837": {
+      "frequencyRank": 93,
+      "headword": "עוֹד",
+      "transliteration": "OD",
+      "stress": "lexical",
+      "example": {
+        "he": "אָחִי קִבֵּל עוֹד מִכְתָּב.",
+        "transliteration": "akhi kibel od mikhtav.",
+        "english": "My brother received another letter."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vfa468ec3": {
+      "frequencyRank": 94,
+      "headword": "עַם",
+      "transliteration": "AM",
+      "stress": "lexical",
+      "example": {
+        "he": "לְכָל עַם יֵשׁ סִפּוּר.",
+        "transliteration": "le-khol am yesh sipur.",
+        "english": "Every people has a story."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vc907e5eb": {
+      "frequencyRank": 95,
+      "headword": "כִּוֵּן",
+      "transliteration": "ki-VEN",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא כִּוֵּן אֶת הַשָּׁעוֹן.",
+        "transliteration": "hu kiven et ha-sha'on.",
+        "english": "He set the clock."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v87eea322": {
+      "frequencyRank": 96,
+      "headword": "עָבַר",
+      "transliteration": "a-VAR",
+      "stress": "lexical",
+      "example": {
+        "he": "הַשָּׁבוּעַ עָבַר מַהֵר.",
+        "transliteration": "ha-shavua avar maher.",
+        "english": "The week passed quickly."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v6f5640ad": {
+      "frequencyRank": 97,
+      "headword": "עֶבֶד",
+      "transliteration": "E-ved",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא הָיָה עֶבֶד בְּמִצְרַיִם.",
+        "transliteration": "hu haya eved be-Mitsrayim.",
+        "english": "He was a slave in Egypt."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v44733a81": {
+      "frequencyRank": 98,
+      "headword": "מָצָא",
+      "transliteration": "ma-TSA",
+      "stress": "lexical",
+      "example": {
+        "he": "הַיֶּלֶד מָצָא מַפְתֵּחַ.",
+        "transliteration": "ha-yeled matsa mafteakh.",
+        "english": "The child found a key."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v0701ad3f": {
+      "frequencyRank": 99,
+      "headword": "מַשֶּׁהוּ",
+      "transliteration": "MA-she-hu",
+      "stress": "lexical",
+      "example": {
+        "he": "\"סַפְּרִי לִי מַשֶּׁהוּ.\"",
+        "transliteration": "\"Sapri li mashehu.\"",
+        "english": "\"Tell me something.\""
+      },
+      "source": "book34:8"
+    },
+    "v8d4641ea": {
+      "frequencyRank": 100,
+      "headword": "עַיִן",
+      "transliteration": "A-yin",
+      "stress": "lexical",
+      "example": {
+        "he": "עַיִן אַחַת עֲצוּמָה.",
+        "transliteration": "ayin akhat atsuma.",
+        "english": "One eye is closed."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v2364dcda": {
+      "frequencyRank": 101,
+      "headword": "אָח",
+      "transliteration": "AKH",
+      "stress": "lexical",
+      "example": {
+        "he": "יֵשׁ לִי אָח צָעִיר.",
+        "transliteration": "yesh li akh tsa'ir.",
+        "english": "I have a younger brother."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vbd9a318d": {
+      "frequencyRank": 102,
+      "headword": "שָׂם",
+      "transliteration": "SAM",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא שָׂם מַפְתֵּחַ עַל הַשֻּׁלְחָן.",
+        "transliteration": "Hu sam mafteakh al ha-shulkhan.",
+        "english": "He put a key on the table."
+      },
+      "source": "Original example written for ALEF",
+      "note": "Sin gives the verb sam (he put). Shin gives sham (there), a different entry."
+    },
+    "vbf41d95c": {
+      "frequencyRank": 103,
+      "headword": "חַיִּים",
+      "transliteration": "kha-YIM",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא חוֹשֵׁב עַל הַחַיִּים.",
+        "transliteration": "Hu choshev al ha-chayim.",
+        "english": "He thinks about life."
+      },
+      "source": "book41:8"
+    },
+    "v6c59f813": {
+      "frequencyRank": 104,
+      "headword": "יָצָא",
+      "transliteration": "ya-TSA",
+      "stress": "lexical",
+      "example": {
+        "he": "הַתַּלְמִיד יָצָא וְשָׂם אֶת הַתִּיק בַּחוּץ.",
+        "transliteration": "ha-talmid yatsa ve-sam et ha-tik ba-khuts.",
+        "english": "The pupil went outside and put the bag down there."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v4114852f": {
+      "frequencyRank": 105,
+      "headword": "יָשַׁב",
+      "transliteration": "ya-SHAV",
+      "stress": "lexical",
+      "example": {
+        "he": "דָּן יָשַׁב וּקָרָא.",
+        "transliteration": "Dan yashav u-kara.",
+        "english": "Dan sat down and read."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v0bf18e78": {
+      "frequencyRank": 106,
+      "headword": "בָּרַר",
+      "transliteration": "ba-RAR",
+      "stress": "lexical",
+      "example": {
+        "he": "הַטַּבָּח בָּרַר אֶת הָעֲדָשִׁים.",
+        "transliteration": "ha-tabakh barar et ha-adashim.",
+        "english": "The cook sorted the lentils."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vc8c072e6": {
+      "frequencyRank": 107,
+      "headword": "שְׁנַיִם",
+      "transliteration": "SHNA-yim",
+      "stress": "lexical",
+      "example": {
+        "he": "עוֹמֶר קוֹנֶה שְׁנַיִם.",
+        "transliteration": "Omer koneh shnayim.",
+        "english": "Omer buys two."
+      },
+      "source": "book21:11"
+    },
+    "ve00d5442": {
+      "frequencyRank": 108,
+      "headword": "עֶצֶם",
+      "transliteration": "E-tsem",
+      "stress": "lexical",
+      "example": {
+        "he": "הַכֶּלֶב מָצָא עֶצֶם.",
+        "transliteration": "ha-kelev matsa etsem.",
+        "english": "The dog found a bone."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v1759ec14": {
+      "frequencyRank": 109,
+      "headword": "קָרָא",
+      "transliteration": "ka-RA",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא קָרָא סֵפֶר עַל הַיָּם.",
+        "transliteration": "hu kara sefer al ha-yam.",
+        "english": "He read a book about the sea."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v264b1dc1": {
+      "frequencyRank": 110,
+      "headword": "עָזַר",
+      "transliteration": "a-ZAR",
+      "stress": "lexical",
+      "example": {
+        "he": "הַשָּׁכֵן עָזַר לִי לְתַקֵּן אֶת הַכִּסֵּא.",
+        "transliteration": "ha-shakhen azar li letaken et ha-kise.",
+        "english": "The neighbour helped me fix the chair."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v216ac014": {
+      "frequencyRank": 111,
+      "headword": "עוֹלָם",
+      "transliteration": "o-LAM",
+      "stress": "lexical",
+      "example": {
+        "he": "הָעוֹלָם גָּדוֹל.",
+        "transliteration": "Ha-olam gadol.",
+        "english": "The world is big."
+      },
+      "source": "book18:12"
+    },
+    "v10e69993": {
+      "frequencyRank": 112,
+      "headword": "אָכַל",
+      "transliteration": "a-KHAL",
+      "stress": "lexical",
+      "example": {
+        "he": "הַיֶּלֶד אָכַל לֶחֶם אַחֲרֵי הַלִּמּוּדִים.",
+        "transliteration": "ha-yeled akhal lekhem akharei ha-limudim.",
+        "english": "The child ate bread after school."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v6dd6daf3": {
+      "frequencyRank": 113,
+      "headword": "יֶלֶד",
+      "transliteration": "YE-led",
+      "stress": "lexical",
+      "example": {
+        "he": "יֶלֶד שׁוֹאֵל: \"מָה אַתָּה קוֹרֵא?\"",
+        "transliteration": "Yeled sho'el: \"Mah atah koreh?\"",
+        "english": "A child asks: \"What are you reading?\""
+      },
+      "source": "book45:10"
+    },
+    "v413f0da9": {
+      "frequencyRank": 114,
+      "headword": "אַתָּה",
+      "transliteration": "a-TA",
+      "stress": "lexical",
+      "example": {
+        "he": "הַמּוֹכֵר צוֹחֵק: \"אַתָּה יִשְׂרְאֵלִי.\"",
+        "transliteration": "Ha-mocher tzochek: \"Atah Yisre'eli.\"",
+        "english": "The vendor laughs: \"You're Israeli.\""
+      },
+      "source": "book62:11"
+    },
+    "vbeb6b7ea": {
+      "frequencyRank": 115,
+      "headword": "אַבָּא",
+      "transliteration": "A-ba",
+      "stress": "lexical",
+      "example": {
+        "he": "אַבָּא קוֹנֶה חַלָּה.",
+        "transliteration": "Aba koneh chalah.",
+        "english": "Dad buys challah."
+      },
+      "source": "book16:3"
+    },
+    "v967f3c7b": {
+      "frequencyRank": 116,
+      "headword": "רֶגַע",
+      "transliteration": "RE-ga",
+      "stress": "lexical",
+      "example": {
+        "he": "דָּוִד חָזַר הַבַּיְתָה לְרֶגַע.",
+        "transliteration": "David khazar ha-bayta le-rega.",
+        "english": "David came home for a moment."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vc4901724": {
+      "frequencyRank": 117,
+      "headword": "זָבַח",
+      "transliteration": "za-VAKH",
+      "stress": "lexical",
+      "example": {
+        "he": "הַכֹּהֵן זָבַח אַיִל בַּמִּקְדָּשׁ.",
+        "transliteration": "ha-kohen zavakh ayil ba-mikdash.",
+        "english": "The priest sacrificed a ram in the Temple."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v6f221db6": {
+      "frequencyRank": 118,
+      "headword": "נִסָּה",
+      "transliteration": "ni-SA",
+      "stress": "lexical",
+      "example": {
+        "he": "דָּן נִסָּה שׁוּב.",
+        "transliteration": "Dan nisa shuv.",
+        "english": "Dan tried again."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v5704b5df": {
+      "frequencyRank": 119,
+      "headword": "דַּי",
+      "transliteration": "DAI",
+      "stress": "lexical",
+      "example": {
+        "he": "דַּי לְהַיּוֹם.",
+        "transliteration": "dai le-hayom.",
+        "english": "That's enough for today."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v273e34b4": {
+      "frequencyRank": 120,
+      "headword": "דֵּי",
+      "transliteration": "DEI",
+      "stress": "lexical",
+      "example": {
+        "he": "הַחֶדֶר דֵּי גָּדוֹל.",
+        "transliteration": "ha-kheder dei gadol.",
+        "english": "The room is quite large."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v81fe2a90": {
+      "frequencyRank": 121,
+      "headword": "נֶפֶשׁ",
+      "transliteration": "NE-fesh",
+      "stress": "lexical",
+      "example": {
+        "he": "לְכָל אָדָם יֵשׁ נֶפֶשׁ.",
+        "transliteration": "le-khol adam yesh nefesh.",
+        "english": "Every person has a soul."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vf5e01a69": {
+      "frequencyRank": 122,
+      "headword": "שָׁהָה",
+      "transliteration": "sha-HA",
+      "stress": "lexical",
+      "example": {
+        "he": "הָאוֹרֵחַ שָׁהָה אֶצְלֵנוּ לַיְלָה.",
+        "transliteration": "ha-oreakh shaha etslenu layla.",
+        "english": "The guest stayed with us for a night."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "va52b4f06": {
+      "frequencyRank": 123,
+      "headword": "אֶדֶן",
+      "transliteration": "E-den",
+      "stress": "lexical",
+      "example": {
+        "he": "לָעַמּוּד יֵשׁ אֶדֶן מֵאֶבֶן.",
+        "transliteration": "la-amud yesh eden me-even.",
+        "english": "The column has a stone base."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v17e65016": {
+      "frequencyRank": 124,
+      "headword": "הִגִּיד",
+      "transliteration": "hi-GID",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא הִגִּיד לִי אֶת הָאֱמֶת.",
+        "transliteration": "hu higid li et ha-emet.",
+        "english": "He told me the truth."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v43ef7b7d": {
+      "frequencyRank": 125,
+      "headword": "מְאוֹד",
+      "transliteration": "me-OD",
+      "stress": "lexical",
+      "example": {
+        "he": "הַתֵּה מַר מְאוֹד.",
+        "transliteration": "ha-te mar meod.",
+        "english": "The tea is very bitter."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v5a13b3db": {
+      "frequencyRank": 126,
+      "headword": "הִצְטַעֵר",
+      "transliteration": "hits-ta-ER",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא הִצְטַעֵר עַל הַטָּעוּת.",
+        "transliteration": "hu hitstaer al ha-ta'ut.",
+        "english": "He was sorry about the mistake."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vb0c880f1": {
+      "frequencyRank": 127,
+      "headword": "בֵּין",
+      "transliteration": "BEIN",
+      "stress": "lexical",
+      "example": {
+        "he": "הַכַּדּוּר בֵּין שְׁנֵי כִּסְאוֹת.",
+        "transliteration": "ha-kadur bein shnei kis'ot.",
+        "english": "The ball is between two chairs."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vdc0e24ef": {
+      "frequencyRank": 128,
+      "headword": "צָר",
+      "transliteration": "TSAR",
+      "stress": "lexical",
+      "example": {
+        "he": "הַצָּבָא צָר עַל הָעִיר.",
+        "transliteration": "ha-tsava tsar al ha-ir.",
+        "english": "The army laid siege to the city."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v49391fae": {
+      "frequencyRank": 129,
+      "headword": "קָשֶׁה",
+      "transliteration": "ka-SHE",
+      "stress": "lexical",
+      "example": {
+        "he": "קָשֶׁה לִי לִישֹׁן בָּרַעַשׁ.",
+        "transliteration": "kashe li lishon ba-ra'ash.",
+        "english": "It is hard for me to sleep in the noise."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v2e86d0ea": {
+      "frequencyRank": 130,
+      "headword": "חֹר",
+      "transliteration": "KHOR",
+      "stress": "lexical",
+      "example": {
+        "he": "יֵשׁ חֹר בַּגֶּרֶב.",
+        "transliteration": "yesh khor ba-gerev.",
+        "english": "There is a hole in the sock."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v8937be6d": {
+      "frequencyRank": 131,
+      "headword": "עֲדַיִן",
+      "transliteration": "a-da-YIN",
+      "stress": "lexical",
+      "example": {
+        "he": "הָאוֹטוֹבּוּס אִחֵר וַעֲדַיִן לֹא הִגִּיעַ.",
+        "transliteration": "ha-otobus ikher va-adayin lo higi'a.",
+        "english": "The bus was late and still hasn't arrived."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vc231728a": {
+      "frequencyRank": 132,
+      "headword": "הַר",
+      "transliteration": "HAR",
+      "stress": "lexical",
+      "example": {
+        "he": "מֵהַחַלּוֹן רוֹאִים הַר גָּבוֹהַּ.",
+        "transliteration": "me-ha-khalon ro'im har gavoah.",
+        "english": "You can see a tall mountain from the window."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vb5662990": {
+      "frequencyRank": 133,
+      "headword": "אֵיפֹה",
+      "transliteration": "EI-fo",
+      "stress": "lexical",
+      "example": {
+        "he": "אֵיפֹה הַמַּפְתֵּחַ?",
+        "transliteration": "Eifoh ha-mafteach?",
+        "english": "Where is the key?"
+      },
+      "source": "book7:2"
+    },
+    "vda7518f6": {
+      "frequencyRank": 134,
+      "headword": "יִבֵּא",
+      "transliteration": "yi-BE",
+      "stress": "lexical",
+      "example": {
+        "he": "הַסּוֹחֵר יִבֵּא תֵּה.",
+        "transliteration": "ha-sokher yibe te.",
+        "english": "The merchant imported tea."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v4390f6e7": {
+      "frequencyRank": 135,
+      "headword": "מָקוֹם",
+      "transliteration": "ma-KOM",
+      "stress": "lexical",
+      "example": {
+        "he": "יֵשׁ מָקוֹם בִּשְׁבִיל אַחַת עוֹד.",
+        "transliteration": "yesh makom bishvil akhat od.",
+        "english": "There is room for one more woman."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v452168b7": {
+      "frequencyRank": 136,
+      "headword": "אַל",
+      "transliteration": "AL",
+      "stress": "lexical",
+      "example": {
+        "he": "אַל תִּסְגֹּר אֶת הַדֶּלֶת.",
+        "transliteration": "al tisgor et ha-delet.",
+        "english": "Don't close the door."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v5d80722b": {
+      "frequencyRank": 137,
+      "headword": "בִּשְׁבִיל",
+      "transliteration": "bish-VIL",
+      "stress": "lexical",
+      "example": {
+        "he": "יֵשׁ מָקוֹם בִּשְׁבִיל אַחַת עוֹד.",
+        "transliteration": "yesh makom bishvil akhat od.",
+        "english": "There is room for one more woman."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "va5f420cb": {
+      "frequencyRank": 138,
+      "headword": "חֻשַּׁב",
+      "transliteration": "khu-SHAV",
+      "stress": "lexical",
+      "example": {
+        "he": "הַמְּחִיר חֻשַּׁב מֵחָדָשׁ.",
+        "transliteration": "ha-mekhir khushav me-khadash.",
+        "english": "The price was calculated again."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vac5f25cd": {
+      "frequencyRank": 139,
+      "headword": "יָרֵא",
+      "transliteration": "ya-RE",
+      "stress": "lexical",
+      "example": {
+        "he": "הַמֶּלֶךְ יָרֵא מִפְּנֵי הַסּוּפָה.",
+        "transliteration": "ha-melekh yare mipnei ha-sufa.",
+        "english": "The king feared the storm."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v846a8e8e": {
+      "frequencyRank": 140,
+      "headword": "מַר",
+      "transliteration": "MAR",
+      "stress": "lexical",
+      "example": {
+        "he": "הַתֵּה מַר מְאוֹד.",
+        "transliteration": "ha-te mar meod.",
+        "english": "The tea is very bitter."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v140214c2": {
+      "frequencyRank": 141,
+      "headword": "שֶׁ־",
+      "transliteration": "she",
+      "stress": "attached",
+      "example": {
+        "he": "זֶה הַסֵּפֶר שֶׁקָּרָאתִי.",
+        "transliteration": "ze ha-sefer she-ka-RA-ti.",
+        "english": "This is the book that I read."
+      },
+      "source": "Original example written for ALEF",
+      "note": "An attached prefix takes its stress from the host word."
+    },
+    "v25c5fa2c": {
+      "frequencyRank": 142,
+      "headword": "חַיָּב",
+      "transliteration": "kha-YAV",
+      "stress": "lexical",
+      "example": {
+        "he": "אֲנִי חַיָּב לָזוּז עַכְשָׁו.",
+        "transliteration": "ani khayav lazuz akhshav.",
+        "english": "I have to leave now."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vab1af556": {
+      "frequencyRank": 143,
+      "headword": "בִּקֵּשׁ",
+      "transliteration": "bi-KESH",
+      "stress": "lexical",
+      "example": {
+        "he": "הָאוֹרֵחַ בִּקֵּשׁ מַיִם.",
+        "transliteration": "ha-oreakh bikesh mayim.",
+        "english": "The guest asked for water."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vd7f06cf4": {
+      "frequencyRank": 144,
+      "headword": "רֹאשׁ",
+      "transliteration": "ROSH",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא הֵרִים אֶת הָרֹאשׁ.",
+        "transliteration": "Hu herim et ha-rosh.",
+        "english": "He lifted his head."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vfd6230e3": {
+      "frequencyRank": 145,
+      "headword": "בְּבַקָּשָׁה",
+      "transliteration": "be-va-ka-SHA",
+      "stress": "lexical",
+      "example": {
+        "he": "בְּבַקָּשָׁה אָדוֹן שֵׁב פֹּה.",
+        "transliteration": "bevakasha adon shev po.",
+        "english": "Please, sir, sit here."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v1a7f8a15": {
+      "frequencyRank": 146,
+      "headword": "לַיְלָה",
+      "transliteration": "LAI-la",
+      "stress": "lexical",
+      "example": {
+        "he": "לַיְלָה טוֹב לָעֵץ בָּרְחוֹב.",
+        "transliteration": "Laila tov la-etz ba-rechov.",
+        "english": "Good night to the tree on the street."
+      },
+      "source": "book4:8"
+    },
+    "v2c5dd51c": {
+      "frequencyRank": 147,
+      "headword": "הֵן",
+      "transliteration": "HEN",
+      "stress": "lexical",
+      "example": {
+        "he": "הֵן לוֹמְדוֹת יַחַד.",
+        "transliteration": "hen lomdot yakhad.",
+        "english": "They study together."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vde19985c": {
+      "frequencyRank": 148,
+      "headword": "הִתְחִיל",
+      "transliteration": "hit-KHIL",
+      "stress": "lexical",
+      "example": {
+        "he": "הַשִּׁעוּר הִתְחִיל בְּתֵשַׁע.",
+        "transliteration": "ha-shi'ur hitkhil be-tesha.",
+        "english": "The class began at nine."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v69d26af2": {
+      "frequencyRank": 149,
+      "headword": "כֹּה",
+      "transliteration": "KO",
+      "stress": "lexical",
+      "example": {
+        "he": "כֹּה אָמַר הַמֶּלֶךְ.",
+        "transliteration": "ko amar ha-melekh.",
+        "english": "Thus said the king."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v06e0e8f9": {
+      "frequencyRank": 150,
+      "headword": "חַי",
+      "transliteration": "KHAI",
+      "stress": "lexical",
+      "example": {
+        "he": "הַצָּב חַי שָׁנִים רַבּוֹת.",
+        "transliteration": "ha-tsav khai shanim rabot.",
+        "english": "The turtle lives for many years."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v6433bbaa": {
+      "frequencyRank": 151,
+      "headword": "עָלָה",
+      "transliteration": "a-LA",
+      "stress": "lexical",
+      "example": {
+        "he": "הַלֶּחֶם עָלָה חֲמִשָּׁה שְׁקָלִים.",
+        "transliteration": "ha-lekhem ala khamisha shkalim.",
+        "english": "The bread cost five shekels."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v4c6856b9": {
+      "frequencyRank": 152,
+      "headword": "הֵכִיל",
+      "transliteration": "he-KHIL",
+      "stress": "lexical",
+      "example": {
+        "he": "הַכַּד הֵכִיל מַיִם.",
+        "transliteration": "ha-kad hekhil mayim.",
+        "english": "The jug held water."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vcd41748c": {
+      "frequencyRank": 153,
+      "headword": "הָרַג",
+      "transliteration": "ha-RAG",
+      "stress": "lexical",
+      "example": {
+        "he": "הַקֹּר הָרַג אֶת הַצֶּמַח.",
+        "transliteration": "ha-kor harag et ha-tsemakh.",
+        "english": "The cold killed the plant."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vf3a7e26b": {
+      "frequencyRank": 154,
+      "headword": "שִׁבְעָה",
+      "transliteration": "shiv-A",
+      "stress": "lexical",
+      "example": {
+        "he": "יֵשׁ שִׁבְעָה יָמִים בַּשָּׁבוּעַ.",
+        "transliteration": "yesh shiva yamim ba-shavua.",
+        "english": "There are seven days in a week."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v4f054645": {
+      "frequencyRank": 155,
+      "headword": "קְצָת",
+      "transliteration": "KTSAT",
+      "stress": "lexical",
+      "example": {
+        "he": "הִיא קְצָת לְחוּצָה.",
+        "transliteration": "Hi ktzat lechutzah.",
+        "english": "She is a bit nervous."
+      },
+      "source": "book25:3"
+    },
+    "v0715a205": {
+      "frequencyRank": 156,
+      "headword": "דּוֹד",
+      "transliteration": "DOD",
+      "stress": "lexical",
+      "example": {
+        "he": "יֵשׁ לִי דּוֹד בְּחֵיפָה.",
+        "transliteration": "yesh li dod be-Kheifa.",
+        "english": "I have an uncle in Haifa."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vb6f8a704": {
+      "frequencyRank": 157,
+      "headword": "אַמָּה",
+      "transliteration": "a-MA",
+      "stress": "lexical",
+      "example": {
+        "he": "רֹחַב הַשֻּׁלְחָן אַמָּה אַחַת.",
+        "transliteration": "rokhav ha-shulkhan ama akhat.",
+        "english": "The table is one cubit wide."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vefbccf9a": {
+      "frequencyRank": 158,
+      "headword": "שִׁלֵּם",
+      "transliteration": "shi-LEM",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא שִׁלֵּם חֲמִשָּׁה שְׁקָלִים.",
+        "transliteration": "hu shilem khamisha shkalim.",
+        "english": "He paid five shekels."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vad269d45": {
+      "frequencyRank": 159,
+      "headword": "חִכָּה",
+      "transliteration": "khi-KA",
+      "stress": "lexical",
+      "example": {
+        "he": "הַנֶּהָג חִכָּה לָנוּ.",
+        "transliteration": "ha-nehag khika lanu.",
+        "english": "The driver waited for us."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vdd663dd3": {
+      "frequencyRank": 160,
+      "headword": "עָקַב",
+      "transliteration": "a-KAV",
+      "stress": "lexical",
+      "example": {
+        "he": "הַכֶּלֶב עָקַב אַחֲרֵי הַיֶּלֶד.",
+        "transliteration": "ha-kelev akav akharei ha-yeled.",
+        "english": "The dog followed the child."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vccd64b1d": {
+      "frequencyRank": 161,
+      "headword": "אַף",
+      "transliteration": "AF",
+      "stress": "lexical",
+      "example": {
+        "he": "אַף אֶחָד לֹא מְדַבֵּר.",
+        "transliteration": "Af echad lo medaber.",
+        "english": "Nobody speaks."
+      },
+      "source": "book49:11"
+    },
+    "v66972453": {
+      "frequencyRank": 162,
+      "headword": "שָׁב",
+      "transliteration": "SHAV",
+      "stress": "lexical",
+      "example": {
+        "he": "הָאָב שָׁב וְהִרְגִּישׁ טוֹב יוֹתֵר.",
+        "transliteration": "ha-av shav ve-hirgish tov yoter.",
+        "english": "The father returned and felt better."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v7a0ab08d": {
+      "frequencyRank": 163,
+      "headword": "שָׁלַח",
+      "transliteration": "sha-LAKH",
+      "stress": "lexical",
+      "example": {
+        "he": "אָחִי שָׁלַח מִכְתָּב לְסַבָּא.",
+        "transliteration": "akhi shalakh mikhtav le-saba.",
+        "english": "My brother sent Grandpa a letter."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vff932065": {
+      "frequencyRank": 164,
+      "headword": "הִרְגִּישׁ",
+      "transliteration": "hir-GISH",
+      "stress": "lexical",
+      "example": {
+        "he": "הָאָב שָׁב וְהִרְגִּישׁ טוֹב יוֹתֵר.",
+        "transliteration": "ha-av shav ve-hirgish tov yoter.",
+        "english": "The father returned and felt better."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v95cbb9b9": {
+      "frequencyRank": 165,
+      "headword": "פֹּה",
+      "transliteration": "PO",
+      "stress": "lexical",
+      "example": {
+        "he": "\"סַבָּא, פֹּה לַיְלָה.\"",
+        "transliteration": "\"Saba, poh lailah.\"",
+        "english": "\"Grandpa, here it is night.\""
+      },
+      "source": "book15:10"
+    },
+    "vd82fc871": {
+      "frequencyRank": 166,
+      "headword": "קֹדֶשׁ",
+      "transliteration": "KO-desh",
+      "stress": "lexical",
+      "example": {
+        "he": "שַׁבָּת הִיא יוֹם קֹדֶשׁ.",
+        "transliteration": "shabat hi yom kodesh.",
+        "english": "Shabbat is a holy day."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vebb93d99": {
+      "frequencyRank": 167,
+      "headword": "בָּטַח",
+      "transliteration": "ba-TAKH",
+      "stress": "lexical",
+      "example": {
+        "he": "הַיֶּלֶד בָּטַח בָּרוֹפֵא.",
+        "transliteration": "ha-yeled batakh ba-rofe.",
+        "english": "The child trusted the doctor."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "va9aad7f4": {
+      "frequencyRank": 168,
+      "headword": "שָׁמַר",
+      "transliteration": "sha-MAR",
+      "stress": "lexical",
+      "example": {
+        "he": "הַשּׁוֹמֵר שָׁמַר עַל הַשַּׁעַר.",
+        "transliteration": "ha-shomer shamar al ha-sha'ar.",
+        "english": "The guard watched the gate."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v965ad98e": {
+      "frequencyRank": 170,
+      "headword": "נָשָׂא",
+      "transliteration": "na-SA",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא נָשָׂא אֶת הַתִּיק עַל הַגַּב.",
+        "transliteration": "hu nasa et ha-tik al ha-gav.",
+        "english": "He carried the bag on his back."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v3b337bd4": {
+      "frequencyRank": 171,
+      "headword": "תַּחַת",
+      "transliteration": "TA-khat",
+      "stress": "lexical",
+      "example": {
+        "he": "הַחָתוּל תַּחַת הָעֵץ.",
+        "transliteration": "ha-khatul takhat ha-ets.",
+        "english": "The cat is under the tree."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v80724d39": {
+      "frequencyRank": 172,
+      "headword": "שִׁנָּה",
+      "transliteration": "shi-NA",
+      "stress": "lexical",
+      "example": {
+        "he": "הַנֶּהָג שִׁנָּה אֶת הַמַּסְלוּל.",
+        "transliteration": "ha-nehag shina et ha-maslul.",
+        "english": "The driver changed the route."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v2c5ab4f5": {
+      "frequencyRank": 173,
+      "headword": "אֹהֶל",
+      "transliteration": "O-hel",
+      "stress": "lexical",
+      "example": {
+        "he": "הֵם מְקִימִים אֹהֶל.",
+        "transliteration": "Hem mekimim ohel.",
+        "english": "They put up a tent."
+      },
+      "source": "book49:5"
+    },
+    "v9eb5aa0c": {
+      "frequencyRank": 174,
+      "headword": "מַמָּשׁ",
+      "transliteration": "ma-MASH",
+      "stress": "lexical",
+      "example": {
+        "he": "מַמָּשׁ נָעִים כָּאן.",
+        "transliteration": "mamash na'im kan.",
+        "english": "It is really pleasant here."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vabc2c9b4": {
+      "frequencyRank": 175,
+      "headword": "עָמַד",
+      "transliteration": "a-MAD",
+      "stress": "lexical",
+      "example": {
+        "he": "מִישֶׁהוּ עָמַד שָׁם בַּגֶּשֶׁם.",
+        "transliteration": "mishehu amad sham ba-geshem.",
+        "english": "Someone stood there in the rain."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v7b1d95bd": {
+      "frequencyRank": 176,
+      "headword": "אָדָם",
+      "transliteration": "a-DAM",
+      "stress": "lexical",
+      "example": {
+        "he": "לְכָל אָדָם יֵשׁ נֶפֶשׁ.",
+        "transliteration": "le-khol adam yesh nefesh.",
+        "english": "Every person has a soul."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vb4c300ea": {
+      "frequencyRank": 177,
+      "headword": "מִישֶׁהוּ",
+      "transliteration": "MI-she-hu",
+      "stress": "lexical",
+      "example": {
+        "he": "מִישֶׁהוּ עָמַד שָׁם בַּגֶּשֶׁם.",
+        "transliteration": "mishehu amad sham ba-geshem.",
+        "english": "Someone stood there in the rain."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vaa2cc2f6": {
+      "frequencyRank": 178,
+      "headword": "בֵּרֵךְ",
+      "transliteration": "be-REKH",
+      "stress": "lexical",
+      "example": {
+        "he": "הָרַב בֵּרֵךְ אֶת הַיֶּלֶד.",
+        "transliteration": "ha-rav berekh et ha-yeled.",
+        "english": "The rabbi blessed the child."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v8848fba6": {
+      "frequencyRank": 179,
+      "headword": "אָבַל",
+      "transliteration": "a-VAL",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא אָבַל עַל חֲבֵרוֹ.",
+        "transliteration": "hu aval al khavero.",
+        "english": "He mourned his friend."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vd09c1bb6": {
+      "frequencyRank": 180,
+      "headword": "לֵב",
+      "transliteration": "LEV",
+      "stress": "lexical",
+      "example": {
+        "he": "יֵשׁ לָהּ לֵב טוֹב.",
+        "transliteration": "yesh la lev tov.",
+        "english": "She has a kind heart."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v0e20592c": {
+      "frequencyRank": 181,
+      "headword": "קָם",
+      "transliteration": "KAM",
+      "stress": "lexical",
+      "example": {
+        "he": "דָּוִד קָם.",
+        "transliteration": "David kam.",
+        "english": "David gets up."
+      },
+      "source": "book15:3"
+    },
+    "v5021c53f": {
+      "frequencyRank": 182,
+      "headword": "דָּמַם",
+      "transliteration": "da-MAM",
+      "stress": "lexical",
+      "example": {
+        "he": "הַקָּהָל דָּמַם.",
+        "transliteration": "ha-kahal damam.",
+        "english": "The crowd fell silent."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v95a83f84": {
+      "frequencyRank": 183,
+      "headword": "כֻּלָּם",
+      "transliteration": "ku-LAM",
+      "stress": "lexical",
+      "example": {
+        "he": "עַכְשָׁו כֻּלָּם עַל הַגַּג.",
+        "transliteration": "Achshav kulam al ha-gag.",
+        "english": "Now everyone is on the roof."
+      },
+      "source": "book35:10"
+    },
+    "vdb68c6ad": {
+      "frequencyRank": 184,
+      "headword": "זוֹ",
+      "transliteration": "ZO",
+      "stress": "lexical",
+      "example": {
+        "he": "זוֹ דֶּרֶךְ אֲרֻכָּה.",
+        "transliteration": "zo derekh aruka.",
+        "english": "This is a long road."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v3a9195b2": {
+      "frequencyRank": 185,
+      "headword": "מֵאָה",
+      "transliteration": "me-A",
+      "stress": "lexical",
+      "example": {
+        "he": "יֵשׁ בַּקֻּפְסָה מֵאָה חֲרוּזִים.",
+        "transliteration": "yesh ba-kufsa mea kharuzim.",
+        "english": "There are a hundred beads in the box."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "ve20a5187": {
+      "frequencyRank": 186,
+      "headword": "עָזַב",
+      "transliteration": "a-ZAV",
+      "stress": "lexical",
+      "example": {
+        "he": "הַשָּׁכֵן עָזַב אֶת הָעִיר.",
+        "transliteration": "ha-shakhen azav et ha-ir.",
+        "english": "The neighbour left the city."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v32a9c527": {
+      "frequencyRank": 187,
+      "headword": "רַע",
+      "transliteration": "RA",
+      "stress": "lexical",
+      "example": {
+        "he": "הָרֵיחַ רַע.",
+        "transliteration": "ha-re'akh ra.",
+        "english": "The smell is bad."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vfe571245": {
+      "frequencyRank": 188,
+      "headword": "אָדוֹן",
+      "transliteration": "a-DON",
+      "stress": "lexical",
+      "example": {
+        "he": "בְּבַקָּשָׁה אָדוֹן שֵׁב פֹּה.",
+        "transliteration": "bevakasha adon shev po.",
+        "english": "Please, sir, sit here."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vebdb41aa": {
+      "frequencyRank": 189,
+      "headword": "נִכְנַס",
+      "transliteration": "nikh-NAS",
+      "stress": "lexical",
+      "example": {
+        "he": "הַתַּלְמִיד נִכְנַס לַכִּתָּה.",
+        "transliteration": "ha-talmid nikhnas la-kita.",
+        "english": "The pupil entered the classroom."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vf05f14cb": {
+      "frequencyRank": 190,
+      "headword": "הִכִּיר",
+      "transliteration": "hi-KIR",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא הִכִּיר אֶת הַמּוֹרָה.",
+        "transliteration": "hu hikir et ha-mora.",
+        "english": "He recognized the teacher."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vc63cd7ec": {
+      "frequencyRank": 191,
+      "headword": "גּוֹי",
+      "transliteration": "GOI",
+      "stress": "lexical",
+      "example": {
+        "he": "בַּמִּקְרָא גּוֹי הוּא עַם.",
+        "transliteration": "ba-mikra goi hu am.",
+        "english": "In the Bible, a goy is a nation."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vf0d991a7": {
+      "frequencyRank": 192,
+      "headword": "תָּמִיד",
+      "transliteration": "ta-MID",
+      "stress": "lexical",
+      "example": {
+        "he": "\"תָּמִיד,\" אוֹמֶרֶת שִׁירָה.",
+        "transliteration": "\"Tamid,\" omeret Shira.",
+        "english": "\"Always,\" says Shira."
+      },
+      "source": "book11:7"
+    },
+    "vd5e91ef3": {
+      "frequencyRank": 193,
+      "headword": "אַחַת",
+      "transliteration": "a-KHAT",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא מֵבִין מִלָּה אַחַת.",
+        "transliteration": "Hu mevin milah achat.",
+        "english": "He understands one word."
+      },
+      "source": "book43:9"
+    },
+    "v389807c4": {
+      "frequencyRank": 194,
+      "headword": "רָב",
+      "transliteration": "RAV",
+      "stress": "lexical",
+      "example": {
+        "he": "הַיֶּלֶד רָב עִם אָחִיו.",
+        "transliteration": "ha-yeled rav im akhiv.",
+        "english": "The child argued with his brother."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v587aa6cb": {
+      "frequencyRank": 195,
+      "headword": "אֱלֹהִים",
+      "transliteration": "e-lo-HIM",
+      "stress": "lexical",
+      "example": {
+        "he": "בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ׃",
+        "transliteration": "Bereshit bara Elohim et ha-shamayim ve-et ha-arets.",
+        "english": "In the beginning God created the heavens and the earth."
+      },
+      "source": "Genesis 1:1 • data/corpus/torah/genesis/01.json"
+    },
+    "v343a5a8c": {
+      "frequencyRank": 196,
+      "headword": "רִאשׁוֹן",
+      "transliteration": "ri-SHON",
+      "stress": "lexical",
+      "example": {
+        "he": "זֶה הַשָּׁבוּעַ הָרִאשׁוֹן שֶׁלָּהּ.",
+        "transliteration": "Zeh ha-shavu'a ha-rishon shelah.",
+        "english": "It is her first week."
+      },
+      "source": "book50:3"
+    },
+    "v4ac4f0b7": {
+      "frequencyRank": 197,
+      "headword": "הֵבִין",
+      "transliteration": "he-VIN",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא הֵבִין אֶת הַשְּׁאֵלָה.",
+        "transliteration": "hu hevin et ha-she'ela.",
+        "english": "He understood the question."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v09ede9bd": {
+      "frequencyRank": 198,
+      "headword": "בַּת",
+      "transliteration": "BAT",
+      "stress": "lexical",
+      "example": {
+        "he": "יֵשׁ לָנוּ בַּת אַחַת.",
+        "transliteration": "yesh lanu bat akhat.",
+        "english": "We have one daughter."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v007761c0": {
+      "frequencyRank": 199,
+      "headword": "יֻדַּע",
+      "transliteration": "yu-DA",
+      "stress": "lexical",
+      "example": {
+        "he": "הַצֶּוֶת יֻדַּע עַל הַשִּׁנּוּי.",
+        "transliteration": "ha-tsevet yuda al ha-shinui.",
+        "english": "The team was informed of the change."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v0d96c9f1": {
+      "frequencyRank": 200,
+      "headword": "נָא",
+      "transliteration": "NA",
+      "stress": "lexical",
+      "example": {
+        "he": "שֵׁב נָא.",
+        "transliteration": "shev na.",
+        "english": "Please sit down."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v39e448a4": {
+      "frequencyRank": 201,
+      "headword": "טוּב",
+      "transliteration": "TUV",
+      "stress": "lexical",
+      "example": {
+        "he": "הַיֶּלֶד הוֹדָה לָהּ עַל טוּב לִבָּהּ.",
+        "transliteration": "ha-yeled hoda la al tuv liba.",
+        "english": "The child thanked her for her kindness."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vb559f384": {
+      "frequencyRank": 202,
+      "headword": "אֲפִלּוּ",
+      "transliteration": "a-FI-lu",
+      "stress": "lexical",
+      "example": {
+        "he": "אֲפִלּוּ הַקָּטָן זָכַר אֶת הַשִּׁיר.",
+        "transliteration": "afilu ha-katan zakhar et ha-shir.",
+        "english": "Even the little one remembered the song."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v168705b7": {
+      "frequencyRank": 203,
+      "headword": "דָּם",
+      "transliteration": "DAM",
+      "stress": "lexical",
+      "example": {
+        "he": "יֵשׁ דָּם עַל הַתַּחְבֹּשֶׁת.",
+        "transliteration": "yesh dam al ha-takhboshet.",
+        "english": "There is blood on the bandage."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vb5a26f5a": {
+      "frequencyRank": 204,
+      "headword": "זָכַר",
+      "transliteration": "za-KHAR",
+      "stress": "lexical",
+      "example": {
+        "he": "אֲפִלּוּ הַקָּטָן זָכַר אֶת הַשִּׁיר.",
+        "transliteration": "afilu ha-katan zakhar et ha-shir.",
+        "english": "Even the little one remembered the song."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v6614c3a2": {
+      "frequencyRank": 205,
+      "headword": "פַּרְעֹה",
+      "transliteration": "par-O",
+      "stress": "lexical",
+      "example": {
+        "he": "פַּרְעֹה הָיָה מֶלֶךְ מִצְרַיִם.",
+        "transliteration": "paro haya melekh Mitsrayim.",
+        "english": "Pharaoh was king of Egypt."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v90c241ff": {
+      "frequencyRank": 206,
+      "headword": "פָּשׁוּט",
+      "transliteration": "pa-SHUT",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא פָּשׁוּט הֶאֱמִין לָהּ.",
+        "transliteration": "hu pashut heemin la.",
+        "english": "He simply believed her."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v5354e79c": {
+      "frequencyRank": 207,
+      "headword": "הֶאֱמִין",
+      "transliteration": "he-e-MIN",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא פָּשׁוּט הֶאֱמִין לָהּ.",
+        "transliteration": "hu pashut heemin la.",
+        "english": "He simply believed her."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v3db2bc42": {
+      "frequencyRank": 208,
+      "headword": "אָנֹכִי",
+      "transliteration": "a-no-KHI",
+      "stress": "lexical",
+      "example": {
+        "he": "אָנֹכִי עִמָּךְ.",
+        "transliteration": "anokhi imakh.",
+        "english": "I am with you."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v35aaf839": {
+      "frequencyRank": 209,
+      "headword": "קַר",
+      "transliteration": "KAR",
+      "stress": "lexical",
+      "example": {
+        "he": "הַיָּם קַר?",
+        "transliteration": "Ha-yam kar?",
+        "english": "Is the sea cold?"
+      },
+      "source": "book8:8"
+    },
+    "v6c1717d8": {
+      "frequencyRank": 210,
+      "headword": "חֹדֶשׁ",
+      "transliteration": "KHO-desh",
+      "stress": "lexical",
+      "example": {
+        "he": "עָבַר חֹדֶשׁ מֵאָז.",
+        "transliteration": "avar khodesh me'az.",
+        "english": "A month has passed since then."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v21f6fc4c": {
+      "frequencyRank": 211,
+      "headword": "זָהָב",
+      "transliteration": "za-HAV",
+      "stress": "lexical",
+      "example": {
+        "he": "הַטַּבַּעַת עֲשׂוּיָה זָהָב.",
+        "transliteration": "ha-taba'at asuya zahav.",
+        "english": "The ring is made of gold."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v62c49b85": {
+      "frequencyRank": 212,
+      "headword": "יָרַד",
+      "transliteration": "ya-RAD",
+      "stress": "lexical",
+      "example": {
+        "he": "הַגֶּשֶׁם יָרַד וְאָז הִפְסִיק.",
+        "transliteration": "ha-geshem yarad ve-az hifsik.",
+        "english": "The rain fell and then stopped."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v6caa8c31": {
+      "frequencyRank": 213,
+      "headword": "כּוֹהֵן",
+      "transliteration": "ko-HEN",
+      "stress": "lexical",
+      "example": {
+        "he": "כּוֹהֵן עוֹבֵד בַּמִּקְדָּשׁ.",
+        "transliteration": "kohen oved ba-mikdash.",
+        "english": "A priest serves in the Temple."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vf6f58a3b": {
+      "frequencyRank": 214,
+      "headword": "הִפְסִיק",
+      "transliteration": "hif-SIK",
+      "stress": "lexical",
+      "example": {
+        "he": "הַגֶּשֶׁם יָרַד וְאָז הִפְסִיק.",
+        "transliteration": "ha-geshem yarad ve-az hifsik.",
+        "english": "The rain fell and then stopped."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "ve038882b": {
+      "frequencyRank": 215,
+      "headword": "סָלַח",
+      "transliteration": "sa-LAKH",
+      "stress": "lexical",
+      "example": {
+        "he": "הַנַּעַר סָלַח לַחֲבֵרוֹ.",
+        "transliteration": "ha-na'ar salakh la-khavero.",
+        "english": "The boy forgave his friend."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v15f00748": {
+      "frequencyRank": 216,
+      "headword": "אַחֲרוֹן",
+      "transliteration": "a-kha-RON",
+      "stress": "lexical",
+      "example": {
+        "he": "\"אֲנִי הָאַחֲרוֹן,\" חוֹשֵׁב אַבְרָהָם.",
+        "transliteration": "\"Ani ha-acharon,\" choshev Avraham.",
+        "english": "\"I am the last,\" thinks Avraham."
+      },
+      "source": "book53:5"
+    },
+    "vaae6628a": {
+      "frequencyRank": 217,
+      "headword": "צִוָּה",
+      "transliteration": "tsi-VA",
+      "stress": "lexical",
+      "example": {
+        "he": "הַמֶּלֶךְ צִוָּה לִפְתֹּחַ אֶת הַשַּׁעַר.",
+        "transliteration": "ha-melekh tsiva liftoakh et ha-sha'ar.",
+        "english": "The king ordered the gate to be opened."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v1ee29b27": {
+      "frequencyRank": 218,
+      "headword": "אֵיזֶה",
+      "transliteration": "EI-ze",
+      "stress": "lexical",
+      "example": {
+        "he": "אֵיזֶה עִנְיָן מְעַנְיֵן אוֹתְךָ?",
+        "transliteration": "eize inyan me'anyen otkha?",
+        "english": "Which subject interests you?"
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vfb7a944e": {
+      "frequencyRank": 219,
+      "headword": "עִנְיָן",
+      "transliteration": "in-YAN",
+      "stress": "lexical",
+      "example": {
+        "he": "אֵיזֶה עִנְיָן מְעַנְיֵן אוֹתְךָ?",
+        "transliteration": "eize inyan me'anyen otkha?",
+        "english": "Which subject interests you?"
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v4944f948": {
+      "frequencyRank": 220,
+      "headword": "אֵל",
+      "transliteration": "EL",
+      "stress": "lexical",
+      "example": {
+        "he": "הַמְּשׁוֹרֵר מִתְפַּלֵּל אֶל הָאֵל.",
+        "transliteration": "Ha-meshorer mitpalel el ha-el.",
+        "english": "The poet prays to God."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vdd2835c3": {
+      "frequencyRank": 221,
+      "headword": "פֶּה",
+      "transliteration": "PE",
+      "stress": "lexical",
+      "example": {
+        "he": "לַבֻּבָּה יֵשׁ פֶּה קָטָן.",
+        "transliteration": "la-buba yesh pe katan.",
+        "english": "The doll has a small mouth."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vddc43d2d": {
+      "frequencyRank": 222,
+      "headword": "דֶּרֶךְ",
+      "transliteration": "DE-rekh",
+      "stress": "lexical",
+      "example": {
+        "he": "הַנֶּהָג עָצַר בְּצַד הַדֶּרֶךְ.",
+        "transliteration": "ha-nehag atsar be-tsad ha-derekh.",
+        "english": "The driver stopped at the side of the road."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v10a10962": {
+      "frequencyRank": 223,
+      "headword": "עָצַר",
+      "transliteration": "a-TSAR",
+      "stress": "lexical",
+      "example": {
+        "he": "הַנֶּהָג עָצַר בְּצַד הַדֶּרֶךְ.",
+        "transliteration": "ha-nehag atsar be-tsad ha-derekh.",
+        "english": "The driver stopped at the side of the road."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v21cff50b": {
+      "frequencyRank": 224,
+      "headword": "שִׂחֵק",
+      "transliteration": "si-KHEK",
+      "stress": "lexical",
+      "example": {
+        "he": "הַיֶּלֶד שִׂחֵק בַּכַּדּוּר.",
+        "transliteration": "ha-yeled sikhek ba-kadur.",
+        "english": "The child played with the ball."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vab6eeb7b": {
+      "frequencyRank": 225,
+      "headword": "כֶּסֶף",
+      "transliteration": "KE-sef",
+      "stress": "lexical",
+      "example": {
+        "he": "אֵין לִי כֶּסֶף.",
+        "transliteration": "Ein li kesef.",
+        "english": "I don't have money."
+      },
+      "source": "book13:8"
+    },
+    "v77777be8": {
+      "frequencyRank": 226,
+      "headword": "הֲ־",
+      "transliteration": "ha",
+      "stress": "attached",
+      "example": {
+        "he": "הֲיֵשׁ דֶּרֶךְ לָצֵאת מִכָּאן?",
+        "transliteration": "ha-YESH derekh latset mikan?",
+        "english": "Is there a way out of here?"
+      },
+      "source": "Original example written for ALEF",
+      "note": "An attached prefix takes its stress from the host word."
+    },
+    "vac673eaf": {
+      "frequencyRank": 227,
+      "headword": "חֲמִשָּׁה",
+      "transliteration": "kha-mi-SHA",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא שִׁלֵּם חֲמִשָּׁה שְׁקָלִים.",
+        "transliteration": "hu shilem khamisha shkalim.",
+        "english": "He paid five shekels."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v56a3bcf3": {
+      "frequencyRank": 228,
+      "headword": "דֶּרֶךְ",
+      "transliteration": "DE-rekh",
+      "stress": "lexical",
+      "example": {
+        "he": "הִיא עָבְרָה דֶּרֶךְ הַפֶּתַח.",
+        "transliteration": "hi avra derekh ha-petakh.",
+        "english": "She went through the opening."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v44748be2": {
+      "frequencyRank": 229,
+      "headword": "נִשְׁאַר",
+      "transliteration": "nish-AR",
+      "stress": "lexical",
+      "example": {
+        "he": "הַשּׁוֹמֵר נִשְׁאַר לְיַד הָאֵשׁ.",
+        "transliteration": "ha-shomer nishar le-yad ha-esh.",
+        "english": "The guard stayed beside the fire."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v749c0b59": {
+      "frequencyRank": 230,
+      "headword": "אֵשׁ",
+      "transliteration": "ESH",
+      "stress": "lexical",
+      "example": {
+        "he": "הַשּׁוֹמֵר נִשְׁאַר לְיַד הָאֵשׁ.",
+        "transliteration": "ha-shomer nishar le-yad ha-esh.",
+        "english": "The guard stayed beside the fire."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v5d9b5518": {
+      "frequencyRank": 231,
+      "headword": "יָרָה",
+      "transliteration": "ya-RA",
+      "stress": "lexical",
+      "example": {
+        "he": "הַזַּרְקוֹר יָרָה קֶרֶן אוֹר לַשָּׁמַיִם.",
+        "transliteration": "ha-zarkor yara keren or la-shamayim.",
+        "english": "The searchlight shot a beam of light into the sky."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v49315cb4": {
+      "frequencyRank": 232,
+      "headword": "יָלַד",
+      "transliteration": "ya-LAD",
+      "stress": "lexical",
+      "example": {
+        "he": "הָאַיָּלָה יָלְדָה עֹפֶר.",
+        "transliteration": "ha-ayala yalda ofer.",
+        "english": "The doe gave birth to a fawn."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v6d14e58d": {
+      "frequencyRank": 233,
+      "headword": "סוֹף",
+      "transliteration": "SOF",
+      "stress": "lexical",
+      "example": {
+        "he": "זֶה סוֹף הַסִּפּוּר.",
+        "transliteration": "ze sof ha-sipur.",
+        "english": "This is the end of the story."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v236b2d7e": {
+      "frequencyRank": 234,
+      "headword": "עֹלָה",
+      "transliteration": "o-LA",
+      "stress": "lexical",
+      "example": {
+        "he": "הַכֹּהֵן הִקְרִיב עֹלָה.",
+        "transliteration": "ha-kohen hikriv ola.",
+        "english": "The priest presented a burnt offering."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "ve63c38ff": {
+      "frequencyRank": 235,
+      "headword": "גָּרַם",
+      "transliteration": "ga-RAM",
+      "stress": "lexical",
+      "example": {
+        "he": "הַשֶּׁלֶג גָּרַם לְעִכּוּב.",
+        "transliteration": "ha-sheleg garam le-ikuv.",
+        "english": "The snow caused a delay."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v081de0bd": {
+      "frequencyRank": 236,
+      "headword": "עָרַב",
+      "transliteration": "a-RAV",
+      "stress": "lexical",
+      "example": {
+        "he": "אָבִי עָרַב לַהַלְוָאָה.",
+        "transliteration": "avi arav la-halva'a.",
+        "english": "My father guaranteed the loan."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v2de93172": {
+      "frequencyRank": 237,
+      "headword": "גָּמַר",
+      "transliteration": "ga-MAR",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא גָּמַר לֶאֱכֹל עַתָּה.",
+        "transliteration": "hu gamar le'ekhol ata.",
+        "english": "He has now finished eating."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v03f715a9": {
+      "frequencyRank": 238,
+      "headword": "רַב",
+      "transliteration": "RAV",
+      "stress": "lexical",
+      "example": {
+        "he": "נִשְׁאַר זְמַן רַב.",
+        "transliteration": "nish'ar zman rav.",
+        "english": "There is plenty of time left."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v0876d73b": {
+      "frequencyRank": 239,
+      "headword": "שֵׁן",
+      "transliteration": "SHEN",
+      "stress": "lexical",
+      "example": {
+        "he": "לַיֶּלֶד נָפְלָה שֵׁן.",
+        "transliteration": "la-yeled nafla shen.",
+        "english": "The child lost a tooth."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vac67ec67": {
+      "frequencyRank": 240,
+      "headword": "עַתָּה",
+      "transliteration": "a-TA",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא גָּמַר לֶאֱכֹל עַתָּה.",
+        "transliteration": "hu gamar le'ekhol ata.",
+        "english": "He has now finished eating."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vb0d9f989": {
+      "frequencyRank": 241,
+      "headword": "בְּעָיָה",
+      "transliteration": "be-a-YA",
+      "stress": "lexical",
+      "example": {
+        "he": "הַמּוֹרָה פָּתְרָה בְּעָיָה קָשָׁה.",
+        "transliteration": "ha-mora patra beaya kasha.",
+        "english": "The teacher solved a difficult problem."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vc8a61cf9": {
+      "frequencyRank": 242,
+      "headword": "עָרַךְ",
+      "transliteration": "a-RAKH",
+      "stress": "lexical",
+      "example": {
+        "he": "אַבָּא עָרַךְ אֶת הַשֻּׁלְחָן.",
+        "transliteration": "aba arakh et ha-shulkhan.",
+        "english": "Dad set the table."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v3917f6cd": {
+      "frequencyRank": 243,
+      "headword": "אַחֲרֵי",
+      "transliteration": "a-kha-REI",
+      "stress": "lexical",
+      "example": {
+        "he": "הַיֶּלֶד אָכַל לֶחֶם אַחֲרֵי הַלִּמּוּדִים.",
+        "transliteration": "ha-yeled akhal lekhem akharei ha-limudim.",
+        "english": "The child ate bread after school."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "va4f70cf0": {
+      "frequencyRank": 244,
+      "headword": "שָׁר",
+      "transliteration": "SHAR",
+      "stress": "lexical",
+      "example": {
+        "he": "גַּם יוֹסִי שָׁר.",
+        "transliteration": "Gam Yossi shar.",
+        "english": "Yossi sings too."
+      },
+      "source": "book39:11"
+    },
+    "v97ce71c7": {
+      "frequencyRank": 245,
+      "headword": "אִמָּא",
+      "transliteration": "I-ma",
+      "stress": "lexical",
+      "example": {
+        "he": "\"אִמָּא, מָה אַתְּ אוֹמֶרֶת?\"",
+        "transliteration": "\"Ima, mah at omeret?\"",
+        "english": "\"Mom, what do you say?\""
+      },
+      "source": "book9:9"
+    },
+    "v8d31aa27": {
+      "frequencyRank": 246,
+      "headword": "בַּד",
+      "transliteration": "BAD",
+      "stress": "lexical",
+      "example": {
+        "he": "הַבֶּגֶד עָשׂוּי בַּד דַּק.",
+        "transliteration": "ha-beged asui bad dak.",
+        "english": "The garment is made of thin fabric."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "veb632c41": {
+      "frequencyRank": 247,
+      "headword": "קָשַׁר",
+      "transliteration": "ka-SHAR",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא קָשַׁר סֶרֶט לַמַּתָּנָה.",
+        "transliteration": "hu kashar seret la-matana.",
+        "english": "He tied a ribbon on the gift."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v170981bc": {
+      "frequencyRank": 248,
+      "headword": "אִפְשֵׁר",
+      "transliteration": "if-SHER",
+      "stress": "lexical",
+      "example": {
+        "he": "הַגֶּשֶׁר אִפְשֵׁר לָנוּ לַחֲצוֹת.",
+        "transliteration": "ha-gesher ifsher lanu lakhatsot.",
+        "english": "The bridge made it possible for us to cross."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "ve441aade": {
+      "frequencyRank": 249,
+      "headword": "עָשָׂר",
+      "transliteration": "a-SAR",
+      "stress": "lexical",
+      "example": {
+        "he": "יֵשׁ שְׁנֵים עָשָׂר חֳדָשִׁים בְּשָׁנָה.",
+        "transliteration": "yesh shneim asar khodashim be-shana.",
+        "english": "There are twelve months in a year."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v6ac71bd2": {
+      "frequencyRank": 250,
+      "headword": "אַף",
+      "transliteration": "AF",
+      "stress": "lexical",
+      "example": {
+        "he": "לַשּׁוּעָל יֵשׁ אַף קָטָן.",
+        "transliteration": "la-shu'al yesh af katan.",
+        "english": "A fox has a small nose."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vf1cb84fb": {
+      "frequencyRank": 251,
+      "headword": "חוּץ",
+      "transliteration": "KHUTS",
+      "stress": "lexical",
+      "example": {
+        "he": "קַר בַּחוּץ.",
+        "transliteration": "Kar ba-khuts.",
+        "english": "It is cold outside."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v737f7196": {
+      "frequencyRank": 252,
+      "headword": "לֶחֶם",
+      "transliteration": "LE-khem",
+      "stress": "lexical",
+      "example": {
+        "he": "אַבְרָהָם מְכִין לֶחֶם.",
+        "transliteration": "Avraham mechin lechem.",
+        "english": "Avraham makes bread."
+      },
+      "source": "book53:2"
+    },
+    "v6726aede": {
+      "frequencyRank": 253,
+      "headword": "דַּבָּר",
+      "transliteration": "da-BAR",
+      "stress": "lexical",
+      "example": {
+        "he": "דַּבָּר הַקָּהָל שָׁאַל שְׁאֵלָה.",
+        "transliteration": "dabar ha-kahal shaal she'ela.",
+        "english": "The community's spokesperson asked a question."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v8d61211f": {
+      "frequencyRank": 254,
+      "headword": "עֵץ",
+      "transliteration": "ETS",
+      "stress": "lexical",
+      "example": {
+        "he": "בֹּקֶר טוֹב, עֵץ שֶׁלִּי.",
+        "transliteration": "Boker tov, etz sheli.",
+        "english": "Good morning, my tree."
+      },
+      "source": "book2:4"
+    },
+    "v17afa6b7": {
+      "frequencyRank": 255,
+      "headword": "הִצְלִיחַ",
+      "transliteration": "hits-LI-akh",
+      "stress": "lexical",
+      "example": {
+        "he": "הַתַּלְמִיד הִצְלִיחַ בַּמִּבְחָן.",
+        "transliteration": "ha-talmid hitsliakh ba-mivkhan.",
+        "english": "The pupil did well on the test."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v35d3a7b7": {
+      "frequencyRank": 256,
+      "headword": "דָּאַג",
+      "transliteration": "da-AG",
+      "stress": "lexical",
+      "example": {
+        "he": "אַחִי דָּאַג לַחָתוּל.",
+        "transliteration": "akhi daag la-khatul.",
+        "english": "My brother worried about the cat."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vacf23607": {
+      "frequencyRank": 257,
+      "headword": "קוֹל",
+      "transliteration": "KOL",
+      "stress": "lexical",
+      "example": {
+        "he": "שָׁמַעְתִּי קוֹל חָלָשׁ.",
+        "transliteration": "shamati kol khalash.",
+        "english": "I heard a faint sound."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vae740807": {
+      "frequencyRank": 258,
+      "headword": "חִפֵּשׂ",
+      "transliteration": "khi-PES",
+      "stress": "lexical",
+      "example": {
+        "he": "הַיֶּלֶד חִפֵּשׂ אֶבֶן חֲלָקָה.",
+        "transliteration": "ha-yeled khipes even khalaka.",
+        "english": "The child looked for a smooth stone."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vbe98f421": {
+      "frequencyRank": 259,
+      "headword": "הִקְשִׁיב",
+      "transliteration": "hik-SHIV",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא הִקְשִׁיב לַסִּפּוּר.",
+        "transliteration": "hu hikshiv la-sipur.",
+        "english": "He listened to the story."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v5fe13eab": {
+      "frequencyRank": 260,
+      "headword": "פָּגַשׁ",
+      "transliteration": "pa-GASH",
+      "stress": "lexical",
+      "example": {
+        "he": "הַמּוֹרֶה פָּגַשׁ בָּחוּר בַּתַּחֲנָה.",
+        "transliteration": "ha-more pagash bakhur ba-takhana.",
+        "english": "The teacher met a young man at the station."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vdaf0e63f": {
+      "frequencyRank": 261,
+      "headword": "הֵבִיא",
+      "transliteration": "he-VI",
+      "stress": "lexical",
+      "example": {
+        "he": "הַשָּׁכֵן הֵבִיא עֵץ הָדָר קָטָן.",
+        "transliteration": "ha-shakhen hevi ets hadar katan.",
+        "english": "The neighbour brought a small citrus tree."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v942e843c": {
+      "frequencyRank": 262,
+      "headword": "אוֹקֵי",
+      "transliteration": "o-KEI",
+      "stress": "lexical",
+      "example": {
+        "he": "אוֹקֵי נַתְחִיל עַכְשָׁו.",
+        "transliteration": "okei natkhil akhshav.",
+        "english": "Okay, let's start now."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vea1b6747": {
+      "frequencyRank": 263,
+      "headword": "חָנָה",
+      "transliteration": "kha-NA",
+      "stress": "lexical",
+      "example": {
+        "he": "הַנֶּהָג חָנָה לְיַד הַבַּיִת.",
+        "transliteration": "ha-nehag khana le-yad ha-bayit.",
+        "english": "The driver parked near the house."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vf0a93652": {
+      "frequencyRank": 264,
+      "headword": "שָׁעָה",
+      "transliteration": "sha-A",
+      "stress": "lexical",
+      "example": {
+        "he": "\"הַלָּקוֹחַ בָּא בְּשָׁעָה עֶשֶׂר.\"",
+        "transliteration": "\"Ha-lako'ach ba be-sha'ah eser.\"",
+        "english": "\"The client comes at ten.\""
+      },
+      "source": "book46:4"
+    },
+    "v3371810f": {
+      "frequencyRank": 265,
+      "headword": "עֵדָה",
+      "transliteration": "e-DA",
+      "stress": "lexical",
+      "example": {
+        "he": "לְכָל עֵדָה יֵשׁ מִנְהָג מִשֶּׁלָּהּ.",
+        "transliteration": "le-khol eda yesh minhag mishela.",
+        "english": "Each community has a custom of its own."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v387c867d": {
+      "frequencyRank": 266,
+      "headword": "נָכוֹן",
+      "transliteration": "na-KHON",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא נָסַע בָּאוֹטוֹבּוּס הַלֹּא נָכוֹן.",
+        "transliteration": "Hu nasa ba-otobus ha-lo nachon.",
+        "english": "He took the wrong bus."
+      },
+      "source": "book62:5"
+    },
+    "vc76a8a79": {
+      "frequencyRank": 267,
+      "headword": "שָׁאַל",
+      "transliteration": "sha-AL",
+      "stress": "lexical",
+      "example": {
+        "he": "דַּבָּר הַקָּהָל שָׁאַל שְׁאֵלָה.",
+        "transliteration": "dabar ha-kahal shaal she'ela.",
+        "english": "The community's spokesperson asked a question."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vbf10138b": {
+      "frequencyRank": 268,
+      "headword": "אֲבָל",
+      "transliteration": "a-VAL",
+      "stress": "lexical",
+      "example": {
+        "he": "הִיא עֲיֵפָה אֲבָל לֹא רוֹצָה לִישֹׁן.",
+        "transliteration": "Hi ayefah aval lo rotzah lishon.",
+        "english": "She is tired but doesn't want to sleep."
+      },
+      "source": "book61:4"
+    },
+    "vd761064f": {
+      "frequencyRank": 269,
+      "headword": "אַחֵר",
+      "transliteration": "a-KHER",
+      "stress": "lexical",
+      "example": {
+        "he": "אֲנִי רוֹצֶה סֵפֶר אַחֵר.",
+        "transliteration": "ani rotse sefer akher.",
+        "english": "I want a different book."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v2500197b": {
+      "frequencyRank": 270,
+      "headword": "קָרַב",
+      "transliteration": "ka-RAV",
+      "stress": "lexical",
+      "example": {
+        "he": "גֶּבֶר קָרַב אֶל הַדֶּלֶת.",
+        "transliteration": "gever karav el ha-delet.",
+        "english": "A man approached the door."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vee33e3a3": {
+      "frequencyRank": 271,
+      "headword": "גֶּבֶר",
+      "transliteration": "GE-ver",
+      "stress": "lexical",
+      "example": {
+        "he": "גֶּבֶר קָרַב אֶל הַדֶּלֶת.",
+        "transliteration": "gever karav el ha-delet.",
+        "english": "A man approached the door."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v5d20d53a": {
+      "frequencyRank": 272,
+      "headword": "אַרְבָּעָה",
+      "transliteration": "ar-ba-A",
+      "stress": "lexical",
+      "example": {
+        "he": "הֵם קָנוּ אַרְבָּעָה תַּפּוּחִים וְלֶחֶם.",
+        "transliteration": "hem kanu arbaa tapukhim ve-LE-khem.",
+        "english": "They bought four apples and bread."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v1b6856e4": {
+      "frequencyRank": 273,
+      "headword": "וְ־",
+      "transliteration": "ve",
+      "stress": "attached",
+      "example": {
+        "he": "הֵם קָנוּ אַרְבָּעָה תַּפּוּחִים וְלֶחֶם.",
+        "transliteration": "hem kanu arbaa tapukhim ve-LE-khem.",
+        "english": "They bought four apples and bread."
+      },
+      "source": "Original example written for ALEF",
+      "note": "An attached prefix takes its stress from the host word."
+    },
+    "vc93f8ef3": {
+      "frequencyRank": 274,
+      "headword": "כְּדַאי",
+      "transliteration": "ke-DAI",
+      "stress": "lexical",
+      "example": {
+        "he": "כְּדַאי לָנוּ לָצֵאת עַכְשָׁו.",
+        "transliteration": "kedai lanu latset akhshav.",
+        "english": "We should leave now."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v86c2ac66": {
+      "frequencyRank": 275,
+      "headword": "צֹאן",
+      "transliteration": "TSON",
+      "stress": "lexical",
+      "example": {
+        "he": "הָרֹעֶה שׁוֹמֵר עַל הַצֹּאן.",
+        "transliteration": "Ha-ro’e shomer al ha-tson.",
+        "english": "The shepherd watches the flock."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v37698187": {
+      "frequencyRank": 276,
+      "headword": "סִבָּה",
+      "transliteration": "si-BA",
+      "stress": "lexical",
+      "example": {
+        "he": "מָה הַסִּבָּה לָאִחוּר?",
+        "transliteration": "ma ha-siba la-ikhur?",
+        "english": "What is the reason for the delay?"
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v403261b3": {
+      "frequencyRank": 277,
+      "headword": "עָנָה",
+      "transliteration": "a-NA",
+      "stress": "lexical",
+      "example": {
+        "he": "הַיֶּלֶד עָנָה נָכוֹן.",
+        "transliteration": "ha-yeled ana nakhon.",
+        "english": "The child answered correctly."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v4cbedb9f": {
+      "frequencyRank": 278,
+      "headword": "מִשְׁפָּחָה",
+      "transliteration": "mish-pa-KHA",
+      "stress": "lexical",
+      "example": {
+        "he": "לְכָל מִשְׁפָּחָה יֵשׁ סִפּוּר.",
+        "transliteration": "le-khol mishpakha yesh sipur.",
+        "english": "Every family has a story."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vb2e1cde4": {
+      "frequencyRank": 279,
+      "headword": "חָצָה",
+      "transliteration": "kha-TSA",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא חָצָה אֶת הַכְּבִישׁ.",
+        "transliteration": "hu khatsa et ha-kvish.",
+        "english": "He crossed the street."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v8fa89315": {
+      "frequencyRank": 280,
+      "headword": "חֶרֶב",
+      "transliteration": "KHE-rev",
+      "stress": "lexical",
+      "example": {
+        "he": "בַּמּוּזֵאוֹן יֵשׁ חֶרֶב עַתִּיקָה.",
+        "transliteration": "ba-muze'on yesh kherev atika.",
+        "english": "There is an ancient sword in the museum."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "va88e70d7": {
+      "frequencyRank": 281,
+      "headword": "בְּדִיּוּק",
+      "transliteration": "be-di-YUK",
+      "stress": "lexical",
+      "example": {
+        "he": "הָרַכֶּבֶת יָצְאָה בְּדִיּוּק בְּשָׁעָה אַחַת.",
+        "transliteration": "ha-rakevet yats'a bediyuk be-sha'a akhat.",
+        "english": "The train left at exactly one o'clock."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v5ddaaa8a": {
+      "frequencyRank": 282,
+      "headword": "הִמְשִׁיךְ",
+      "transliteration": "him-SHIK",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא הִמְשִׁיךְ לָלֶכֶת.",
+        "transliteration": "hu himshik lalekhet.",
+        "english": "He kept walking."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vff671458": {
+      "frequencyRank": 283,
+      "headword": "הִתְקַשֵּׁר",
+      "transliteration": "hit-ka-SHER",
+      "stress": "lexical",
+      "example": {
+        "he": "דּוֹדִי הִתְקַשֵּׁר אֵלַי.",
+        "transliteration": "dodi hitkasher elai.",
+        "english": "My uncle phoned me."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vb3a3ed5d": {
+      "frequencyRank": 284,
+      "headword": "אֶלֶף",
+      "transliteration": "E-lef",
+      "stress": "lexical",
+      "example": {
+        "he": "בָּאוּ אֶלֶף אֲנָשִׁים.",
+        "transliteration": "ba'u elef anashim.",
+        "english": "A thousand people came."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v79180ced": {
+      "frequencyRank": 285,
+      "headword": "הִסְתַּכֵּל",
+      "transliteration": "his-ta-KEL",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא הִסְתַּכֵּל בַּתְּמוּנָה.",
+        "transliteration": "hu histakel ba-tmuna.",
+        "english": "He looked at the picture."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v7fcad2e1": {
+      "frequencyRank": 286,
+      "headword": "הִסְפִּיק",
+      "transliteration": "his-PIK",
+      "stress": "lexical",
+      "example": {
+        "he": "הַלֶּחֶם הִסְפִּיק לְכֻלָּם.",
+        "transliteration": "ha-lekhem hispik le-khulam.",
+        "english": "There was enough bread for everyone."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vb01fea77": {
+      "frequencyRank": 287,
+      "headword": "הִכָּה",
+      "transliteration": "hi-KA",
+      "stress": "lexical",
+      "example": {
+        "he": "הַבָּרָד הִכָּה בַּגַּג.",
+        "transliteration": "ha-barad hika ba-gag.",
+        "english": "The hail struck the roof."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v3f086e90": {
+      "frequencyRank": 288,
+      "headword": "צָבָא",
+      "transliteration": "tsa-VA",
+      "stress": "lexical",
+      "example": {
+        "he": "אָחִי שֵׁרֵת בַּצָּבָא.",
+        "transliteration": "akhi sheret ba-tsava.",
+        "english": "My brother served in the army."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v482b67d9": {
+      "frequencyRank": 289,
+      "headword": "אָנוּ",
+      "transliteration": "A-nu",
+      "stress": "lexical",
+      "example": {
+        "he": "אָנוּ מַתְחִילִים עַתָּה.",
+        "transliteration": "anu matkhilim ata.",
+        "english": "We begin now."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vf2437a17": {
+      "frequencyRank": 290,
+      "headword": "רָבָה",
+      "transliteration": "ra-VA",
+      "stress": "lexical",
+      "example": {
+        "he": "מִסְפַּר הַצִּפּוֹרִים רָבָה.",
+        "transliteration": "mispar ha-tsiporim rava.",
+        "english": "The number of birds increased."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v77b92086": {
+      "frequencyRank": 291,
+      "headword": "חָדָשׁ",
+      "transliteration": "kha-DASH",
+      "stress": "lexical",
+      "example": {
+        "he": "יֵשׁ לִי שָׁכֵן חָדָשׁ.",
+        "transliteration": "Yesh li shachen chadash.",
+        "english": "I have a new neighbour."
+      },
+      "source": "book26:1"
+    },
+    "v1314eef9": {
+      "frequencyRank": 292,
+      "headword": "מִשְׁפָּט",
+      "transliteration": "mish-PAT",
+      "stress": "lexical",
+      "example": {
+        "he": "קָרָאתִי מִשְׁפָּט פָּשׁוּט.",
+        "transliteration": "karati mishpat pashut.",
+        "english": "I read a simple sentence."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v146e2b06": {
+      "frequencyRank": 293,
+      "headword": "בָּחוּר",
+      "transliteration": "ba-KHUR",
+      "stress": "lexical",
+      "example": {
+        "he": "הַמּוֹרֶה פָּגַשׁ בָּחוּר בַּתַּחֲנָה.",
+        "transliteration": "ha-more pagash bakhur ba-takhana.",
+        "english": "The teacher met a young man at the station."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v00dcae85": {
+      "frequencyRank": 294,
+      "headword": "הָפַךְ",
+      "transliteration": "ha-FAKH",
+      "stress": "lexical",
+      "example": {
+        "he": "הַיֶּלֶד הָפַךְ אֶת הַדַּף.",
+        "transliteration": "ha-yeled hafakh et ha-daf.",
+        "english": "The child turned the page over."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v2d60bf3a": {
+      "frequencyRank": 295,
+      "headword": "כָּתַב",
+      "transliteration": "ka-TAV",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא כָּתַב לִפְנֵי שָׁנָה.",
+        "transliteration": "Hu katav lifnei shanah.",
+        "english": "He wrote it a year ago."
+      },
+      "source": "book40:10"
+    },
+    "vab071ffb": {
+      "frequencyRank": 296,
+      "headword": "רוּחַ",
+      "transliteration": "RU-akh",
+      "stress": "lexical",
+      "example": {
+        "he": "הָרוּחַ שָׁרָה בָּעֵץ.",
+        "transliteration": "Ha-ruach sharah ba-etz.",
+        "english": "The wind sings in the tree."
+      },
+      "source": "book2:9"
+    },
+    "vef589333": {
+      "frequencyRank": 297,
+      "headword": "פָּשׁוּט",
+      "transliteration": "pa-SHUT",
+      "stress": "lexical",
+      "example": {
+        "he": "קָרָאתִי מִשְׁפָּט פָּשׁוּט.",
+        "transliteration": "karati mishpat pashut.",
+        "english": "I read a simple sentence."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "veca63622": {
+      "frequencyRank": 298,
+      "headword": "מוֹעֵד",
+      "transliteration": "mo-ED",
+      "stress": "lexical",
+      "example": {
+        "he": "מָתַי מוֹעֵד הַבְּחִינָה?",
+        "transliteration": "matai moed ha-bkhina?",
+        "english": "When is the exam scheduled?"
+      },
+      "source": "Original example written for ALEF"
+    },
+    "ve0bd866f": {
+      "frequencyRank": 299,
+      "headword": "נָסַע",
+      "transliteration": "na-SA",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא נָסַע בָּאוֹטוֹבּוּס הַלֹּא נָכוֹן.",
+        "transliteration": "Hu nasa ba-otobus ha-lo nachon.",
+        "english": "He took the wrong bus."
+      },
+      "source": "book62:5"
+    },
+    "v2867f66b": {
+      "frequencyRank": 300,
+      "headword": "גָּדוֹל",
+      "transliteration": "ga-DOL",
+      "stress": "lexical",
+      "example": {
+        "he": "הַקּוֹף לֹא רוֹצֶה כּוֹבַע גָּדוֹל.",
+        "transliteration": "Ha-kof lo rotze kova gadol.",
+        "english": "The monkey doesn't want a big hat."
+      },
+      "source": "book1:6"
+    },
+    "v63fb0f09": {
+      "frequencyRank": 301,
+      "headword": "שָׂמַח",
+      "transliteration": "sa-MAKH",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא שָׂמַח לִרְאוֹת אֶת אָחִיו.",
+        "transliteration": "hu samakh lir'ot et akhiv.",
+        "english": "He was happy to see his brother."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v73c5bdc5": {
+      "frequencyRank": 302,
+      "headword": "נֶהֱדָר",
+      "transliteration": "ne-he-DAR",
+      "stress": "lexical",
+      "example": {
+        "he": "זֶה רַעֲיוֹן נֶהֱדָר.",
+        "transliteration": "ze raayon nehedar.",
+        "english": "That's a wonderful idea."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v6fb32695": {
+      "frequencyRank": 303,
+      "headword": "מְכָל",
+      "transliteration": "me-KHAL",
+      "stress": "lexical",
+      "example": {
+        "he": "הַגַּנָּן הִשְׁתַּמֵּשׁ בִּמְכָל שֶׁל מַיִם.",
+        "transliteration": "ha-ganan hishtamesh bimkhal shel mayim.",
+        "english": "The gardener used a container of water."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v568920c2": {
+      "frequencyRank": 304,
+      "headword": "הִשְׁתַּמֵּשׁ",
+      "transliteration": "hish-ta-MESH",
+      "stress": "lexical",
+      "example": {
+        "he": "הַגַּנָּן הִשְׁתַּמֵּשׁ בִּמְכָל שֶׁל מַיִם.",
+        "transliteration": "ha-ganan hishtamesh bimkhal shel mayim.",
+        "english": "The gardener used a container of water."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v243bfcd5": {
+      "frequencyRank": 305,
+      "headword": "אֶבֶן",
+      "transliteration": "E-ven",
+      "stress": "lexical",
+      "example": {
+        "he": "סָבָא אֱלִי עוֹמֵד עַל הָאֶבֶן.",
+        "transliteration": "Saba Eli omed al ha-even.",
+        "english": "Grandfather Eli stands on the stone."
+      },
+      "source": "book2:2"
+    },
+    "vefd7fc39": {
+      "frequencyRank": 306,
+      "headword": "קָטָן",
+      "transliteration": "ka-TAN",
+      "stress": "lexical",
+      "example": {
+        "he": "בַּפִּנָּה יֵשׁ קָפֶה קָטָן.",
+        "transliteration": "Ba-pinah yesh kafeh katan.",
+        "english": "On the corner there is a small café."
+      },
+      "source": "book44:1"
+    },
+    "v7f1af4ce": {
+      "frequencyRank": 307,
+      "headword": "קְרָב",
+      "transliteration": "KRAV",
+      "stress": "lexical",
+      "example": {
+        "he": "יָשַׁן הַחַיָּל אַחֲרֵי הַקְּרָב.",
+        "transliteration": "yashan ha-khayal akharei ha-krav.",
+        "english": "The soldier slept after the battle."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v36e34e69": {
+      "frequencyRank": 308,
+      "headword": "יָשַׁן",
+      "transliteration": "ya-SHAN",
+      "stress": "lexical",
+      "example": {
+        "he": "יָשַׁן הַחַיָּל אַחֲרֵי הַקְּרָב.",
+        "transliteration": "yashan ha-khayal akharei ha-krav.",
+        "english": "The soldier slept after the battle."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vb7664811": {
+      "frequencyRank": 309,
+      "headword": "עֵת",
+      "transliteration": "ET",
+      "stress": "lexical",
+      "example": {
+        "he": "הִגִּיעָה עֵת הַקָּצִיר.",
+        "transliteration": "higi'a et ha-katsir.",
+        "english": "Harvest time has arrived."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v1c55c123": {
+      "frequencyRank": 310,
+      "headword": "נִמְצָא",
+      "transliteration": "nim-TSA",
+      "stress": "lexical",
+      "example": {
+        "he": "הַמַּפְתֵּחַ נִמְצָא בְּתוֹךְ הַתִּיק.",
+        "transliteration": "ha-mafteakh nimtsa betokh ha-tik.",
+        "english": "The key is inside the bag."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "ve18b5997": {
+      "frequencyRank": 311,
+      "headword": "דֵּעָה",
+      "transliteration": "de-A",
+      "stress": "lexical",
+      "example": {
+        "he": "יֵשׁ לִי דֵּעָה אַחֶרֶת.",
+        "transliteration": "yesh li dea akheret.",
+        "english": "I have a different opinion."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vddd64548": {
+      "frequencyRank": 312,
+      "headword": "זֶרַע",
+      "transliteration": "ZE-ra",
+      "stress": "lexical",
+      "example": {
+        "he": "הַיֶּלֶד זָרַע זֶרַע קָטָן.",
+        "transliteration": "ha-yeled zara zera katan.",
+        "english": "The child planted a small seed."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v00d1577a": {
+      "frequencyRank": 313,
+      "headword": "גָּבַר",
+      "transliteration": "ga-VAR",
+      "stress": "lexical",
+      "example": {
+        "he": "הָרַעַשׁ גָּבַר.",
+        "transliteration": "ha-ra'ash gavar.",
+        "english": "The noise grew louder."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v099d82cb": {
+      "frequencyRank": 314,
+      "headword": "אַתֶּם",
+      "transliteration": "a-TEM",
+      "stress": "lexical",
+      "example": {
+        "he": "אַתֶּם רוֹצִים לָנוּחַ?",
+        "transliteration": "atem rotsim lanuakh?",
+        "english": "Do you want to rest?"
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vaa4fde92": {
+      "frequencyRank": 315,
+      "headword": "עֶשְׂרִים",
+      "transliteration": "es-RIM",
+      "stress": "lexical",
+      "example": {
+        "he": "יֵשׁ לָהּ עֶשְׂרִים סְפָרִים.",
+        "transliteration": "yesh la esrim sfarim.",
+        "english": "She has twenty books."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vc789e33a": {
+      "frequencyRank": 316,
+      "headword": "חֵן",
+      "transliteration": "KHEN",
+      "stress": "lexical",
+      "example": {
+        "he": "לַצִּיּוּר יֵשׁ חֵן.",
+        "transliteration": "la-tsiyur yesh khen.",
+        "english": "The drawing has charm."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vb611fcb2": {
+      "frequencyRank": 317,
+      "headword": "בְּרִית",
+      "transliteration": "BRIT",
+      "stress": "lexical",
+      "example": {
+        "he": "הֵם כָּרְתוּ בְּרִית.",
+        "transliteration": "hem kartu brit.",
+        "english": "They made a covenant."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v34d79199": {
+      "frequencyRank": 318,
+      "headword": "שְׁלוֹשָׁה",
+      "transliteration": "shlo-SHA",
+      "stress": "lexical",
+      "example": {
+        "he": "בָּאוּ שְׁלוֹשָׁה אוֹרְחִים.",
+        "transliteration": "ba'u shlosha orkhim.",
+        "english": "Three guests came."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v39d30101": {
+      "frequencyRank": 319,
+      "headword": "כֹּחַ",
+      "transliteration": "KO-akh",
+      "stress": "lexical",
+      "example": {
+        "he": "יֵשׁ לִי כֹּחַ לְהַמְשִׁיךְ.",
+        "transliteration": "yesh li koakh lehamshikh.",
+        "english": "I have the strength to continue."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vd4782306": {
+      "frequencyRank": 320,
+      "headword": "אֲדָמָה",
+      "transliteration": "a-da-MA",
+      "stress": "lexical",
+      "example": {
+        "he": "הִיא מְבִיאָה אֲדָמָה.",
+        "transliteration": "Hi mevi'ah adamah.",
+        "english": "She brings soil."
+      },
+      "source": "book35:4"
+    },
+    "v2b63491e": {
+      "frequencyRank": 321,
+      "headword": "הֵגֵן",
+      "transliteration": "he-GEN",
+      "stress": "lexical",
+      "example": {
+        "he": "הַגָּדֵר הֵגֵנָּה עַל הַגַּן.",
+        "transliteration": "ha-gader hegena al ha-gan.",
+        "english": "The fence protected the garden."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v1f30dbc6": {
+      "frequencyRank": 322,
+      "headword": "נָגַע",
+      "transliteration": "na-GA",
+      "stress": "lexical",
+      "example": {
+        "he": "הַתִּינוֹק נָגַע בַּמַּיִם.",
+        "transliteration": "ha-tinok naga ba-mayim.",
+        "english": "The baby touched the water."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v945f783c": {
+      "frequencyRank": 323,
+      "headword": "נָפַל",
+      "transliteration": "na-FAL",
+      "stress": "lexical",
+      "example": {
+        "he": "הַתַּפּוּחַ נָפַל מֵהָעֵץ.",
+        "transliteration": "ha-tapuakh nafal me-ha-ets.",
+        "english": "The apple fell from the tree."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v1c800c88": {
+      "frequencyRank": 324,
+      "headword": "מָשַׁךְ",
+      "transliteration": "ma-SHAKH",
+      "stress": "lexical",
+      "example": {
+        "he": "הַיֶּלֶד מָשַׁךְ בַּחֶבֶל.",
+        "transliteration": "ha-yeled mashakh ba-khevel.",
+        "english": "The child pulled the rope."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v21890f16": {
+      "frequencyRank": 325,
+      "headword": "בְּתוֹךְ",
+      "transliteration": "be-TOKH",
+      "stress": "lexical",
+      "example": {
+        "he": "הַמַּפְתֵּחַ נִמְצָא בְּתוֹךְ הַתִּיק.",
+        "transliteration": "ha-mafteakh nimtsa betokh ha-tik.",
+        "english": "The key is inside the bag."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v9f42e82e": {
+      "frequencyRank": 326,
+      "headword": "תָּפַס",
+      "transliteration": "ta-FAS",
+      "stress": "lexical",
+      "example": {
+        "he": "הַשּׁוֹעֵר תָּפַס אֶת הַכַּדּוּר.",
+        "transliteration": "ha-sho'er tafas et ha-kadur.",
+        "english": "The goalkeeper caught the ball."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v150e5a85": {
+      "frequencyRank": 327,
+      "headword": "טָח",
+      "transliteration": "TAKH",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא טָח אֶת הַקִּיר בְּטִיחַ.",
+        "transliteration": "hu takh et ha-kir be-ti'akh.",
+        "english": "He coated the wall with plaster."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v67c701a8": {
+      "frequencyRank": 328,
+      "headword": "שָׁם",
+      "transliteration": "SHAM",
+      "stress": "lexical",
+      "example": {
+        "he": "מִישֶׁהוּ עָמַד שָׁם בַּגֶּשֶׁם.",
+        "transliteration": "mishehu amad sham ba-geshem.",
+        "english": "Someone stood there in the rain."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v563a261c": {
+      "frequencyRank": 329,
+      "headword": "בַּל",
+      "transliteration": "BAL",
+      "stress": "lexical",
+      "example": {
+        "he": "נִזְכֹּר בַּל נִשְׁכַּח.",
+        "transliteration": "nizkor bal nishkakh.",
+        "english": "We shall remember and never forget."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v97394181": {
+      "frequencyRank": 330,
+      "headword": "בָּדַק",
+      "transliteration": "ba-DAK",
+      "stress": "lexical",
+      "example": {
+        "he": "הָרוֹפֵא בָּדַק אֶת הָאֹזֶן.",
+        "transliteration": "ha-rofe badak et ha-ozen.",
+        "english": "The doctor examined the ear."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v6ee4be84": {
+      "frequencyRank": 331,
+      "headword": "דָּר",
+      "transliteration": "DAR",
+      "stress": "lexical",
+      "example": {
+        "he": "דָּר נַעַר בַּכְּפָר.",
+        "transliteration": "dar naar ba-kfar.",
+        "english": "A young man lives in the village."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v1c76136c": {
+      "frequencyRank": 332,
+      "headword": "טוֹב",
+      "transliteration": "TOV",
+      "stress": "lexical",
+      "example": {
+        "he": "הַמָּנוֹעַ עוֹבֵד טוֹב.",
+        "transliteration": "ha-manoa oved tov.",
+        "english": "The engine works well."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "va149d5ba": {
+      "frequencyRank": 333,
+      "headword": "נַעַר",
+      "transliteration": "NA-ar",
+      "stress": "lexical",
+      "example": {
+        "he": "דָּר נַעַר בַּכְּפָר.",
+        "transliteration": "dar naar ba-kfar.",
+        "english": "A young man lives in the village."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v8642294a": {
+      "frequencyRank": 334,
+      "headword": "חֹק",
+      "transliteration": "KHOK",
+      "stress": "lexical",
+      "example": {
+        "he": "זֶה חֹק חָדָשׁ.",
+        "transliteration": "ze khok khadash.",
+        "english": "This is a new law."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v93dc4a1e": {
+      "frequencyRank": 335,
+      "headword": "בֶּגֶד",
+      "transliteration": "BE-ged",
+      "stress": "lexical",
+      "example": {
+        "he": "הַתַּיָּר הִשִּׂיג בֶּגֶד חַם.",
+        "transliteration": "ha-tayar hisig beged kham.",
+        "english": "The traveller found a warm garment."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v284bc702": {
+      "frequencyRank": 336,
+      "headword": "הִשִּׂיג",
+      "transliteration": "hi-SIG",
+      "stress": "lexical",
+      "example": {
+        "he": "הַתַּיָּר הִשִּׂיג בֶּגֶד חַם.",
+        "transliteration": "ha-tayar hisig beged kham.",
+        "english": "The traveller found a warm garment."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "ve9721132": {
+      "frequencyRank": 337,
+      "headword": "שָׂדֶה",
+      "transliteration": "sa-DE",
+      "stress": "lexical",
+      "example": {
+        "he": "רָאִינוּ שָׂדֶה יָרֹק.",
+        "transliteration": "ra'inu sade yarok.",
+        "english": "We saw a green field."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "ve6790fe3": {
+      "frequencyRank": 338,
+      "headword": "זָז",
+      "transliteration": "ZAZ",
+      "stress": "lexical",
+      "example": {
+        "he": "הָאוֹטוֹ לֹא זָז.",
+        "transliteration": "Ha-oto lo zaz.",
+        "english": "The car doesn't move."
+      },
+      "source": "book39:4"
+    },
+    "v7e3bc7f9": {
+      "frequencyRank": 339,
+      "headword": "אִבֵּד",
+      "transliteration": "i-BED",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא אִבֵּד אֶת הַמַּפְתֵּחַ.",
+        "transliteration": "hu ibed et ha-mafteakh.",
+        "english": "He lost the key."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v0a102aca": {
+      "frequencyRank": 340,
+      "headword": "קָנָה",
+      "transliteration": "ka-NA",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא קָנָה לֶחֶם טָרִי.",
+        "transliteration": "Hu kana lekhem tari.",
+        "english": "He bought fresh bread."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v49d874cd": {
+      "frequencyRank": 341,
+      "headword": "שָׁת",
+      "transliteration": "SHAT",
+      "stress": "lexical",
+      "example": {
+        "he": "הַמֶּלֶךְ שָׁת אֶת יָדוֹ עַל לִבּוֹ.",
+        "transliteration": "ha-melekh shat et yado al libo.",
+        "english": "The king laid his hand on his heart."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v14150fcb": {
+      "frequencyRank": 342,
+      "headword": "חָלַק",
+      "transliteration": "kha-LAK",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא חָלַק אֶת הַלֶּחֶם עִם אָחִיו.",
+        "transliteration": "hu khalak et ha-lekhem im akhiv.",
+        "english": "He shared the bread with his brother."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vbd99d13b": {
+      "frequencyRank": 343,
+      "headword": "גִּדֵּל",
+      "transliteration": "gi-DEL",
+      "stress": "lexical",
+      "example": {
+        "he": "הַגַּנָּן גִּדֵּל פְּרָחִים לְמַעַן הַקְּהִלָּה.",
+        "transliteration": "ha-ganan gidel prakhim lemaan ha-kehila.",
+        "english": "The gardener grew flowers for the community."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v7a9fb8da": {
+      "frequencyRank": 344,
+      "headword": "לְמַעַן",
+      "transliteration": "le-MA-an",
+      "stress": "lexical",
+      "example": {
+        "he": "הַגַּנָּן גִּדֵּל פְּרָחִים לְמַעַן הַקְּהִלָּה.",
+        "transliteration": "ha-ganan gidel prakhim lemaan ha-kehila.",
+        "english": "The gardener grew flowers for the community."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vf12b77cc": {
+      "frequencyRank": 345,
+      "headword": "שַׂר",
+      "transliteration": "SAR",
+      "stress": "lexical",
+      "example": {
+        "he": "שַׂר הָאוֹצָר הִגִּיעַ.",
+        "transliteration": "sar ha-otsar higi'a.",
+        "english": "The finance minister arrived."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vb2aa49b7": {
+      "frequencyRank": 346,
+      "headword": "בָּטוּחַ",
+      "transliteration": "ba-TU-akh",
+      "stress": "lexical",
+      "example": {
+        "he": "אֲנִי בָּטוּחַ שֶׁזֶּה נָכוֹן.",
+        "transliteration": "ani batuakh she-ze nakhon.",
+        "english": "I am sure that this is right."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v4fcd7b81": {
+      "frequencyRank": 347,
+      "headword": "אֵד",
+      "transliteration": "ED",
+      "stress": "lexical",
+      "example": {
+        "he": "אֵד עָלָה מִן הַסִּיר.",
+        "transliteration": "ed ala min ha-sir.",
+        "english": "Steam rose from the pot."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vbbc3bba2": {
+      "frequencyRank": 348,
+      "headword": "שַׁעַר",
+      "transliteration": "SHA-ar",
+      "stress": "lexical",
+      "example": {
+        "he": "הַכַּדּוּר נִכְנַס לַשַּׁעַר.",
+        "transliteration": "ha-kadur nikhnas la-sha'ar.",
+        "english": "The ball went into the goal."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v3f0221c1": {
+      "frequencyRank": 349,
+      "headword": "רֶגֶל",
+      "transliteration": "RE-gel",
+      "stress": "lexical",
+      "example": {
+        "he": "כּוֹאֶבֶת לִי הָרֶגֶל.",
+        "transliteration": "ko'evet li ha-regel.",
+        "english": "My leg hurts."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vb4281e0a": {
+      "frequencyRank": 350,
+      "headword": "אִלּוּ",
+      "transliteration": "i-LU",
+      "stress": "lexical",
+      "example": {
+        "he": "אִלּוּ יָכֹלְתִּי הָיִיתִי בָּא.",
+        "transliteration": "ilu yakholti hayiti ba.",
+        "english": "If I could, I would come."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vc427e134": {
+      "frequencyRank": 351,
+      "headword": "פָּנָה",
+      "transliteration": "pa-NA",
+      "stress": "lexical",
+      "example": {
+        "he": "הַנֶּהָג פָּנָה יָמִינָה.",
+        "transliteration": "ha-nehag pana yamina.",
+        "english": "The driver turned right."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vf621afe7": {
+      "frequencyRank": 352,
+      "headword": "וִתֵּר",
+      "transliteration": "vi-TER",
+      "stress": "lexical",
+      "example": {
+        "he": "דָּן וִתֵּר עַל הַפְּרָס.",
+        "transliteration": "Dan viter al ha-pras.",
+        "english": "Dan gave up the prize."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vc4224016": {
+      "frequencyRank": 353,
+      "headword": "צָדַק",
+      "transliteration": "tsa-DAK",
+      "stress": "lexical",
+      "example": {
+        "he": "הַמּוֹרֶה צָדַק.",
+        "transliteration": "ha-more tsadak.",
+        "english": "The teacher was right."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v4b6e6065": {
+      "frequencyRank": 354,
+      "headword": "יְכֹלֶת",
+      "transliteration": "ye-KHO-let",
+      "stress": "lexical",
+      "example": {
+        "he": "יֵשׁ לָהּ יְכֹלֶת לְלַמֵּד.",
+        "transliteration": "yesh la yekholet lelamed.",
+        "english": "She has the ability to teach."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v025e8624": {
+      "frequencyRank": 355,
+      "headword": "הֶחְלִיט",
+      "transliteration": "hekh-LIT",
+      "stress": "lexical",
+      "example": {
+        "he": "הַשּׁוֹפֵט הֶחְלִיט לְחַכּוֹת.",
+        "transliteration": "ha-shofet hekhlit lekhakot.",
+        "english": "The judge decided to wait."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "va5a10e67": {
+      "frequencyRank": 356,
+      "headword": "מָוֶת",
+      "transliteration": "MA-vet",
+      "stress": "lexical",
+      "example": {
+        "he": "הַשִּׁיר עוֹסֵק בְּחַיִּים וּבְמָוֶת.",
+        "transliteration": "ha-shir osek be-khayim uvemavet.",
+        "english": "The poem deals with life and death."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v52383882": {
+      "frequencyRank": 357,
+      "headword": "רָצַח",
+      "transliteration": "ra-TSAKH",
+      "stress": "lexical",
+      "example": {
+        "he": "בַּסִּפּוּר קַיִן רָצַח אֶת הֶבֶל.",
+        "transliteration": "ba-sipur Kayin ratsakh et Hevel.",
+        "english": "In the story, Cain murdered Abel."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vf1e38461": {
+      "frequencyRank": 358,
+      "headword": "בְּלִי",
+      "transliteration": "BLI",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא הוֹלֵךְ בָּרְחוֹב בְּלִי תָּכְנִית.",
+        "transliteration": "Hu holech ba-rechov bli tochnit.",
+        "english": "He walks the street with no plan."
+      },
+      "source": "book45:5"
+    },
+    "v76f28cf4": {
+      "frequencyRank": 359,
+      "headword": "אַךְ",
+      "transliteration": "AKH",
+      "stress": "lexical",
+      "example": {
+        "he": "רָצִיתִי לָצֵאת אַךְ יָרַד גֶּשֶׁם.",
+        "transliteration": "ratsiti latset akh yarad geshem.",
+        "english": "I wanted to go out, but it rained."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v6d62d4c5": {
+      "frequencyRank": 360,
+      "headword": "כַּר",
+      "transliteration": "KAR",
+      "stress": "lexical",
+      "example": {
+        "he": "יֵשׁ כַּר רַךְ עַל הַכִּסֵּא.",
+        "transliteration": "yesh kar rakh al ha-kise.",
+        "english": "There is a soft cushion on the chair."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v37a6d614": {
+      "frequencyRank": 361,
+      "headword": "פַּר",
+      "transliteration": "PAR",
+      "stress": "lexical",
+      "example": {
+        "he": "פַּר גָּדוֹל עָמַד בַּשָּׂדֶה.",
+        "transliteration": "par gadol amad ba-sade.",
+        "english": "A large bull stood in the field."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v579c510d": {
+      "frequencyRank": 362,
+      "headword": "דַּק",
+      "transliteration": "DAK",
+      "stress": "lexical",
+      "example": {
+        "he": "הַבֶּגֶד עָשׂוּי בַּד דַּק.",
+        "transliteration": "ha-beged asui bad dak.",
+        "english": "The garment is made of thin fabric."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v0a8d3676": {
+      "frequencyRank": 363,
+      "headword": "מֹתֶק",
+      "transliteration": "MO-tek",
+      "stress": "lexical",
+      "example": {
+        "he": "בּוֹא הֵנָּה מֹתֶק.",
+        "transliteration": "bo hena motek.",
+        "english": "Come here, sweetie."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vdf4bc1a3": {
+      "frequencyRank": 364,
+      "headword": "מַטֶּה",
+      "transliteration": "ma-TE",
+      "stress": "lexical",
+      "example": {
+        "he": "הַזָּקֵן נִשְׁעַן עַל מַטֶּה.",
+        "transliteration": "ha-zaken nish'an al mate.",
+        "english": "The old man leaned on a staff."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v90570264": {
+      "frequencyRank": 365,
+      "headword": "אֲמִתִּי",
+      "transliteration": "a-mi-TI",
+      "stress": "lexical",
+      "example": {
+        "he": "זֶה סִפּוּר אֲמִתִּי.",
+        "transliteration": "ze sipur amiti.",
+        "english": "This is a true story."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v49b3497c": {
+      "frequencyRank": 366,
+      "headword": "הִצְטָרֵךְ",
+      "transliteration": "hits-ta-REKH",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא הִצְטָרֵךְ לַחֲזֹר בִּגְלַל הַגֶּשֶׁם.",
+        "transliteration": "hu hitstarekh lakhazor biglal ha-geshem.",
+        "english": "He had to return because of the rain."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v361efab4": {
+      "frequencyRank": 367,
+      "headword": "בִּגְלַל",
+      "transliteration": "big-LAL",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא הִצְטָרֵךְ לַחֲזֹר בִּגְלַל הַגֶּשֶׁם.",
+        "transliteration": "hu hitstarekh lakhazor biglal ha-geshem.",
+        "english": "He had to return because of the rain."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v04a9f440": {
+      "frequencyRank": 368,
+      "headword": "נוֹסַף",
+      "transliteration": "no-SAF",
+      "stress": "lexical",
+      "example": {
+        "he": "שֵׁם חָדָשׁ נוֹסַף לָרְשִׁימָה.",
+        "transliteration": "shem khadash nosaf la-reshima.",
+        "english": "A new name was added to the list."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v25f2af22": {
+      "frequencyRank": 369,
+      "headword": "קַל",
+      "transliteration": "KAL",
+      "stress": "lexical",
+      "example": {
+        "he": "עַכְשָׁו קַל.",
+        "transliteration": "Achshav kal.",
+        "english": "Now it is easy."
+      },
+      "source": "book29:11"
+    },
+    "v8781ac42": {
+      "frequencyRank": 370,
+      "headword": "הִקְרִיב",
+      "transliteration": "hik-RIV",
+      "stress": "lexical",
+      "example": {
+        "he": "הַכֹּהֵן הִקְרִיב עֹלָה.",
+        "transliteration": "ha-kohen hikriv ola.",
+        "english": "The priest presented a burnt offering."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vc38479b1": {
+      "frequencyRank": 371,
+      "headword": "הִשְׁאִיר",
+      "transliteration": "hish-IR",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא הִשְׁאִיר מַפְתֵּחַ לַשָּׁכֵן.",
+        "transliteration": "hu hishir mafteakh la-shakhen.",
+        "english": "He left a key for the neighbour."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v1e79e997": {
+      "frequencyRank": 372,
+      "headword": "אֵיךְ",
+      "transliteration": "EIKH",
+      "stress": "lexical",
+      "example": {
+        "he": "אֵיךְ מַגִּיעִים לַתַּחֲנָה?",
+        "transliteration": "eikh magi'im la-takhana?",
+        "english": "How do you get to the station?"
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vb414d828": {
+      "frequencyRank": 373,
+      "headword": "חָטָא",
+      "transliteration": "kha-TA",
+      "stress": "lexical",
+      "example": {
+        "he": "הַמֶּלֶךְ חָטָא וּבִקֵּשׁ סְלִיחָה.",
+        "transliteration": "ha-melekh khata u-vikesh slikha.",
+        "english": "The king sinned and asked for forgiveness."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "va8411654": {
+      "frequencyRank": 374,
+      "headword": "גִּלָּה",
+      "transliteration": "gi-LA",
+      "stress": "lexical",
+      "example": {
+        "he": "דָּן גִּלָּה שְׁבִיל חָדָשׁ.",
+        "transliteration": "Dan gila shvil khadash.",
+        "english": "Dan discovered a new path."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "ve9fecaea": {
+      "frequencyRank": 375,
+      "headword": "שָׂרָה",
+      "transliteration": "sa-RA",
+      "stress": "lexical",
+      "example": {
+        "he": "יַעֲקֹב שָׂרָה עִם מַלְאָךְ.",
+        "transliteration": "Ya'akov sara im mal'akh.",
+        "english": "Jacob wrestled with an angel."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vf2db741e": {
+      "frequencyRank": 376,
+      "headword": "גִּדּוּל",
+      "transliteration": "gi-DUL",
+      "stress": "lexical",
+      "example": {
+        "he": "גִּדּוּל הַיְרָקוֹת דּוֹרֵשׁ מַיִם.",
+        "transliteration": "gidul ha-yerakot doresh mayim.",
+        "english": "Growing vegetables requires water."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v1c083064": {
+      "frequencyRank": 377,
+      "headword": "טָמֵא",
+      "transliteration": "ta-ME",
+      "stress": "lexical",
+      "example": {
+        "he": "הַכְּלִי טָמֵא.",
+        "transliteration": "ha-kli tame.",
+        "english": "The vessel is ritually impure."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v65401702": {
+      "frequencyRank": 378,
+      "headword": "פָּשַׁט",
+      "transliteration": "pa-SHAT",
+      "stress": "lexical",
+      "example": {
+        "he": "הַיֶּלֶד פָּשַׁט אֶת הַמְּעִיל.",
+        "transliteration": "ha-yeled pashat et ha-me'il.",
+        "english": "The child took off his coat."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vbf17db98": {
+      "frequencyRank": 379,
+      "headword": "תׇּכְנִית",
+      "transliteration": "tokh-NIT",
+      "stress": "lexical",
+      "example": {
+        "he": "יֵשׁ לָנוּ תׇּכְנִית לְמָחָר.",
+        "transliteration": "yesh lanu tokhnit le-makhar.",
+        "english": "We have a plan for tomorrow."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "va3cd6e50": {
+      "frequencyRank": 380,
+      "headword": "מְעַט",
+      "transliteration": "me-AT",
+      "stress": "lexical",
+      "example": {
+        "he": "נִשְׁאַר מְעַט חָלָב.",
+        "transliteration": "nish'ar meat khalav.",
+        "english": "A little milk is left."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v0367f8e4": {
+      "frequencyRank": 381,
+      "headword": "צָחַק",
+      "transliteration": "tsa-KHAK",
+      "stress": "lexical",
+      "example": {
+        "he": "הַתִּינוֹק צָחַק בְּקוֹל.",
+        "transliteration": "ha-tinok tsakhak be-kol.",
+        "english": "The baby laughed out loud."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vea28f308": {
+      "frequencyRank": 382,
+      "headword": "חִיֵּב",
+      "transliteration": "khi-YEV",
+      "stress": "lexical",
+      "example": {
+        "he": "הַמִּשְׂרָד חִיֵּב אוֹתִי בְּעֶשְׂרִים שְׁקָלִים.",
+        "transliteration": "ha-misrad khiyev oti be-esrim shkalim.",
+        "english": "The office charged me twenty shekels."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v570fb28b": {
+      "frequencyRank": 383,
+      "headword": "גָּדַל",
+      "transliteration": "ga-DAL",
+      "stress": "lexical",
+      "example": {
+        "he": "הַיֶּלֶד גָּדַל בְּחוּץ לָאָרֶץ.",
+        "transliteration": "ha-yeled gadal be-khuts la-arets.",
+        "english": "The child grew up abroad."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vaffd2b28": {
+      "frequencyRank": 384,
+      "headword": "פָּחוֹת",
+      "transliteration": "pa-KHOT",
+      "stress": "lexical",
+      "example": {
+        "he": "הַיּוֹם יֵשׁ פָּחוֹת עֲבוֹדָה.",
+        "transliteration": "ha-yom yesh pakhot avoda.",
+        "english": "There is less work today."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v73190e31": {
+      "frequencyRank": 385,
+      "headword": "קִדֵּשׁ",
+      "transliteration": "ki-DESH",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא קִדֵּשׁ אֶת הַיּוֹם.",
+        "transliteration": "hu kidesh et ha-yom.",
+        "english": "He sanctified the day."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v22dab4d1": {
+      "frequencyRank": 386,
+      "headword": "שָׂבַע",
+      "transliteration": "sa-VA",
+      "stress": "lexical",
+      "example": {
+        "he": "הָאוֹרֵחַ אָכַל וְשָׂבַע.",
+        "transliteration": "ha-oreakh akhal ve-sava.",
+        "english": "The guest ate and was satisfied."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "ve519ae32": {
+      "frequencyRank": 387,
+      "headword": "סָבִיב",
+      "transliteration": "sa-VIV",
+      "stress": "lexical",
+      "example": {
+        "he": "הֵם יָשְׁבוּ סָבִיב לַשֻּׁלְחָן.",
+        "transliteration": "hem yashvu saviv la-shulkhan.",
+        "english": "They sat around the table."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v9ce2497e": {
+      "frequencyRank": 388,
+      "headword": "טִפֵּל",
+      "transliteration": "ti-PEL",
+      "stress": "lexical",
+      "example": {
+        "he": "הַיֶּלֶד טִפֵּל בַּכֶּלֶב.",
+        "transliteration": "ha-yeled tipel ba-kelev.",
+        "english": "The child took care of the dog."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vd735f7d7": {
+      "frequencyRank": 389,
+      "headword": "סֵפֶר",
+      "transliteration": "SE-fer",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא קוֹנֶה סֵפֶר יָשָׁן.",
+        "transliteration": "Hu koneh sefer yashan.",
+        "english": "He buys an old book."
+      },
+      "source": "book45:7"
+    },
+    "v64a0cd7e": {
+      "frequencyRank": 390,
+      "headword": "עֲבוּר",
+      "transliteration": "a-VUR",
+      "stress": "lexical",
+      "example": {
+        "he": "הַמִּכְתָּב עֲבוּר אָחִי.",
+        "transliteration": "ha-mikhtav avur akhi.",
+        "english": "The letter is for my brother."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vfbd7215e": {
+      "frequencyRank": 391,
+      "headword": "חֶסֶד",
+      "transliteration": "KHE-sed",
+      "stress": "lexical",
+      "example": {
+        "he": "זֶה מַעֲשֵׂה חֶסֶד.",
+        "transliteration": "ze ma'ase khesed.",
+        "english": "This is an act of kindness."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v96b9ee2f": {
+      "frequencyRank": 392,
+      "headword": "הוֹצִיא",
+      "transliteration": "ho-TSI",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא הוֹצִיא סֵפֶר מֵהַתִּיק.",
+        "transliteration": "hu hotsi sefer me-ha-tik.",
+        "english": "He took a book out of the bag."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "veac5df72": {
+      "frequencyRank": 393,
+      "headword": "פִּי",
+      "transliteration": "PI",
+      "stress": "lexical",
+      "example": {
+        "he": "הַכַּד הַזֶּה מֵכִיל פִּי שְׁנַיִם.",
+        "transliteration": "ha-kad ha-ze mekhil pi shnayim.",
+        "english": "This jug holds twice as much."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v32994f42": {
+      "frequencyRank": 394,
+      "headword": "סִיֵּם",
+      "transliteration": "si-YEM",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא סִיֵּם אֶת הַשִּׁעוּר.",
+        "transliteration": "hu siyem et ha-shi'ur.",
+        "english": "He finished the lesson."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vc06d193e": {
+      "frequencyRank": 395,
+      "headword": "הִצִּיל",
+      "transliteration": "hi-TSIL",
+      "stress": "lexical",
+      "example": {
+        "he": "הַמַּצִּיל הִצִּיל שַׂחְיָן.",
+        "transliteration": "ha-matsil hitsil sakhyan.",
+        "english": "The lifeguard rescued a swimmer."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vb9c2c529": {
+      "frequencyRank": 396,
+      "headword": "נָח",
+      "transliteration": "NAKH",
+      "stress": "lexical",
+      "example": {
+        "he": "הַחָתוּל נָח בַּצֵּל.",
+        "transliteration": "ha-khatul nakh ba-tsel.",
+        "english": "The cat rests in the shade."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v9f7b2297": {
+      "frequencyRank": 397,
+      "headword": "מַצָּב",
+      "transliteration": "ma-TSAV",
+      "stress": "lexical",
+      "example": {
+        "he": "מַצָּב הַכְּבִישׁ טוֹב.",
+        "transliteration": "matsav ha-kvish tov.",
+        "english": "The road is in good condition."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v05677133": {
+      "frequencyRank": 398,
+      "headword": "אַיֵּה",
+      "transliteration": "a-YE",
+      "stress": "lexical",
+      "example": {
+        "he": "אַיֵּה הַשֶּׂה?",
+        "transliteration": "aye ha-se?",
+        "english": "Where is the lamb?"
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vc5f21fb9": {
+      "frequencyRank": 399,
+      "headword": "יָחִיד",
+      "transliteration": "ya-KHID",
+      "stress": "lexical",
+      "example": {
+        "he": "נִשְׁאַר עֵץ יָחִיד בַּגַּן.",
+        "transliteration": "nish'ar ets yakhid ba-gan.",
+        "english": "A single tree remained in the garden."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vf2a2e96f": {
+      "frequencyRank": 400,
+      "headword": "גֵּר",
+      "transliteration": "GER",
+      "stress": "lexical",
+      "example": {
+        "he": "גָּר גֵּר בְּתוֹכֵנוּ.",
+        "transliteration": "gar ger betokhenu.",
+        "english": "A stranger lives among us."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "ve2dd2dbf": {
+      "frequencyRank": 401,
+      "headword": "אִוָּה",
+      "transliteration": "i-VA",
+      "stress": "lexical",
+      "example": {
+        "he": "הַמֶּלֶךְ אִוָּה מְנוּחָה.",
+        "transliteration": "ha-melekh iva menukha.",
+        "english": "The king longed for rest."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v0de7889f": {
+      "frequencyRank": 402,
+      "headword": "בָּשָׂר",
+      "transliteration": "ba-SAR",
+      "stress": "lexical",
+      "example": {
+        "he": "הַמָּרָק בְּלִי בָּשָׂר.",
+        "transliteration": "ha-marak bli basar.",
+        "english": "The soup contains no meat."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v429f4d26": {
+      "frequencyRank": 403,
+      "headword": "גָּר",
+      "transliteration": "GAR",
+      "stress": "lexical",
+      "example": {
+        "he": "דָּוִד גָּר בְּבֶּרְלִין.",
+        "transliteration": "David gar be-Berlin.",
+        "english": "David lives in Berlin."
+      },
+      "source": "book54:1"
+    },
+    "v66aba039": {
+      "frequencyRank": 404,
+      "headword": "הֶחְזִיק",
+      "transliteration": "he-khe-ZIK",
+      "stress": "lexical",
+      "example": {
+        "he": "הַיֶּלֶד הֶחְזִיק בַּיָּד שֶׁל אָבִיו.",
+        "transliteration": "ha-yeled hekhezik ba-yad shel aviv.",
+        "english": "The child held his father's hand."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v6a41adbf": {
+      "frequencyRank": 405,
+      "headword": "דֻּבַּר",
+      "transliteration": "du-BAR",
+      "stress": "lexical",
+      "example": {
+        "he": "בַּיְּשִׁיבָה דֻּבַּר עַל הַתָּכְנִית.",
+        "transliteration": "ba-yeshiva dubar al ha-tokhnit.",
+        "english": "The plan was discussed at the meeting."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v8404c31b": {
+      "frequencyRank": 406,
+      "headword": "אַיִל",
+      "transliteration": "A-yil",
+      "stress": "lexical",
+      "example": {
+        "he": "הַכֹּהֵן זָבַח אַיִל בַּמִּקְדָּשׁ.",
+        "transliteration": "ha-kohen zavakh ayil ba-mikdash.",
+        "english": "The priest sacrificed a ram in the Temple."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v415c40ed": {
+      "frequencyRank": 407,
+      "headword": "זִהָה",
+      "transliteration": "zi-HA",
+      "stress": "lexical",
+      "example": {
+        "he": "הָרֹעֶה זִהָה אֶת הָאַיִל.",
+        "transliteration": "ha-ro'e ziha et ha-ayil.",
+        "english": "The shepherd recognized the ram."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vc2dfad66": {
+      "frequencyRank": 408,
+      "headword": "עֹל",
+      "transliteration": "OL",
+      "stress": "lexical",
+      "example": {
+        "he": "לַשּׁוֹר יֵשׁ עֹל עַל צַוָּארוֹ.",
+        "transliteration": "la-shor yesh ol al tsavaro.",
+        "english": "The ox has a yoke on its neck."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v71a9428f": {
+      "frequencyRank": 409,
+      "headword": "חַטָּאת",
+      "transliteration": "kha-TAT",
+      "stress": "lexical",
+      "example": {
+        "he": "הַכֹּהֵן הִקְרִיב חַטָּאת.",
+        "transliteration": "ha-kohen hikriv khatat.",
+        "english": "The priest presented a sin offering."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v62ca8bfe": {
+      "frequencyRank": 410,
+      "headword": "אִישׁ",
+      "transliteration": "ISH",
+      "stress": "lexical",
+      "example": {
+        "he": "אִישׁ לֹא נִשְׁאַר בַּחוּץ.",
+        "transliteration": "ish lo nish'ar ba-khuts.",
+        "english": "No one stayed outside."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v6fea7ea5": {
+      "frequencyRank": 411,
+      "headword": "פָּגַע",
+      "transliteration": "pa-GA",
+      "stress": "lexical",
+      "example": {
+        "he": "הַכַּדּוּר פָּגַע בַּחַלּוֹן.",
+        "transliteration": "ha-kadur paga ba-khalon.",
+        "english": "The ball hit the window."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v1c034eb6": {
+      "frequencyRank": 412,
+      "headword": "בָּחַר",
+      "transliteration": "ba-KHAR",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא בָּחַר מַתָּנָה בִּשְׁבִיל אָחִיו.",
+        "transliteration": "hu bakhar matana bishvil akhiv.",
+        "english": "He chose a gift for his brother."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v66b05283": {
+      "frequencyRank": 413,
+      "headword": "פָּתַח",
+      "transliteration": "pa-TAKH",
+      "stress": "lexical",
+      "example": {
+        "he": "הָאוֹרֵחַ פָּתַח אֶת הַדֶּלֶת.",
+        "transliteration": "ha-oreakh patakh et ha-delet.",
+        "english": "The guest opened the door."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v4bb92b52": {
+      "frequencyRank": 414,
+      "headword": "כְּבָר",
+      "transliteration": "KVAR",
+      "stress": "lexical",
+      "example": {
+        "he": "הָאוֹטוֹבּוּס כְּבָר יָצָא.",
+        "transliteration": "ha-otobus kvar yatsa.",
+        "english": "The bus has already left."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v14954526": {
+      "frequencyRank": 415,
+      "headword": "יָצַר",
+      "transliteration": "ya-TSAR",
+      "stress": "lexical",
+      "example": {
+        "he": "הָאָמָּן יָצַר כַּד יָפֶה.",
+        "transliteration": "ha-oman yatsar kad yafe.",
+        "english": "The artist made a beautiful jug."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vd685b907": {
+      "frequencyRank": 416,
+      "headword": "מֵצַר",
+      "transliteration": "me-TSAR",
+      "stress": "lexical",
+      "example": {
+        "he": "הַסְּפִינָה עָבְרָה בְּמֵצַר צַר.",
+        "transliteration": "ha-sfina avra be-metsar tsar.",
+        "english": "The ship passed through a narrow strait."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v2a4ea63d": {
+      "frequencyRank": 417,
+      "headword": "יַחַד",
+      "transliteration": "YA-khad",
+      "stress": "lexical",
+      "example": {
+        "he": "הֵם רוֹקְדִים בְּיַחַד.",
+        "transliteration": "Hem rokdim be-yachad.",
+        "english": "They dance together."
+      },
+      "source": "book48:10"
+    },
+    "va539b888": {
+      "frequencyRank": 418,
+      "headword": "תּוֹרָה",
+      "transliteration": "to-RA",
+      "stress": "lexical",
+      "example": {
+        "he": "אֲנַחְנוּ לוֹמְדִים תּוֹרָה.",
+        "transliteration": "anakhnu lomdim tora.",
+        "english": "We study Torah."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v5ab891c9": {
+      "frequencyRank": 419,
+      "headword": "שָׁנָה",
+      "transliteration": "sha-NA",
+      "stress": "lexical",
+      "example": {
+        "he": "הַתַּלְמִיד שָׁנָה אֶת הַפֶּרֶק.",
+        "transliteration": "ha-talmid shana et ha-perek.",
+        "english": "The pupil studied the chapter again."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v9a94b9ab": {
+      "frequencyRank": 420,
+      "headword": "נָקַם",
+      "transliteration": "na-KAM",
+      "stress": "lexical",
+      "example": {
+        "he": "הַמֶּלֶךְ נָקַם בְּאוֹיְבָיו.",
+        "transliteration": "ha-melekh nakam be-oyvav.",
+        "english": "The king took revenge on his enemies."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v1feb4208": {
+      "frequencyRank": 421,
+      "headword": "דְּ־",
+      "transliteration": "de",
+      "stress": "attached",
+      "example": {
+        "he": "בְּרִיךְ שְׁמֵהּ דְּמָרֵא עָלְמָא.",
+        "transliteration": "Berikh shemeh de-ma-RE alma.",
+        "english": "Blessed is the name of the Master of the world."
+      },
+      "source": "brich-shmei • opening clause (Aramaic)",
+      "note": "An attached prefix takes its stress from the host word.",
+      "language": "Aramaic"
+    },
+    "vd2b83e57": {
+      "frequencyRank": 422,
+      "headword": "מְכוֹנִית",
+      "transliteration": "me-kho-NIT",
+      "stress": "lexical",
+      "example": {
+        "he": "לְאָבִי יֵשׁ מְכוֹנִית יְשָׁנָה.",
+        "transliteration": "le-avi yesh mekhonit yeshana.",
+        "english": "My father has an old car."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v8d03d3cc": {
+      "frequencyRank": 423,
+      "headword": "עֵבֶר",
+      "transliteration": "E-ver",
+      "stress": "lexical",
+      "example": {
+        "he": "הַסִּירָה הִגִּיעָה אֶל עֵבֶר הַנָּהָר הַשֵּׁנִי.",
+        "transliteration": "Ha-sira higi’a el ever ha-nahar ha-sheni.",
+        "english": "The boat reached the other side of the river."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v2b793f9f": {
+      "frequencyRank": 424,
+      "headword": "אֲרוּחָה",
+      "transliteration": "a-ru-KHA",
+      "stress": "lexical",
+      "example": {
+        "he": "אָכַלְנוּ אֲרוּחָה קַלָּה.",
+        "transliteration": "akhalnu arukha kala.",
+        "english": "We ate a light meal."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v6d33e2df": {
+      "frequencyRank": 425,
+      "headword": "שָׁכַב",
+      "transliteration": "sha-KHAV",
+      "stress": "lexical",
+      "example": {
+        "he": "הַכֶּלֶב שָׁכַב לְיַד הַדֶּלֶת.",
+        "transliteration": "ha-kelev shakhav le-yad ha-delet.",
+        "english": "The dog lay down by the door."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v8fc6c19f": {
+      "frequencyRank": 426,
+      "headword": "נִצֵּחַ",
+      "transliteration": "ni-TSE-akh",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא נִצֵּחַ בַּמִּשְׂחָק.",
+        "transliteration": "hu nitseakh ba-miskhak.",
+        "english": "He won the game."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vf19dcaff": {
+      "frequencyRank": 427,
+      "headword": "חֲמִשִּׁים",
+      "transliteration": "kha-mi-SHIM",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא בֶּן חֲמִשִּׁים.",
+        "transliteration": "Hu ben chamishim.",
+        "english": "He is fifty."
+      },
+      "source": "book43:2"
+    },
+    "v0b29e752": {
+      "frequencyRank": 428,
+      "headword": "דֶּלֶת",
+      "transliteration": "DE-let",
+      "stress": "lexical",
+      "example": {
+        "he": "הַסְּטוּדֶנְטִית פּוֹתַחַת אֶת הַדֶּלֶת.",
+        "transliteration": "Ha-studentit potachat et ha-delet.",
+        "english": "The student opens the door."
+      },
+      "source": "book44:10"
+    },
+    "v75a0214a": {
+      "frequencyRank": 429,
+      "headword": "אֹפֶן",
+      "transliteration": "O-fen",
+      "stress": "lexical",
+      "example": {
+        "he": "בְּאֵיזֶה אֹפֶן עָבַדְתֶּם?",
+        "transliteration": "be-eize ofen avadtem?",
+        "english": "How did you work?"
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v61f463c9": {
+      "frequencyRank": 430,
+      "headword": "תִּוֵּךְ",
+      "transliteration": "ti-VEKH",
+      "stress": "lexical",
+      "example": {
+        "he": "הַשָּׁכֵן תִּוֵּךְ בֵּין שְׁתֵּי הַמִּשְׁפָּחוֹת.",
+        "transliteration": "ha-shakhen tivekh bein shtei ha-mishpakhot.",
+        "english": "The neighbour mediated between the two families."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v055f1aad": {
+      "frequencyRank": 431,
+      "headword": "חָכַם",
+      "transliteration": "kha-KHAM",
+      "stress": "lexical",
+      "example": {
+        "he": "הַנַּעַר חָכַם עִם הַשָּׁנִים.",
+        "transliteration": "ha-na'ar khakham im ha-shanim.",
+        "english": "The young man grew wiser over the years."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "va1b08b85": {
+      "frequencyRank": 432,
+      "headword": "שָׁכַח",
+      "transliteration": "sha-KHAKH",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא שָׁכַח אֶת הַכּוֹבַע.",
+        "transliteration": "hu shakhakh et ha-kova.",
+        "english": "He forgot his hat."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vb26d1a07": {
+      "frequencyRank": 433,
+      "headword": "אֱמֶת",
+      "transliteration": "e-MET",
+      "stress": "lexical",
+      "example": {
+        "he": "הִיא אָמְרָה אֶת הָאֱמֶת.",
+        "transliteration": "hi amra et ha-emet.",
+        "english": "She told the truth."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v949efd30": {
+      "frequencyRank": 434,
+      "headword": "לֵוִי",
+      "transliteration": "le-VI",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא לֵוִי מִשֵּׁבֶט לֵוִי.",
+        "transliteration": "hu levi mi-shevet Levi.",
+        "english": "He is a Levite from the tribe of Levi."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v8ad50fdb": {
+      "frequencyRank": 435,
+      "headword": "נָהַג",
+      "transliteration": "na-HAG",
+      "stress": "lexical",
+      "example": {
+        "he": "דּוֹדִי נָהַג בַּמְּכוֹנִית.",
+        "transliteration": "dodi nahag ba-mekhonit.",
+        "english": "My uncle drove the car."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v01d458b5": {
+      "frequencyRank": 436,
+      "headword": "אָסַף",
+      "transliteration": "a-SAF",
+      "stress": "lexical",
+      "example": {
+        "he": "הַיֶּלֶד אָסַף עָלִים בַּגַּן.",
+        "transliteration": "ha-yeled asaf alim ba-gan.",
+        "english": "The child gathered leaves in the garden."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v01990235": {
+      "frequencyRank": 437,
+      "headword": "חָל",
+      "transliteration": "KHAL",
+      "stress": "lexical",
+      "example": {
+        "he": "הַחַג חָל בְּיוֹם שֵׁנִי.",
+        "transliteration": "ha-khag khal be-yom sheni.",
+        "english": "The holiday falls on Monday."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v83f5d491": {
+      "frequencyRank": 438,
+      "headword": "נָע",
+      "transliteration": "NA",
+      "stress": "lexical",
+      "example": {
+        "he": "הֶעָנָן נָע מִזְרָחָה.",
+        "transliteration": "he-anan na mizrakha.",
+        "english": "The cloud moved eastward."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v6b2c4bfa": {
+      "frequencyRank": 439,
+      "headword": "בָּנָה",
+      "transliteration": "ba-NA",
+      "stress": "lexical",
+      "example": {
+        "he": "הַנַּגָּר בָּנָה אֲרוֹן.",
+        "transliteration": "ha-nagar bana aron.",
+        "english": "The carpenter built a cupboard."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vd95b3bd0": {
+      "frequencyRank": 440,
+      "headword": "טֶלֶפוֹן",
+      "transliteration": "TE-le-fon",
+      "stress": "lexical",
+      "example": {
+        "he": "לְדָוִד יֵשׁ טֶלֶפוֹן חָדָשׁ.",
+        "transliteration": "Le-David yesh telefon chadash.",
+        "english": "David has a new phone."
+      },
+      "source": "book33:1"
+    },
+    "v1c1c9b93": {
+      "frequencyRank": 441,
+      "headword": "שָׁלוֹם",
+      "transliteration": "sha-LOM",
+      "stress": "lexical",
+      "example": {
+        "he": "שַׁבָּת שָׁלוֹם, תֵּל אָבִיב.",
+        "transliteration": "Shabat shalom, Tel Aviv.",
+        "english": "Shabbat shalom, Tel Aviv."
+      },
+      "source": "book37:12"
+    },
+    "v6ee33821": {
+      "frequencyRank": 442,
+      "headword": "נָכוֹן",
+      "transliteration": "na-KHON",
+      "stress": "lexical",
+      "example": {
+        "he": "הַיֶּלֶד עָנָה נָכוֹן.",
+        "transliteration": "ha-yeled ana nakhon.",
+        "english": "The child answered correctly."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vfea72d96": {
+      "frequencyRank": 443,
+      "headword": "חָדַר",
+      "transliteration": "kha-DAR",
+      "stress": "lexical",
+      "example": {
+        "he": "הַגֶּשֶׁם חָדַר דֶּרֶךְ הַגַּג.",
+        "transliteration": "ha-geshem khadar derekh ha-gag.",
+        "english": "The rain got in through the roof."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vcee15f1b": {
+      "frequencyRank": 444,
+      "headword": "זָקֵן",
+      "transliteration": "za-KEN",
+      "stress": "lexical",
+      "example": {
+        "he": "הַזָּקֵן יוֹשֵׁב בַּגַּן.",
+        "transliteration": "Ha-zaken yoshev ba-gan.",
+        "english": "The old man is sitting in the garden."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v0d65145d": {
+      "frequencyRank": 445,
+      "headword": "לְאָן",
+      "transliteration": "le-AN",
+      "stress": "lexical",
+      "example": {
+        "he": "לְאָן אַתֶּם הוֹלְכִים?",
+        "transliteration": "lean atem holkhim?",
+        "english": "Where are you going?"
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v1562e68a": {
+      "frequencyRank": 446,
+      "headword": "שָׁבוּעַ",
+      "transliteration": "sha-VU-a",
+      "stress": "lexical",
+      "example": {
+        "he": "הַטִּיּוּל יִמָּשֵׁךְ שָׁבוּעַ.",
+        "transliteration": "ha-tiyul yimashekh shavua.",
+        "english": "The trip will last a week."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v5e9ae542": {
+      "frequencyRank": 447,
+      "headword": "רַעֲיוֹן",
+      "transliteration": "ra-a-YON",
+      "stress": "lexical",
+      "example": {
+        "he": "זֶה רַעֲיוֹן נֶהֱדָר.",
+        "transliteration": "ze raayon nehedar.",
+        "english": "That's a wonderful idea."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vddbe549b": {
+      "frequencyRank": 448,
+      "headword": "אֵם",
+      "transliteration": "EM",
+      "stress": "lexical",
+      "example": {
+        "he": "הִיא אֵם לִשְׁתֵּי בָּנוֹת.",
+        "transliteration": "hi em lishtei banot.",
+        "english": "She is the mother of two daughters."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v0b8aaadb": {
+      "frequencyRank": 449,
+      "headword": "סוֹכֵן",
+      "transliteration": "so-KHEN",
+      "stress": "lexical",
+      "example": {
+        "he": "סוֹכֵן הַנְּסִיעוֹת הִתְקַשֵּׁר.",
+        "transliteration": "sokhen ha-nesi'ot hitkasher.",
+        "english": "The travel agent called."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v5342bbb2": {
+      "frequencyRank": 450,
+      "headword": "מְלָאכָה",
+      "transliteration": "me-la-KHA",
+      "stress": "lexical",
+      "example": {
+        "he": "הָאָרִיג הוּא פְּרִי מְלָאכָה עֲדִינָה.",
+        "transliteration": "ha-arig hu pri melakha adina.",
+        "english": "The fabric is the product of delicate craftsmanship."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v0929a38c": {
+      "frequencyRank": 451,
+      "headword": "פֶּתַח",
+      "transliteration": "PE-takh",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא עָמַד בְּפֶתַח הַמְּעָרָה.",
+        "transliteration": "hu amad be-fetakh ha-me'ara.",
+        "english": "He stood in the entrance to the cave."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v6e9fe50e": {
+      "frequencyRank": 452,
+      "headword": "פְּלִשְׁתִּי",
+      "transliteration": "pe-lish-TI",
+      "stress": "lexical",
+      "example": {
+        "he": "גָּלְיָת הָיָה פְּלִשְׁתִּי.",
+        "transliteration": "Golyat haya pelishti.",
+        "english": "Goliath was a Philistine."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vdec621a5": {
+      "frequencyRank": 453,
+      "headword": "סֶרֶט",
+      "transliteration": "SE-ret",
+      "stress": "lexical",
+      "example": {
+        "he": "רָאִינוּ סֶרֶט קָצָר.",
+        "transliteration": "ra'inu seret katsar.",
+        "english": "We saw a short film."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v0b44a684": {
+      "frequencyRank": 454,
+      "headword": "קָרוֹב",
+      "transliteration": "ka-ROV",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא קָרוֹב שֶׁל אָבִי.",
+        "transliteration": "hu karov shel avi.",
+        "english": "He is a relative of my father."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v51b51f23": {
+      "frequencyRank": 455,
+      "headword": "עֲשָׂרָה",
+      "transliteration": "a-sa-RA",
+      "stress": "lexical",
+      "example": {
+        "he": "בָּאוּ עֲשָׂרָה יְלָדִים.",
+        "transliteration": "ba'u asara yeladim.",
+        "english": "Ten children came."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "va4f63ea0": {
+      "frequencyRank": 456,
+      "headword": "צַד",
+      "transliteration": "TSAD",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא עָבַר לַצַּד הַשֵּׁנִי.",
+        "transliteration": "hu avar la-tsad ha-sheni.",
+        "english": "He crossed to the other side."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vfbb65293": {
+      "frequencyRank": 457,
+      "headword": "דּוֹלָר",
+      "transliteration": "DO-lar",
+      "stress": "lexical",
+      "example": {
+        "he": "זֶה עוֹלֶה דּוֹלָר אֶחָד.",
+        "transliteration": "ze ole dolar ekhad.",
+        "english": "This costs one dollar."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v2bc00133": {
+      "frequencyRank": 458,
+      "headword": "פִּנָּה",
+      "transliteration": "pi-NA",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא פִּנָּה אֶת הַשֻּׁלְחָן.",
+        "transliteration": "hu pina et ha-shulkhan.",
+        "english": "He cleared the table."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v6af84384": {
+      "frequencyRank": 459,
+      "headword": "מֶלֶךְ",
+      "transliteration": "ME-lekh",
+      "stress": "lexical",
+      "example": {
+        "he": "פַּרְעֹה הָיָה מֶלֶךְ מִצְרַיִם.",
+        "transliteration": "Par’o haya melekh Mitsrayim.",
+        "english": "Pharaoh was king of Egypt."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vfdd34e08": {
+      "frequencyRank": 460,
+      "headword": "הִתְרָאָה",
+      "transliteration": "hit-ra-A",
+      "stress": "lexical",
+      "example": {
+        "he": "הַמֶּלֶךְ הִתְרָאָה עִם הַשַּׂר.",
+        "transliteration": "ha-melekh hitraa im ha-sar.",
+        "english": "The king met with the minister."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vf896d6f4": {
+      "frequencyRank": 461,
+      "headword": "לְלֹא",
+      "transliteration": "le-LO",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא יָצָא לְלֹא מְעִיל.",
+        "transliteration": "hu yatsa lelo me'il.",
+        "english": "He went out without a coat."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v0e1114ae": {
+      "frequencyRank": 462,
+      "headword": "הֵשִׁיב",
+      "transliteration": "he-SHIV",
+      "stress": "lexical",
+      "example": {
+        "he": "הַמּוֹרֶה הֵשִׁיב לַשְּׁאֵלָה.",
+        "transliteration": "ha-more heshiv la-she'ela.",
+        "english": "The teacher answered the question."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v94e8c3ab": {
+      "frequencyRank": 463,
+      "headword": "שָׁתָה",
+      "transliteration": "sha-TA",
+      "stress": "lexical",
+      "example": {
+        "he": "הַיֶּלֶד שָׁתָה מַיִם.",
+        "transliteration": "ha-yeled shata mayim.",
+        "english": "The child drank water."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v67ddceb9": {
+      "frequencyRank": 464,
+      "headword": "מִיֵּן",
+      "transliteration": "mi-YEN",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא מִיֵּן אֶת הַסְּפָרִים.",
+        "transliteration": "hu miyen et ha-sfarim.",
+        "english": "He sorted the books."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vfe8bccc9": {
+      "frequencyRank": 465,
+      "headword": "בִּקֵּר",
+      "transliteration": "bi-KER",
+      "stress": "lexical",
+      "example": {
+        "he": "סַבָּא בִּקֵּר אֶצְלֵנוּ.",
+        "transliteration": "saba biker etslenu.",
+        "english": "Grandpa visited us."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v53c1004b": {
+      "frequencyRank": 466,
+      "headword": "פָּרָה",
+      "transliteration": "pa-RA",
+      "stress": "lexical",
+      "example": {
+        "he": "הַמִּלָּה פָּרָה מַתְחִילָה בְּפֵא.",
+        "transliteration": "ha-mila para matkhila be-fe.",
+        "english": "The word for cow begins with pe."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vd840e0b6": {
+      "frequencyRank": 467,
+      "headword": "מִלָּה",
+      "transliteration": "mi-LA",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא מֵבִין מִלָּה אַחַת.",
+        "transliteration": "Hu mevin milah achat.",
+        "english": "He understands one word."
+      },
+      "source": "book43:9"
+    },
+    "v53a848c5": {
+      "frequencyRank": 468,
+      "headword": "חִשֵּׁב",
+      "transliteration": "khi-SHEV",
+      "stress": "lexical",
+      "example": {
+        "he": "הַתַּלְמִיד חִשֵּׁב אֶת הַמֶּרְחָק.",
+        "transliteration": "ha-talmid khishev et ha-merkhak.",
+        "english": "The pupil calculated the distance."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v96ceb211": {
+      "frequencyRank": 469,
+      "headword": "צִפָּה",
+      "transliteration": "tsi-PA",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא צִפָּה לְמִכְתָּב.",
+        "transliteration": "hu tsipa le-mikhtav.",
+        "english": "He was expecting a letter."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vd6e7d42e": {
+      "frequencyRank": 470,
+      "headword": "כָּלַל",
+      "transliteration": "ka-LAL",
+      "stress": "lexical",
+      "example": {
+        "he": "הַמְּחִיר כָּלַל אֲרוּחָה.",
+        "transliteration": "ha-mekhir kalal arukha.",
+        "english": "The price included a meal."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "ve6c23537": {
+      "frequencyRank": 471,
+      "headword": "נִהֵל",
+      "transliteration": "ni-HEL",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא נִהֵל חֲנוּת סְפָרִים.",
+        "transliteration": "hu nihel khanut sfarim.",
+        "english": "He managed a bookshop."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vc3a15ffb": {
+      "frequencyRank": 472,
+      "headword": "רָץ",
+      "transliteration": "RATS",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא רָץ לָאוֹטוֹבּוּס.",
+        "transliteration": "Hu ratz la-otobus.",
+        "english": "He runs to the bus."
+      },
+      "source": "book19:6"
+    },
+    "v8767fa3a": {
+      "frequencyRank": 473,
+      "headword": "קָנֶה",
+      "transliteration": "ka-NE",
+      "stress": "lexical",
+      "example": {
+        "he": "קָנֶה גָּדֵל לְיַד הַנָּחָל.",
+        "transliteration": "kane gadel le-yad ha-nakhal.",
+        "english": "A reed grows beside the stream."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v37731a50": {
+      "frequencyRank": 474,
+      "headword": "נִשְׁבַּע",
+      "transliteration": "nish-BA",
+      "stress": "lexical",
+      "example": {
+        "he": "הָעֵד נִשְׁבַּע לוֹמַר אֱמֶת.",
+        "transliteration": "ha-ed nishba lomar emet.",
+        "english": "The witness swore to tell the truth."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v3fe9a7ec": {
+      "frequencyRank": 475,
+      "headword": "אַחַר",
+      "transliteration": "a-KHAR",
+      "stress": "lexical",
+      "example": {
+        "he": "אַחַר כָּךְ יָשַׁבְנוּ לֶאֱכֹל.",
+        "transliteration": "akhar kakh yashavnu le'ekhol.",
+        "english": "Afterwards, we sat down to eat."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vb2d58c9a": {
+      "frequencyRank": 476,
+      "headword": "שֵׁנִי",
+      "transliteration": "she-NI",
+      "stress": "lexical",
+      "example": {
+        "he": "הַחַג חָל בְּיוֹם שֵׁנִי.",
+        "transliteration": "ha-khag khal be-yom sheni.",
+        "english": "The holiday falls on Monday."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vbcda4adb": {
+      "frequencyRank": 477,
+      "headword": "פָּקַד",
+      "transliteration": "pa-KAD",
+      "stress": "lexical",
+      "example": {
+        "he": "הַמְפַקֵּד פָּקַד עַל הַחַיָּלִים לָנוּחַ.",
+        "transliteration": "ha-mefaked pakad al ha-khayalim lanuakh.",
+        "english": "The commander ordered the soldiers to rest."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v613477b6": {
+      "frequencyRank": 478,
+      "headword": "פֶּן",
+      "transliteration": "PEN",
+      "stress": "lexical",
+      "example": {
+        "he": "לֵךְ לְאַט פֶּן תִּפֹּל.",
+        "transliteration": "lekh le'at pen tipol.",
+        "english": "Walk slowly lest you fall."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v0fd0ac19": {
+      "frequencyRank": 479,
+      "headword": "נֵס",
+      "transliteration": "NES",
+      "stress": "lexical",
+      "example": {
+        "he": "הֵם קָרְאוּ לָזֶה נֵס.",
+        "transliteration": "hem kar'u la-ze nes.",
+        "english": "They called it a miracle."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v3f225c03": {
+      "frequencyRank": 480,
+      "headword": "שׁוֹטֵר",
+      "transliteration": "sho-TER",
+      "stress": "lexical",
+      "example": {
+        "he": "שׁוֹטֵר עָמַד בַּצֹּמֶת.",
+        "transliteration": "shoter amad ba-tsomet.",
+        "english": "A police officer stood at the intersection."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v4f6779c4": {
+      "frequencyRank": 481,
+      "headword": "אֹזֶן",
+      "transliteration": "O-zen",
+      "stress": "lexical",
+      "example": {
+        "he": "הָרוֹפֵא בָּדַק אֶת הָאֹזֶן.",
+        "transliteration": "ha-rofe badak et ha-ozen.",
+        "english": "The doctor examined the ear."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v1a117be0": {
+      "frequencyRank": 482,
+      "headword": "גָּלַל",
+      "transliteration": "ga-LAL",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא גָּלַל אֶת הַשָּׁטִיחַ.",
+        "transliteration": "hu galal et ha-shatiakh.",
+        "english": "He rolled up the rug."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v0a23ed1a": {
+      "frequencyRank": 483,
+      "headword": "רָשָׁע",
+      "transliteration": "ra-SHA",
+      "stress": "lexical",
+      "example": {
+        "he": "בַּסִּפּוּר רָשָׁע גּוֹנֵב אֶת הַכֶּתֶר.",
+        "transliteration": "ba-sipur rasha gonev et ha-keter.",
+        "english": "In the story a wicked man steals the crown."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vc0ca9b22": {
+      "frequencyRank": 484,
+      "headword": "נִרְגַּע",
+      "transliteration": "nir-GA",
+      "stress": "lexical",
+      "example": {
+        "he": "הַתִּינוֹק נִרְגַּע כְּשֶׁשָּׁמַע אֶת אִמּוֹ.",
+        "transliteration": "ha-tinok nirga kshe-shama et imo.",
+        "english": "The baby calmed down when he heard his mother."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v3ce8a7a4": {
+      "frequencyRank": 485,
+      "headword": "נֶחְמָד",
+      "transliteration": "nekh-MAD",
+      "stress": "lexical",
+      "example": {
+        "he": "זֶה מָקוֹם נֶחְמָד לָנוּחַ.",
+        "transliteration": "ze makom nekhmad lanuakh.",
+        "english": "This is a pleasant place to rest."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vf322e875": {
+      "frequencyRank": 486,
+      "headword": "רֹק",
+      "transliteration": "ROK",
+      "stress": "lexical",
+      "example": {
+        "he": "רֹק עוֹזֵר לָנוּ לִבְלֹעַ.",
+        "transliteration": "rok ozer lanu livloa.",
+        "english": "Saliva helps us swallow."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v0928a8ab": {
+      "frequencyRank": 487,
+      "headword": "הֶעֱלָה",
+      "transliteration": "he-e-LA",
+      "stress": "lexical",
+      "example": {
+        "he": "הַתַּלְמִיד הֶעֱלָה תְּמוּנָה לָאֲתָר.",
+        "transliteration": "ha-talmid heela tmuna la-atar.",
+        "english": "The pupil uploaded a picture to the website."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v4f324599": {
+      "frequencyRank": 488,
+      "headword": "רָכַב",
+      "transliteration": "ra-KHAV",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא רָכַב עַל אוֹפַנַּיִם.",
+        "transliteration": "hu rakhav al ofanayim.",
+        "english": "He rode a bicycle."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v8fa271d5": {
+      "frequencyRank": 489,
+      "headword": "טִהֵר",
+      "transliteration": "ti-HER",
+      "stress": "lexical",
+      "example": {
+        "he": "הַכֹּהֵן טִהֵר אֶת הַכְּלִי.",
+        "transliteration": "ha-kohen tiher et ha-kli.",
+        "english": "The priest purified the vessel."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v884fd229": {
+      "frequencyRank": 490,
+      "headword": "מַזָּל",
+      "transliteration": "ma-ZAL",
+      "stress": "lexical",
+      "example": {
+        "he": "הָיָה לָנוּ מַזָּל.",
+        "transliteration": "haya lanu mazal.",
+        "english": "We were lucky."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v8dc2d800": {
+      "frequencyRank": 491,
+      "headword": "מִקְוֶה",
+      "transliteration": "mik-VE",
+      "stress": "lexical",
+      "example": {
+        "he": "יֵשׁ מִקְוֶה לְיַד בֵּית הַכְּנֶסֶת.",
+        "transliteration": "yesh mikve le-yad beit ha-kneset.",
+        "english": "There is a ritual bath near the synagogue."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v13c3dc9c": {
+      "frequencyRank": 492,
+      "headword": "רָעָה",
+      "transliteration": "ra-A",
+      "stress": "lexical",
+      "example": {
+        "he": "הָרֹעֶה רָעָה אֶת הַצֹּאן.",
+        "transliteration": "ha-ro'e raa et ha-tson.",
+        "english": "The shepherd tended the flock."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v684f5eed": {
+      "frequencyRank": 493,
+      "headword": "קָטֹן",
+      "transliteration": "ka-TON",
+      "stress": "lexical",
+      "example": {
+        "he": "קָטֹנְתִּי מִכֹּל הַחֲסָדִים.",
+        "transliteration": "Katonti mikol ha-khasadim.",
+        "english": "I am unworthy of all these kindnesses."
+      },
+      "source": "Genesis 32:11 • complete opening clause in the Hebrew verse numbering"
+    },
+    "v2afa8070": {
+      "frequencyRank": 494,
+      "headword": "יִשֵּׁב",
+      "transliteration": "yi-SHEV",
+      "stress": "lexical",
+      "example": {
+        "he": "הַשּׁוֹפֵט יִשֵּׁב סִכְסוּךְ בֵּין שְׁכֵנִים.",
+        "transliteration": "ha-shofet yishev sikhsukh bein shkhenim.",
+        "english": "The judge settled a dispute between neighbours."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vb1c3816e": {
+      "frequencyRank": 495,
+      "headword": "זִמֵּן",
+      "transliteration": "zi-MEN",
+      "stress": "lexical",
+      "example": {
+        "he": "הַמְּנַהֵל זִמֵּן אֶת הַצֶּוֶת.",
+        "transliteration": "ha-menahel zimen et ha-tsevet.",
+        "english": "The manager called the team together."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v6cf84ec2": {
+      "frequencyRank": 496,
+      "headword": "לָמַד",
+      "transliteration": "la-MAD",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא לָמַד כָּל יוֹם.",
+        "transliteration": "Hu lamad kol yom.",
+        "english": "He studied every day."
+      },
+      "source": "book62:6"
+    },
+    "v4ced59c1": {
+      "frequencyRank": 497,
+      "headword": "אַרְבָּעִים",
+      "transliteration": "ar-ba-IM",
+      "stress": "lexical",
+      "example": {
+        "he": "דָּוִד בֶּן אַרְבָּעִים הַיּוֹם.",
+        "transliteration": "David ben arba'im ha-yom.",
+        "english": "David is forty today."
+      },
+      "source": "book41:1"
+    },
+    "v201ced39": {
+      "frequencyRank": 498,
+      "headword": "מְאֻחָר",
+      "transliteration": "me-u-KHAR",
+      "stress": "lexical",
+      "example": {
+        "he": "כְּבָר מְאֻחָר לָצֵאת.",
+        "transliteration": "kvar meukhar latset.",
+        "english": "It is already late to go out."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "v21ec373a": {
+      "frequencyRank": 499,
+      "headword": "הוּסַף",
+      "transliteration": "hu-SAF",
+      "stress": "lexical",
+      "example": {
+        "he": "עוֹד חֶדֶר הוּסַף לַבַּיִת.",
+        "transliteration": "od kheder husaf la-bayit.",
+        "english": "Another room was added to the house."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "va9d063df": {
+      "frequencyRank": 500,
+      "headword": "הִבְטִיחַ",
+      "transliteration": "hiv-TI-akh",
+      "stress": "lexical",
+      "example": {
+        "he": "הוּא הִבְטִיחַ לַחֲזֹר מָחָר.",
+        "transliteration": "hu hivtiakh lakhazor makhar.",
+        "english": "He promised to return tomorrow."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "ve386d56f": {
+      "frequencyRank": 501,
+      "headword": "סָתַם",
+      "transliteration": "sa-TAM",
+      "stress": "lexical",
+      "example": {
+        "he": "עָלֶה סָתַם אֶת הַצִּנּוֹר.",
+        "transliteration": "ale satam et ha-tsinor.",
+        "english": "A leaf blocked the pipe."
+      },
+      "source": "Original example written for ALEF"
+    },
+    "vefe86d7e": {
+      "frequencyRank": 502,
+      "headword": "נָשִׂיא",
+      "transliteration": "na-SI",
+      "stress": "lexical",
+      "example": {
+        "he": "נְשִׂיא הַמְּדִינָה בִּקֵּר בְּבֵית הַסֵּפֶר.",
+        "transliteration": "nesi ha-medina biker be-veit ha-sefer.",
+        "english": "The president visited the school."
+      },
+      "source": "Original example written for ALEF"
+    }
+  },
+  "rights": {
+    "examples": "Original examples and book excerpts. All Rights Reserved © 2026 John Khan. Traditional Hebrew and Biblical Hebrew are public domain.",
+    "frequency": "Frequency order adapted from Hermit Dave, FrequencyWords, CC BY-SA 4.0. https://github.com/hermitdave/FrequencyWords · https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "selection": "The first 500 learner-visible entries by frequency rank. The original ranks are retained. Two entries flagged hidden in the frequency list are omitted."
+}

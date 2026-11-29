@@ -126,7 +126,9 @@ export function mount(root, ctx) {
   // The counting note sits under the list, one tap away: the first screen is the search box (28 Nov 2026: a paragraph of data
   // counts came before it).
   const scopeNote = el('details', { class: 'vc-about' }, el('summary', {}, 'About this word list'), el('p', { class: 'muted small', id: 'vc-scope' }, SCOPE_NOTE));
-  wrap.append(h1, notice, modes, audioNote, body, scopeNote, footer);
+  wrap.append(h1, notice, modes, audioNote, body,
+    el('p', {}, el('a', { href: 'docs/vocab/first-500.html' }, 'Read example sentences for the first 500 words')),
+    scopeNote, footer);
   root.append(wrap);
 
   /** @type {Record<string, any>} */

@@ -24,9 +24,9 @@
         "id": "tav",
         "variant": "without dagesh"
       },
-      "israeli": "t (Shabbat)",
+      "israeli": "[t] t as in top.",
       "american": "t in most non-Orthodox practice (Shabbat). Orthodox and Ashkenazi-leaning synagogues often say s (Shabbos).",
-      "ashkenazi": "s (Shabbos, Yis-gadal)",
+      "ashkenazi": "[s] s as in sun.",
       "other": [
         {
           "who": "Yemenite, Iraqi and some Greek communities",
@@ -50,8 +50,8 @@
       "americanBasis": "Benor and Cohen show Reform and Conservative respondents leaning to the Israeli form of one word; the rest is lane 3's inference.",
       "note": "A tav WITH a dot (dagesh) is t in every tradition listed here. The single most audible switch between Ashkenazi and the others.",
       "sephardi": {
-        "say": "t (Shabat). A few communities keep a soft th.",
-        "translit": "t; th where the soft form is kept"
+        "say": "[t] t as in top.",
+        "translit": "t"
       }
     },
     {
@@ -63,9 +63,9 @@
         "kind": "niqqud",
         "id": "kamatz"
       },
-      "israeli": "ah, as in father",
+      "israeli": "[a] Open ah as in father. For kamatz katan, see its separate entry.",
       "american": "ah, as in father. Some older or Orthodox speakers say aw.",
-      "ashkenazi": "o or aw (Borukh). Southern Ashkenazi dialects use u when the syllable is open.",
+      "ashkenazi": "[ɔ] A rounded aw as in saw in accents that distinguish it from father. For kamatz katan, see its separate entry.",
       "other": [
         {
           "who": "Sephardi (popular speech)",
@@ -87,7 +87,7 @@
       "americanBasis": "lane 3 inference; the aw habit is described in data/pronunciation/niqqud.json without an outside source.",
       "note": "Kamatz katan (a short o in a few words such as kol) is a separate topic that Aleph handles only for a short word list; it is not covered here.",
       "sephardi": {
-        "say": "ah, like patach (barukh). Kamatz katan is read o by the sound of the word, not by the grammar books: kal, tsahorayim.",
+        "say": "[a] Open ah as in father. For kamatz katan, see its separate entry.",
         "translit": "a"
       }
     },
@@ -100,9 +100,9 @@
         "kind": "niqqud",
         "id": "patach"
       },
-      "israeli": "Same: both are ah.",
+      "israeli": "[a] Open ah as in father.",
       "american": "Same: both are ah.",
-      "ashkenazi": "Two vowels: patach is ah, kamatz is o or aw.",
+      "ashkenazi": "[a] Open ah as in father. In this reading large kamatz is [ɔ].",
       "other": [
         {
           "who": "Sephardi (popular speech)",
@@ -123,8 +123,8 @@
       "americanBasis": "Follows the Israeli/Sephardi value in the app's CONTRACT; lane 3 inference for actual American speech.",
       "note": "This merger is why Israeli recordings and Sephardi-values readings agree on every kamatz and patach.",
       "sephardi": {
-        "say": "Same vowel: both ah. A formal reader may hold the kamatz a little longer.",
-        "translit": "a for both"
+        "say": "[a] Open ah as in father.",
+        "translit": "a"
       }
     },
     {
@@ -136,9 +136,9 @@
         "kind": "niqqud",
         "id": "cholam"
       },
-      "israeli": "oh",
+      "israeli": "[o̞] A steady rounded oh, without the English glide.",
       "american": "oh",
-      "ashkenazi": "varies by region: oh (southern German), oy (Polish/Galician), ey (Lithuanian), ow (northern German). The app's siddur style writes plain o.",
+      "ashkenazi": "[ɔj] oy as in boy.",
       "other": [
         {
           "who": "Sephardi",
@@ -156,7 +156,7 @@
       "americanBasis": "lane 3 inference.",
       "note": "Chabad.org describes the oy, ay and ow versions as Yiddish-influenced and not official.",
       "sephardi": {
-        "say": "o, a plain o, never oy or au (Torah, Shalom).",
+        "say": "[o] A steady rounded oh, without the English glide.",
         "translit": "o"
       }
     },
@@ -169,9 +169,9 @@
         "kind": "niqqud",
         "id": "tzere"
       },
-      "israeli": "eh, as in bed. Some speakers say ey in some words.",
+      "israeli": "[e̞] A steady eh, between the vowels of bed and day.",
       "american": "eh, often stretched into an ay glide (HAY-nu).",
-      "ashkenazi": "ey, as in they (some Polish usage: ai)",
+      "ashkenazi": "[ej] A glide from eh toward ee, like ay in day.",
       "other": [
         {
           "who": "Sephardi",
@@ -189,7 +189,7 @@
       "americanBasis": "The glide is lane 3's own observation in prayerwords.json; unreviewed.",
       "note": "",
       "sephardi": {
-        "say": "e, a plain e, never ey (Shema, Amen).",
+        "say": "[e] A steady eh vowel, close to the first sound of day.",
         "translit": "e"
       }
     },
@@ -202,9 +202,9 @@
         "kind": "niqqud",
         "id": "shva"
       },
-      "israeli": "a quick e, or nothing at all in everyday speech",
+      "israeli": "Vocal: [e̞] A steady eh, between the vowels of bed and day. Silent: ∅ Pass directly into the adjacent sound.",
       "american": "a quick e when reading prayers",
-      "ashkenazi": "often dropped in speech; read as a short e or uh when reading liturgy strictly",
+      "ashkenazi": "Vocal: [ə] A brief uh sound, like the first vowel of about. Silent: ∅ Pass directly into the adjacent sound.",
       "other": [
         {
           "who": "Sephardi",
@@ -221,8 +221,8 @@
       "americanBasis": "lane 3 inference.",
       "note": "The Ashkenazi cell comes from lane 3's data only; the fetched pages describe dropping the vocal shva as an Ashkenazi feature that entered Israeli speech. Rules for WHICH shvas are sounded are in src/pronunciation/shva.js and are partly TODO.",
       "sephardi": {
-        "say": "e where it is vocal, and it is sounded, not swallowed (Berakhah).",
-        "translit": "e (vocal shva); nothing (silent shva)"
+        "say": "Vocal: [e] A steady eh vowel, close to the first sound of day. Silent: ∅ Pass directly into the adjacent sound.",
+        "translit": "e / ∅"
       }
     },
     {
@@ -234,9 +234,9 @@
         "kind": "consonant",
         "id": "ayin"
       },
-      "israeli": "silent, or a tiny catch like the break in uh-oh (same as aleph)",
+      "israeli": "[ʔ] or ∅ A brief catch between the parts of uh-oh, or no consonant.",
       "american": "silent",
-      "ashkenazi": "silent in most forms. Traditional authorities advised a throaty sound in prayer, which is rarely done.",
+      "ashkenazi": "∅ Pass directly into the adjacent sound.",
       "other": [
         {
           "who": "Balkan, Anatolian, North African and Levantine Sephardim",
@@ -267,8 +267,8 @@
       "americanBasis": "Same as Israeli; lane 3 inference for American habits.",
       "note": "In Israeli speech ayin and aleph are the same sound. Trying a pharyngeal there is likely to sound foreign; that last point is lane 3's inference.",
       "sephardi": {
-        "say": "A real sound from the throat, like the Arabic ayin, among Balkan, Turkish, North African and Levantine Sephardim; the Spanish-Portuguese and Italian communities say ng as in singing.",
-        "translit": "’ (an apostrophe: Shema’, ma’ariv); ng among Western Sephardim"
+        "say": "[ʕ] Narrow the throat as for ḥ and add voice. English has no equivalent.",
+        "translit": "ʿ"
       }
     },
     {
@@ -280,9 +280,9 @@
         "kind": "consonant",
         "id": "chet"
       },
-      "israeli": "ch as in Scottish loch, the same sound as khaf",
+      "israeli": "[χ] A rough sound made near the uvula, like the end of Bach.",
       "american": "ch as in Bach for both (the usual habit); some say a plain h, which is a slip to fix",
-      "ashkenazi": "ch as in Bach, the same as khaf. A throaty sound was advised but is rarely heard.",
+      "ashkenazi": "[x] ch as in Scottish loch, made with the back of the tongue.",
       "other": [
         {
           "who": "Sephardim and Mizrahim who keep it, and Yemenite",
@@ -305,8 +305,8 @@
       "americanBasis": "lane 3 inference.",
       "note": "",
       "sephardi": {
-        "say": "A breathy h from the throat, kept apart from khaf.",
-        "translit": "h (het) against kh (khaf)"
+        "say": "[ħ] Breathe out through a narrowed throat. The deep h has no English equivalent.",
+        "translit": "ḥ"
       }
     },
     {
@@ -318,9 +318,9 @@
         "kind": "consonant",
         "id": "qof"
       },
-      "israeli": "k, the same as kaf with a dot",
+      "israeli": "[k] k as in key.",
       "american": "k",
-      "ashkenazi": "k",
+      "ashkenazi": "[k] k as in key.",
       "other": [
         {
           "who": "Sephardi (general table)",
@@ -341,8 +341,8 @@
       "americanBasis": "Same as Israeli.",
       "note": "A deeper qof in some Mizrahi communities is plausible but the pages we read name only Georgian Jews, so Aleph names only them.",
       "sephardi": {
-        "say": "k for almost everyone; a few communities keep a deeper k.",
-        "translit": "q, so that it stays apart from kaf (k)"
+        "say": "[k] k as in key.",
+        "translit": "k"
       }
     },
     {
@@ -354,9 +354,9 @@
         "kind": "consonant",
         "id": "resh"
       },
-      "israeli": "a back-of-the-throat r, like French or German; nearly all Israeli Jews use it",
+      "israeli": "[ʁ̞] Make a voiced r with the back of the tongue near the uvula.",
       "american": "the English r (most Americans). Hearing a uvular r in Israel is normal; using the English r is a common marker of a foreign speaker (lane 3's inference).",
-      "ashkenazi": "a tapped or trilled r or a uvular r, depending on region",
+      "ashkenazi": "[r] or [ʁ] A rolled tongue-tip r or a throaty r, depending on the community.",
       "other": [
         {
           "who": "Sephardi",
@@ -377,7 +377,7 @@
       "americanBasis": "lane 3 inference.",
       "note": "This is a place where an Israeli recording is NOT a good model for 'Sephardi' sounds: the Israeli r and the Sephardi r differ.",
       "sephardi": {
-        "say": "A tapped or trilled r at the front of the mouth, like Spanish r.",
+        "say": "[r] Roll the tongue tip against the ridge behind the upper teeth.",
         "translit": "r"
       }
     },

@@ -6,9 +6,7 @@ import { h } from './ui.js';
 export const ANCIENT_TREE_SRC = 'assets/img/gen/HERO_home_heaven.1536x1024.webp';
 export const ANCIENT_TREE_MOBILE_SRC = 'assets/img/gen/HERO_home_heaven.1024x1536.webp';
 export const ANCIENT_TREE_DESCRIPTION =
-  'An ancient olive tree on a Jerusalem hillside at first light, its canopy opening into a ' +
-  'soft column of golden light, a basket of pomegranates on a low stone wall, and a calm ' +
-  'deep-green sky. There is no writing in the picture.';
+  'Golden dawn light filters through an olive tree on a Jerusalem hillside. A basket of pomegranates rests on the stone wall.';
 
 const mounted = new Set();
 let observer = null;

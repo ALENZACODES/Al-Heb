@@ -2,14 +2,14 @@
 // The wrapper keeps the player's interface (play, playSequence, has, status, stop) and publishes what is actually
 // being used for sound: a recorded file, the browser's text-to-speech voice, or nothing.
 // Status wording comes from ./audio-labels.js (one table for every screen and report).
-import { fileLabel, isSyntheticStatus, STATUS_LABELS, traditionCaption, PLAYS_ISRAELI } from './audio-labels.js';
+import { fileLabel, isSyntheticStatus, STATUS_LABELS, PLAYS_ISRAELI } from './audio-labels.js';
 import { spokenClips } from './audio-truth.js';
 import { gameMusic } from '../audio/music.js';
 import { sfx } from '../audio/sfx.js';
 import { mediaPolicy } from '../audio/policy.js';
 import { chapterPlaybackRate } from '../audio/player.js';
 export const REASONS = {
-  'english-recording-unavailable': 'the English recording is unavailable',
+  'english-recording-unavailable': 'the English clip is unavailable',
   'no-hebrew-browser-voice': 'your browser has no Hebrew voice installed',
   'tts-pronunciation-mismatch': 'the browser voice only reads Israeli pronunciation and you chose another tradition',
   'no-speech-synthesis': 'this browser has no speech synthesis',
@@ -18,7 +18,7 @@ export const REASONS = {
   'invalid-tradition': 'invalid pronunciation setting',
   'no-audio-support': 'this browser cannot play audio files',
   'speech-error': 'the browser voice reported an error',
-  'checking audio...': 'still checking which recordings exist',
+  'checking audio...': 'still checking which clips are available',
 };
 const TRAD = { israeli: 'Israeli', sephardi: 'Sephardi', ashkenazi: 'Ashkenazi' };
 
@@ -33,31 +33,31 @@ export function summarizeManifest(manifest) {
 export function describeResult(r, congregation = 'israeli') {
   if (!r) return { mode: 'none', text: '' };
   if (r.source === 'file') {
-    return { mode: 'file', text: `Sound: ${fileLabel(r.entryStatus, r.fileTradition || r.tradition, r.entrySource)} (${r.voice === 'm' ? 'man' : 'woman'}, ${traditionCaption(r.tradition, r.fileTradition)}).` };
+    return { mode: 'file', text: `Sound: ${fileLabel(r.entryStatus, r.fileTradition || r.tradition, r.entrySource)} · ${TRAD[r.tradition || congregation] || r.tradition || congregation} reading shown · ${r.voice === 'm' ? 'Man (Ari)' : 'Woman (Noa)'}` };
   }
-  if (r.held && r.source === 'tts-fallback') return { mode: 'tts', text: "Sound: this recording is held for review, so your device's Hebrew voice reads it instead (not a recording)." };
-  if (r.held && r.source !== 'file' && r.played !== true) return { mode: 'none', text: 'No sound: this recording is held for review, and this device has no Hebrew voice to read it instead.' };
+  if (r.held && r.source === 'tts-fallback') return { mode: 'tts', text: "This clip is held for review. Your device’s Hebrew voice reads the words." };
+  if (r.held && r.source !== 'file' && r.played !== true) return { mode: 'none', text: 'This clip is held for review. This device has no Hebrew voice to read the words.' };
   if (r.source === 'tts-fallback' || r.played === true) {
     const mismatch = r.mismatch || (r.tradition && r.tradition !== 'israeli');
-    return { mode: 'tts', text: `Sound: your browser's text-to-speech voice, not a recording. Gender and accent are set by your device, not by the Man/Woman choice${mismatch ? `, and it reads Israeli pronunciation, not ${TRAD[r.tradition] || r.tradition}` : ''}.` };
+    return { mode: 'tts', text: `Your device chooses the voice${mismatch ? `. It uses Israeli pronunciation while you follow the ${TRAD[r.tradition] || r.tradition} reading` : ''}.` };
   }
   return { mode: 'none', text: `No sound: ${REASONS[r.reason] || r.reason || r.error || 'unavailable'}.` };
 }
 
 /** Status from a real media event. Clicking Play does not produce this line. */
 export function playbackLine(ev, plan = ev || {}) {
-  const who = `${plan.voice === 'm' ? 'man' : 'woman'}, ${traditionCaption(plan.tradition, plan.fileTradition)}`;
+  const who = `${TRAD[plan.tradition] || plan.tradition || 'Israeli'} reading shown · ${plan.voice === 'm' ? 'Man (Ari)' : 'Woman (Noa)'}`;
   const speed = ev?.rate === 0.7 ? ' Slow, 0.7×.' : ev?.rate === 1 || !Number.isFinite(ev?.rate) ? ' Normal speed.' : ` ${ev.rate}× speed.`;
   if (ev?.type === 'playing' && (plan.source === 'file' || ev?.source === 'file')) {
-    return { mode: 'file', text: `Playing: ${fileLabel(plan.entryStatus, plan.fileTradition || plan.tradition, plan.entrySource)} (${who}).${speed}` };
+    return { mode: 'file', text: `Playing: ${fileLabel(plan.entryStatus, plan.fileTradition || plan.tradition, plan.entrySource)} · ${who}.${speed}` };
   }
-  if (ev?.type === 'playing' && plan.held) return { mode: 'tts', text: `Playing with this device's Hebrew voice: the recording is held for review.${speed}` };
+  if (ev?.type === 'playing' && plan.held) return { mode: 'tts', text: `Playing with this device’s Hebrew voice. The clip is held for review.${speed}` };
   if (ev?.type === 'playing') return { mode: 'tts', text: `Playing with this device's Hebrew voice.${speed}` };
   if (ev?.type === 'your-turn') return { mode: 'idle', text: 'Your turn: say it.' };
   if (ev?.type === 'ended' && ev?.step === 'your-turn') return { mode: 'idle', text: 'Sound finished. Press Play to hear it again.' };
   if (ev?.type === 'ended' && ev?.step === 'first') return { mode: 'idle', text: 'Now slowly.' };
   if (ev?.type === 'ended') return { mode: 'idle', text: 'Sound finished.' };
-  if (ev?.type === 'error') return { mode: 'none', text: 'No sound: the recording did not load.' };
+  if (ev?.type === 'error') return { mode: 'none', text: 'The clip did not load.' };
   if (ev?.type === 'stopped') return { mode: 'idle', text: 'Sound stopped.' };
   return { mode: 'none', text: 'No sound: unavailable.' };
 }
@@ -156,7 +156,7 @@ export function createShellAudio({ settings, manifest, loadManifest, loadSummary
     if (mstate === 'ready') return Promise.resolve(true);
     if (pending) return pending;
     if (typeof loadManifest !== 'function') return Promise.resolve(false);
-    if (mstate !== 'checking') { setM('checking'); publish({ mode: 'idle', pending: true, text: 'Sound: checking which recordings exist...' }); }
+    if (mstate !== 'checking') { setM('checking'); publish({ mode: 'idle', pending: true, text: 'Checking which clips are available…' }); }
     pending = Promise.resolve().then(loadManifest).then(async (list) => {
       inner.extend(list); summary = summarizeManifest(list);
       // Held clips (S-11): loaded with the list; any failure means no holds, never a broken player.
@@ -170,7 +170,7 @@ export function createShellAudio({ settings, manifest, loadManifest, loadSummary
       // list could add: stay with the honest idle line instead of an alarming "could not be loaded". Unknown summary: say it could not load.
       let none = false;
       try { if (typeof loadSummary === 'function') { const t = await loadSummary(); none = !!t && t.recorded === 0 && t.tts === 0; } } catch { none = false; }
-      publish(none ? initialText({ recorded: 0, tts: 0 }) : { mode: 'none', text: "Sound: the list of recordings could not be loaded (offline?). Only your browser's voice is available, where your device has one." });
+      publish(none ? initialText({ recorded: 0, tts: 0 }) : { mode: 'none', text: "The clip list could not load. This device can read Hebrew if it has a Hebrew voice." });
       return false;
     }).finally(() => { pending = null; });
     return pending;

@@ -14,17 +14,17 @@
    "ipa": {
     "israeli": "[ʔ] or ∅",
     "sephardi": "[ʔ]",
-    "ashkenazi": "∅ (silent)"
+    "ashkenazi": "∅"
    },
    "english": {
-    "israeli": "silent / a glottal stop between vowels (uh-oh)",
-    "sephardi": "silent / a glottal stop between vowels (uh-oh)",
-    "ashkenazi": "silent",
+    "israeli": "A brief catch between the parts of uh-oh, or no consonant.",
+    "sephardi": "A brief closure in the throat, like the break in uh-oh.",
+    "ashkenazi": "Pass directly into the adjacent sound.",
     "american_synagogue": "silent / a glottal stop between vowels (uh-oh)"
    },
    "say": {
-    "israeli": "Aleph says nothing; it holds a vowel, like the catch in uh-oh.",
-    "sephardi": "Aleph says nothing; it holds a vowel, like the catch in uh-oh.",
+    "israeli": "Aleph says a brief catch like uh-oh, or it can be silent.",
+    "sephardi": "Aleph says a brief catch in the throat like the break in uh-oh.",
     "ashkenazi": "Aleph says nothing; it only holds a vowel."
    },
    "changesSound": false,
@@ -50,14 +50,14 @@
    "he": "ב",
    "name": "Bet / Vet",
    "ipa": {
-    "israeli": "[b] with dagesh, [v] without",
-    "sephardi": "[b] / [v] (Spanish-Portuguese [b~β], declining)",
-    "ashkenazi": "[b] / [v]"
+    "israeli": "With dagesh: [b] Without dagesh: [v]",
+    "sephardi": "With dagesh: [b] Without dagesh: [v]",
+    "ashkenazi": "With dagesh: [b] Without dagesh: [v]"
    },
    "english": {
-    "israeli": "b with dagesh, v without",
-    "sephardi": "b with dagesh, v without",
-    "ashkenazi": "b with dagesh, v without",
+    "israeli": "With dagesh: b as in book. Without dagesh: v as in vine.",
+    "sephardi": "With dagesh: b as in book. Without dagesh: v as in vine.",
+    "ashkenazi": "With dagesh: b as in book. Without dagesh: v as in vine.",
     "american_synagogue": "b with dagesh, v without"
    },
    "say": {
@@ -87,9 +87,9 @@
       "ashkenazi": "[b]"
      },
      "english": {
-      "israeli": "b as in boy",
-      "sephardi": "b as in boy",
-      "ashkenazi": "b as in boy",
+      "israeli": "b as in book.",
+      "sephardi": "b as in book.",
+      "ashkenazi": "b as in book.",
       "american_synagogue": "b as in boy"
      }
     },
@@ -101,9 +101,9 @@
       "ashkenazi": "[v]"
      },
      "english": {
-      "israeli": "v as in very",
-      "sephardi": "v as in very",
-      "ashkenazi": "v as in very",
+      "israeli": "v as in vine.",
+      "sephardi": "v as in vine.",
+      "ashkenazi": "v as in vine.",
       "american_synagogue": "v as in very"
      }
     }
@@ -115,13 +115,13 @@
    "name": "Gimel",
    "ipa": {
     "israeli": "[ɡ]",
-    "sephardi": "[ɡ] or [ɣ] in some communities",
+    "sephardi": "[ɡ]",
     "ashkenazi": "[ɡ]"
    },
    "english": {
-    "israeli": "hard g as in game, never soft",
-    "sephardi": "hard g as in game, never soft",
-    "ashkenazi": "hard g as in game, never soft",
+    "israeli": "g as in go.",
+    "sephardi": "g as in go.",
+    "ashkenazi": "g as in go.",
     "american_synagogue": "hard g as in game, never soft"
    },
    "say": {
@@ -153,13 +153,13 @@
    "name": "Dalet",
    "ipa": {
     "israeli": "[d]",
-    "sephardi": "[d̪]~[ð] in some communities",
+    "sephardi": "[d]",
     "ashkenazi": "[d]"
    },
    "english": {
-    "israeli": "d",
-    "sephardi": "d",
-    "ashkenazi": "d",
+    "israeli": "d as in day.",
+    "sephardi": "d as in day.",
+    "ashkenazi": "d as in day.",
     "american_synagogue": "d"
    },
    "say": {
@@ -191,9 +191,9 @@
     "ashkenazi": "[h]"
    },
    "english": {
-    "israeli": "h; silent at the end of a word unless it has mappiq",
-    "sephardi": "h; silent at the end of a word unless it has mappiq",
-    "ashkenazi": "h; silent at the end of a word unless it has mappiq",
+    "israeli": "h as in hat.",
+    "sephardi": "h as in hat.",
+    "ashkenazi": "h as in hat.",
     "american_synagogue": "h; silent at the end of a word unless it has mappiq"
    },
    "say": {
@@ -220,20 +220,20 @@
    "he": "ו",
    "name": "Vav",
    "ipa": {
-    "israeli": "[v] (loanwords [w])",
-    "sephardi": "[v] or [w]",
+    "israeli": "[v]",
+    "sephardi": "[v]",
     "ashkenazi": "[v]"
    },
    "english": {
-    "israeli": "v; also the vowel letter for o (cholam malei) and u (shuruk)",
-    "sephardi": "v; also the vowel letter for o (cholam malei) and u (shuruk)",
-    "ashkenazi": "v; also the vowel letter for o (cholam malei) and u (shuruk)",
+    "israeli": "v as in vine.",
+    "sephardi": "v as in vine.",
+    "ashkenazi": "v as in vine.",
     "american_synagogue": "v; also the vowel letter for o (cholam malei) and u (shuruk)"
    },
    "say": {
     "israeli": "Vav says V, like the v in vine; it can also be O or U.",
     "sephardi": "Vav says V, like the v in vine; it can also be O or U.",
-    "ashkenazi": "Vav says V, like the v in vine; it can also be O or U."
+    "ashkenazi": "Vav says V as in vine and can also carry a vowel."
    },
    "changesSound": false,
    "notes": "As a vowel letter see the cholam/shuruk records.",
@@ -263,9 +263,9 @@
     "ashkenazi": "[z]"
    },
    "english": {
-    "israeli": "z",
-    "sephardi": "z",
-    "ashkenazi": "z",
+    "israeli": "z as in zoo.",
+    "sephardi": "z as in zoo.",
+    "ashkenazi": "z as in zoo.",
     "american_synagogue": "z"
    },
    "say": {
@@ -289,19 +289,19 @@
    "he": "ח",
    "name": "Chet",
    "ipa": {
-    "israeli": "[χ] (merged with khaf)",
-    "sephardi": "[ħ] pharyngeal",
-    "ashkenazi": "[x] (pharyngeal \"seldom observed in practice\")"
+    "israeli": "[χ]",
+    "sephardi": "[ħ]",
+    "ashkenazi": "[x]"
    },
    "english": {
-    "israeli": "ch as in Bach / loch (back-of-throat, no English chair sound)",
-    "sephardi": "pharyngeal [ħ], a throat sound (the ch of Bach / loch is the Israeli merged value)",
-    "ashkenazi": "ch as in Bach / loch (back-of-throat, no English chair sound); the pharyngeal is seldom observed in practice",
+    "israeli": "A rough sound made near the uvula, like the end of Bach.",
+    "sephardi": "Breathe out through a narrowed throat. The deep h has no English equivalent.",
+    "ashkenazi": "ch as in Scottish loch, made with the back of the tongue.",
     "american_synagogue": "ch as in loch"
    },
    "say": {
     "israeli": "Chet says CH, like the ch in Bach: clear your throat softly.",
-    "sephardi": "Chet says CH, like the ch in Bach, but deeper in the throat.",
+    "sephardi": "Chet says a breathy H made deeper in the throat.",
     "ashkenazi": "Chet says CH, like the ch in Bach: clear your throat softly."
    },
    "changesSound": true,
@@ -332,13 +332,13 @@
    "name": "Tet",
    "ipa": {
     "israeli": "[t]",
-    "sephardi": "[t] (emphatic in some traditional communities)",
+    "sephardi": "[t]",
     "ashkenazi": "[t]"
    },
    "english": {
-    "israeli": "t",
-    "sephardi": "t",
-    "ashkenazi": "t",
+    "israeli": "t as in top.",
+    "sephardi": "t as in top.",
+    "ashkenazi": "t as in top.",
     "american_synagogue": "t"
    },
    "say": {
@@ -367,9 +367,9 @@
     "ashkenazi": "[j]"
    },
    "english": {
-    "israeli": "y as in yes; vowel letter for i/ei",
-    "sephardi": "y as in yes; vowel letter for i/ei",
-    "ashkenazi": "y as in yes; vowel letter for i/ei",
+    "israeli": "y as in yes.",
+    "sephardi": "y as in yes.",
+    "ashkenazi": "y as in yes.",
     "american_synagogue": "y as in yes; vowel letter for i/ei"
    },
    "say": {
@@ -393,14 +393,14 @@
    "he": "כ",
    "name": "Kaf / Khaf",
    "ipa": {
-    "israeli": "[k] with dagesh, [χ] without",
-    "sephardi": "[k] / [x]",
-    "ashkenazi": "[k] / [x]"
+    "israeli": "With dagesh: [k] Without dagesh: [χ]",
+    "sephardi": "With dagesh: [k] Without dagesh: [x]",
+    "ashkenazi": "With dagesh: [k] Without dagesh: [x]"
    },
    "english": {
-    "israeli": "k with dagesh; kh (loch) without",
-    "sephardi": "k with dagesh; kh (loch) without",
-    "ashkenazi": "k with dagesh; kh (loch) without",
+    "israeli": "With dagesh: k as in key. Without dagesh: A rough sound made near the uvula, like the end of Bach.",
+    "sephardi": "With dagesh: k as in key. Without dagesh: ch as in Scottish loch, made with the back of the tongue.",
+    "ashkenazi": "With dagesh: k as in key. Without dagesh: ch as in Scottish loch, made with the back of the tongue.",
     "american_synagogue": "k / kh (often softened)"
    },
    "say": {
@@ -434,9 +434,9 @@
       "ashkenazi": "[k]"
      },
      "english": {
-      "israeli": "k as in kite",
-      "sephardi": "k as in kite",
-      "ashkenazi": "k as in kite",
+      "israeli": "k as in key.",
+      "sephardi": "k as in key.",
+      "ashkenazi": "k as in key.",
       "american_synagogue": "k as in kite"
      }
     },
@@ -448,9 +448,9 @@
       "ashkenazi": "[x]"
      },
      "english": {
-      "israeli": "kh as in loch",
-      "sephardi": "kh as in loch",
-      "ashkenazi": "kh as in loch",
+      "israeli": "A rough sound made near the uvula, like the end of Bach.",
+      "sephardi": "ch as in Scottish loch, made with the back of the tongue.",
+      "ashkenazi": "ch as in Scottish loch, made with the back of the tongue.",
       "american_synagogue": "kh as in loch"
      }
     }
@@ -461,20 +461,20 @@
    "he": "ך",
    "name": "Final kaf",
    "ipa": {
-    "israeli": "[χ] ([k] with dagesh)",
-    "sephardi": "[x] ([k] with dagesh)",
-    "ashkenazi": "[x] ([k] with dagesh)"
+    "israeli": "With dagesh: [k] Without dagesh: [χ]",
+    "sephardi": "With dagesh: [k] Without dagesh: [x]",
+    "ashkenazi": "With dagesh: [k] Without dagesh: [x]"
    },
    "english": {
-    "israeli": "kh as in loch",
-    "sephardi": "kh as in loch",
-    "ashkenazi": "kh as in loch",
+    "israeli": "With dagesh: k as in key. Without dagesh: A rough sound made near the uvula, like the end of Bach.",
+    "sephardi": "With dagesh: k as in key. Without dagesh: ch as in Scottish loch, made with the back of the tongue.",
+    "ashkenazi": "With dagesh: k as in key. Without dagesh: ch as in Scottish loch, made with the back of the tongue.",
     "american_synagogue": "kh as in loch"
    },
    "say": {
-    "israeli": "Final Kaf says CH, like clearing your throat softly.",
-    "sephardi": "Final Kaf says CH, like clearing your throat softly.",
-    "ashkenazi": "Final Kaf says CH, like clearing your throat softly."
+    "israeli": "Final Kaf says the ch in loch, or K with a dot.",
+    "sephardi": "Final Kaf says the ch in loch, or K with a dot.",
+    "ashkenazi": "Final Kaf says the ch in loch, or K with a dot."
    },
    "changesSound": false,
    "notes": "Same sounds as kaf; the Priestly Blessing ends one word with ךָּ (dagesh) so it is read k.",
@@ -500,9 +500,9 @@
     "ashkenazi": "[l]"
    },
    "english": {
-    "israeli": "l",
-    "sephardi": "l",
-    "ashkenazi": "l",
+    "israeli": "l as in lip.",
+    "sephardi": "l as in lip.",
+    "ashkenazi": "l as in lip.",
     "american_synagogue": "l"
    },
    "say": {
@@ -531,9 +531,9 @@
     "ashkenazi": "[m]"
    },
    "english": {
-    "israeli": "m",
-    "sephardi": "m",
-    "ashkenazi": "m",
+    "israeli": "m as in map.",
+    "sephardi": "m as in map.",
+    "ashkenazi": "m as in map.",
     "american_synagogue": "m"
    },
    "say": {
@@ -562,9 +562,9 @@
     "ashkenazi": "[n]"
    },
    "english": {
-    "israeli": "n",
-    "sephardi": "n",
-    "ashkenazi": "n",
+    "israeli": "n as in net.",
+    "sephardi": "n as in net.",
+    "ashkenazi": "n as in net.",
     "american_synagogue": "n"
    },
    "say": {
@@ -593,9 +593,9 @@
     "ashkenazi": "[s]"
    },
    "english": {
-    "israeli": "s",
-    "sephardi": "s",
-    "ashkenazi": "s",
+    "israeli": "s as in sun.",
+    "sephardi": "s as in sun.",
+    "ashkenazi": "s as in sun.",
     "american_synagogue": "s"
    },
    "say": {
@@ -622,19 +622,19 @@
    "he": "ע",
    "name": "Ayin",
    "ipa": {
-    "israeli": "[ʔ] or ∅ (merged with aleph)",
-    "sephardi": "[ʕ] (Western Sephardim [ŋ])",
-    "ashkenazi": "∅ (silent); relic [ŋ] in Yiddish Yankev, mayse"
+    "israeli": "[ʔ] or ∅",
+    "sephardi": "[ʕ]",
+    "ashkenazi": "∅"
    },
    "english": {
-    "israeli": "silent / glottal stop; do not try a pharyngeal in Israel",
-    "sephardi": "pharyngeal [ʕ] (Western Sephardim [ŋ]); silent in Israeli and Ashkenazi",
-    "ashkenazi": "silent",
+    "israeli": "A brief catch between the parts of uh-oh, or no consonant.",
+    "sephardi": "Narrow the throat as for ḥ and add voice. English has no equivalent.",
+    "ashkenazi": "Pass directly into the adjacent sound.",
     "american_synagogue": "silent"
    },
    "say": {
-    "israeli": "Ayin says nothing, like Aleph; it only holds a vowel.",
-    "sephardi": "Ayin says a squeezed throat sound; Israeli Hebrew keeps it silent.",
+    "israeli": "Ayin says a brief catch like uh-oh, or it can be silent.",
+    "sephardi": "Ayin says a squeezed throat sound as you start the vowel.",
     "ashkenazi": "Ayin says nothing, like Aleph; it only holds a vowel."
    },
    "changesSound": true,
@@ -660,14 +660,14 @@
    "he": "פ",
    "name": "Pe / Fe",
    "ipa": {
-    "israeli": "[p] with dagesh, [f] without",
-    "sephardi": "[p] / [f]",
-    "ashkenazi": "[p] / [f]"
+    "israeli": "With dagesh: [p] Without dagesh: [f]",
+    "sephardi": "With dagesh: [p] Without dagesh: [f]",
+    "ashkenazi": "With dagesh: [p] Without dagesh: [f]"
    },
    "english": {
-    "israeli": "p with dagesh, f without",
-    "sephardi": "p with dagesh, f without",
-    "ashkenazi": "p with dagesh, f without",
+    "israeli": "With dagesh: p as in pen. Without dagesh: f as in fin.",
+    "sephardi": "With dagesh: p as in pen. Without dagesh: f as in fin.",
+    "ashkenazi": "With dagesh: p as in pen. Without dagesh: f as in fin.",
     "american_synagogue": "p with dagesh, f without"
    },
    "say": {
@@ -697,9 +697,9 @@
       "ashkenazi": "[p]"
      },
      "english": {
-      "israeli": "p as in pie",
-      "sephardi": "p as in pie",
-      "ashkenazi": "p as in pie",
+      "israeli": "p as in pen.",
+      "sephardi": "p as in pen.",
+      "ashkenazi": "p as in pen.",
       "american_synagogue": "p as in pie"
      }
     },
@@ -711,9 +711,9 @@
       "ashkenazi": "[f]"
      },
      "english": {
-      "israeli": "f as in fun",
-      "sephardi": "f as in fun",
-      "ashkenazi": "f as in fun",
+      "israeli": "f as in fin.",
+      "sephardi": "f as in fin.",
+      "ashkenazi": "f as in fin.",
       "american_synagogue": "f as in fun"
      }
     }
@@ -725,13 +725,13 @@
    "name": "Tsadi",
    "ipa": {
     "israeli": "[ts]",
-    "sephardi": "[ts] ([s] in some traditional communities)",
+    "sephardi": "[ts]",
     "ashkenazi": "[ts]"
    },
    "english": {
-    "israeli": "ts / tz as in cats",
-    "sephardi": "ts / tz as in cats",
-    "ashkenazi": "ts / tz as in cats",
+    "israeli": "ts as at the end of cats, spoken together.",
+    "sephardi": "ts as at the end of cats, spoken together.",
+    "ashkenazi": "ts as at the end of cats, spoken together.",
     "american_synagogue": "ts / tz as in cats"
    },
    "say": {
@@ -759,13 +759,13 @@
    "name": "Qof",
    "ipa": {
     "israeli": "[k]",
-    "sephardi": "[k] (some Mizrahi [q])",
+    "sephardi": "[k]",
     "ashkenazi": "[k]"
    },
    "english": {
-    "israeli": "k",
-    "sephardi": "k",
-    "ashkenazi": "k",
+    "israeli": "k as in key.",
+    "sephardi": "k as in key.",
+    "ashkenazi": "k as in key.",
     "american_synagogue": "k"
    },
    "say": {
@@ -792,19 +792,19 @@
    "he": "ר",
    "name": "Resh",
    "ipa": {
-    "israeli": "[ʁ̞] uvular",
-    "sephardi": "[r] alveolar trill or tap (like Spanish r)",
-    "ashkenazi": "[r] alveolar or [ʁ] uvular, by regional dialect"
+    "israeli": "[ʁ̞]",
+    "sephardi": "[r]",
+    "ashkenazi": "[r] or [ʁ]"
    },
    "english": {
-    "israeli": "back-of-the-throat r (like French or German r), not the English r",
-    "sephardi": "front r, rolled or tapped (like Spanish r)",
-    "ashkenazi": "r varies by regional dialect: front (alveolar) or back-of-the-throat (uvular)",
+    "israeli": "Make a voiced r with the back of the tongue near the uvula.",
+    "sephardi": "Roll the tongue tip against the ridge behind the upper teeth.",
+    "ashkenazi": "A rolled tongue-tip r or a throaty r, depending on the community.",
     "american_synagogue": "most Americans say English r as in rail"
    },
    "say": {
-    "israeli": "Resh says R, like French r: at the back of your throat, not the tongue.",
-    "sephardi": "Resh says R, like Spanish r: tap your tongue tip behind your top teeth.",
+    "israeli": "Resh says a soft R at the back of your throat.",
+    "sephardi": "Resh says a rolled Spanish r with the tongue tip behind the upper teeth.",
     "ashkenazi": "Resh says R: tongue tip or back of the throat, depending on your dialect."
    },
    "changesSound": true,
@@ -834,14 +834,14 @@
    "he": "ש",
    "name": "Shin / Sin",
    "ipa": {
-    "israeli": "[ʃ] with right dot, [s] with left dot",
-    "sephardi": "[ʃ] / [s]",
-    "ashkenazi": "[ʃ] / [s]"
+    "israeli": "Right dot: [ʃ] Left dot: [s]",
+    "sephardi": "Right dot: [ʃ] Left dot: [s]",
+    "ashkenazi": "Right dot: [ʃ] Left dot: [s]"
    },
    "english": {
-    "israeli": "sh with the right dot (shin), s with the left dot (sin)",
-    "sephardi": "sh with the right dot (shin), s with the left dot (sin)",
-    "ashkenazi": "sh with the right dot (shin), s with the left dot (sin)",
+    "israeli": "Right dot: sh as in ship. Left dot: s as in sun.",
+    "sephardi": "Right dot: sh as in ship. Left dot: s as in sun.",
+    "ashkenazi": "Right dot: sh as in ship. Left dot: s as in sun.",
     "american_synagogue": "sh with the right dot (shin), s with the left dot (sin)"
    },
    "say": {
@@ -871,9 +871,9 @@
       "ashkenazi": "[ʃ]"
      },
      "english": {
-      "israeli": "sh as in shoe",
-      "sephardi": "sh as in shoe",
-      "ashkenazi": "sh as in shoe",
+      "israeli": "sh as in ship.",
+      "sephardi": "sh as in ship.",
+      "ashkenazi": "sh as in ship.",
       "american_synagogue": "sh as in shoe"
      }
     },
@@ -885,9 +885,9 @@
       "ashkenazi": "[s]"
      },
      "english": {
-      "israeli": "s as in sun",
-      "sephardi": "s as in sun",
-      "ashkenazi": "s as in sun",
+      "israeli": "s as in sun.",
+      "sephardi": "s as in sun.",
+      "ashkenazi": "s as in sun.",
       "american_synagogue": "s as in sun"
      }
     }
@@ -898,20 +898,20 @@
    "he": "ת",
    "name": "Tav",
    "ipa": {
-    "israeli": "[t]",
-    "sephardi": "[t] (Greek/Iraqi/Yemenite [θ]; Spanish-Moroccan [d]/[ð])",
-    "ashkenazi": "[s] without dagesh, [t] with dagesh"
+    "israeli": "With dagesh: [t] Without dagesh: [t]",
+    "sephardi": "With dagesh: [t] Without dagesh: [t]",
+    "ashkenazi": "With dagesh: [t] Without dagesh: [s]"
    },
    "english": {
-    "israeli": "t",
-    "sephardi": "t",
-    "ashkenazi": "s without dagesh (Shabbos), t with dagesh",
+    "israeli": "With dagesh: t as in top. Without dagesh: t as in top.",
+    "sephardi": "With dagesh: t as in top. Without dagesh: t as in top.",
+    "ashkenazi": "With dagesh: t as in top. Without dagesh: s as in sun.",
     "american_synagogue": "t in prayer; s in Orthodox shuls and in English loanwords such as Shabbos"
    },
    "say": {
     "israeli": "Tav says T, like the t in table; Tet sounds the same.",
     "sephardi": "Tav says T, like the t in table; Tet sounds the same.",
-    "ashkenazi": "Tav says S, a hiss, like the s in Shabbos; with a dot, T."
+    "ashkenazi": "Tav says S, a hiss as in Shabbos, or with a dot, T."
    },
    "changesSound": true,
    "notes": "The single most audible Ashkenazi/Sephardi switch (Yit-gadal vs Yis-gadal).",
@@ -943,9 +943,9 @@
       "ashkenazi": "[t]"
      },
      "english": {
-      "israeli": "t",
-      "sephardi": "t",
-      "ashkenazi": "t",
+      "israeli": "t as in top.",
+      "sephardi": "t as in top.",
+      "ashkenazi": "t as in top.",
       "american_synagogue": "t"
      }
     },
@@ -957,9 +957,9 @@
       "ashkenazi": "[s]"
      },
      "english": {
-      "israeli": "t",
-      "sephardi": "t",
-      "ashkenazi": "s",
+      "israeli": "t as in top.",
+      "sephardi": "t as in top.",
+      "ashkenazi": "s as in sun.",
       "american_synagogue": "t"
      }
     }
@@ -975,9 +975,9 @@
     "ashkenazi": "[m]"
    },
    "english": {
-    "israeli": "m",
-    "sephardi": "m",
-    "ashkenazi": "m",
+    "israeli": "m as in map.",
+    "sephardi": "m as in map.",
+    "ashkenazi": "m as in map.",
     "american_synagogue": "m"
    },
    "say": {
@@ -1006,9 +1006,9 @@
     "ashkenazi": "[n]"
    },
    "english": {
-    "israeli": "n",
-    "sephardi": "n",
-    "ashkenazi": "n",
+    "israeli": "n as in net.",
+    "sephardi": "n as in net.",
+    "ashkenazi": "n as in net.",
     "american_synagogue": "n"
    },
    "say": {
@@ -1032,20 +1032,20 @@
    "he": "ף",
    "name": "Final pe",
    "ipa": {
-    "israeli": "[f] ([p] with dagesh)",
-    "sephardi": "[f] ([p] with dagesh)",
-    "ashkenazi": "[f] ([p] with dagesh)"
+    "israeli": "With dagesh: [p] Without dagesh: [f]",
+    "sephardi": "With dagesh: [p] Without dagesh: [f]",
+    "ashkenazi": "With dagesh: [p] Without dagesh: [f]"
    },
    "english": {
-    "israeli": "f as in fluff",
-    "sephardi": "f as in fluff",
-    "ashkenazi": "f as in fluff",
+    "israeli": "With dagesh: p as in pen. Without dagesh: f as in fin.",
+    "sephardi": "With dagesh: p as in pen. Without dagesh: f as in fin.",
+    "ashkenazi": "With dagesh: p as in pen. Without dagesh: f as in fin.",
     "american_synagogue": "f as in fluff"
    },
    "say": {
-    "israeli": "Final Pe says F, like the f in fluff.",
-    "sephardi": "Final Pe says F, like the f in fluff.",
-    "ashkenazi": "Final Pe says F, like the f in fluff."
+    "israeli": "Final Pe says F as in fish, or P with a dot.",
+    "sephardi": "Final Pe says F as in fish, or P with a dot.",
+    "ashkenazi": "Final Pe says F as in fish, or P with a dot."
    },
    "changesSound": true,
    "notes": "Same sound as the non-final form. Aspiration of p/t/k compared with English is unsourced (see drills).",
@@ -1067,13 +1067,13 @@
    "name": "Final tsadi",
    "ipa": {
     "israeli": "[ts]",
-    "sephardi": "[ts] ([s] in some traditional communities)",
+    "sephardi": "[ts]",
     "ashkenazi": "[ts]"
    },
    "english": {
-    "israeli": "ts / tz as in cats",
-    "sephardi": "ts / tz as in cats",
-    "ashkenazi": "ts / tz as in cats",
+    "israeli": "ts as at the end of cats, spoken together.",
+    "sephardi": "ts as at the end of cats, spoken together.",
+    "ashkenazi": "ts as at the end of cats, spoken together.",
     "american_synagogue": "ts / tz as in cats"
    },
    "say": {

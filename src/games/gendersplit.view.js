@@ -8,7 +8,7 @@ const EXTRA_URL = new URL('../../data/games/arcade-extra.json', import.meta.url)
 
 const spec = {
   id: 'gendersplit', title: 'Gender Split', titleHe: 'זָכָר אוֹ נְקֵבָה',
-  blurb: 'Every Hebrew noun is he or she. Sort each word to Ari (masculine, זָכָר) or Noa (feminine, נְקֵבָה). Words ending in ה or ת are usually feminine, but the exceptions are where the points are.',
+  blurb: 'Sort each noun to Ari (masculine, זָכָר) or Noa (feminine, נְקֵבָה). An ending can give you a clue. Learn each noun together with its gender.',
   howTo: ['A noun appears with its meaning.', 'Tap Ari (masculine) or Noa (feminine), or press ← for Ari and → for Noa.', 'The ending hint shows on the first two levels; later you decide from memory.', 'Each level sets how many nouns (16 to 26); a streak multiplies points.'],
   levels: [
     { name: 'Common nouns, hints on', count: 16, hint: true, perCard: 8 },
@@ -50,7 +50,7 @@ function setup(A) {
     if (n >= deck.length) { A.finish({ won: true }); return; }
     card = deck[n++];
     he.textContent = card.he;
-    en.textContent = `${card.en} · "${card.translit}"${cfg.hint ? (endsFem(card) ? ' · ends in ה/ת: usually she' : ' · no ה/ת ending: usually he') : ''} · ${n} of ${deck.length}`;
+    en.textContent = `${card.en} · "${card.translit}"${cfg.hint ? (endsFem(card) ? ' · ה and ת are often feminine endings. בַּיִת (house) is masculine.' : ' · A feminine noun can end this way too. Remember אֹזֶן (ear) and אֶבֶן (stone).') : ''} · ${n} of ${deck.length}`;
     leftMs = cfg.perCard * 1000;
     A.sayWord(card);
   };

@@ -246,7 +246,7 @@ export async function mount(root, ctx = /** @type {any} */ ({})) {
     // on the prayer page itself, not only in Settings).
     const STYLE = { sephardi: 'Sephardi', ashkenazi: 'Ashkenazi', israeli: 'Israeli' };
     host.append(el('p', { class: 'crp-trad-note small muted', role: 'note' }, `Transliteration: ${STYLE[trad] || trad} reading (change it under "Change text, show or hide"). `,
-      trad === 'israeli' ? 'The audio is Israeli pronunciation too.' : `The audio is Israeli pronunciation for now; ${STYLE[trad] || trad} recordings are being made.`));
+      trad === 'israeli' ? 'The audio is Israeli pronunciation too.' : `The clip uses Israeli pronunciation. The text in English letters shows the ${STYLE[trad] || trad} reading.`));
     host.append(ctl);
     ctl.append(bar);
 
@@ -496,11 +496,11 @@ export async function mount(root, ctx = /** @type {any} */ ({})) {
     if (state.tab === 'read') renderReader(panel); else if (state.tab === 'guide') renderGuide(panel); else renderPhrasebook(panel);
     // The full Torah reader (all five books, Hebrew and English, recording speeds, finger guide) is linked first, in view.
     const torahDoor = el('p', { class: 'crp-torahdoor' }, el('a', { href: '#/torahreader', class: 'btn' }, 'Open the Torah reader'),
-      ' All five books in Hebrew and English: slow the recording down, choose Ari or Noa, and follow with your finger.');
+      ' Read all five books in Hebrew and English. Choose Ari or Noa, slow the clip, and follow with your finger.');
     // Ask the Torah sits next to the Torah reader: the place a learner is when a question comes up (#/ask, checked answers only).
     const askDoor = ctx?.hasRoute?.('ask') === false ? null : el('p', { class: 'crp-torahdoor crp-askdoor' }, el('a', { href: '#/ask', class: 'btn secondary', id: 'crp-ask' }, 'Ask the Torah'),
       ' Ask about a person, a law, a festival or a verse. Each answer quotes the verses and links to them in the reader.');
-    wrap.replaceChildren(el('h1', { id: 'view-title', tabindex: '-1' }, 'Read'), torahDoor, askDoor, silentReadingNode(el, ctx), tabs, panel, live);
+    wrap.replaceChildren(el('h1', { id: 'view-title', tabindex: '-1' }, 'Read'), torahDoor, askDoor, el('p', {}, el('a', { href: 'docs/prayers/twenty-readings.html' }, 'Read twenty complete prayers and blessings')), silentReadingNode(el, ctx), tabs, panel, live);
     if (keepFocus) wrap.querySelector('#' + CSS_escape(keepFocus))?.focus();
   }
   const CSS_escape = (s) => (globalThis.CSS?.escape ? globalThis.CSS.escape(s) : s.replace(/[^\w-]/g, '\\$&'));

@@ -157,3 +157,6 @@ button.arc-cell:focus-visible { outline: 3px solid var(--accent, #2a6); outline-
   .arcade.is-playing .arc-prompt { margin-block: .25rem; }
   .arcade.is-playing > .arc-board { margin-block: .25rem; }
 }
+
+.arcade[data-game="syllablesnake"] .arc-grid { width: min(100%, calc(var(--snake-size) * (var(--arc-cell) + 3px) - 3px)); margin-inline: auto; }
+.arcade[data-game="syllablesnake"] .arc-snake-cell { box-sizing: border-box; width: 100%; height: auto; aspect-ratio: 1; min-width: 0; }

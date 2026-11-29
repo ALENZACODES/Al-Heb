@@ -42,7 +42,7 @@ export function gameState(rec, entry) {
   const levels = obj(r.levels);
   const levelIds = Object.keys(levels);
   const plays = Math.max(nat(r.plays), nat(e.plays), nat(r.rounds));
-  const best = Math.max(nat(r.best), nat(e.best));
+  const best = Math.max(nat(r.best), nat(e.best), nat(e.last), ...Object.values(levels).map((level) => nat(level?.best)));
   // a game with levels: the arcade shell keeps stars for each of its five levels
   const allLevels = levelIds.length > 0 && [1, 2, 3, 4, 5].every((l) => nat(obj(levels[l]).stars) >= 3);
   const earnedAll = Array.isArray(r.earned) && r.earned.includes('all-gold');
@@ -57,7 +57,7 @@ export function gameState(rec, entry) {
 export function scoreLine(st) {
   if (!st || !st.played) return '';
   const parts = [];
-  if (st.best > 0) parts.push(`Best ${st.best}`);
+  if (st.best > 0 || st.last != null) parts.push(`Best ${st.best}`);
   if (st.last != null) parts.push(`Last ${st.last}`);
   if (!parts.length) parts.push('No finished round yet'); // the card already says "Played": the same word twice read as a glitch
   return parts.join(' · ');

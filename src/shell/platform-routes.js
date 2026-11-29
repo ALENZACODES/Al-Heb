@@ -6,6 +6,7 @@ export const PLATFORM_ROUTES = [
   ['profile', '/profile', 'profile.view.js', 'My Profile', 'more'],
   ['cram', '/cram', 'cram.view.js', 'Cram', 'learn'],
   ['jewish-life', '/jewish-life', 'jewishlife.view.js', 'New to Jewish Life', 'learn'],
+  ['cookbook', '/cookbook', 'cookbook.view.js', 'The Jewish Table', 'read'],
   ['mastery', '/mastery', 'mastery.view.js', 'Mastery Map', 'progress'],
   ['my-week', '/my-week', 'week.view.js', 'My Week', 'progress'],
   ['my-year', '/my-year', 'week.view.js', 'My Year', 'progress'],

@@ -334,6 +334,7 @@ Home shows a backup reminder after three finished lessons (`docs/progress/BACKUP
 | `whats-new` | keep | What's New (lane platform, 12 Nov): the change list generated from the project history, new entries marked. |
 | `my-data` | keep | My Data (lane platform, 12 Nov): what is stored, the JSON backup and two CSV downloads. |
 | `profile` | keep | My Profile (29 Nov): first name, reason for learning and start date, kept on this device with the backup file. |
+| `cookbook` | keep | The Jewish Table (29 Nov): a short page that opens the standalone cookbook at cookbook/ (six cookbooks, a 500-dish food atlas, a kosher guide, certification marks). Hebrew names and recipes not reviewed. |
 | `jewish-life` | keep | New to Jewish Life (29 Nov): the newcomer path, Friday night in four moments, a first synagogue visit, words to know and the class notebook. |
 | `cram` | keep | Cram (lane platform, 12 Nov): a lesson review sized to the minutes available. |
 | `mastery` | keep | Mastery Map (lane platform, 12 Nov): every review card as new, learning, known or mastered by stated thresholds. |

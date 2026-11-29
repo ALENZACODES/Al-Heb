@@ -288,11 +288,10 @@
       "state": "AL",
       "status": "current",
       "siteLabel": "Earlier Montgomery synagogues",
-      "historicLocationOnly": true,
       "summary": "Two former Montgomery synagogues tell the story of the congregation known as the House of Light.",
       "story": [
         "German-speaking Jews in Montgomery formed a religious society in the 1840s. Their congregation, first called Kahl Montgomery, adopted Reform practice and the name Beth Or, meaning “house of light,” in 1874.",
-        "Two earlier homes appear here. The brick synagogue at Catoma and Church streets later became a church. In 1902 the congregation dedicated a different building at Clayton and Sayre streets, recognizable in the historical postcard."
+        "Temple Beth Or’s two early buildings stood a block apart. The Catoma Street synagogue passed to the Church of Christ. In 1901, members laid the cornerstone at Clayton and Sayre streets, and the congregation dedicated its new synagogue the following year. The brick building in the gallery is the Catoma Street temple. The postcard shows the Clayton Street temple."
       ],
       "sources": [
         {
@@ -306,6 +305,10 @@
         {
           "label": "Southern Jewish Historical Society archive",
           "url": "https://www.jewishsouth.org/sites/default/files/sjh_v.24_2021_gitenstein_123-175.pdf"
+        },
+        {
+          "label": "College of Charleston, Synagogues of the South",
+          "url": "https://synagoguesofthesouth.charleston.edu/synagogues/montgomery-al-temple-beth-or-1902/"
         }
       ],
       "images": [
@@ -327,6 +330,16 @@
           "source": "https://commons.wikimedia.org/wiki/File:Temple_Beth_Or_Montgomery_Alabama_1910s.jpg",
           "originalTitle": "Temple Beth Or Montgomery Alabama 1910s.jpg",
           "caption": "Historic Clayton Street synagogue"
+        }
+      ],
+      "mapSites": [
+        {
+          "label": "Catoma Street synagogue",
+          "query": "100 Catoma Street, Montgomery, AL, USA"
+        },
+        {
+          "label": "Clayton Street synagogue site",
+          "query": "103 Clayton Street, Montgomery, AL, USA"
         }
       ]
     },
@@ -920,11 +933,10 @@
       "status": "current",
       "siteLabel": "Earlier San Diego synagogues",
       "website": "https://cbisd.org/",
-      "historicLocationOnly": true,
       "summary": "San Diego’s early wooden synagogue and its later Third Avenue temple survive in photographs.",
       "story": [
         "San Diego’s Congregation Beth Israel incorporated in 1887 to buy land for a synagogue. Its first temple rose at Second Avenue and Beech Street in 1889, and served the congregation until 1926.",
-        "The second temple stood at Third Avenue and Laurel Street and later became home to Ohr Shalom. Both earlier buildings appear in this gallery. The wooden first synagogue and the rounded arches of the second tell different chapters of Beth Israel’s story."
+        "The wooden 1889 synagogue survives in Heritage County Park, where it stands among buildings preserved from San Diego’s Victorian era. Its successor, dedicated in 1926 at Third Avenue and Laurel Street, is now Ohr Shalom Synagogue. The maps identify where each building stands today."
       ],
       "sources": [
         {
@@ -934,6 +946,14 @@
         {
           "label": "Our Community - Congregation Beth Israel",
           "url": "https://cbisd.org/our-community/"
+        },
+        {
+          "label": "San Diego County, Heritage County Park",
+          "url": "https://www.sdparks.org/content/sdparks/en/park-pages/Heritage.html"
+        },
+        {
+          "label": "San Diego Jewish World, history of the Third Avenue synagogue",
+          "url": "https://www.sdjewishworld.com/2022/06/19/rabbi-scott-meltzer-introduces-bnai-mitzvah-to-the-joy-of-giving/"
         }
       ],
       "images": [
@@ -984,6 +1004,16 @@
           "originalTitle": "Ohr Shalom Synagogue - 3.jpg",
           "caption": "Former Third Avenue synagogue, later Ohr Shalom",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+      ],
+      "mapSites": [
+        {
+          "label": "1889 synagogue, now in Heritage County Park",
+          "query": "Temple Beth Israel, Heritage County Park, San Diego, CA, USA"
+        },
+        {
+          "label": "1926 synagogue, now Ohr Shalom",
+          "query": "2512 Third Avenue, San Diego, CA, USA"
         }
       ]
     },
@@ -2202,11 +2232,10 @@
       "founded": "1861",
       "foundedYear": 1861,
       "website": "https://qctemple.org/",
-      "historicLocationOnly": true,
       "summary": "A Davenport synagogue served a Jewish community that crossed the Mississippi River.",
       "story": [
         "German Jewish families in the Quad Cities set aside land for Mount Nebo Cemetery in 1851. Their early records, written in German, date the organization of B’nai Israel, later Temple Emanuel, to 1861.",
-        "The congregation joined the national Reform union in 1879. Its community drew families from both the Iowa and Illinois sides of the Mississippi. This gallery shows its former Davenport synagogue."
+        "After joining the national Reform union in 1879, the congregation worshipped on Ripley Street and then at Eleventh and Brady. The photograph shows its third synagogue, dedicated on Mississippi Avenue in 1953. The move gave a congregation that drew families from both sides of the Mississippi River a new home in Davenport."
       ],
       "sources": [
         {
@@ -2216,6 +2245,14 @@
         {
           "label": "Our History - Reform Judaism Quad Cities",
           "url": "https://qctemple.org/about-us-2/our-history/"
+        },
+        {
+          "label": "Iowa House of Representatives, history of Temple Emanuel",
+          "url": "https://www.legis.iowa.gov/docs/publications/LGI/83/HR127.pdf"
+        },
+        {
+          "label": "Women of Reform Judaism, Midwest district directory",
+          "url": "https://wrj.org/sites/default/files/wrj/midwest/DEPARTMENTS%20AND%20PORTFOLIOS.pdf"
         }
       ],
       "images": [
@@ -2228,6 +2265,12 @@
           "originalTitle": "Temple Emanuel, Davenport, Iowa.jpg",
           "caption": "Historic Davenport synagogue",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+      ],
+      "mapSites": [
+        {
+          "label": "Former Mississippi Avenue synagogue",
+          "query": "1115 Mississippi Avenue, Davenport, IA, USA"
         }
       ]
     },
@@ -5084,11 +5127,10 @@
       "siteLabel": "Historic Saint Louis synagogue",
       "founded": "1886",
       "foundedYear": 1886,
-      "historicLocationOnly": true,
       "summary": "A historical view preserves an earlier Saint Louis home of Temple Israel.",
       "story": [
         "Fifty members left Shaare Emeth in 1886 to establish Temple Israel in Saint Louis. They wanted a more liberal approach to Reform practice and organized a new congregation around that choice.",
-        "The historical image represents an earlier city synagogue. The congregation moved west in 1908 to Kingshighway and Washington, part of a series of moves that followed Jewish families across the metropolitan area."
+        "Temple Israel first worshipped at Pine Street and Leffingwell Avenue. In 1908 the congregation moved to Washington Boulevard and Kingshighway, an intersection known locally as Holy Corners for its cluster of religious buildings. The columns and triangular pediment in the newspaper illustration identify the later, classical temple."
       ],
       "sources": [
         {
@@ -5102,6 +5144,10 @@
         {
           "label": "Congregation Temple Israel",
           "url": "https://images.shulcloud.com/14276/uploads/Linked-Documents/Annual-Report/Annual_Report_ONLINE.pdf"
+        },
+        {
+          "label": "City of St. Louis, Holy Corners landmark district",
+          "url": "https://www.stlouis-mo.gov/government/departments/planning/cultural-resources/city-landmarks/Holy-Corners.cfm"
         }
       ],
       "images": [
@@ -5113,6 +5159,12 @@
           "source": "https://commons.wikimedia.org/wiki/File:Temple_Israel_(1907).jpg",
           "originalTitle": "Temple Israel (1907).jpg",
           "caption": "Historic synagogue · Historical exterior"
+        }
+      ],
+      "mapSites": [
+        {
+          "label": "Washington Boulevard temple",
+          "query": "5001 Washington Boulevard, St. Louis, MO, USA"
         }
       ]
     },
@@ -5634,11 +5686,10 @@
       "siteLabel": "Former Garden Street synagogue",
       "founded": "1871",
       "foundedYear": 1871,
-      "historicLocationOnly": true,
       "summary": "An 1883 Garden Street synagogue preserves Adas Emuno’s Hoboken beginnings.",
       "story": [
         "Adas Emuno organized in Hoboken in 1871. Its Garden Street synagogue, built in 1883, fit into a block already lined with attached houses, giving a small urban congregation a distinctly neighborhood setting.",
-        "The photographs show the former Hoboken home, including its arched entrance between neighboring buildings. The congregation later moved to Leonia, where the next chapter of its history has a separate entry."
+        "The arched doorway at 637 Garden Street belonged to Hoboken’s first permanent Jewish sanctuary. When the congregation moved to Leonia, the building remained part of the old neighborhood. It later became Hoboken’s first locally designated landmark."
       ],
       "sources": [
         {
@@ -5680,6 +5731,12 @@
           "originalTitle": "Adas Emuno Synagogue Hoboken, Hudson County 03.JPG",
           "caption": "Historic Hoboken synagogue",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+      ],
+      "mapSites": [
+        {
+          "label": "Former Garden Street synagogue",
+          "query": "637 Garden Street, Hoboken, NJ, USA"
         }
       ]
     },
@@ -8756,6 +8813,10 @@
         {
           "label": "KOSU reporting on the congregation’s closing",
           "url": "https://www.kosu.org/temple-emanuel-closes"
+        },
+        {
+          "label": "Oklahoma State Historic Preservation Office, Ponca City survey",
+          "url": "https://www.okhistory.org/shpo/docs/poncacitychurches.pdf"
         }
       ],
       "images": [
@@ -8769,7 +8830,13 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
         }
       ],
-      "siteLabel": "Former Ponca City synagogue"
+      "siteLabel": "Former Ponca City synagogue",
+      "mapSites": [
+        {
+          "label": "Former Highland Avenue synagogue",
+          "query": "1100 East Highland Avenue, Ponca City, OK, USA"
+        }
+      ]
     },
     {
       "id": "us-temple-israel-tulsa-ok",
@@ -9346,11 +9413,10 @@
       "siteLabel": "Former Broad Street synagogue",
       "founded": "1847",
       "foundedYear": 1847,
-      "historicLocationOnly": true,
       "summary": "A historic photograph preserves Keneseth Israel’s former Philadelphia synagogue.",
       "story": [
         "Philadelphia families organized Keneseth Israel in 1847. The congregation adopted Reform Judaism in 1855 and grew into an influential center of the movement, as documented in local archives and congregational records.",
-        "The historical photograph shows its Broad Street synagogue at Columbia Avenue. Keneseth Israel subsequently moved to Elkins Park. A separate gallery there shows the later building, linking the city and suburban chapters."
+        "Keneseth Israel built its North Broad Street synagogue in 1892. At the time, the cross street was called Columbia Avenue. That stretch now bears the name of Philadelphia civil rights lawyer Cecil B. Moore. Temple University acquired the building, and in 1959 the congregation moved to Elkins Park."
       ],
       "sources": [
         {
@@ -9360,6 +9426,14 @@
         {
           "label": "Our Clergy – Reform Congregation Keneseth Israel",
           "url": "https://www.kenesethisrael.org/our-clergy/"
+        },
+        {
+          "label": "Keneseth Israel archives, the congregation’s buildings",
+          "url": "https://kipah.org/ki-jewish-history/buildings-of-ki/"
+        },
+        {
+          "label": "Temple University Libraries, Columbia Avenue",
+          "url": "https://exhibits.temple.edu/s/civil-rights-in-a-northern-cit/page/columbia-avenue"
         }
       ],
       "images": [
@@ -9371,6 +9445,12 @@
           "source": "https://commons.wikimedia.org/wiki/File:Ki_on_broad_1905.jpeg",
           "originalTitle": "Ki on broad 1905.jpeg",
           "caption": "Historic Broad Street synagogue · KI location: Broad Street and Columbia facade"
+        }
+      ],
+      "mapSites": [
+        {
+          "label": "Former synagogue block on North Broad Street",
+          "query": "North Broad Street and Cecil B. Moore Avenue, Philadelphia, PA, USA"
         }
       ]
     },
@@ -9398,6 +9478,10 @@
         {
           "label": "Temple Sinai of Squirrel Hill and Rodef Shalom of Shadyside merge to form Beit Kulanu - Pittsburgh Post-Gazette",
           "url": "https://www.post-gazette.com/news/faith-religion/2026/06/21/torah-beit-kulanu-synagogue-congregation-unification/stories/202606210081/"
+        },
+        {
+          "label": "Shepherd Wellness Community, Beit Kulanu venue record",
+          "url": "https://swconline.org/locations/rodef-shalom/"
         }
       ],
       "images": [
@@ -9604,6 +9688,12 @@
           "license": "Public domain",
           "source": "https://commons.wikimedia.org/wiki/File:Rodelp_Shalom_Temple,_Pittsburgh_LCCN2014687941.jpg",
           "originalTitle": "Rodelp Shalom Temple, Pittsburgh LCCN2014687941.jpg"
+        }
+      ],
+      "mapSites": [
+        {
+          "label": "Fifth Avenue sanctuary, now Beit Kulanu",
+          "query": "4905 Fifth Avenue, Pittsburgh, PA, USA"
         }
       ]
     },
@@ -11142,10 +11232,9 @@
       "siteLabel": "Former Broadway synagogue",
       "founded": "1869",
       "foundedYear": 1869,
-      "historicLocationOnly": true,
       "summary": "A historical photograph records Temple Emanu-El’s former synagogue on Broadway in Milwaukee.",
       "story": [
-        "Milwaukee Jews organized Temple Emanu-El in 1869 as a Reform congregation. Its early synagogue stood at Broadway and what became State Street. The historical photograph preserves that downtown building, built in the 1870s.",
+        "In 1869, thirty-five Milwaukee Jews left B’ne Jeshurun and organized Temple Emanu-El. They first met in rented halls and chose English for conducting congregational business. In 1872 they dedicated a synagogue at Broadway and East State Street, with a rose window above the entrance and stained glass in the sanctuary.",
         "As commercial development changed the neighborhood, the congregation sought a new home on the East Side. Members broke ground in 1922 and dedicated the new synagogue in 1923, ending the Broadway building’s time as their home."
       ],
       "sources": [
@@ -11156,6 +11245,10 @@
         {
           "label": "Chapter 4: Recommendations",
           "url": "https://city.milwaukee.gov/ImageLibrary/Groups/cityHPC/Books/MilwaukeeHousesofWorship1920-1980.pdf"
+        },
+        {
+          "label": "City of Milwaukee, Central Business District Historic Resources",
+          "url": "https://city.milwaukee.gov/ImageLibrary/Groups/cityHPC/Books/CentralBusinessDistrictHistoricResources.pdf"
         }
       ],
       "images": [
@@ -11167,6 +11260,12 @@
           "source": "https://commons.wikimedia.org/wiki/File:Temple_Emanu-El_Milwaukee.jpg",
           "originalTitle": "Temple Emanu-El Milwaukee.jpg",
           "caption": "Historic Broadway synagogue"
+        }
+      ],
+      "mapSites": [
+        {
+          "label": "Former Broadway synagogue site",
+          "query": "North Broadway and East State Street, Milwaukee, WI, USA"
         }
       ]
     }

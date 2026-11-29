@@ -10,7 +10,7 @@
  */
 import { h, heSpan } from "../shell/ui.js";
 import { loadJSON } from "../curriculum/data.js";
-import { SOURCES_FILE, normaliseSources, mergeDirectories, searchDirectory, directoryTitle, regionWords, countLine } from "./directory.js";
+import { SOURCES_FILE, googleMapLinks, normaliseSources, mergeDirectories, searchDirectory, directoryTitle, regionWords, countLine } from "./directory.js";
 
 const DATA = "data/synagogues/canada.json";
 const IMG = (id, file, thumb = false) => `assets/synagogues/${id}/${thumb ? "thumb/" : ""}${file}`;
@@ -74,9 +74,18 @@ const nz = (s) => typeof s === "string" && s.trim().length > 0;
 const isApple = () => { try { const n = globalThis.navigator || {}; return /iPhone|iPad|iPod|Macintosh/i.test(n.userAgent || "") || (n.platform === "MacIntel" && n.maxTouchPoints > 1); } catch { return false; } };
 const mapQuery = (c) => nz(c.address) ? c.address : [c.name, c.city, c.state].filter(Boolean).join(", ");
 const appleMaps = (c) => `https://maps.apple.com/?q=${encodeURIComponent(c.name)}&address=${encodeURIComponent(mapQuery(c))}`;
-const googleMaps = (c) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapQuery(c))}`;
+const googleMaps = (c) => googleMapLinks(c)[0].href;
 function mapLinks(c, { both = false } = {}) {
-  if (c.historicLocationOnly || (c.country === "US" && !nz(c.address))) return null;
+  if (c.country === "US") {
+    const links = googleMapLinks(c).map(({ label, href }) => h("a", {
+      class: "syn-map", href, target: "_blank", rel: "noopener",
+      "aria-label": [label, c.name, c.city, c.state].join(", "),
+    }, label));
+    if (both && !c.mapSites?.length) links.push(h("a", {
+      class: "syn-map-alt", href: appleMaps(c), target: "_blank", rel: "noopener",
+    }, "Apple Maps"));
+    return h("div", { class: "syn-map-row" }, ...links);
+  }
   const apple = isApple();
   const main = h("a", { class: "syn-map", href: apple ? appleMaps(c) : googleMaps(c), target: "_blank", rel: "noopener", "aria-label": `Directions to ${c.name} in ${apple ? "Apple" : "Google"} Maps` }, "📍 ", apple ? "Apple Maps" : "Google Maps");
   if (!both) return h("div", { class: "syn-map-row" }, main);
@@ -215,12 +224,12 @@ function detailView(ctx, D, c) {
   if (c.summary) parts.push(h("p", { class: "syn-lead" }, c.summary));
   const maps = mapLinks(c, { both: true });
   if (maps) parts.push(maps);
-  const g = gallery(c);
-  parts.push(g || h("div", { "data-part": "gallery" }, h("div", { class: "syn-photo-soon" }, h("p", {}, "Photo to come"))));
   // A congregation imported with contact details only has no history yet: the section is left out rather than shown empty.
   if (c.story?.length) parts.push(h("section", { class: "syn-card syn-story", "data-part": "story", "aria-labelledby": "syn-h-story" },
     h("h2", { id: "syn-h-story" }, "History"),
     ...c.story.map((p) => h("p", {}, p))));
+  const g = gallery(c);
+  parts.push(g || h("div", { "data-part": "gallery" }, h("div", { class: "syn-photo-soon" }, h("p", {}, "Photo to come"))));
   parts.push(facts(c));
   if (c.sources?.length) parts.push(h("details", { class: "syn-src", "data-part": "sources" },
     h("summary", {}, "Sources"),

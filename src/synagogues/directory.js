@@ -108,3 +108,16 @@ export function countLine(found, total, filtered, regionWord = 'province') {
   if (!filtered) return `${total} ${noun(total)}`;
   return found ? `${found} of ${total} ${noun(total)} ${found === 1 ? 'matches' : 'match'}` : `No congregation matches. Try a city, a ${regionWord} or part of a name.`;
 }
+
+/** One Google Maps search per site. Historic galleries can identify more than one former building. */
+export function googleMapLinks(c) {
+  const usa = c.country === 'US' || Boolean(c.state);
+  const place = [c.name, c.city, c.state].filter(Boolean).join(', ');
+  const query = c.address || place;
+  const defaultQuery = usa ? query + ', USA' : query;
+  const sites = c.mapSites?.length ? c.mapSites : [{ query: defaultQuery }];
+  return sites.map((site) => ({
+    label: site.label ? 'Google Maps · ' + site.label : 'Google Maps',
+    href: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(site.query),
+  }));
+}

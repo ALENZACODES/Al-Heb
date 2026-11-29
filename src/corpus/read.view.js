@@ -500,7 +500,7 @@ export async function mount(root, ctx = /** @type {any} */ ({})) {
     // Ask the Torah sits next to the Torah reader: the place a learner is when a question comes up (#/ask, checked answers only).
     const askDoor = ctx?.hasRoute?.('ask') === false ? null : el('p', { class: 'crp-torahdoor crp-askdoor' }, el('a', { href: '#/ask', class: 'btn secondary', id: 'crp-ask' }, 'Ask the Torah'),
       ' Ask about a person, a law, a festival or a verse. Each answer quotes the verses and links to them in the reader.');
-    wrap.replaceChildren(el('h1', { id: 'view-title', tabindex: '-1' }, 'Read'), torahDoor, askDoor, el('p', {}, el('a', { href: 'docs/prayers/twenty-readings.html' }, 'Read twenty complete prayers and blessings')), silentReadingNode(el, ctx), tabs, panel, live);
+    wrap.replaceChildren(el('h1', { id: 'view-title', tabindex: '-1' }, 'Read'), torahDoor, askDoor, el('p', {}, el('a', { href: 'assets/workbook/twenty-readings.html' }, 'Read twenty complete prayers and blessings')), silentReadingNode(el, ctx), tabs, panel, live);
     if (keepFocus) wrap.querySelector('#' + CSS_escape(keepFocus))?.focus();
   }
   const CSS_escape = (s) => (globalThis.CSS?.escape ? globalThis.CSS.escape(s) : s.replace(/[^\w-]/g, '\\$&'));

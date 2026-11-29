@@ -90,7 +90,7 @@ export function mount(root, ctx = {}) {
     h('p', {}, 'Songs made for Aleph, including modern arrangements of traditional public-domain melodies. Press play to listen; nothing starts by itself. If a lesson voice plays, the song pauses.'),
     status,
     ...songs,
-    h('p', {}, h('a', { href: 'docs/prayers/maoz-tzur.html' }, 'Read all six stanzas of Maoz Tzur in Hebrew, transliteration and English')),
+    h('p', {}, h('a', { href: 'assets/workbook/maoz-tzur.html' }, 'Read all six stanzas of Maoz Tzur in Hebrew, transliteration and English')),
     h('p', {}, h('a', { href: '#/games' }, 'Play a game with music'))));
   const unsub = player.subscribe((state) => {
     for (const [id, button] of buttons) {

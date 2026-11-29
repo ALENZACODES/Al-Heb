@@ -30,7 +30,7 @@ function fakeH(tag, attrs = {}, ...kids) {
 }
 test('M-08: the section says what is held, why, and what plays instead, in the players\' own words', () => {
   const text = heldNodes(fakeH, list).map((n) => n.text()).join('\n');
-  assert.match(text, new RegExp(`Held for review: ${list.held.length} recordings`));
+  assert.match(text, new RegExp(`Held for review: ${list.held.length} clips`));
   assert.match(text, /failed at least 2 of 3 independent checks/);
   assert.ok(HELD_INSTEAD.includes(HELD_DEVICE) && HELD_INSTEAD.includes(HELD_NONE));
   assert.ok(text.includes(HELD_INSTEAD));
@@ -49,7 +49,7 @@ test('M-08: About shows the section, loading until the list arrives; a failed lo
   assert.ok(sec.kids[0].heading);
   assert.match(sec.kids.slice(1).map((n) => n.text()).join(' '), /Held for review/);
   await fillHeld(sec, fakeH, { fetchFn: async () => ({ ok: false, status: 503 }) });
-  assert.match(sec.kids[1].text(), /did not load/);
+  assert.match(sec.kids[1].text(), /Open About again while online to load the list of held clips/);
 });
 
 test('M-08: the section code and list are on demand, not in the first install', () => {

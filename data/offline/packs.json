@@ -99,7 +99,7 @@
     ],
     [
      "data/pronunciation/consonants.json",
-     36877,
+     36826,
      1
     ],
     [
@@ -474,7 +474,7 @@
     ],
     [
      "src/shell/audio-access.js",
-     14586,
+     14576,
      1
     ],
     [
@@ -489,7 +489,7 @@
     ],
     [
      "src/shell/audio.js",
-     19220,
+     19073,
      1
     ],
     [
@@ -806,7 +806,7 @@
     ],
     [
      "src/corpus/read.view.js",
-     38985,
+     39111,
      1
     ],
     [
@@ -921,7 +921,7 @@
     ],
     [
      "src/shell/audio-access.js",
-     14586,
+     14576,
      1
     ],
     [
@@ -1048,7 +1048,7 @@
     ],
     [
      "data/pronunciation/consonants.json",
-     36877,
+     36826,
      1
     ],
     [
@@ -1283,7 +1283,7 @@
     ],
     [
      "src/shell/audio-access.js",
-     14586,
+     14576,
      1
     ],
     [
@@ -1298,7 +1298,7 @@
     ],
     [
      "src/shell/audio.js",
-     19220,
+     19073,
      1
     ],
     [

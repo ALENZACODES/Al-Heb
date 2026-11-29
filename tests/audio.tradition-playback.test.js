@@ -91,9 +91,9 @@ test('real manifest: the priestly blessing line and the shalom lesson words play
     assert.equal(line.source, 'file');
     assert.equal(line.path, `audio/f/${setting}/line/bless-priestly-1.mp3`);
     assert.equal(line.fileTradition, undefined);
-    assert.equal(describeResult(line).text, `Sound: ${name} pronunciation, Israeli voice (woman, ${name}).`);
+    assert.equal(describeResult(line).text, `Sound: ${name} pronunciation, Israeli voice · ${name} reading shown · Woman (Noa)`);
     assert.doesNotMatch(describeResult(line).text, /Recorded by a human|reading shown in English letters/);
-    assert.match(playbackLine({ type: 'playing', rate: 1, ...line }).text, new RegExp(`\\(woman, ${name}\\)\\. Normal speed\\.`));
+    assert.match(playbackLine({ type: 'playing', rate: 1, ...line }).text, new RegExp(`${name} reading shown · Woman \\(Noa\\)\\. Normal speed\\.`));
     for (const id of ['r03-w1', 'r04-w2', 'r04-w3']) {
       const w = player('m', setting).status('word', id);
       assert.equal(w.source, 'file', id);
@@ -110,7 +110,7 @@ test('a missing own row falls back to the Israeli file and the caption says so',
   assert.equal(r.source, 'file');
   assert.equal(r.path, 'audio/m/israeli/word/r03-w1.mp3');
   assert.equal(r.fileTradition, 'israeli');
-  assert.match(describeResult(r).text, /Israeli voice; Ashkenazi reading shown in English letters/);
+  assert.match(describeResult(r).text, /Israeli voice · Ashkenazi reading shown · Man \(Ari\)/);
 });
 
 test('fixture rows of the new provenance: the own file plays as itself under its setting, with the new label; the Israeli setting is untouched', () => {
@@ -124,7 +124,7 @@ test('fixture rows of the new provenance: the own file plays as itself under its
       assert.equal(line.source, 'file'); assert.equal(line.path, `audio/f/${setting}/line/bless-priestly-1.mp3`);
       assert.equal(line.tradition, setting); assert.equal(line.fileTradition, undefined); assert.equal(line.via, 'exact'); assert.equal(line.entrySource, source);
       const text = describeResult(line).text;
-      assert.equal(text, source === ACCENT_SOURCES.sameReading ? `Sound: Israeli voice; the ${name} reading is the same here (woman, ${name}).` : `Sound: ${name} pronunciation, Israeli voice (woman, ${name}).`);
+      assert.equal(text, source === ACCENT_SOURCES.sameReading ? `Sound: Israeli voice; the ${name} reading is the same here · ${name} reading shown · Woman (Noa)` : `Sound: ${name} pronunciation, Israeli voice · ${name} reading shown · Woman (Noa)`);
       assert.doesNotMatch(text, /Recorded by a human|Israeli only|reading shown in English letters/);
       assert.match(playLine(line, setting, 'the line'), source === ACCENT_SOURCES.sameReading ? new RegExp(`^Playing the line: Israeli voice; the ${name} reading is the same here`) : new RegExp(`^Playing the line: ${name} pronunciation, Israeli voice`));
       assert.doesNotMatch(playLine(line, setting, 'the line'), /stand-in|Israeli reading/);
@@ -170,7 +170,7 @@ test('dictionary lookup (data/vocab/clip-lookup.json): a present own slot is off
           assert.equal(clip.path, isr.path);
           assert.equal(clip.tradition, 'israeli');
           assert.equal(clip.setting, setting);
-          assert.match(clipCaption(clip), new RegExp(`Israeli voice; ${name} reading shown in English letters`));
+          assert.match(clipCaption(clip), new RegExp(`Israeli voice · ${name} reading shown ·`));
           fallback += 1;
         }
         checked += 1;
@@ -180,5 +180,5 @@ test('dictionary lookup (data/vocab/clip-lookup.json): a present own slot is off
   assert.ok(checked > 2000, String(checked));
   assert.ok(own > 0 && fallback > 0, JSON.stringify({ own, fallback }));
   const [text, row] = Object.entries(lookup.clips).find(([, r]) => r['f|israeli']);
-  assert.equal(clipCaption(lookupClip(lookup, text, 'f', 'israeli')).includes('reading shown'), false, row['f|israeli'].path);
+  assert.equal(clipCaption(lookupClip(lookup, text, 'f', 'israeli')).includes('Israeli reading shown · Woman (Noa)'), true, row['f|israeli'].path);
 });

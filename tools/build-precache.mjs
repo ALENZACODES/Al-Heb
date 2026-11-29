@@ -210,7 +210,7 @@ const ON_DEMAND_FILES = new Set([
   // Grammar notes page and its model (optional route /grammar and three preview games, about 27 KB): fetched on first open and
   // runtime-cached; src/grammar/loader.js stays installed (Practical reads it). Moved by the course lane to keep first install under 3.95 MiB.
   'src/grammar/grammar.view.js', 'src/grammar/model.js',
-  'data/corpus/prayer-meta.json', 'data/corpus/torah-service-guide.json', 'data/corpus/gaps.json',
+  'data/corpus/maoz-tzur-full.json', 'data/corpus/prayer-meta.json', 'data/corpus/torah-service-guide.json', 'data/corpus/gaps.json',
   // lane 5 (12 Nov, plan #10): Shabbat Companion drills and home steps, read only by #/shabbat (its code is under src/service/, already on demand).
   'data/service/companion.json',
   'data/curriculum/dialogues.json', 'data/curriculum/gender-pairs.json', 'data/curriculum/loanwords.json', 'data/curriculum/prompts.json', 'data/curriculum/word-vocab-map.json',

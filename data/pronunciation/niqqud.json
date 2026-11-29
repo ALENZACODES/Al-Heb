@@ -25,13 +25,13 @@
    "israeliQuality": "a",
    "ipa": {
     "israeli": "[a]",
-    "sephardi": "[a]",
+    "sephardi": "[a(ː)]",
     "ashkenazi": "[ɔ]"
    },
    "english": {
-    "israeli": "Open ah as in father.",
-    "sephardi": "Open ah as in father.",
-    "ashkenazi": "A rounded aw as in saw in accents that distinguish it from father.",
+    "israeli": "a as in father (short, no glide); the same sound as patach, told apart by shape: kamatz is a small T under the letter",
+    "sephardi": "a as in father; the same sound as patach, told apart by shape: kamatz is a small T under the letter",
+    "ashkenazi": "aw as in saw (Barukh -> Bawrukh)",
     "american_synagogue": "ah as in father; older or Orthodox speakers say aw as in saw"
    },
    "example": {
@@ -83,13 +83,13 @@
      ],
      "ipa": {
       "israeli": "[o̞]",
-      "sephardi": "[o]",
+      "sephardi": "[ɔ]",
       "ashkenazi": "[ɔ]"
      },
      "english": {
-      "israeli": "A steady rounded oh, without the English glide.",
-      "sephardi": "A steady rounded oh, without the English glide.",
-      "ashkenazi": "A rounded aw as in saw in accents that distinguish it from father.",
+      "israeli": "o as in for (no glide)",
+      "sephardi": "o as in for",
+      "ashkenazi": "aw as in saw (same as kamatz gadol, so the distinction is inaudible)",
       "american_synagogue": "o as in for"
      },
      "example": {
@@ -124,9 +124,9 @@
     "ashkenazi": "[a]"
    },
    "english": {
-    "israeli": "Open ah as in father.",
-    "sephardi": "Open ah as in father.",
-    "ashkenazi": "Open ah as in father.",
+    "israeli": "a as in father; the same sound as kamatz, told apart by shape: patach is a flat line under the letter",
+    "sephardi": "a as in father; the same sound as kamatz, told apart by shape: patach is a flat line under the letter",
+    "ashkenazi": "a as in father (unlike kamatz, which Ashkenazi readers say as aw)",
     "american_synagogue": "ah as in father"
    },
    "example": {
@@ -173,13 +173,13 @@
    "israeliQuality": "e",
    "ipa": {
     "israeli": "[e̞]",
-    "sephardi": "[e]",
+    "sephardi": "[e(ː)]",
     "ashkenazi": "[ej]"
    },
    "english": {
-    "israeli": "A steady eh, between the vowels of bed and day.",
-    "sephardi": "A steady eh vowel, close to the first sound of day.",
-    "ashkenazi": "A glide from eh toward ee, like ay in day.",
+    "israeli": "e as in bed (a few words and speakers say ei as in they)",
+    "sephardi": "e as in bed",
+    "ashkenazi": "ei as in they (Polish usage is often like eye)",
     "american_synagogue": "e as in bed; ei as in they when written with yod"
    },
    "example": {
@@ -250,9 +250,9 @@
     "ashkenazi": "[e]"
    },
    "english": {
-    "israeli": "A steady eh, between the vowels of bed and day.",
-    "sephardi": "A steady eh vowel, close to the first sound of day.",
-    "ashkenazi": "A steady eh vowel, close to the first sound of day.",
+    "israeli": "e as in bed",
+    "sephardi": "e as in bed",
+    "ashkenazi": "e as in bed (stressed syllables in Polish/Ukrainian usage: ei)",
     "american_synagogue": "e as in bed"
    },
    "example": {
@@ -303,9 +303,9 @@
     "ashkenazi": "[i]"
    },
    "english": {
-    "israeli": "ee as in see.",
-    "sephardi": "ee as in see.",
-    "ashkenazi": "ee as in see.",
+    "israeli": "i as in machine (short)",
+    "sephardi": "i as in machine",
+    "ashkenazi": "i as in machine",
     "american_synagogue": "i as in machine"
    },
    "example": {
@@ -368,13 +368,13 @@
    "israeliQuality": "o",
    "ipa": {
     "israeli": "[o̞]",
-    "sephardi": "[o]",
-    "ashkenazi": "[ɔj]"
+    "sephardi": "[o(ː)]",
+    "ashkenazi": "[o]"
    },
    "english": {
-    "israeli": "A steady rounded oh, without the English glide.",
-    "sephardi": "A steady rounded oh, without the English glide.",
-    "ashkenazi": "oy as in boy.",
+    "israeli": "o as in for (no glide)",
+    "sephardi": "o as in home",
+    "ashkenazi": "o as in home (southern German / many American Ashkenazim); oy as in oy vey (Polish/Galician, Chasidic); ow (northern German)",
     "american_synagogue": "oh as in home"
    },
    "example": {
@@ -472,9 +472,9 @@
     "ashkenazi": "[u]"
    },
    "english": {
-    "israeli": "oo as in food.",
-    "sephardi": "oo as in food.",
-    "ashkenazi": "oo as in food.",
+    "israeli": "oo as in boot (short)",
+    "sephardi": "oo as in boot",
+    "ashkenazi": "oo as in boot; occasionally as in put",
     "american_synagogue": "oo as in boot; sometimes as in put"
    },
    "example": {
@@ -527,9 +527,9 @@
     "ashkenazi": "[u]"
    },
    "english": {
-    "israeli": "oo as in food.",
-    "sephardi": "oo as in food.",
-    "ashkenazi": "oo as in food.",
+    "israeli": "oo as in boot",
+    "sephardi": "oo as in boot",
+    "ashkenazi": "oo as in boot",
     "american_synagogue": "oo as in boot"
    },
    "example": {
@@ -571,14 +571,14 @@
    "position": "below (two vertical dots)",
    "israeliQuality": "e or silent",
    "ipa": {
-    "israeli": "[e̞] / ∅",
-    "sephardi": "[e] / ∅",
-    "ashkenazi": "[ə] / ∅"
+    "israeli": "[e̞] or ∅ (no vowel)",
+    "sephardi": "[ɛ]~[e̞] when vocal, ∅ when silent",
+    "ashkenazi": "∅ colloquially (zman); [e]/[ə] when read strictly in liturgy"
    },
    "english": {
-    "israeli": "Vocal: A steady eh, between the vowels of bed and day. Silent: Pass directly into the adjacent sound.",
-    "sephardi": "Vocal: A steady eh vowel, close to the first sound of day. Silent: Pass directly into the adjacent sound.",
-    "ashkenazi": "Vocal: A brief uh sound, like the first vowel of about. Silent: Pass directly into the adjacent sound.",
+    "israeli": "e as in begin, or silent",
+    "sephardi": "e as in bed when vocal; silent otherwise",
+    "ashkenazi": "often dropped (zman); short uh/e when read strictly in prayer",
     "american_synagogue": "a short e/uh (often written with an apostrophe), or silent"
    },
    "example": {
@@ -633,9 +633,9 @@
     "ashkenazi": "[a]"
    },
    "english": {
-    "israeli": "Open ah as in father.",
-    "sephardi": "Open ah as in father.",
-    "ashkenazi": "Open ah as in father.",
+    "israeli": "very short a as in father",
+    "sephardi": "very short a",
+    "ashkenazi": "very short a",
     "american_synagogue": "very short a"
    },
    "example": {
@@ -678,9 +678,9 @@
     "ashkenazi": "[e]"
    },
    "english": {
-    "israeli": "A steady eh, between the vowels of bed and day.",
-    "sephardi": "A steady eh vowel, close to the first sound of day.",
-    "ashkenazi": "A steady eh vowel, close to the first sound of day.",
+    "israeli": "very short e as in bed",
+    "sephardi": "very short e",
+    "ashkenazi": "very short e",
     "american_synagogue": "very short e"
    },
    "example": {
@@ -719,13 +719,13 @@
    "israeliQuality": "o",
    "ipa": {
     "israeli": "[o̞]",
-    "sephardi": "[o]",
+    "sephardi": "[ɔ]",
     "ashkenazi": "[ɔ]"
    },
    "english": {
-    "israeli": "A steady rounded oh, without the English glide.",
-    "sephardi": "A steady rounded oh, without the English glide.",
-    "ashkenazi": "A rounded aw as in saw in accents that distinguish it from father.",
+    "israeli": "very short o as in for",
+    "sephardi": "very short o",
+    "ashkenazi": "very short aw/o",
     "american_synagogue": "very short o"
    },
    "example": {

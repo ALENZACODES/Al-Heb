@@ -1,0 +1,35 @@
+ALEF founding edition | Printable workbooks
+All Rights Reserved © 2026 John Khan.
+
+The four books are organized by learning stage. Lesson references below identify the underlying course material. The printed activities do not award a belt or change the course sequence.
+
+01-letters.pdf
+The 22 letters and five final forms follow their first appearances in the “letters” arrays of reading lessons r01–r24 in data/curriculum/lessons.json. Printed names and standard shapes use data/letters/letters.json. Shin is shown with its right-hand identifying dot. Word checks use the Hebrew spellings in r03, r07, r08, r11, r12, r20 and r24.
+Licence for the workbook arrangement and instructions: All Rights Reserved © 2026 John Khan.
+
+02-vowels.pdf
+The 12 vowel and three consonant-mark models in data/pronunciation/niqqud.json follow introduction order in r01–r21. The additional kamatz katan practice uses all three word examples in r32. Picture vocabulary comes from r08, r20 and il15.
+Licence for the workbook arrangement and instructions: All Rights Reserved © 2026 John Khan.
+
+03-first-words.pdf
+The greetings, café and price activities use words from il01 and il05–il08. The picture activity also draws from r08, r11, r20 and il15.
+Licence for the workbook arrangement and instructions: All Rights Reserved © 2026 John Khan.
+
+04-prayers.pdf
+Priestly Blessing, Numbers 6:24–26: data/corpus/registry.json entries bless-priestly-1, bless-priestly-2 and bless-priestly-3. Hebrew text from the Unicode/XML Leningrad Codex, Tanach.us, public domain as catalogued in ALEF. English from the Jewish Publication Society translation of 1917, public domain. https://tanach.us/Books/Numbers.xml
+Shema opening verse, Deuteronomy 6:4: entry shema-1. Hebrew text from the Unicode/XML Leningrad Codex, Tanach.us, public domain as catalogued in ALEF. English from the Jewish Publication Society translation of 1917, public domain; capitalization normalized for print. https://tanach.us/Books/Deuteronomy.xml
+Blessing over wine: entry kiddush-wine-1. Torat Emet 357 text of Siddur Sefard, “Birchat HaMazon, Blessing on Foods,” public domain as labelled by the source in the ALEF registry. ALEF’s original English gloss is project-owned. https://www.sefaria.org/Siddur_Sefard%2C_Birchat_HaMazon%2C_Blessing_on_Foods
+Blessing over bread: entry hamotzi. Shaliehsaboo Edition of Siddur Edot HaMizrach, “Shabbat Evening, First Meal,” CC0 as labelled by the source in the ALEF registry. ALEF’s original English gloss is project-owned. https://www.sefaria.org/Siddur_Edot_HaMizrach%2C_Shabbat_Evening%2C_First_Meal
+The practice and answer key reference r05, r08–r09, r15, r19–r20, r22, r25–r26, r28, r38, r41 and I-05. Licence for the workbook arrangement and instructions: All Rights Reserved © 2026 John Khan.
+
+Approved artwork reused in print
+Each original is part of the ALEF picture collection. Print renditions use a green-and-gold palette.
+
+Heart | assets/img/gen/VOC_body_06.800.webp | Letters, Vowels, First Words, Prayers | All Rights Reserved © 2026 John Khan. Owner-approved for ALEF and print.
+King | assets/img/gen/GAME_prefix_king.800.webp | Letters, First Words, Prayers | All Rights Reserved © 2026 John Khan. Owner-approved for ALEF and print.
+Book | assets/img/gen/VOC_synagogue_01.800.webp | Letters, Vowels, First Words, Prayers | All Rights Reserved © 2026 John Khan. Owner-approved for ALEF and print.
+Sun | assets/img/gen/VOC_colours_09.800.webp | Vowels, First Words | All Rights Reserved © 2026 John Khan. Owner-approved for ALEF and print.
+Water | assets/img/gen/OBJ_drinks_08.800.webp | First Words | All Rights Reserved © 2026 John Khan. Owner-approved for ALEF and print.
+Bread | assets/img/gen/OBJ_bakery_dairy_06.800.webp | First Words, Prayers | All Rights Reserved © 2026 John Khan. Owner-approved for ALEF and print.
+Song | assets/img/gen/HEAD_one_09.800.webp | Prayers | All Rights Reserved © 2026 John Khan. Owner-approved for ALEF and print.
+Torah scroll | assets/img/gen/VOC_synagogue_02.800.webp | Prayers | All Rights Reserved © 2026 John Khan. Owner-approved for ALEF and print.

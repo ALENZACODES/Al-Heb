@@ -13,6 +13,6 @@
 
 11. In the full Games Library, order the default unfiltered list by its existing difficulty ladder while preserving skill filters, daily challenges and progress.
 
-12. Update the copy assertions in `tests/craft1112.held.test.js` (held clips and loading failure) and `tests/audio.labels.test.js` (named reader, reading and fallback), then run the release suite. Their current expectations still quote the retired wording.
+12. Reconcile dictionary verb IDs vbd9a318d and v5e03b9c5 as aliases before applying the שָׂם correction to the source dictionary. Preserve progress for both IDs and leave the separate שָׁם adverb entry in place. The corrected spelling is already in the learner reading data.
 
 All Rights Reserved © 2026 John Khan.

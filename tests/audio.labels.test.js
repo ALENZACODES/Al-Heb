@@ -38,16 +38,16 @@ test('synthetic statuses: honest per-tradition wording, never the human label', 
   assert.equal(statusLabel('synthetic-unreviewed') === STATUS_LABELS.missing, false);
   const s = summarizeManifest([{ status: 'recorded' }, { status: 'tts' }, { status: 'synthetic-unreviewed' }, { status: 'synthetic-reviewed' }, { status: 'missing' }]);
   assert.deepEqual(s, { total: 5, recorded: 1, tts: 3, playsIsraeli: 0, missing: 1 });
-  assert.equal(describeResult({ source: 'file', voice: 'f', tradition: 'sephardi', entryStatus: 'synthetic-unreviewed' }).text, `Sound: ${SEPH} (woman, Sephardi).`);
+  assert.equal(describeResult({ source: 'file', voice: 'f', tradition: 'sephardi', entryStatus: 'synthetic-unreviewed' }).text, `Sound: ${SEPH} · Sephardi reading shown · Woman (Noa)`);
   assert.equal(describeResult({ source: 'file', voice: 'm', tradition: 'sephardi', fileTradition: 'israeli', entryStatus: 'synthetic-unreviewed' }).text,
-    'Sound: Israeli voice (man, Israeli voice; Sephardi reading shown in English letters).', 'the label names the FILE tradition and the caption names both');
+    'Sound: Israeli voice · Sephardi reading shown · Man (Ari)', 'the label names the FILE tradition and the caption names both');
   assert.equal(describeResult({ source: 'file', voice: 'm', tradition: 'ashkenazi', fileTradition: 'israeli', entryStatus: 'synthetic-unreviewed' }).text,
-    'Sound: Israeli voice (man, Israeli voice; Ashkenazi reading shown in English letters).');
+    'Sound: Israeli voice · Ashkenazi reading shown · Man (Ari)');
 });
 
 test('shell status line and access helper use the table', () => {
-  assert.equal(describeResult({ source: 'file', voice: 'm', tradition: 'israeli', entryStatus: 'tts' }).text, `Sound: ${STATUS_LABELS.tts} (man, Israeli).`);
-  assert.equal(describeResult({ source: 'file', voice: 'f', tradition: 'israeli', entryStatus: 'recorded' }).text, `Sound: ${STATUS_LABELS.recorded} (woman, Israeli).`);
+  assert.equal(describeResult({ source: 'file', voice: 'm', tradition: 'israeli', entryStatus: 'tts' }).text, `Sound: ${STATUS_LABELS.tts} · Israeli reading shown · Man (Ari)`);
+  assert.equal(describeResult({ source: 'file', voice: 'f', tradition: 'israeli', entryStatus: 'recorded' }).text, `Sound: ${STATUS_LABELS.recorded} · Israeli reading shown · Woman (Noa)`);
   const audio = (entryStatus) => ({ status: () => ({ source: 'file', entryStatus }) });
   assert.equal(audioAccess(audio('tts'), 'word', 'x').label, STATUS_LABELS.tts);
   assert.equal(audioAccess(audio('recorded'), 'word', 'x').label, STATUS_LABELS.recorded);

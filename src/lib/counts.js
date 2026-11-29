@@ -312,6 +312,17 @@ export function servicePrayers(order, texts) {
   const byId = texts instanceof Map ? texts : new Map((texts || []).map((entry) => [entry.id, entry]));
   return (order?.items || []).map(({ id }) => ({ id, lines: String(byId.get(id)?.he || '').split('\n').filter((line) => line.trim()).length }));
 }
+export function followedPrayerIds(orderId, practice, companion, cards, itemIds) {
+  const p = obj(practice);
+  const viaLadder = Object.entries(obj(p.ladder)).filter(([, m]) => obj(m).follow).map(([id]) => id);
+  const done = new Set([...Object.keys(obj(obj(companion).practised)), ...Object.keys(obj(cards)).filter((k) => k.startsWith('line:')).map((k) => k.slice(5)), ...viaLadder]);
+  const marked = obj(obj(p.lines)[orderId]);
+  return (itemIds || []).filter((item) => {
+    const id = typeof item === 'string' ? item : item.id;
+    if (done.has(id) || marked[id]) return true;
+    return typeof item !== 'string' && item.lines > 1 && Array.from({ length: item.lines }, (_, i) => marked[`${id}#${i + 1}`]).every(Boolean);
+  }).map((item) => typeof item === 'string' ? item : item.id);
+}
 /**
  * The one ring for a service: lines read, words known and prayers followed, each over the service's own total, and the ring as the
  * mean of the three shares, rounded down. The parts are the learner's own marks (self-checked), not a measurement of reading.
@@ -327,14 +338,7 @@ export function serviceRing(orderId, practice, companion, cards, itemIds = []) {
   const words = cap(Object.keys(obj(obj(p.words)[orderId])).length, t.words);
   // "Follow It" marked on Prayer Practice's own Fluency Ladder counts too: a prayer taken through all four steps there used to
   // leave this at 0 (review 3), because only the Companion's mark and line cards were read.
-  const viaLadder = Object.entries(obj(p.ladder)).filter(([, m]) => obj(m).follow).map(([id]) => id);
-  const done = new Set([...Object.keys(obj(obj(companion).practised)), ...Object.keys(obj(cards)).filter((k) => k.startsWith('line:')).map((k) => k.slice(5)), ...viaLadder]);
-  const marked = obj(obj(p.lines)[orderId]);
-  const prayers = cap((itemIds || []).filter((item) => {
-    const id = typeof item === 'string' ? item : item.id;
-    if (done.has(id) || marked[id]) return true;
-    return item.lines > 1 && Array.from({ length: item.lines }, (_, i) => marked[`${id}#${i + 1}`]).every(Boolean);
-  }).length, t.prayers);
+  const prayers = cap(followedPrayerIds(orderId, p, companion, cards, itemIds).length, t.prayers);
   const share = (a, b) => (b ? a / b : 0);
   const pct = Math.floor(((share(lines, t.lines) + share(words, t.words) + share(prayers, t.prayers)) / 3) * 100);
   return { orderId, title: t.title, pct, lines: { have: lines, of: t.lines }, words: { have: words, of: t.words }, prayers: { have: prayers, of: t.prayers }, gaps: t.gaps,
@@ -353,11 +357,11 @@ export function read(store) {
 }
 /** Every per-learner count for `now`, from one read of the store. */
 export function readCounts(store, now = Date.now()) {
-  const s = read(store);
+  const s = read(store), cards = reviewGoal(s.cards, s.vocab, s.reviewGoal, now);
   return {
-    cards: reviewGoal(s.cards, s.vocab, s.reviewGoal, now), xp: xpGoal(s.retention, now), minutes: minutesGoal(s.streak, s.dailyGoal, now), streak: streakNow(s.streak, now, s.rest),
+    cards, xp: xpGoal(s.retention, now), minutes: minutesGoal(s.streak, s.dailyGoal, now), streak: streakNow(s.streak, now, s.rest),
     lessonsFinished: lessonsFinished(s.completed), lessonsToday: lessonsFinishedToday(s.completed, now),
-    reviewsDue: reviewsDue(s.cards, now), wordsDue: wordsDue(s.vocab, now), reviewCardsThisWeek: reviewCardsThisWeek(s.cards, s.vocab, now), reviewedToday: reviewedToday(s.cards, now),
+    reviewsDue: reviewsDue(s.cards, now), wordsDue: wordsDue(s.vocab, now), reviewCardsThisWeek: reviewCardsThisWeek(s.cards, s.vocab, now), reviewedToday: cards.cards,
     gems: gemsOf(s.retention), hearts: heartsOf(s.retention, now), repair: repairOffer(s.retention, s.streak, now),
     week: weekDays(s.streak, s.retention, now, s.rest), booksFinished: booksFinished(s.books),
   };

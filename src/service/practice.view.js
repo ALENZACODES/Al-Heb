@@ -70,7 +70,7 @@ export async function mount(root, ctx) {
   };
   let rec = normalizePractice(await storeGet(store, PRACTICE_KEY, null));
   let companion = await storeGet(store, SERVICE_KEYS.companion, {});
-  const cards = (() => { try { return readSnapshot(store).cards; } catch { return {}; } })();
+  let cards = (() => { try { return readSnapshot(store).cards; } catch { return {}; } })();
   const calPrefs = await storeGet(store, 'calendar.prefs', null);
   const now = () => (typeof ctx.now === 'function' ? ctx.now() : new Date());
   const day = () => { const d = now(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
@@ -279,5 +279,13 @@ export async function mount(root, ctx) {
   }
   render();
   if (ctx.audio && typeof ctx.audio.ensureManifest === 'function') Promise.resolve(ctx.audio.ensureManifest()).then(() => { if (alive) render(); }).catch(() => {});
-  return () => { alive = false; companion = null; };
+  const off = store.subscribe?.((key, value, info) => {
+    if (!info?.external) return;
+    if (key === PRACTICE_KEY) rec = normalizePractice(value);
+    else if (key === SERVICE_KEYS.companion) companion = value || {};
+    else if (key === 'srs.cards') cards = readSnapshot(store).cards;
+    else return;
+    render();
+  });
+  return () => { alive = false; off?.(); companion = null; };
 }

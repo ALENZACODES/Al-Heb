@@ -138,7 +138,7 @@ export function retention(ctx, g = globalThis) {
     const saved2 = load(store, t);
     const lg = leagueOn(saved2, { calm: calm() }) && saved2.league.joined ? leagueView(saved2, t) : null;
     return { month: q.month, unlocked: unlockedBy(saved2, lessonsBefore, saved2.lessonsFinished), league: lg && !lg.closed ? { rank: lg.you.rank, tier: lg.tier.en, toPromote: lg.toPromote } : null,
-      quests: q.done, chest: q.chest, xp: pay.xp, parts: pay.parts, gems: pay.gems + st.gems + q.gems, gemParts: { lesson: pay.gems, streak: st.gems, quests: q.gems }, goalCrossed: pay.goalCrossed, first: pay.first, todayBefore, todayAfter: todayXp(saved, t), goal: saved.goal,
+      quests: q.done, chest: q.chest, xp: pay.xp, parts: pay.parts, gems: pay.gems + st.gems + q.gems, gemParts: { lesson: pay.gems, streak: st.gems, quests: q.gems }, goalCrossed: pay.goalCrossed, first: pay.first, todayBefore, todayAfter: todayXp(saved2, t), gemsBefore: rec.gems.balance, gemsAfter: saved2.gems.balance, goal: saved.goal,
       streak: { count: st.count, grew: st.grew, milestone: st.milestone }, heartsEmpty: heartsOn(saved, { calm: calm() }) && heartCount(saved, t) <= 0, calm: calm() };
   }
   /** The 3-minute lesson (?quick=1): after four parts in one sitting the day counts and XP is paid; the lesson's place is already saved. */
@@ -275,7 +275,14 @@ export async function armRetention(ctx, g = globalThis) {
   doc.addEventListener('alef:rimon', safe((e) => { const d = e.detail || {}; if (!d.retention && (d.action === 'correct' || d.action === 'wrong')) R.answered(d); }));
   doc.addEventListener('alef:lesson-part', safe((e) => { const out = R.partShown(e.detail || {}); if (out) UI.showQuickDone(R, out, g); }));
   doc.addEventListener('alef:review-rated', safe((e) => R.reviewRated(e.detail || {})));
-  doc.addEventListener('alef:game-finished', safe((e) => R.gameFinished(e.detail || {})));
+  const withReceipt = (pay, selector) => {
+    const before = R.get();
+    pay();
+    const after = R.get();
+    queueMicrotask(() => UI.showReceipt(before, after, selector, g));
+  };
+  doc.addEventListener('alef:game-finished', safe((e) => withReceipt(() => R.gameFinished(e.detail || {}), '.game-results, .hk-result, .game-result')));
+  doc.addEventListener('alef:firstday-complete', safe(() => withReceipt(() => R.reconcile(), '.fd-done')));
   doc.addEventListener('visibilitychange', safe(() => { if (!doc.hidden) { R.rollover(); R.rearm(); } }));
   try { ctx.store.subscribe?.(safe((key, value) => { if (key === 'streak') R.streakChanged(value); else if (key === RETENTION_KEY) doc.dispatchEvent(new CustomEvent('alef:retention')); })); } catch { /* no live updates */ }
   try { ctx.settings?.subscribe?.(safe(() => doc.dispatchEvent(new CustomEvent('alef:retention')))); } catch { /* ignore */ }

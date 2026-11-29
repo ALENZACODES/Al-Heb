@@ -167,5 +167,8 @@ export async function mount(root, ctx) {
     if (focusId) main.querySelector('#' + focusId)?.focus?.();
   }
   render();
-  return () => { alive = false; };
+  const off = store.subscribe?.((key, value, info) => {
+    if (info?.external && [SERVICE_KEYS.practice, SERVICE_KEYS.companion, 'srs.cards'].includes(key)) render();
+  });
+  return () => { alive = false; off?.(); };
 }

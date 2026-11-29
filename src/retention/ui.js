@@ -319,6 +319,18 @@ function optInCard(R) {
     status);
   return card;
 }
+function changeLine(unit, before, after) {
+  return `${unit}: ${before} before + ${after - before} = ${after} now`;
+}
+
+/** Place the receipt on the activity that just finished, using the committed balances. */
+export function showReceipt(before, after, selector, g = globalThis) {
+  const card = g.document?.querySelector(selector);
+  if (!card || card.querySelector('.ret-receipt')) return;
+  const text = [changeLine('XP today', xpGoal(before).xp, xpGoal(after).xp), changeLine('Gems', before.gems.balance, after.gems.balance)];
+  card.append(h('p', { class: 'ret-receipt', role: 'status' }, text.join(' · ')));
+}
+
 /** Insert the reward panel into the lesson's end card: XP (final value, no count-up), confetti, goal, streak, gems, and Rimon. */
 export function showReward(R, out, g = globalThis) {
   if (out.calm) return;
@@ -331,6 +343,7 @@ export function showReward(R, out, g = globalThis) {
     // the same number on one screen (C-03), so only the XP chip moves.
     const total = h('strong', { class: 'ret-total' }, String(out.todayAfter));
     const lines = [];
+    if (Number.isFinite(out.gemsAfter)) lines.push(changeLine('Gems', out.gemsBefore, out.gemsAfter));
     // The sum is shown, so the total can be checked on the card itself (review 4: "+17" took 15 to 35 with nothing to say why).
     const before = Number(out.todayBefore) || 0, other = Number(out.todayAfter) - before - (Number(out.xp) || 0);
     lines.push(`Today: ${before} before this lesson + ${out.xp} from it${other > 0 ? ` + ${other} from other practice since` : ''} = ${out.todayAfter} XP`);

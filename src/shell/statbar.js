@@ -7,7 +7,8 @@ import { h } from './ui.js';
 // The ONE header counter group (S-12, S-02): streak, minutes, gems and hearts, on every page, from src/lib/counts.js. The retention
 // module adds only the league cup beside it, so no counter is drawn twice and none waits for a late module.
 import { STREAK_KEY } from '../curriculum/dom.js';
-import { KEYS, streakNow, minutesGoal, gemsOf, heartsOf, gemsText, streakText } from '../lib/counts.js';
+import { gameState } from '../games/scores.js';
+import { KEYS, SERVICE_KEYS, servicePrayers, followedPrayerIds, reviewGoal, minutesToday, streakNow, minutesGoal, gemsOf, heartsOf, gemsText, streakText } from '../lib/counts.js';
 const DAILY_GOAL_KEY = KEYS.dailyGoal;
 
 /**
@@ -110,11 +111,80 @@ export function mountStatbar({ store, settings, doc = globalThis.document, now =
       setTimeout(() => toast.remove(), 5200);
     }).catch(() => {});
   }
+  const totals = (ret) => ({ XP: Number(ret?.xp?.total) || 0, gems: gemsOf(ret) });
+  const ledger = (record) => {
+    const entries = Object.entries(record || {}).map(([id, row]) => gameState(store.get(`games.${id}.v1`), row)).filter((s) => s.played);
+    return { games: entries.length, rounds: entries.reduce((sum, row) => sum + row.rounds, 0) };
+  };
+  let wallet = totals(store.get(KEYS.retention)), games = ledger(store.get('games.scores.v1'));
+  let minutes = minutesToday(store.get(STREAK_KEY), now());
+  let streak = streakNow(store.get(STREAK_KEY), now()).count;
+  const prayerState = () => ({ practice: store.get(SERVICE_KEYS.practice), companion: store.get(SERVICE_KEYS.companion), cards: store.get(KEYS.cards) });
+  let prayerBefore = prayerState(), serviceItems;
+  async function followedChange(before, after) {
+    if (!serviceItems) {
+      serviceItems = Promise.all([import('../service/model.js'), import('../corpus/corpus.js')])
+        .then(([model, corpus]) => model.loadServiceData(corpus))
+        .then(({ orders, byId }) => Object.entries(orders.orders).map(([id, order]) => [id, servicePrayers(order, byId)]));
+    }
+    const items = await serviceItems;
+    const total = (s) => new Set(items.flatMap(([id, prayers]) => followedPrayerIds(id, s.practice, s.companion, s.cards, prayers))).size;
+    announce('prayers followed', total(after) - total(before));
+  }
+  let cards = reviewGoal(store.get(KEYS.cards), store.get(KEYS.vocab), null, now()).cards;
+  let pending = {}, queued = false, destroyed = false, counterToast;
+  const announce = (label, delta) => {
+    if (!delta) return;
+    pending[label] = (pending[label] || 0) + delta;
+    if (queued) return;
+    queued = true;
+    queueMicrotask(() => {
+      queued = false;
+      const changes = Object.entries(pending).filter(([, amount]) => amount !== 0);
+      pending = {};
+      if (!changes.length || destroyed) return;
+      const text = changes.map(([unit, amount]) => `${amount > 0 ? '+' : ''}${amount} ${Math.abs(amount) === 1 ? (unit === 'prayers followed' ? 'prayer followed' : unit.replace(/s$/, '')) : unit}`).join(' · ');
+      counterToast?.remove();
+      const node = h('div', { class: 'stat-toast stat-counter-change', role: 'status' }, text);
+      counterToast = node;
+      doc.body.append(node);
+      setTimeout(() => node.remove(), 4500);
+    });
+  };
   const off = store?.subscribe?.((key, value) => {
+    if (key === SERVICE_KEYS.practice || key === SERVICE_KEYS.companion || key === KEYS.cards) {
+      const after = prayerState(), before = prayerBefore;
+      prayerBefore = after;
+      const lines = (cards) => Object.keys(cards || {}).filter((id) => id.startsWith('line:')).sort().join('|');
+      if (key !== KEYS.cards || lines(before.cards) !== lines(after.cards)) followedChange(before, after).catch(() => { serviceItems = null; });
+    }
+    if (key === KEYS.retention) {
+      const next = totals(value);
+      if (value) for (const unit of Object.keys(wallet)) announce(unit, next[unit] - wallet[unit]);
+      wallet = next;
+    }
+    if (key === 'games.scores.v1') {
+      const next = ledger(value);
+      if (value) for (const unit of Object.keys(games)) announce(unit, next[unit] - games[unit]);
+      games = next;
+    }
+    if (key === STREAK_KEY) {
+      const days = streakNow(value, now()).count;
+      if (value && days !== streak) announce('streak days', days - streak);
+      streak = days;
+      const next = minutesToday(value, now());
+      if (value && next > minutes) announce('minutes', next - minutes);
+      minutes = next;
+    }
+    if (key === KEYS.cards || key === KEYS.vocab) {
+      const next = reviewGoal(store.get(KEYS.cards), store.get(KEYS.vocab), null, now()).cards;
+      if (value && next > cards) announce('review cards', next - cards);
+      cards = next;
+    }
     if (key === 'awards.v1') { const ids = badgeIds(value); const fresh = ids.filter((id) => !knownBadges.has(id)); knownBadges = new Set(ids); if (fresh.length) badgeLanded(fresh); return; }
     if (key === STREAK_KEY || key === DAILY_GOAL_KEY || key === KEYS.retention || key === 'settings') refresh();
   });
   const timer = setInterval(refresh, 30000); // the engine saves seconds every 10 s; the minute count follows within half a minute
   refresh();
-  return { refresh, destroy() { clearInterval(timer); try { off?.(); } catch { /* ignore */ } bar.remove(); } };
+  return { refresh, destroy() { destroyed = true; counterToast?.remove(); clearInterval(timer); try { off?.(); } catch { /* ignore */ } bar.remove(); } };
 }

@@ -14,7 +14,7 @@ import { t, tHe } from './shell/i18n.js';
 import { createShellAudio } from './shell/audio.js';
 import { createShardLoader, warmShardAfterInstall } from './shell/audio-shards.js';
 import { isRealProgressWrite } from './shell/persist-gate.js';
-import { fetchFullManifest, fetchAudioSummary, afterPaint } from './shell/audio-manifest.js';
+import { attachManifestShards, fetchCoreManifest, fetchAudioSummary, afterPaint } from './shell/audio-manifest.js';
 import { h, heSpan, unavailableCard, isStaleBuildError } from './shell/ui.js';
 import { holdMain, rememberPage, watchFallbackHeading } from './shell/loading-contract.js';
 import { loadImageResolver, img as imgEl } from './img/resolve.js';
@@ -40,13 +40,17 @@ const settings = createSettings(store);
 
 /** The player module is small and loads at boot; the ~1.9 MB core manifest does NOT: it loads on first need (see scheduleManifest). */
 async function makeAudio() {
-  try {
-    const m = await import('./audio/player.js');
-    if (typeof m.createAudio !== 'function') throw new Error('player unavailable');
-    return createShellAudio({ settings, loadManifest: () => fetchFullManifest((u) => fetch(u)), loadSummary: () => fetchAudioSummary((u) => fetch(u)),
+  function wrap(m) {
+    const fetchList = url => fetch(url, { signal: AbortSignal.timeout(12000) });
+    const audio = createShellAudio({ settings, loadManifest: () => fetchCoreManifest(fetchList), loadSummary: () => fetchAudioSummary((u) => fetch(u)),
       loadHolds: () => fetch('data/lab/clip-holds.json').then((r) => (r.ok ? r.json() : null)).then((j) => (Array.isArray(j?.paths) ? j.paths : [])), createAudio: m.createAudio });
-  } catch (e) { console.warn('lane 4 audio player not used:', e?.message); }
-  return (await import('./shell/audio-stub.js')).createStubAudio({ settings }); // fallback only: loaded when the player is unavailable
+    attachManifestShards(audio, fetchList);
+    return audio;
+  }
+  try { return wrap(await import('./audio/player.js')); } catch { /* retry on first use */ }
+  return (await import('./shell/audio-stub.js')).createStubAudio({
+    recover: async () => wrap(await import('./audio/player.js?retry=1')),
+  });
 }
 // The preview banner module loads only once a preview-tier route is shown (v0 routes never need it); afterwards it also clears a stale banner.
 let lastCtx = null, lastMatch = null, touched = false;
@@ -455,7 +459,17 @@ async function boot() {
     if (images && pictureMiss) { const was = pictureMiss; pictureMiss = null; try { refreshWhenCalm(was); } catch { /* pictures arrive on the next page instead */ } }
   }, { waitMs: 4000 })).catch(() => {});
   import('./shell/boot-hooks.js').then((m) => m.armReminders(ctxBase)).catch(() => {});
-  shownFirst.then(() => afterPaint(() => import('./shell/boot-hooks.js').then((m) => m.armRetention(ctxBase)).catch(() => {}), { waitMs: LATE_MS, minMs: LATE_MS })); // streak freezes, XP, gems, hearts, league (src/retention/, after the first-load JS window)
+  const startRewards = () => import('./shell/boot-hooks.js').then((m) => m.armRetention(ctxBase)).catch(() => {});
+  // Arm before the first practice interaction can finish a lesson or game, including keyboard-only play.
+  const onPracticeInput = () => {
+    if (document.body.dataset.route === 'home') return;
+    document.removeEventListener('pointerdown', onPracticeInput, true);
+    document.removeEventListener('keydown', onPracticeInput, true);
+    startRewards();
+  };
+  document.addEventListener('pointerdown', onPracticeInput, true);
+  document.addEventListener('keydown', onPracticeInput, true);
+  shownFirst.then(() => afterPaint(startRewards, { waitMs: LATE_MS, minMs: LATE_MS })); // streak freezes, XP, gems, hearts, league (src/retention/, after the first-load JS window)
   import('./morning/boot.js').then((m) => m.startMorning({ store, audio })).catch(() => {});
   shownFirst.then(() => import('./shell/statbar.js')).then((m) => { statbar = m.mountStatbar({ store, settings }); }).catch(() => {});
   scheduleManifest(audio);

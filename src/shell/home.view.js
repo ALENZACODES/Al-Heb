@@ -5,7 +5,7 @@ import { PREVIEW_HIDDEN, sectionOf } from './nav-model.js';
 import { tHe } from './i18n.js';
 import { calmOn, streakVisible } from './comfort.js';
 import { reviewsDue, streakText, readCounts, todayLine, KEYS } from '../lib/counts.js';
-import { buildToday, renderToday, daysAway, reviewedToday, previewTag, FIRSTDAY_PROGRESS_KEY, ONBOARDING_KEY, PLACEMENT_KEY, DAILY_GOAL_KEY, PRACTICE_KEYS } from '../home/today.js';
+import { buildToday, renderToday, daysAway, previewTag, FIRSTDAY_PROGRESS_KEY, ONBOARDING_KEY, PLACEMENT_KEY, DAILY_GOAL_KEY, PRACTICE_KEYS } from '../home/today.js';
 
 async function tryImport(paths) {
   for (const p of paths) { try { return await import(new URL(p, import.meta.url).href); } catch { /* try next */ } }
@@ -93,7 +93,7 @@ export function mount(root, ctx) {
       const today = buildToday({
       completedIds: Object.keys(st.completed), lessons: cur.lessons, goal: settings.get('goal'), available: cur.available,
       dueCount: reviewsDue(st.cards, Date.now()), streak: st.streak, // src/lib/counts.js: the number Learn and Progress show
-      firstday, onboarding, placement, hasRoute: ctx.hasRoute, daysAway: daysAway({ last: st.rawStreak?.last, cards: st.cards }), reviewedToday: reviewedToday(st.cards), dailyGoal: goalNow, speak, typing, compare,
+      firstday, onboarding, placement, hasRoute: ctx.hasRoute, daysAway: daysAway({ last: st.rawStreak?.last, cards: st.cards }), reviewedToday: readCounts(store).cards.cards, dailyGoal: goalNow, speak, typing, compare,
       });
       renderRest(today.firstRun);
       // Streak flame under the title (Duolingo-style), only when there is a streak and the learner has not hidden streaks.

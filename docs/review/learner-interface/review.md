@@ -11,6 +11,8 @@ The public site review covered 516 destinations. The counts below record visible
 
 The review included first-visit and returning-learner navigation, the keyboard card turn and pause/resume in Letter Twins, hiding and showing a story translation, and moving between book pages. These are entry-screen observations. Counts vary with saved progress. Later rounds, every possible learner state and the contents of every story page were outside the observed set. Audio creation, microphone capture, purchases, data deletion and progress resets were excluded.
 
+The [before-and-after register](copy-changes.csv) records 135 revised copy locations. It counts shared labels once per source location. A blank after-field indicates removed text. Braces stand for values that depend on the lesson or game. New links, new print materials and the five lesson gloss corrections are listed separately.
+
 ## Changes by location
 
 | Location | Before | After |

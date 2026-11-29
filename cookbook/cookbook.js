@@ -567,9 +567,10 @@ function drawGrid(){
 /* ---------- reader ---------- */
 let ATLASREC = [];
 const phHtml = (key) => PH[key] ? '<span class="ph">('+esc(PH[key])+')</span>' : '';
+const XPIC = ["berches","carpe","kugelhopf","fried-fish","chopped-herring","schalet","dafina","charoset"];
 const pad3 = (n) => String(n).padStart(3, "0");
-const picHtml = (no, alt, cls) => no ? '<img class="'+cls+'" src="pic/'+pad3(no)+'.jpg" alt="'+esc(alt)+'" width="302" height="302" loading="lazy">' : '';
-function picNo(r){ if (!r.v) return r.no; const f = FOODS500.find((x) => LINK[x[1]] === r.id); return f ? f[0] : 0; }
+const picHtml = (no, alt, cls) => no ? '<img class="'+cls+'" src="pic/'+(typeof no === "number" ? pad3(no) : no)+'.jpg" alt="'+esc(alt)+'" width="302" height="302" loading="lazy">' : '';
+function picNo(r){ if (!r.v) return r.no; const f = FOODS500.find((x) => LINK[x[1]] === r.id); return f ? f[0] : (XPIC.includes(r.id) ? r.id : 0); }
 function findRec(id){ return RECIPES.find((x) => x.id === id) || ATLASREC.find((x) => x.id === id); }
 function placeReader(view){ const v = $("v-"+view); v.insertBefore($("reader"), v.children[1] || null); }
 function drawReader(){

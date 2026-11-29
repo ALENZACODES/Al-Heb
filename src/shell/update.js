@@ -44,9 +44,10 @@ export function watchForUpdates(g = globalThis, opt = {}) {
   const inert = { supported: false, state: () => "idle", onChange: () => () => {}, check: async () => false, apply: async () => {}, stop() {} };
   if (!swc) return /** @type {any} */ (inert);
 
+  let tracked = null;
   let bootWorker = null; // the worker that was already waiting when this page loaded (boot-apply target)
   const track = (r) => {
-    if (!r) return; reg = r;
+    if (!r || r === tracked) return; reg = tracked = r;
     if (r.waiting && hadController) {
       waiting = r.waiting; set("waiting");
       // Boot-apply: this worker finished installing in a PREVIOUS session, so no exercise can be in
@@ -60,7 +61,7 @@ export function watchForUpdates(g = globalThis, opt = {}) {
     r.addEventListener?.("updatefound", () => {
       const w = r.installing; if (!w) return;
       w.addEventListener?.("statechange", () => {
-        if (w.state === "installed" && swc.controller) { waiting = w; set("waiting"); }
+        if (w.state === "installed" && swc.controller) { waiting = w; set("waiting"); if (requested) { try { w.postMessage(SKIP_WAITING_MESSAGE); } catch { /* registration will be rechecked */ } } }
         else if (w.state === "activated" && hadController && state !== "waiting") set("activated");
       });
     });
@@ -68,13 +69,14 @@ export function watchForUpdates(g = globalThis, opt = {}) {
   const onControllerChange = () => {
     // `requested` outlives the stall timer: the old worker can hold the hand-over while it finishes background work (a clip still
     // downloading), so the new worker may take over after the page has said "stalled". The learner asked for it; reload then.
-    if (reloading || requested) { reloading = false; requested = false; try { g.location?.reload?.(); } catch { /* ignore */ } return; }
+    if (reloading || requested) { if (stallTimer != null) clrT(stallTimer); reloading = false; requested = false; try { g.location?.reload?.(); } catch { /* ignore */ } return; }
     if (hadController) set("activated"); // a different worker now controls this page
   };
   swc.addEventListener?.("controllerchange", onControllerChange);
   Promise.resolve(swc.getRegistration?.()).then(track).catch(() => {});
+  swc.ready?.then(track).catch(() => {});
 
-  const check = async () => { try { if (!reg) reg = await swc.getRegistration?.(); if (reg && !hadController && !reg.active) return false; await reg?.update?.(); return state !== "idle"; } catch { return false; } };
+  const check = async () => { try { if (!reg) track(await swc.getRegistration?.()); if (reg && !hadController && !reg.active) return false; await reg?.update?.(); return state !== "idle"; } catch { return false; } };
   if ((opt.checkEveryMs ?? 3600000) > 0) {
     const si = opt.setInterval ?? ((f, ms) => globalThis.setInterval(f, ms));
     interval = si(() => { check(); }, opt.checkEveryMs ?? 3600000);
@@ -91,19 +93,45 @@ export function watchForUpdates(g = globalThis, opt = {}) {
   }
 
   const doApply = async (o = {}) => {
-    for (const h of [...(opt.beforeReload || []), ...(o.beforeReload || [])]) { try { await h(); } catch { /* a hook must not block the reload */ } }
-    // Ask the registration for its waiting worker now: the one noted earlier may have been discarded and replaced by a newer install
-    // (12 Nov 2026: the message went to a worker that no longer existed and the update never applied).
-    try { if (reg?.waiting) waiting = reg.waiting; } catch { /* keep the noted one */ }
-    if (state === "waiting" && waiting) {
-      reloading = true; requested = true;
-      try { swc.controller?.postMessage?.(RELEASE_BACKGROUND_MESSAGE); } catch { /* an older worker ignores it */ }
-      try { waiting.postMessage(SKIP_WAITING_MESSAGE); } catch { reloading = false; set("stalled"); return; }
-      // the page reloads on controllerchange; if the worker ignores the message (an older sw.js without the handler) say so instead of hanging
-      stallTimer = setT(() => { if (reloading) { reloading = false; set("stalled"); } }, STALL_MS);
+    if (reloading) return;
+    reloading = true;
+    for (const h of [...(opt.beforeReload || []), ...(o.beforeReload || [])]) { try { await h(); } catch { /* keep going */ } }
+    // Read the live registration on each attempt. Another tab may already have
+    // promoted the worker, or a later install may have replaced it.
+    try { if (!reg || reg.waiting?.state === "redundant") reg = (await swc.getRegistration?.()) || reg; } catch { /* use the current handle */ }
+    requested = true;
+    const target = reg?.waiting || (reg?.installing === waiting && waiting?.state === "installed" ? waiting : null);
+    if (!target || target.state === "activated" || target.state === "redundant") {
+      if (reg?.active?.state === "activating") return; // controllerchange finishes the request
+      onControllerChange();
       return;
     }
-    try { g.location?.reload?.(); } catch { /* ignore */ }
+    const promote = (worker) => {
+      try { swc.controller?.postMessage?.(RELEASE_BACKGROUND_MESSAGE); } catch { /* the old tab may be going away */ }
+      worker.postMessage(SKIP_WAITING_MESSAGE);
+    };
+    try { promote(target); } catch { /* recheck the registration below */ }
+    if (stallTimer != null) clrT(stallTimer);
+    stallTimer = setT(() => {
+      if (!requested) return;
+      const next = reg?.waiting;
+      if (!next && reg?.active?.state === "activated") { onControllerChange(); return; }
+      try { if (next) promote(next); } catch { /* keep the retry control available */ }
+      // A tab can keep a streaming response from the old worker open after
+      // skipWaiting. A single navigation releases its outstanding requests.
+      if (next && reg?.active?.state === "activated") {
+        try {
+          const key = "alef.update.handoffAt";
+          if (g.sessionStorage && Date.now() - Number(g.sessionStorage.getItem(key) || 0) > 60000) {
+            g.sessionStorage.setItem(key, String(Date.now()));
+            g.location.reload();
+            return;
+          }
+        } catch { /* controllerchange still completes the handoff */ }
+      }
+      reloading = false;
+      set("stalled");
+    }, STALL_MS);
   };
 
   return {
@@ -182,10 +210,10 @@ export function mountUpdateBanner(handle, opt = {}) {
   try { if (ss()?.getItem(LATER_KEY) === "1") declined = true; } catch { /* no session storage */ }
   const render = (s) => {
     if (s === "idle" || (declined && s !== "stalled" && !pending)) { bar.hidden = true; return; }
-    msg.textContent = s === "stalled" ? "The update could not be applied from here. Close all Aleph tabs and open it again."
+    msg.textContent = s === "stalled" ? "Applying the update. This page will reload when it is ready."
       : opt.autoApply ? "A new version of Aleph is ready. It loads by itself at the next quiet moment, or you can reload now; your progress is already saved."
       : "A new version of Aleph is ready. Reload to use it; your progress is already saved.";
-    reload.hidden = s === "stalled"; bar.hidden = false;
+    reload.hidden = false; bar.hidden = false;
   };
   reload.addEventListener("click", () => {
     if (!isBusy()) { handle.apply({ beforeReload: opt.beforeReload }); return; }

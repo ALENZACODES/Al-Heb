@@ -165,10 +165,11 @@ self.addEventListener('message', (event) => {
 });
 self.addEventListener('activate', (event) => {
   event.waitUntil((async () => {
+    // Hand over first. Old caches can take seconds to enumerate on a phone.
+    await self.clients.claim();
     for (const k of await caches.keys()) if ((k.startsWith('alef-shell-') && k !== SHELL) || (k.startsWith('alef-data-') && k !== DATA)) await caches.delete(k);
     // older workers also put data/images in RUNTIME; those copies would win cache lookups and stay stale, so drop everything but audio clips
     try { const c = await caches.open(RUNTIME); for (const r of await c.keys()) if (!AUDIO.test(new URL(r.url).pathname)) await c.delete(r); } catch { /* ignore */ }
-    await self.clients.claim();
   })());
 });
 

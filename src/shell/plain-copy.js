@@ -9,7 +9,7 @@ export const PLAIN = Object.freeze({
   persistNo: 'This browser cannot protect your progress. It is saved on this device only. Download a backup now and then.',
   persistYes: 'Your progress is protected from automatic clean-up. Clearing site data in your browser still deletes it. Keep a backup file.',
   persistMaybe: 'Your progress is saved on this device. The browser may remove it if space runs low. Download a backup now and then.',
-  wipeHelp: 'This deletes your progress, review cards, streaks and settings from this device. It cannot be undone, so download a backup first. Tick the box below to remove the offline copy of the app too. Type {word} to turn on the button.',
+  wipeHelp: 'This deletes progress, review cards, streaks and settings for every profile on this device. It cannot be undone, so download a backup first. Tick the box below to remove the offline copy of the app too. Type {word} to turn on the button.',
   restoreWarn: 'Restoring replaces the progress and settings on this device. Not sure? Press Cancel, then download a backup of what is here now.',
   lessonDraft: 'This is a draft.',
   hooksNote: 'Memory hooks: little stories to help you remember. They are not history.',

@@ -26,6 +26,26 @@ test('a requested update reloads even when the hand-over arrives after the stall
   assert.equal(reloads, 1, 'once only');
 });
 
+test('one requested reload releases a lingering tab, and the next boot does not reload in a loop', async () => {
+  const sw = new EventTarget();
+  const reg = new EventTarget();
+  sw.controller = reg.active = { state: 'activated' };
+  reg.waiting = { state: 'installed', postMessage() {} };
+  sw.getRegistration = async () => reg;
+  const stored = new Map();
+  let release, reloads = 0;
+  const env = { navigator: { serviceWorker: sw }, location: { reload() { reloads++; } },
+    sessionStorage: { getItem: (k) => stored.get(k), setItem: (k, v) => stored.set(k, v) } };
+  for (let boot = 0; boot < 2; boot++) {
+    const handle = watchForUpdates(env, { checkEveryMs: 0, setTimeout(f) { release = f; return 1; }, clearTimeout() {} });
+    await new Promise((resolve) => setTimeout(resolve, 0));
+    await handle.apply();
+    release();
+    assert.equal(reloads, 1);
+    handle.stop();
+  }
+});
+
 test('an update nobody asked for still only offers a reload (no surprise reload)', async () => {
   const sw = new EventTarget(); sw.controller = {};
   const reg = new EventTarget(); reg.waiting = null; sw.getRegistration = async () => reg;

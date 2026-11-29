@@ -65,6 +65,8 @@
   Cache-Control: no-cache
 /preview/*
   Cache-Control: no-cache
+/cookbook/*
+  Cache-Control: no-cache
 
 # Binary assets that rarely change: one week. If a file is replaced, give it a new name.
 # (fix #15: books, letter art, speak art and the game-art set shipped with no Cache-Control rule at all.)

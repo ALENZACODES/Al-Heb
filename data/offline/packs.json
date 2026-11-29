@@ -534,7 +534,7 @@
     ],
     [
      "src/shell/nav-model.js",
-     13041,
+     13226,
      1
     ],
     [
@@ -599,7 +599,7 @@
     ],
     [
      "src/shell/router.js",
-     50726,
+     50886,
      1
     ],
     [
@@ -610,6 +610,11 @@
     [
      "src/shell/ui.js",
      8168,
+     1
+    ],
+    [
+     "src/shell/writing-routes.js",
+     604,
      1
     ],
     [

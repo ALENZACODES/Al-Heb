@@ -591,3 +591,31 @@ main input[type="radio"], main input[type="checkbox"] { inline-size: 1.25rem; bl
 
 /* An older game's board, brought up on Start (src/games/board-into-view.js), stops below the page header. */
 .game-card:not(.arcade) .game-board { scroll-margin-top: 5.5rem; }
+
+/* Every screen size (28 Nov 2026 device audit: 280px folded cover, 320px small iPhone, phone landscape, 540px half of a dual
+   screen, 673px unfolded, tablets, 1920px desktop). On the narrowest screens a table scrolls inside itself and long words wrap,
+   so nothing is wider than the page. */
+@media (max-width: 380px) {
+  main table { display: block; max-inline-size: 100%; overflow-x: auto; }
+  main :is(p, li, label, a, td, th, dd, dt, h1, h2, h3, summary) { overflow-wrap: break-word; } /* break-word, not anywhere: a short label in a narrow column must not split letter by letter */
+  main select, main input, main textarea { max-inline-size: 100%; }
+  main .card { min-inline-size: 0; }
+  main :is(section, article, li, div, ul, ol) { min-inline-size: 0; }
+  main :is(.syn-card, .wb-book, .wb-page) { max-inline-size: 100%; overflow-x: auto; }
+  main :is(span.g, span.when) { white-space: normal; overflow-wrap: anywhere; }
+  main .alef-cal-list li { grid-template-columns: minmax(0, 1fr); }
+  main .alef-cal-list .when { white-space: normal; }
+  main .mrn-strip { gap: .1rem; } main .mrn-strip li { min-inline-size: 0; flex: 1 1 0; font-size: .8rem; }
+}
+/* A dual-screen or folding device opened flat with a hinge down the middle (it reports two side-by-side screen segments): the
+   page keeps to the first screen, so no line of text runs under the hinge. Other devices never match this. */
+@media (horizontal-viewport-segments: 2) {
+  main, #alef-companions { max-inline-size: env(viewport-segment-width 0 0, 100%); margin-inline: 0 auto; box-sizing: border-box; }
+}
+/* A phone on its side: the header and tab bar take less of the short screen. */
+@media (orientation: landscape) and (max-height: 480px) {
+  #alef-companions { display: none !important; }
+  .site-nav a, .site-nav .more-btn { flex-direction: row; gap: .4rem; min-block-size: 44px; padding-block: .1rem; }
+  .site-nav .nav-ico { inline-size: 1.7rem; block-size: 1.7rem; flex: 0 0 auto; }
+  .site-nav .nav-he { display: none; }
+}

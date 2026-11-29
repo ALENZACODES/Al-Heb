@@ -179,6 +179,15 @@ export function reviewCardsThisWeek(cards, vocab, now = Date.now()) {
 export function reviewedToday(cards, now = Date.now()) {
   const today = dayKey(now); return cardList(cards).filter((c) => reviewDays(c).includes(today)).length;
 }
+export function reviewGoal(cards, vocab, goal, now = Date.now(), fallback = 10) {
+  const ids = new Set(), today = dayKey(now);
+  for (const deck of [cards, vocab]) {
+    for (const [key, card] of Object.entries(deck || {})) {
+      if (reviewDays(card).includes(today)) ids.add(card.id || key);
+    }
+  }
+  return { cards: ids.size, target: Number.isInteger(goal?.target) && goal.target > 0 ? goal.target : fallback };
+}
 /** Words first graded in the 7 days ending today. exact: cards that carry their first-review time; atLeast adds cards graded
  * before that was kept whose only review so far falls in the week (a floor), so the line says "at least" only when it has to. */
 export function newWordsThisWeek(entries, now = Date.now()) {
@@ -340,13 +349,13 @@ export function read(store) {
   const g = (k) => { try { return store?.get?.(k) ?? null; } catch { return null; } };
   const prog = obj(g(KEYS.progress)), st = obj(g(KEYS.progressState));
   return { completed: obj(prog.completed), cards: g(KEYS.cards) || {}, vocab: g(KEYS.vocab) || {}, streak: g(KEYS.streak), retention: g(KEYS.retention) ?? carriedRetention(g),
-    dailyGoal: g(KEYS.dailyGoal), books: g(KEYS.books), rest: Array.isArray(st.rest) ? st.rest.filter((d) => typeof d === 'string') : [] };
+    reviewGoal: st.goal, dailyGoal: g(KEYS.dailyGoal), books: g(KEYS.books), rest: Array.isArray(st.rest) ? st.rest.filter((d) => typeof d === 'string') : [] };
 }
 /** Every per-learner count for `now`, from one read of the store. */
 export function readCounts(store, now = Date.now()) {
   const s = read(store);
   return {
-    xp: xpGoal(s.retention, now), minutes: minutesGoal(s.streak, s.dailyGoal, now), streak: streakNow(s.streak, now, s.rest),
+    cards: reviewGoal(s.cards, s.vocab, s.reviewGoal, now), xp: xpGoal(s.retention, now), minutes: minutesGoal(s.streak, s.dailyGoal, now), streak: streakNow(s.streak, now, s.rest),
     lessonsFinished: lessonsFinished(s.completed), lessonsToday: lessonsFinishedToday(s.completed, now),
     reviewsDue: reviewsDue(s.cards, now), wordsDue: wordsDue(s.vocab, now), reviewCardsThisWeek: reviewCardsThisWeek(s.cards, s.vocab, now), reviewedToday: reviewedToday(s.cards, now),
     gems: gemsOf(s.retention), hearts: heartsOf(s.retention, now), repair: repairOffer(s.retention, s.streak, now),

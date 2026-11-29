@@ -4,7 +4,7 @@ import { ROUTES } from './router.js';
 import { PREVIEW_HIDDEN, sectionOf } from './nav-model.js';
 import { tHe } from './i18n.js';
 import { calmOn, streakVisible } from './comfort.js';
-import { reviewsDue, streakText } from '../lib/counts.js';
+import { reviewsDue, streakText, readCounts, todayLine, KEYS } from '../lib/counts.js';
 import { buildToday, renderToday, daysAway, reviewedToday, previewTag, FIRSTDAY_PROGRESS_KEY, ONBOARDING_KEY, PLACEMENT_KEY, DAILY_GOAL_KEY, PRACTICE_KEYS } from '../home/today.js';
 
 async function tryImport(paths) {
@@ -16,7 +16,7 @@ export const QUICK = [['books', '#/books'], ['practical', '#/practical'], ['lett
 
 export function mount(root, ctx) {
   const { settings, store, t } = ctx;
-  let alive = true;
+  let alive = true, stopCounts;
   const todayHost = h('div', { id: 'home-today-host' }, h('section', { class: 'card today', 'aria-labelledby': 'h-today' }, h('h2', { id: 'h-today' }, t('home.today')), h('p', { class: 'muted' }, t('home.today.none'))));
 
   // Baby-step Home (docs/v0/SCOPE.md): a new learner sees the Today card, five destinations and a More button, nothing else.
@@ -77,9 +77,9 @@ export function mount(root, ctx) {
   (async () => {
     const [cur, act] = await Promise.all([tryImport(['../curriculum/lessons.js']), tryImport(['../curriculum/state.js'])]);
     if (!alive || !cur?.lessons?.length || !act?.loadState) return;
-    const st = await act.loadState(ctx);
+    let st = await act.loadState(ctx);
     const get = async (k) => { try { const v = await store.get(k); return v ?? null; } catch { return null; } };
-    const [firstday, onboarding, placement, dailyGoal, speak, typing, compare, vocabCards, sayItCards] = await Promise.all([get(FIRSTDAY_PROGRESS_KEY), get(ONBOARDING_KEY), get(PLACEMENT_KEY), get(DAILY_GOAL_KEY), get(PRACTICE_KEYS.speak), get(PRACTICE_KEYS.typing), get(PRACTICE_KEYS.compare), get('srs.vocab'), get('israel.cards')]);
+    let [firstday, onboarding, placement, dailyGoal, speak, typing, compare, vocabCards, sayItCards] = await Promise.all([get(FIRSTDAY_PROGRESS_KEY), get(ONBOARDING_KEY), get(PLACEMENT_KEY), get(DAILY_GOAL_KEY), get(PRACTICE_KEYS.speak), get(PRACTICE_KEYS.typing), get(PRACTICE_KEYS.compare), get('srs.vocab'), get('israel.cards')]);
     const otherDue = () => { const now = Date.now(), w = reviewsDue(vocabCards, now), s = reviewsDue(sayItCards, now), out = [];
       if (w && ctx.hasRoute?.('vocab')) out.push({ href: '#/vocab', text: `${w} dictionary ${w === 1 ? 'word' : 'words'}` });
       if (s && ctx.hasRoute?.('israel')) out.push({ href: '#/israel', text: `${s} Say it ${s === 1 ? 'item' : 'items'}` });
@@ -123,7 +123,30 @@ export function mount(root, ctx) {
       }
       todayHost.replaceChildren(renderToday(today, t, (m) => { goalNow = m; try { store.set(DAILY_GOAL_KEY, m); } catch { /* best effort */ } const wasOpen = todayHost.querySelector('#today-goal-box')?.open === true; draw(); const box = todayHost.querySelector('#today-goal-box'); if (box && wasOpen) box.open = true; /* the redraw makes a new, closed <details>; a hidden button cannot take focus */ const b = todayHost.querySelector(`[data-goal="${m}"]`); b?.focus?.(); goalStatus.textContent = `Daily goal: ${m} minutes.`; }, { calm: calmOn(ctx), showStreak: streakVisible(ctx), otherDue: otherDue() }));
     };
+    const totals = h('p', { class: 'small', id: 'home-today-totals' });
+    const totalsNow = () => {
+      const c = readCounts(store);
+      totals.textContent = todayLine(c);
+      totals.hidden = !(c.xp.xp || c.minutes.min || c.cards.cards || c.lessonsFinished);
+      if (totals.parentNode !== todayHost) todayHost.append(totals);
+    };
     draw();
+    totalsNow();
+    let revision = 0;
+    stopCounts = store.subscribe?.(async (key) => {
+      if (![...Object.values(KEYS), FIRSTDAY_PROGRESS_KEY, 'israel.cards'].includes(key)) return;
+      if (key === KEYS.retention) { totalsNow(); return; }
+      const version = ++revision;
+      const updated = await act.loadState(ctx);
+      if (!alive || version !== revision) return;
+      st = updated;
+      firstday = store.get(FIRSTDAY_PROGRESS_KEY);
+      vocabCards = store.get(KEYS.vocab);
+      sayItCards = store.get('israel.cards');
+      goalNow = store.get(DAILY_GOAL_KEY);
+      draw();
+      totalsNow();
+    });
     // backup reminder: only once there is real progress to lose, never claiming a backup happened by itself
     const completed = Object.keys(st.completed || {}).length;
     // reminderDue() is always false below FIRST_AT completed lessons, so the module is fetched only once there is some progress
@@ -135,5 +158,5 @@ export function mount(root, ctx) {
       }
     }
   })();
-  return () => { alive = false; };
+  return () => { alive = false; stopCounts?.(); };
 }

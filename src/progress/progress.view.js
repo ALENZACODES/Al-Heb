@@ -384,5 +384,14 @@ export async function mount(root, ctx) {
       confirmBox, bkStatus);
   }
   try { build(); } catch (e) { console.error('progress build failed', e); main.replaceChildren(h('p', { class: 'muted' }, 'Progress could not be shown right now. Your saved learning is not affected.')); }
-  return () => { alive = false; };
+  let pending = false;
+  const off = store.subscribe?.((key) => {
+    if (key === KEYS.retention || key === KEYS.streak || key === KEYS.dailyGoal) {
+      renderToday();
+    } else if (!pending && (Object.values(KEYS).includes(key) || Object.values(SERVICE_KEYS).includes(key) || key.startsWith('games.') || key === 'firstday.progress' || key === 'service.prefs')) {
+      pending = true;
+      queueMicrotask(() => { pending = false; if (alive) build(); });
+    }
+  });
+  return () => { alive = false; off?.(); };
 }

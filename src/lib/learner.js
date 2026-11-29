@@ -90,10 +90,6 @@ export function learnerRecord(store, now = Date.now(), opts = {}) {
   const s = read(store), c = readCounts(store, now), day = dayKey(now);
   const g = (k) => { try { return store?.get?.(k) ?? null; } catch { return null; } };
   const israel = obj(g(ISRAEL_CARDS_KEY));
-  const reviewed = new Set();
-  for (const [id, card] of [...Object.entries(obj(s.cards)), ...Object.entries(obj(s.vocab))]) if (card && card.lastReview && dayKey(toMs(card.lastReview)) === day) reviewed.add(id);
-  const goal = obj(obj(g(KEYS.progressState)).goal);
-  const target = Number.isInteger(goal.target) && goal.target > 0 ? goal.target : (opts.cardGoal || 10);
   const ret = obj(s.retention);
   const lessons = opts.lessons || null;
   return Object.freeze({
@@ -107,7 +103,7 @@ export function learnerRecord(store, now = Date.now(), opts = {}) {
       israel: lessons ? { done: lessonsDoneIn(s.completed, lessons, 'israel'), total: LESSONS.israel } : null,
       owed: owedToday(s.completed, obj(ret.xp).recentIds, now),
     },
-    reviews: { lessonDue: c.reviewsDue, wordsDue: c.wordsDue, israelDue: reviewsDue(israel, now), reviewedToday: reviewed.size, cardGoal: target },
+    reviews: { lessonDue: c.reviewsDue, wordsDue: c.wordsDue, israelDue: reviewsDue(israel, now), reviewedToday: c.cards.cards, cardGoal: s.reviewGoal?.target || opts.cardGoal || c.cards.target },
     games: opts.games ? (({ states, ledger, ...rest }) => rest)(gamesRecord(store, opts.games)) : null,
     gems: c.gems, hearts: c.hearts, books: c.booksFinished,
     xpTodayRaw: xpToday(s.retention, now),

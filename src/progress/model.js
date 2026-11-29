@@ -2,7 +2,7 @@
 // Aleph Progress: pure computations over a store snapshot. No DOM, no fetch, no clock (callers pass `now`).
 // Everything here is derived from data other lanes already write; nothing is estimated that was not measured.
 import { BASE_LETTER_IDS, FINAL_LETTER_IDS, MARK_IDS } from '../corpus/normalize.js';
-import { streakNow, lessonsFinishedToday } from '../lib/counts.js';
+import { reviewGoal, streakNow, lessonsFinishedToday } from '../lib/counts.js';
 import { timedReadGate } from '../timedread/gate.js';
 import { cleanState as cleanTimedReads, median, cleanWpm, accuracy as readAccuracy } from '../timedread/model.js';
 import { coverage as siddurCoverageOf, FOLLOW_IDS, ORDER_IDS } from '../service/model.js';
@@ -138,12 +138,8 @@ function bestRun(act, rest, s) {
  * @param {Snapshot} s @param {number|Date} now @param {{kind:string,target:number}} [dflt]
  */
 export function goalInfo(s, now, dflt = { kind: 'cards', target: 10 }) {
-  const today = dayKey(now);
-  const target = s.goal && Number.isInteger(s.goal.target) && s.goal.target > 0 ? s.goal.target : dflt.target;
-  const reviewed = new Set();
-  for (const [id, c] of [...Object.entries(s.cards), ...Object.entries(s.vocab)]) if (c && c.lastReview && dayKey(c.lastReview) === today) reviewed.add(id);
-  const lessonsToday = lessonsFinishedToday(s.completed, now); // src/lib/counts.js: the number the lesson quest on Home reads
-  const cards = reviewed.size;
+  const { target, cards } = reviewGoal(s.cards, s.vocab, s.goal, now, dflt.target);
+  const lessonsToday = lessonsFinishedToday(s.completed, now);
   return { kind: 'cards', target, cards, lessonsToday, met: cards >= target || lessonsToday > 0 };
 }
 

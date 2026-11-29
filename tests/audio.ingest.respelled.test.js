@@ -47,10 +47,10 @@ test('origins: respelled is a separate, honest source; labels say made from a re
   assert.equal(ORIGINS.respelled, RESPELLED_SOURCE); assert.equal(ORIGINS.outside, OUTSIDE_SOURCE); assert.notEqual(RESPELLED_SOURCE, OUTSIDE_SOURCE);
   for (const t of ['sephardi', 'ashkenazi']) {
     const l = fileLabel('synthetic-unreviewed', t, RESPELLED_SOURCE);
-    assert.equal(l, `${t[0].toUpperCase()}${t.slice(1)} voice`);
+    assert.equal(l, `${t[0].toUpperCase()}${t.slice(1)} pronunciation, computer voice`); // an outside voice service: the pronunciation is named, the voice is not claimed
     assert.ok(!/outside generator/.test(l)); assert.ok(isSyntheticStatus('synthetic-unreviewed'));
   }
-  assert.equal(fileLabel('synthetic-unreviewed', 'sephardi', OUTSIDE_SOURCE), 'Sephardi voice');
+  assert.equal(fileLabel('synthetic-unreviewed', 'sephardi', OUTSIDE_SOURCE), 'Sephardi pronunciation, computer voice');
 });
 
 test('an unknown --origin is refused', async () => {
@@ -83,7 +83,7 @@ test('end to end (mock tones): hand-off folder -> ingest dry run writes nothing 
       assert.equal(side.inputSha256, sha256Text(e.text));
       assert.equal(side.ingestedAt, '2026-01-01T00:00:00.000Z'); assert.equal(side.licence, 'licence not cleared');
       assert.match(side.inputFileSha256, /^[0-9a-f]{64}$/);
-      assert.equal(fileLabel(e.status, e.tradition, e.source), `${e.tradition[0].toUpperCase()}${e.tradition.slice(1)} voice`, 'learner caption names the voice style only (status and source stay in the manifest)');
+      assert.equal(fileLabel(e.status, e.tradition, e.source), `${e.tradition[0].toUpperCase()}${e.tradition.slice(1)} pronunciation, computer voice`, 'learner caption names the voice style only (status and source stay in the manifest)');
       assert.equal(Object.keys(e).pop(), 'synth');
     }
     assert.match(report(res), /outside-respelled/);

@@ -94,9 +94,13 @@ export async function mount(root, ctx) {
     const streakLine = st.count > 0
       ? `${plural(st.count, 'day', 'days')} in a row${st.restToday ? ' (resting today)' : st.activeToday ? ', including today' : ''}. Best so far: ${st.best}.`
       : st.restToday ? 'Resting today. Your streak is waiting for you.' : plain('progressNoStreak');
-    const goalLine = g.lessonsToday > 0 ? `Today's review goal is met: you finished ${plural(g.lessonsToday, 'new lesson', 'new lessons')} today (a lesson you repeat is not counted twice).`
-      : g.cards >= g.target ? `Today's review goal is met: ${plural(g.cards, 'card', 'cards')} reviewed.`
-      : `${g.cards} of ${g.target} cards today. Any amount counts.`;
+    // The number here is different cards, so it can be lower than a session's own count: a card that comes back in the same
+    // session is one card (review 5: a 13-card session beside "10" read as a stuck counter). The line says so, and it always
+    // shows the cards, also on a day a lesson met the goal.
+    const cardsSaid = `${plural(g.cards, 'different card', 'different cards')} reviewed today (a card that comes back in a session counts once)`;
+    const goalLine = g.lessonsToday > 0 ? `Today's review goal is met: you finished ${plural(g.lessonsToday, 'new lesson', 'new lessons')} today (a lesson you repeat is not counted twice). ${cardsSaid[0].toUpperCase()}${cardsSaid.slice(1)}.`
+      : g.cards >= g.target ? `Today's review goal is met: ${cardsSaid}.`
+      : `${g.cards} of ${g.target} different cards today (a card that comes back in a session counts once). Any amount counts.`;
     const sel = h('select', { id: 'pg-goal', onchange: (e) => { try { setGoalTarget(store, Number(e.target.value)); status.textContent = `Review goal set to ${e.target.value} cards.`; renderToday('pg-goal'); } catch { status.textContent = 'Could not save the goal.'; } } },
       ...[...new Set([...d.milestones.settings.goalChoices, g.target])].sort((a, b) => a - b).map((n) => h('option', { value: String(n), selected: n === g.target ? true : null }, `${n} cards a day`)));
     // The same two numbers as the header: the streak flame and today's study minutes against the daily goal chosen at setup.

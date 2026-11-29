@@ -39,5 +39,5 @@ test('owner decision A: Sephardi rows given the Israeli clip are only rows whose
     const meta = JSON.parse(fs.readFileSync(`${e.path}.meta.json`, 'utf8'));
     assert.ok(fs.readFileSync(e.path).equals(fs.readFileSync(meta.copyOf)), e.path);
   }
-  assert.equal(statusLabel('synthetic-unreviewed', 'sephardi', 'israeli-clip-same-reading'), 'Sephardi voice, the same reading as Israeli');
+  assert.equal(statusLabel('synthetic-unreviewed', 'sephardi', 'israeli-clip-same-reading'), 'Israeli voice; the Sephardi reading is the same here');
 });

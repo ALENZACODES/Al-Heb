@@ -351,6 +351,8 @@ async function show(match, ctxBase, { quiet = false } = {}) {
     heldFocusId = '';
     if (!quiet) { announceTitle(live, document.title); if (scrollKeeper) scrollKeeper.arrive(location.hash); else window.scrollTo(0, 0); lastHashShown = location.hash; }
     document.body.dataset.route = route?.name ?? 'notfound';
+    // a game page (any view under src/games): the playback bar and other overlays keep off the board
+    if (/\/games\//.test(route?.module || '')) document.body.dataset.gameRoute = '1'; else delete document.body.dataset.gameRoute;
     if (!quiet) shownPath = route ? path : '';
     try { updateCompanions(route?.name, { R: ctxBase?.images, voice: ctxBase?.settings?.get?.('voice') }); } catch (e) { console.warn('companions band failed', e); } // Ari and Noa on every screen; a band fault must not break the view
     try { syncGameMusic(route, settings); } catch (e) { console.warn('game music bar failed', e); }

@@ -68,3 +68,18 @@ test('Mini Crossword: crossings agree, and an across word runs leftwards from it
   assert.match(v, /style: `direction: ltr; grid-template-columns/, 'the grid is laid out left to right, so column minus one is one square to the left');
   assert.match(v, /e\.dir === 'down' \? \[e\.r \+ i, e\.c\] : \[e\.r, e\.c - i\]/);
 });
+
+test('the playback bar keeps off game pages, and a game page is marked as one', () => {
+  assert.match(src('src/audiolab/nowbar.js'), /if \(onGame\(\)\) \{ bar\.hidden = true; doc\.body\.classList\.remove\('alef-nowbar-on'\); return; \}/);
+  assert.match(src('src/app.js'), /if \(\/\\\/games\\\/\/\.test\(route\?\.module \|\| ''\)\) document\.body\.dataset\.gameRoute = '1'; else delete document\.body\.dataset\.gameRoute;/);
+});
+
+test('a clip made by the Israeli voice is never captioned as an Ashkenazi or Sephardi voice', async () => {
+  const { fileLabel, statusLabel } = await import('../src/shell/audio-labels.js');
+  for (const t of ['ashkenazi', 'sephardi']) for (const st of ['tts', 'synthetic-unreviewed', 'synthetic-reviewed']) {
+    const l = statusLabel(st, t, 'paid-cloud');
+    assert.match(l, /pronunciation, Israeli voice$/, `${st} ${t}: ${l}`); assert.doesNotMatch(l, /^(Ashkenazi|Sephardi) voice/);
+  }
+  assert.equal(fileLabel('synthetic-unreviewed', 'ashkenazi'), 'Ashkenazi pronunciation, Israeli voice');
+  assert.equal(fileLabel('tts', 'israeli'), 'Israeli voice');
+});

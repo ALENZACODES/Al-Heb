@@ -77,7 +77,7 @@ test("pass mark: about 70% right on the first try, rounded to the nearest questi
   assert.equal(P.passed(0, 3), false); assert.equal(P.passed(1, 3), false); assert.equal(P.passed(2, 3), true);
   assert.equal(P.passed(7, 10), true); assert.equal(P.passed(6, 10), false); assert.equal(P.passed(0, 0), false);
   assert.match(P.passRuleText(8), /at least 6 of 8 right on the first try \(75%\)/);
-  assert.match(P.passRuleText(8), /not marked done/); assert.match(P.passRuleText(8), /review cards are still updated/);
+  assert.match(P.passRuleText(8), /You earn lesson XP when you pass/); assert.match(P.passRuleText(8), /Your review cards still update/);
   assert.equal(S.passMark, P.passMark, "the lesson loop re-exports the same rule");
 });
 

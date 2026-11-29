@@ -49,8 +49,8 @@ async function start(root) { await byId_(root, "alef-int-start").click(); await 
 async function next(root) {
   const before = section(root)?.attrs["data-ex"] + "|" + byId_(root, "alef-int-ex")?.text;
   await byId_(root, "alef-int-next").click();
-  await waitFor(() => /Lesson finished|Not passed yet/.test(root.text) || (section(root) && section(root).attrs["data-ex"] + "|" + byId_(root, "alef-int-ex")?.text !== before));
-  await waitFor(() => !/Lesson finished|Not passed yet/.test(root.text) || /marked as known|right on the first try/.test(root.text) && /review card|No review cards|scheduled for your next review|No cards needed scheduling/.test(root.text));
+  await waitFor(() => /Lesson finished|Practice these words and try again/.test(root.text) || (section(root) && section(root).attrs["data-ex"] + "|" + byId_(root, "alef-int-ex")?.text !== before));
+  await waitFor(() => !/Lesson finished|Practice these words and try again/.test(root.text) || /marked as known|right on the first try/.test(root.text) && /review card|No review cards|scheduled for your next review|No cards needed scheduling/.test(root.text));
 }
 
 /** Answer the exercise currently shown. `right` false picks a wrong answer where there is one. */
@@ -192,12 +192,12 @@ test("learn.css pins the action bar: sticky, 44px buttons, above the tab bar, sa
 test("a whole lesson answered wrong (C-01): word cards lapse in the SRS, results are kept, but the lesson is NOT completed; fade links to the fade screen", async () => {
   const lesson = FIRST_OF.produce.lesson, l = byId[lesson];
   const store = memStore(); const { root } = await mountLessonAt(store, lesson); await start(root);
-  for (let guard = 0; !/Lesson finished|Not passed yet/.test(root.text) && guard < 200; guard++) {
+  for (let guard = 0; !/Lesson finished|Practice these words and try again/.test(root.text) && guard < 200; guard++) {
     const ex = shownEx(root, l);
     if (ex.type === "fade") assert.ok(section(root).find((n) => n.tag === "a" && n.attrs.href === `#/learn?fade=${encodeURIComponent(ex.line)}`).length);
     await answer(root, ex, false);
   }
-  assert.match(root.text, /Not passed yet — try again/);
+  assert.match(root.text, /Practice these words and try again/);
   assert.doesNotMatch(root.text, /Lesson finished/);
   assert.match(root.text, new RegExp(`0 of ${l.exercises.length} right on the first try`));
   assert.match(root.text, /The pass mark is \d+ of \d+ right on the first try/);

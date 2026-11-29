@@ -93,7 +93,7 @@ test('real manifest: the priestly blessing line and the shalom lesson words play
     assert.equal(line.fileTradition, undefined);
     assert.equal(describeResult(line).text, `Sound: ${name} pronunciation, Israeli voice · ${name} reading shown · Woman (Noa)`);
     assert.doesNotMatch(describeResult(line).text, /Recorded by a human|reading shown in English letters/);
-    assert.match(playbackLine({ type: 'playing', rate: 1, ...line }).text, new RegExp(`${name} reading shown · Woman \\(Noa\\)\\. Normal speed\\.`));
+    assert.match(playbackLine({ type: 'playing', rate: 1, ...line }).text, new RegExp(`${name} pronunciation, Israeli voice · Woman \\(Noa\\)\\. Normal speed\\.`));
     for (const id of ['r03-w1', 'r04-w2', 'r04-w3']) {
       const w = player('m', setting).status('word', id);
       assert.equal(w.source, 'file', id);

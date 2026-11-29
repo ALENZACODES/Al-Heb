@@ -18238,46 +18238,6 @@
       "at": "2026-11-27T01:06:22.577Z",
       "note": "Owner-requested review: checked by eye against its prompt; no visible text; any OCR text flag was a false positive"
     },
-    "STR_haggle_02": {
-      "status": "rejected",
-      "at": "2026-11-27T01:06:22.923Z",
-      "note": "Sellers and shoppers in robes and head-wraps of antiquity; the story set (STR_haggle_01, 03, 07, 09) is a modern Israeli market with Ari and Noa. Redo in the same modern market and dress."
-    },
-    "STR_haggle_05": {
-      "status": "rejected",
-      "at": "2026-11-27T01:06:22.923Z",
-      "note": "Sellers and shoppers in robes and head-wraps of antiquity; the story set (STR_haggle_01, 03, 07, 09) is a modern Israeli market with Ari and Noa. Redo in the same modern market and dress."
-    },
-    "STR_haggle_06": {
-      "status": "rejected",
-      "at": "2026-11-27T01:06:22.923Z",
-      "note": "Sellers and shoppers in robes and head-wraps of antiquity; the story set (STR_haggle_01, 03, 07, 09) is a modern Israeli market with Ari and Noa. Redo in the same modern market and dress."
-    },
-    "STR_haggle_08": {
-      "status": "rejected",
-      "at": "2026-11-27T01:06:22.923Z",
-      "note": "Sellers and shoppers in robes and head-wraps of antiquity; the story set (STR_haggle_01, 03, 07, 09) is a modern Israeli market with Ari and Noa. Redo in the same modern market and dress."
-    },
-    "STR_haggle_10": {
-      "status": "rejected",
-      "at": "2026-11-27T01:06:22.923Z",
-      "note": "Sellers and shoppers in robes and head-wraps of antiquity; the story set (STR_haggle_01, 03, 07, 09) is a modern Israeli market with Ari and Noa. Redo in the same modern market and dress."
-    },
-    "J-0902": {
-      "status": "rejected",
-      "at": "2026-11-27T01:06:23.252Z",
-      "note": "The word is טָעַן (to load); a boy uploading a file on a laptop reads as 'upload'. Redo: a figure loading boxes or sacks onto a cart or truck."
-    },
-    "J-0943": {
-      "status": "rejected",
-      "at": "2026-11-27T01:06:23.568Z",
-      "note": "Off-style: flat sky-blue and grass-green fills without the outlines and cream background of the set. Redo 'far' in the house style, e.g. a figure on a path with a tiny house on the distant horizon."
-    },
-    "TRD_congregations_06": {
-      "status": "rejected",
-      "at": "2026-11-27T01:06:23.907Z",
-      "note": "A framed portrait of a recognisable real rabbi hangs on the wall; the brief allows no real people. Redo with the wall portrait removed or replaced by a window or bookcase."
-    },
     "J-0898": {
       "status": "approved",
       "at": "2026-11-27T02:19:18.172Z",
@@ -19438,6 +19398,54 @@
       "status": "approved",
       "at": "2026-11-28T21:03:27.968Z",
       "note": "Block L, looked at one by one on 28 Nov 2026: no writing, nothing cut off, subject matches the brief. Where the text scanner flagged a picture it had misread brush texture."
+    },
+    "J-0902": {
+      "status": "approved",
+      "at": "2026-11-29T05:56:08.367Z",
+      "note": "Redo of 29 Nov 2026, looked at by eye: the fault named in the earlier note is gone and there is no writing. The text check's hits on WL_070_city and STR_haggle_02 are rows of windows and a line, not letters."
+    },
+    "J-0943": {
+      "status": "approved",
+      "at": "2026-11-29T05:56:08.367Z",
+      "note": "Redo of 29 Nov 2026, looked at by eye: the fault named in the earlier note is gone and there is no writing. The text check's hits on WL_070_city and STR_haggle_02 are rows of windows and a line, not letters."
+    },
+    "STR_haggle_02": {
+      "status": "approved",
+      "at": "2026-11-29T05:56:08.367Z",
+      "note": "Redo of 29 Nov 2026, looked at by eye: the fault named in the earlier note is gone and there is no writing. The text check's hits on WL_070_city and STR_haggle_02 are rows of windows and a line, not letters."
+    },
+    "STR_haggle_05": {
+      "status": "approved",
+      "at": "2026-11-29T05:56:08.367Z",
+      "note": "Redo of 29 Nov 2026, looked at by eye: the fault named in the earlier note is gone and there is no writing. The text check's hits on WL_070_city and STR_haggle_02 are rows of windows and a line, not letters."
+    },
+    "STR_haggle_06": {
+      "status": "approved",
+      "at": "2026-11-29T05:56:08.367Z",
+      "note": "Redo of 29 Nov 2026, looked at by eye: the fault named in the earlier note is gone and there is no writing. The text check's hits on WL_070_city and STR_haggle_02 are rows of windows and a line, not letters."
+    },
+    "STR_haggle_08": {
+      "status": "approved",
+      "at": "2026-11-29T05:56:08.367Z",
+      "note": "Redo of 29 Nov 2026, looked at by eye: the fault named in the earlier note is gone and there is no writing. The text check's hits on WL_070_city and STR_haggle_02 are rows of windows and a line, not letters."
+    },
+    "STR_haggle_10": {
+      "status": "approved",
+      "at": "2026-11-29T05:56:08.367Z",
+      "note": "Redo of 29 Nov 2026, looked at by eye: the fault named in the earlier note is gone and there is no writing. The text check's hits on WL_070_city and STR_haggle_02 are rows of windows and a line, not letters."
+    },
+    "TRD_congregations_06": {
+      "status": "approved",
+      "at": "2026-11-29T05:56:08.367Z",
+      "note": "Redo of 29 Nov 2026, looked at by eye: the fault named in the earlier note is gone and there is no writing. The text check's hits on WL_070_city and STR_haggle_02 are rows of windows and a line, not letters."
+    },
+    "WL_070_city": {
+      "status": "approved",
+      "at": "2026-11-29T05:56:08.367Z",
+      "note": "Redo of 29 Nov 2026, looked at by eye: the fault named in the earlier note is gone and there is no writing. The text check's hits on WL_070_city and STR_haggle_02 are rows of windows and a line, not letters.",
+      "forcedDespite": [
+        "contains_text"
+      ]
     }
   }
 }

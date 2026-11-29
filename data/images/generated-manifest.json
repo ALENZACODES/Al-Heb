@@ -2,7 +2,7 @@
   "version": 1,
   "note": "APPROVED generated images only (see docs/images/RIGHTS.md). Files live in assets/img/gen/. Built by tools/images/ingest.mjs; do not edit by hand.",
   "dir": "gen",
-  "count": 3560,
+  "count": 3569,
   "images": {
     "AWD_badge_01": {
       "w": 1024,
@@ -28942,6 +28942,24 @@
         }
       ]
     },
+    "J-0902": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "J-0902.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "J-0902.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
     "J-0903": {
       "w": 1024,
       "h": 1024,
@@ -29657,6 +29675,24 @@
         {
           "edge": 1024,
           "file": "J-0942.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "J-0943": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "J-0943.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "J-0943.1024.webp",
           "w": 1024,
           "h": 1024
         }
@@ -49480,6 +49516,24 @@
         }
       ]
     },
+    "STR_haggle_02": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "STR_haggle_02.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "STR_haggle_02.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
     "STR_haggle_03": {
       "w": 1536,
       "h": 1024,
@@ -49516,6 +49570,42 @@
         }
       ]
     },
+    "STR_haggle_05": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "STR_haggle_05.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "STR_haggle_05.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
+    "STR_haggle_06": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "STR_haggle_06.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "STR_haggle_06.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
     "STR_haggle_07": {
       "w": 1536,
       "h": 1024,
@@ -49534,6 +49624,24 @@
         }
       ]
     },
+    "STR_haggle_08": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "STR_haggle_08.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "STR_haggle_08.1600.webp",
+          "w": 1600,
+          "h": 914
+        }
+      ]
+    },
     "STR_haggle_09": {
       "w": 1536,
       "h": 1024,
@@ -49549,6 +49657,24 @@
           "file": "STR_haggle_09.1536.webp",
           "w": 1536,
           "h": 1024
+        }
+      ]
+    },
+    "STR_haggle_10": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "STR_haggle_10.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "STR_haggle_10.1600.webp",
+          "w": 1600,
+          "h": 914
         }
       ]
     },
@@ -53113,6 +53239,24 @@
           "file": "TRD_congregations_05.1536.webp",
           "w": 1536,
           "h": 1024
+        }
+      ]
+    },
+    "TRD_congregations_06": {
+      "w": 1792,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "TRD_congregations_06.800.webp",
+          "w": 800,
+          "h": 457
+        },
+        {
+          "edge": 1600,
+          "file": "TRD_congregations_06.1600.webp",
+          "w": 1600,
+          "h": 914
         }
       ]
     },
@@ -59669,6 +59813,24 @@
         {
           "edge": 1024,
           "file": "WL_069_love.1024.webp",
+          "w": 1024,
+          "h": 1024
+        }
+      ]
+    },
+    "WL_070_city": {
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        {
+          "edge": 800,
+          "file": "WL_070_city.800.webp",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "edge": 1024,
+          "file": "WL_070_city.1024.webp",
           "w": 1024,
           "h": 1024
         }

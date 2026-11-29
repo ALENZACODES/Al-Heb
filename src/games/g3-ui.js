@@ -114,7 +114,7 @@ export function g3Style() {
 .g3-word.is-good::after,.arc-choice.is-good::after{content:" ✓"}
 .g3-word.is-bad::after,.arc-choice.is-bad::after{content:" ✗"}
 .g3-word.is-picked{outline:3px solid currentColor;outline-offset:2px}
-.g3-gap{font:inherit;font-size:.9rem;min-inline-size:1.8rem;min-block-size:2rem;border:1px dashed currentColor;border-radius:.5rem;background:none;color:inherit;opacity:.75;cursor:pointer}
+.g3-gap{font:inherit;font-size:.9rem;min-inline-size:2.5rem;min-block-size:2.75rem;border:1px dashed currentColor;border-radius:.5rem;background:none;color:inherit;opacity:.75;cursor:pointer}
 .g3-gap:focus-visible,.g3-word:focus-visible,.g3-cell:focus-visible{outline:3px solid currentColor;outline-offset:2px;opacity:1}
 .g3-pairs{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin:.5rem 0}
 .g3-col{display:grid;gap:.35rem;align-content:start}

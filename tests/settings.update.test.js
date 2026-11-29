@@ -36,6 +36,29 @@ test('a waiting worker shows the banner but never reloads or activates by itself
   rm(); h.stop();
 });
 
+test('the banner follows an installing worker even when updatefound has already fired', async () => {
+  const f = fakeSW();
+  const installing = Object.assign(new EventTarget(), { state: 'installing', postMessage: f.waiting.postMessage });
+  f.reg.installing = installing;
+  const h = watchForUpdates(f.g, { checkEveryMs: 0, setTimeout: () => 1, clearTimeout() {} });
+  const d = fakeDoc();
+  const remove = mountUpdateBanner(h, { document: d.doc, isBusy: () => false });
+  await tick();
+  assert.equal(d.bar().hidden, true);
+
+  f.reg.installing = null;
+  f.reg.waiting = installing;
+  installing.state = 'installed';
+  installing.dispatchEvent(new Event('statechange'));
+  assert.equal(h.state(), 'waiting');
+  assert.equal(d.bar().hidden, false);
+  assert.deepEqual(f.posted, []);
+  await h.apply();
+  assert.deepEqual(f.posted, [{ type: 'SKIP_WAITING' }]);
+  remove();
+  h.stop();
+});
+
 test('Reload now during an exercise waits; it reloads only after the exercise ends (route change), never in the middle', async () => {
   const f = fakeSW(); f.reg.waiting = f.waiting;
   const h = watchForUpdates(f.g, { checkEveryMs: 0 }); await tick();

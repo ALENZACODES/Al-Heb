@@ -58,13 +58,24 @@ export function watchForUpdates(g = globalThis, opt = {}) {
         setT(() => { if (state === "waiting" && waiting === bootWorker) doApply(); }, opt.bootApplyDelayMs ?? 900);
       }
     }
-    r.addEventListener?.("updatefound", () => {
-      const w = r.installing; if (!w) return;
-      w.addEventListener?.("statechange", () => {
-        if (w.state === "installed" && swc.controller) { waiting = w; set("waiting"); if (requested) { try { w.postMessage(SKIP_WAITING_MESSAGE); } catch { /* registration will be rechecked */ } } }
-        else if (w.state === "activated" && hadController && state !== "waiting") set("activated");
-      });
-    });
+    let observedWorker = null;
+    const observeInstalling = () => {
+      const w = r.installing;
+      if (!w || w === observedWorker) return;
+      observedWorker = w;
+      const stateChanged = () => {
+        if (w !== observedWorker) return;
+        if (w.state === "installed" && swc.controller) {
+          waiting = w;
+          set("waiting");
+          if (requested) { try { w.postMessage(SKIP_WAITING_MESSAGE); } catch { /* registration will be rechecked */ } }
+        } else if (w.state === "activated" && hadController && state !== "waiting") set("activated");
+      };
+      w.addEventListener?.("statechange", stateChanged);
+      stateChanged();
+    };
+    r.addEventListener?.("updatefound", observeInstalling);
+    observeInstalling(); // The banner can attach after updatefound while the worker is still installing.
   };
   const onControllerChange = () => {
     // `requested` outlives the stall timer: the old worker can hold the hand-over while it finishes background work (a clip still

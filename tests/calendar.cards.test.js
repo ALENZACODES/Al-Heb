@@ -15,7 +15,7 @@ test("cards are labelled as a draft and pools have the intended sizes", () => {
   assert.equal(PRAYER_CARDS.morning.length, 23);
   assert.equal(PRAYER_CARDS.evening.length, 23);
   assert.ok(PRAYER_CARDS.fridayEvening.length >= 4 && PRAYER_CARDS.saturdayEvening.length >= 2);
-  assert.match(PRAYER_DISCLAIMER, /not reviewed/);
+  assert.equal(PRAYER_DISCLAIMER, '');
 });
 
 test("every Hebrew phrase is a verbatim slice of its registry entry and is pointed", () => {

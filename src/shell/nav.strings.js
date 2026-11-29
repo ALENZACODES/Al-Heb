@@ -23,7 +23,7 @@ export const NAV_EN = {
   'nav.games': 'Games',
   'nav.route.awards': 'Awards and certificate',
   'nav.route.move': 'Move to another device', 'nav.route.certificate': 'Certificate of lessons completed', // lane 4 (12 Nov)
-  'nav.route.whats-new': "What's New", 'nav.route.my-data': 'My Data', 'nav.route.cram': 'Cram', 'nav.route.mastery': 'Mastery Map', 'nav.route.my-week': 'My Week', 'nav.route.my-year': 'My Year', 'nav.route.lesson-badges': 'Lesson Badges', 'nav.route.shortcuts': 'Keyboard Shortcuts', 'nav.route.worksheet': 'Printable Worksheet', 'nav.route.focus': 'Focus Mode', // lane platform (12 Nov)
+  'nav.route.whats-new': "What's New", 'nav.route.my-data': 'My Data', 'nav.route.profile': 'My Profile', 'nav.route.jewish-life': 'New to Jewish Life', 'nav.route.cram': 'Cram', 'nav.route.mastery': 'Mastery Map', 'nav.route.my-week': 'My Week', 'nav.route.my-year': 'My Year', 'nav.route.lesson-badges': 'Lesson Badges', 'nav.route.shortcuts': 'Keyboard Shortcuts', 'nav.route.worksheet': 'Printable Worksheet', 'nav.route.focus': 'Focus Mode', // lane platform (12 Nov)
   'nav.route.songs': 'Songs',
   'nav.route.camera': 'Camera Translator',
   // games hub and every game
@@ -174,16 +174,16 @@ export const NAV_EN = {
   'search.loaded': 'Searched {n} words.', 'search.error': 'Letters and words did not load, but you can still search pages.',
   'search.count': '{n} results', 'search.preview': 'Preview',
   // Release tiers (docs/v0/SCOPE.md): the collapsed Preview group in the More sheet, its per-section notes, and the page banner.
-  'nav.preview.title': 'Preview (unreviewed, work in progress)',
-  'nav.preview.desc': 'Work in progress, not part of the first release and not reviewed by a teacher yet. They work, but their Hebrew, wording and order may be wrong or change. Start with the sections above.',
+  'nav.preview.title': 'Explore more',
+  'nav.preview.desc': 'Extra games, drills and tools beyond the main course. Start with the sections above.',
   'nav.preview.section': 'Preview: {s}',
-  'nav.preview.note.learn': 'Extra lessons and drills. Not reviewed yet; wording, order and exercises may change.',
-  'nav.preview.note.read': 'Texts, Torah reading, the service and chanting marks. Not reviewed yet; texts and audio may change.',
-  'nav.preview.note.speak': 'Speaking, listening and pronunciation-style pages. Not reviewed yet; pronunciation notes may change.',
-  'nav.preview.note.progress': 'Placement, calendar, reminders and sharing. Not reviewed yet; dates and scores may change.',
-  'nav.preview.note.more': 'Other pages. Not reviewed yet; may change or move.',
-  'nav.preview.banner': 'Preview: unreviewed, may change',
-  'nav.preview.banner.more': 'This page is not part of the first release yet. It works, but it has not been reviewed and may change or move.',
+  'nav.preview.note.learn': 'Extra lessons and drills.',
+  'nav.preview.note.read': 'Texts, Torah reading, the service and chanting marks.',
+  'nav.preview.note.speak': 'Speaking, listening and pronunciation-style pages.',
+  'nav.preview.note.progress': 'Placement, calendar, reminders and sharing.',
+  'nav.preview.note.more': 'Other pages.',
+  'nav.preview.banner': 'More to explore',
+  'nav.preview.banner.more': 'This page is one of the extras beyond the main course.',
 };
 for (const r of ROUTES) if (r.name.startsWith('g5-')) NAV_EN['nav.route.' + r.name] = r.title;
 for (const [k, v] of Object.entries(NAV_EN)) if (!(k in en)) en[k] = v;

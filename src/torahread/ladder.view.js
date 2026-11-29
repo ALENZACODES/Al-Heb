@@ -113,7 +113,7 @@ export function renderLadder(host, env) {
         if (item.englishLines[li]) ans.append(el('p', { class: 'trd-en' }, uiEnglish(ctx, item.englishLines[li])));
       }
       if (item.lines.some((l) => hasDivineName(l))) ans.append(el('p', { class: 'trd-muted' }, 'Read aloud: Adonai ', heEl('span', spokenForm('יְהוָה')), ' wherever the four-letter name appears.'));
-      ans.append(el('p', { class: 'trd-muted' }, 'Pronunciation follows your chosen congregation setting; it is a program-made aid, not reviewed by a teacher.'));
+      ans.append(el('p', { class: 'trd-muted' }, 'Pronunciation follows your chosen congregation setting.'));
       const rate = el('div', { class: 'trd-row', role: 'group', 'aria-label': `How did it go? Step ${level.label}` });
       for (const r of RATINGS) {
         rate.append(el('button', { type: 'button', class: 'trd-rate', 'aria-pressed': progressOf(item.key)[st.levelId] === r ? 'true' : 'false', onclick: () => {

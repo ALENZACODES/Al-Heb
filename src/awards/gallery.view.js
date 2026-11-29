@@ -418,7 +418,7 @@ export async function mount(root, ctx) {
       h('p', { id: 'award-cert-real' }, h('a', { class: 'btn', href: '#/certificate' }, 'Your certificate: lessons and belts completed'), ' ', h('span', { class: 'muted' }, 'Print it, or copy a link anyone can open to check it.')),
       h('details', { id: 'award-cert-sample' }, h('summary', {}, 'The certificate design we are working on (a sample, not issued)'),
       // lane 4 (12 Nov): the record of passed lessons is its own page, with its own limits stated there
-      h('p', { id: 'award-lesson-record' }, 'This sample is a design only. For a printable list of the lessons you passed, with each first-try score and date, see ', h('a', { href: '#/certificate' }, 'Certificate of Lessons Completed'), '. It is self-issued from your own records, not reviewed.'),
+      h('p', { id: 'award-lesson-record' }, 'This sample is a design only. For a printable list of the lessons you passed, with each first-try score and date, see ', h('a', { href: '#/certificate' }, 'Certificate of Lessons Completed'), '. It is made from your own records on this device.'),
       h('p', {}, 'Type your name to see your certificate.'),
       h('p', { id: 'award-art-count' }, 'Approved artwork: 0. No final artwork is accepted.'),
       h('p', {}, MAIL_OFFER.text),

@@ -31,8 +31,8 @@ export const TYPE_LABEL = {
   dialogue: "Dialogue", fade: "Fade-out recall", spot: "Spot the word", register: "Name the register",
 };
 const RATINGS = [[1, "Again"], [2, "Hard"], [3, "Good"], [4, "Easy"]];
-export const REVIEW_FLAG = "Needs native review: the Hebrew, glosses and pronunciation lines have not been checked by a native speaker.";
-export const DRAFT_TEXT = "Draft. This lesson has not been reviewed by a native Hebrew speaker or tested with learners. Pronunciation lines are machine transliteration, not a recording.";
+export const REVIEW_FLAG = '';
+export const DRAFT_TEXT = '';
 
 export const listIntermediate = () => lessons.filter((l) => A.isIntermediateId(l.id));
 const emptyStore = () => ({ lessons: {} });

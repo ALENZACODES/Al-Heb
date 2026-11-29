@@ -260,7 +260,7 @@ export function mount(root, ctx) {
         rulesList,
         el('details', {}, el('summary', {}, 'What this drill does not cover'), el('p', {}, 'These rules are not built into the app yet, so no question depends on them. Some words they affect may still be asked, with the answer the rules above give:'),
           el('ul', {}, ...SHVA_NOT_COVERED.map((r) => el('li', {}, `${r.id}. ${r.text}`)))),
-        el('p', { class: 'muted' }, 'These are the careful-reading rules used for prayer. Everyday Israeli speech often drops a said sh\'va. No teacher has checked every word.'),
+        el('p', { class: 'muted' }, 'These are the careful-reading rules used for prayer. Everyday Israeli speech often drops a said sh\'va.'),
         d ? el('p', {}, `Your sets so far: ${d.sets}. Best: ${d.best} of ${SET_SIZE}.`) : null,
         items.length ? btn(`Start a set of ${Math.min(SET_SIZE, items.length)}`, start, { id: 'rl-start' }) : el('p', { role: 'alert' }, 'No words are available for this drill.'));
     }

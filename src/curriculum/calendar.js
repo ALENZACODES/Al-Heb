@@ -31,6 +31,10 @@ export function fromRD(rd) {
 }
 // Date.UTC maps years 0..99 to 1900+; we only support years >= 1000 so that's fine.
 export const isoDate = ({ y, m, d }) => `${String(y).padStart(4, "0")}-${String(m).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
+/** A date as a learner reads it, "Saturday, December 5, 2026", from a {y,m,d} date or an ISO string. isoDate stays the form for keys and links. */
+export const longDate = (v) => { const g = typeof v === "string" ? { y: +v.slice(0, 4), m: +v.slice(5, 7), d: +v.slice(8, 10) } : v; return new Date(Date.UTC(g.y, g.m - 1, g.d)).toLocaleDateString("en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric", timeZone: "UTC" }); };
+/** The same without the weekday or year, "December 5", for lists where both are plain from the context. */
+export const shortDate = (v) => { const g = typeof v === "string" ? { y: +v.slice(0, 4), m: +v.slice(5, 7), d: +v.slice(8, 10) } : v; return new Date(Date.UTC(g.y, g.m - 1, g.d)).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" }); };
 export const parseISO = (s) => { const [y, m, d] = s.split("-").map(Number); return { y, m, d }; };
 export const weekday = (g) => (toRD(g) % 7 + 7) % 7; // 0 = Sunday ... 6 = Saturday (RD 1 is Monday)
 export function addDays(g, n) { return fromRD(toRD(g) + n); }

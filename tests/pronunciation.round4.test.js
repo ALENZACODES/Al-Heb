@@ -134,7 +134,7 @@ for (const [name, mount] of Object.entries(VIEWS)) {
     const root = newRoot(); const { ctx } = makeCtx();
     const un = mount(root, ctx); await loaded(root);
     const txt = root.textContent;
-    assert.match(txt, /Draft, unreviewed/); assert.match(txt, /no audio yet/i); assert.doesNotMatch(txt, /null|undefined/);
+    assert.doesNotMatch(txt, /unreviewed/); assert.match(txt, /no audio yet/i); assert.doesNotMatch(txt, /null|undefined/);
     const heSpans = all(root, (e) => e.getAttribute('lang') === 'he');
     assert.ok(heSpans.length > 0);
     for (const s of heSpans) assert.equal(s.getAttribute('dir'), 'rtl');

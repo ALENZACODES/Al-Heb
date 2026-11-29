@@ -9,7 +9,7 @@ import { sourcesLine } from '../shell/sources.js';
 import { loadReadingSet, loadSchedule } from './loader.js';
 import { STORE_KEY, STAGES, normalizeState, display, recordRead, setStage, setAuto, pickSession, summary, DEFAULT_SCHEDULE, lessonReached, filterByLesson, soundChoices, gradeSound } from './model.js';
 
-export const DRAFT_NOTE = 'Draft and unreviewed: no Hebrew teacher has checked this practice. You decide whether you read each word; the app does not grade your reading.';
+export const DRAFT_NOTE = 'You decide whether you read each word; the app does not grade your reading.';
 export const REASON_TEXT = { full: 'Vowel marks shown: stage 1 shows every mark.', new: 'Vowel marks shown: this word is still new to you.', ambiguous: 'Vowel marks shown: another common word is spelled the same without them.', checked: 'Vowel marks shown so you can check your reading.', faded: 'No vowel marks on this word. Tap "Show the vowel marks" if you need them.' };
 export const STAGE_TEXT = { 1: 'Stage 1: all vowel marks', 2: 'Stage 2: vowel marks on new and look-alike words', 3: 'Stage 3: no vowel marks, tap to reveal' };
 

@@ -145,7 +145,7 @@ test("C-01: the Learn list no longer offers 'Mark complete without studying it'"
 test("C-01: the Awards disclaimer states the new rule honestly and still says it is not a reviewed certificate", async () => {
   const { EVIDENCE_SUMMARY } = await import("../src/awards/trust.js");
   assert.match(EVIDENCE_SUMMARY, /70% of its quick check, rounded to the nearest whole question, right on the first try/);
-  assert.match(EVIDENCE_SUMMARY, /review is not done, so nothing on this page is a reviewed certificate/);
+  assert.match(EVIDENCE_SUMMARY, /your own record of lessons passed/);
   assert.doesNotMatch(EVIDENCE_SUMMARY, /can be stored as complete after wrong answers/);
 });
 

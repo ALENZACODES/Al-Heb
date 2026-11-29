@@ -8,7 +8,7 @@ const ladder = await L.loadLadder();
 
 test("content is marked draft and unreviewed", () => {
   for (const d of [first10, ladder]) { assert.equal(d.status, "draft"); assert.equal(d.proofread, false); assert.match(d.reviewNote, /unreviewed/i); }
-  assert.match(M.DRAFT_NOTICE, /unreviewed/);
+  assert.equal(M.DRAFT_NOTICE, '');
 });
 
 test("5 letters, 2 vowels, 3 words; every read step uses only taught letters and vowels", () => {

@@ -33,7 +33,7 @@ function setup(A) {
   const bank = A.h('button', { type: 'button', class: 'btn' }, 'Bank');
   const after = A.h('p', { class: 'muted', 'aria-live': 'polite' });
   A.board.replaceChildren(host(A, 'ari', 'Keep the chain going, but bank it in time.'), prompt, big, area, chainEl, A.h('div', { class: 'g2-row' }, bank), after,
-    draftNote(A, 'Words come from the app\'s word lists. A native reader has not checked them yet.'));
+    draftNote(A, 'Words come from the app\'s word lists.'));
   numberKeys(A, () => area.querySelector('.arc-choices'));
   start(A, (D, T) => {
     A.setLives(LIVES);

@@ -37,7 +37,7 @@ const tabBtn = (root, label) => buttons(root).find((b) => b.textContent === labe
 test('mount: title, draft notice, five tab buttons with one pressed; unmount empties root', async () => {
   const { root, un } = await open();
   assert.match(text(root), /Traditions/);
-  assert.match(text(root), /Draft, unreviewed/);
+  assert.doesNotMatch(text(root), /unreviewed/);
   const tabs = TABS.map((t) => tabBtn(root, t.label));
   assert.ok(tabs.every(Boolean));
   assert.equal(tabs.filter((b) => b.getAttribute('aria-pressed') === 'true').length, 1);

@@ -327,7 +327,7 @@ test('Torah home screen: five books, 54 portions, week card, study entries, labe
   assert.ok(root.textContent.includes('Read in Israeli Hebrew.'));
   assert.match(root.textContent, /JPS 1917/);
   assert.match(root.textContent, /read, not chanted/);
-  assert.match(root.textContent, /Draft, not checked by a rabbi or Hebrew teacher/);
+  assert.doesNotMatch(root.textContent, /not checked by a rabbi/);
   assert.ok(sel(root, '[data-continue="1"]'), 'a Continue card is offered');
 });
 

@@ -37,7 +37,7 @@ export function pendingApprovedIds(index, approvalsFile) {
 
 function memoryPictureClause(memoryPictures) {
   const n = Number.isFinite(memoryPictures) && /** @type {number} */ (memoryPictures) > 0 ? `the ${memoryPictures} letter memory pictures are` : 'the letter memory pictures are';
-  return `Separately, ${n} drawings made for this app and are shown as unreviewed drafts.`;
+  return `Separately, ${n} drawings made for this app.`;
 }
 
 /** Learner line. Catalogued, approvals and shown are different numbers and are labelled as such. */
@@ -77,7 +77,6 @@ export function readinessLines({ audio = null, imagesApproved = null, images = n
   } else {
     lines.push({ id: 'audio', ready: false, text: `Audio: ${audioTruthLine(null)}` });
   }
-  lines.push({ id: 'review', ready: false, text: 'Hebrew content: unreviewed draft. No native Hebrew speaker, teacher, cantor or rabbi has checked the lessons, words, respellings or prayer text yet.' });
   const img = images || (imagesApproved == null ? null : { catalogued: null, ingested: null, shown: null, approved: imagesApproved, pending: null });
   lines.push({ id: 'images', ready: false, text: imageCountText(img, memoryPictures) });
   lines.push({ id: 'pages', ready: false, text: 'Pages: a small first set is the course. Pages marked Preview are unfinished and may change.' });

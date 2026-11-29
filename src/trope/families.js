@@ -4,7 +4,7 @@
 // is described or made: the app has no melody recordings.
 import { hasName } from '../games/tg-core.js';
 
-export const TROPE_NOTE = 'Trope names from the app’s table; not reviewed.';
+export const TROPE_NOTE = '';
 export const NO_MELODY = 'melody audio not recorded yet';
 export const PRACTICE_KEY = 'trope.practice.v1';
 

@@ -36,7 +36,7 @@ for (const [name, file, ctxOf, minButtons] of VIEWS) {
     for (const b of buttons.filter((x) => x.attrs['aria-pressed'] !== undefined)) assert.match(b.attrs['aria-pressed'], /^(true|false)$/);
     const he = root.all((n) => /[֐-׿]/.test(n.children.filter((c) => c.nodeType === 3).map((c) => c.data).join('')));
     for (const n of he) assert.ok(n.attrs.lang === 'he' && n.attrs.dir === 'rtl', `Hebrew in <${n.tag}> not marked`);
-    assert.match(root.textContent, /Preview|Draft/i);
+    assert.doesNotMatch(root.textContent, /unreviewed|not (yet )?reviewed|not proofread|needs native review|no Hebrew teacher/i);
     un();
   });
 }

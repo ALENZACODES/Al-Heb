@@ -10,7 +10,7 @@ import { showName, hasName } from '../games/tg-core.js';
 
 export { stripPoints, showName };
 export const STORE_KEY = 'bridge.v1';
-export const DRAFT_NOTE = 'Draft: no Hebrew teacher has checked this practice. You say whether you read each text; the app does not hear you.';
+export const DRAFT_NOTE = 'You say whether you read each text; the app does not hear you.';
 /** Said wherever marks were taken off in code: Israeli spelling often adds letters this cannot add. */
 export const SPELLING_NOTE = 'These lines are the app’s pointed text with the vowel marks taken off. Israeli writing often adds a vav or a yod where a vowel was. The app does not add letters, so some words look shorter here than they do in Israel.';
 

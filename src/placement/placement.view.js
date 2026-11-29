@@ -13,7 +13,7 @@ import { unlockLesson } from '../curriculum/unlock.js';
 import { isAudioFree } from '../shell/audiofree.js';
 import { loadFailureText } from '../shell/load-error.js';
 
-export const DRAFT_NOTE = 'Draft, unreviewed: no Hebrew teacher has checked this check and no learner has tried it. The cutoffs that pick your starting lesson are untested guesses. You can always start at lesson r01 or pick any lesson yourself.';
+export const DRAFT_NOTE = 'You can always start at lesson r01 or pick any lesson yourself.';
 
 export function mount(root, ctx) {
   const wrap = el('section', { class: 'alef-placement', 'aria-labelledby': 'view-title' });

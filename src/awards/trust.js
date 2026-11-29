@@ -6,7 +6,7 @@ export const TRUST_LIMITS = Object.freeze([
     id: 'quick-check',
     path: 'src/curriculum/actions.js',
     symbol: 'saveQuickCheck',
-    limit: 'A quick check marks the lesson complete only when it meets the pass mark: 70% of its questions, rounded to the nearest whole question, right on the first try (so 2 of 3, 3 of 4 or 7 of 10; each lesson shows its own number and percentage). The pass mark is the app’s own rule, and the questions have not been reviewed by a qualified Hebrew teacher.',
+    limit: 'A quick check marks the lesson complete only when it meets the pass mark: 70% of its questions, rounded to the nearest whole question, right on the first try (so 2 of 3, 3 of 4 or 7 of 10; each lesson shows its own number and percentage). The pass mark is the app’s own rule.',
   },
   {
     id: 'mark-complete',
@@ -64,4 +64,4 @@ export const TRUST_LIMITS = Object.freeze([
   },
 ]);
 
-export const EVIDENCE_SUMMARY = 'Lesson completion marks, the Test out button, quick-check results, self-reported hearing, tracing and reading, and points are not used. Streaks are used only for the daily and milestone medallions, never for a certificate. A lesson now counts as complete only after a pass: 70% of its quick check, rounded to the nearest whole question, right on the first try (Test out uses the same short test). That pass mark is the app’s own rule; the questions and the mark have not been reviewed by a qualified Hebrew teacher, and several practice screens still ask you to say that you heard or read something. A certificate needs objective checked answers and criteria that have been reviewed. The review is not done, so nothing on this page is a reviewed certificate.';
+export const EVIDENCE_SUMMARY = 'Lesson completion marks, the Test out button, quick-check results, self-reported hearing, tracing and reading, and points are not used. Streaks are used only for the daily and milestone medallions, never for a certificate. A lesson now counts as complete only after a pass: 70% of its quick check, rounded to the nearest whole question, right on the first try (Test out uses the same short test). That pass mark is the app’s own rule, and several practice screens ask you to say that you heard or read something. This page is your own record of lessons passed.';

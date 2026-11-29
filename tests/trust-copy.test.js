@@ -32,7 +32,7 @@ test('About: pictures line does not deny the pictures that are shown; the count 
   assert.equal(facts.images.approved, approved);
   assert.ok(text.includes(`${approved} approvals`), text);
   assert.doesNotMatch(text, /none approved yet/);
-  assert.ok(text.includes(`the ${n} letter memory pictures are drawings made for this app and are shown as unreviewed drafts`), text);
+  assert.ok(text.includes(`the ${n} letter memory pictures are drawings made for this app`), text);
   assert.equal(facts.images.shown, approved, 'each approved picture is indexed and available');
   assert.ok(text.includes(`${approved} shown`), text);
   // without the memory-chain file the line stays true and carries no number
@@ -46,7 +46,7 @@ test('device-voice line: never says the learner chose it (it is on by default); 
   assert.doesNotMatch(a.line, /you chose/i);
   assert.match(a.line, /No Ashkenazi audio yet\. The device voice is on: it speaks Israeli Hebrew, so it will not sound Ashkenazi\./);
   const sep = audioSupport('sephardi', { browserVoiceAnyway: true });
-  assert.equal(sep.supported, 'device'); assert.doesNotMatch(sep.line, /you chose|will not sound/i); assert.match(sep.line, /Sephardi clip is in the audio bank/);
+  assert.equal(sep.supported, 'device'); assert.doesNotMatch(sep.line, /you chose|will not sound/i); assert.match(sep.line, /You hear the Sephardi reading when Aleph has one/);
   assert.match(read('src/shell/settings.js'), /browserVoiceAnyway: true/, 'the default is on, which is why the wording must not claim a choice');
 });
 

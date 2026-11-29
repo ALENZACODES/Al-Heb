@@ -140,7 +140,7 @@ test("ladder view: plays the sound, two RTL cards, keyboard answers, saves level
   const top = new Node_("div"); const s2 = memStore({ "curriculum.ladder": { level: 30 } });
   mountLearn(top, ctxFor(s2, { ladder: "1", level: "30", seed: "1" })); await waitFor(() => played.length > 0 && top.find((n) => n.attrs["data-option"]).length > 0, { message: "played.length > 0 && top.find((n) => n.attrs[\"data-option\"]).length > 0" });
   for (let i = 0; i < 3; i++) { const p = played.at(-1)[1]; const opt = top.find((n) => n.attrs["data-option"] === p)[0]; await opt.click(); await waitFor(() => btn(top, /^(Next|See results)/), { message: "btn(top, /^(Next|See results)/)" }); const prevPlayed = played.length; await btn(top, /^(Next|See results)/).click(); await waitFor(() => played.length > prevPlayed || /Priestly Blessing/.test(top.text), { message: "played.length > prevPlayed || /Priestly Blessing/.test(top.text)" }); }
-  assert.match(top.text, /Priestly Blessing/); assert.match(top.text, /not proofread/);
+  assert.match(top.text, /Priestly Blessing/); assert.doesNotMatch(top.text, /not proofread/);
 });
 
 // ---------------------------------------------------------------- fade-out recall (gr-gv-01)

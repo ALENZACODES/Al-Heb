@@ -64,7 +64,7 @@ test('strokes in words: every letter, print and cursive, gets one sentence per s
 });
 
 test('strokes in words: the note says tracing is a visual skill and that the text is an unchecked rough guide', () => {
-  assert.match(SW.STROKE_WORDS_NOTE, /visual skill/); assert.match(SW.STROKE_WORDS_NOTE, /does not replace/); assert.match(SW.STROKE_WORDS_NOTE, /not checked/);
+  assert.match(SW.STROKE_WORDS_NOTE, /visual skill/); assert.match(SW.STROKE_WORDS_NOTE, /does not replace/); assert.match(SW.STROKE_WORDS_NOTE, /rough guide/);
 });
 
 test('shape labels: every letter with a shape text gets one, and none names the letter itself', () => {

@@ -197,7 +197,7 @@ test("lesson page has a 'Remember it' step from mnemonics.json and Spot It links
 
 test("loanwords view: meaning hidden until revealed, 'I knew this' persists, unmount clean", async () => {
   const store = memStore(); const root = new Node_("div"); const un = mount(root, ctxFor(store, { loanwords: "lw1" })); await until(root, /Words you can already read/);
-  assert.match(root.text, /Words you can already read/); assert.match(root.text, /Draft content/);
+  assert.match(root.text, /Words you can already read/); assert.doesNotMatch(root.text, /Draft content/);
   assert.doesNotMatch(root.text, /null|undefined/);
   const shown = (re) => root.find((n) => n.tag === "div" && n.className === "alef-answer" && !n.hidden).some((n) => re.test(n.text));
   assert.equal(root.find((n) => n.className === "alef-answer" && !n.hidden).length, 0);
@@ -253,7 +253,7 @@ test("checkpoint view: needs completed lessons, then asks, grades, saves and lin
 
 test("dialogues view: list and one dialogue, toggles hide transliteration and English", async () => {
   const list = new Node_("div"); mount(list, ctxFor(memStore(), { dialogues: "1" })); await until(list, /At the cafe/);
-  assert.match(list.text, /At the cafe/); assert.match(list.text, /Draft content/);
+  assert.match(list.text, /At the cafe/); assert.doesNotMatch(list.text, /Draft content/);
   const root = new Node_("div"); const un = mount(root, ctxFor(memStore(), { dialogue: "d-cafe" })); await until(root, /What would you like/);
   assert.match(root.text, /shalom! ma tirtsi\?/); assert.match(root.text, /What would you like/);
   await btn(root, /Transliteration/).click(); assert.doesNotMatch(root.text, /ma tirtsi/);

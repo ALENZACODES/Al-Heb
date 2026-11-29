@@ -66,7 +66,7 @@ export function applyFilters(entries, sel) {
 }
 
 export const ATTRIBUTION = 'Word ranking derived from the OpenSubtitles-based FrequencyWords lists by Hermit Dave (CC BY-SA 4.0); lemmas, glosses and vocalisation derived from Wiktionary contributors (CC BY-SA 4.0), via Wiktextract/kaikki.org. Changes were made (filtering, re-ranking, topic assignment, gloss shortening). This vocabulary data is shared under CC BY-SA 4.0.';
-export const DRAFT_NOTICE = 'Draft: not proofread. This list was built by a program from Wiktionary and subtitle frequencies. No Hebrew teacher has checked it, so expect wrong glosses, odd word choices and some spelling or vowel-point differences.';
+export const DRAFT_NOTICE = '';
 
 const CSS = `
 .alef-vocab .vc-controls{display:grid;gap:.75rem;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));margin-block:1rem}
@@ -410,13 +410,15 @@ export function mount(root, ctx) {
       const glossN = ranked.filter((x) => x.band != null && x.band >= BAND.gloss && x.band <= BAND.sense).length;
       const heN = ranked.filter((x) => x.band === BAND.hebrew).length;
       const tlN = ranked.filter((x) => x.band === BAND.translit).length;
-      const relW = ranked.filter((x) => x.band != null && x.band > BAND.translit).length;
+      const nearN = ranked.filter((x) => x.band === BAND.soundsLike || x.band === BAND.near).length;
+      const relW = ranked.filter((x) => x.band != null && x.band >= BAND.prefix).length;
       let s = '';
       if (aliasN) s += `${aliasN} English greeting ${aliasN === 1 ? 'match' : 'matches'} (the stored gloss is not that English word). `;
       if (glossN) s += `${glossN} exact gloss ${glossN === 1 ? 'match' : 'matches'}. `;
-      else if (!aliasN) s += `No exact English gloss for “${q}” in the dictionary list. `;
+      else if (!aliasN && !heN && !tlN && !nearN) s += `No exact English gloss for “${q}” in the dictionary list. `;
       if (heN) s += `${heN} exact Hebrew ${heN === 1 ? 'match' : 'matches'}. `;
       if (tlN) s += `${tlN} transliteration ${tlN === 1 ? 'match' : 'matches'} (not an English gloss). `;
+      if (nearN) s += `${nearN} close spelling ${nearN === 1 ? 'match' : 'matches'}. `;
       if (relW) s += `${relW} related (those letters sit inside another word). `;
       if (hiddenNoise) s += `${hiddenNoise} more words only contain those letters. Tick “Also show words that only contain these letters” to list them. `;
       s += `Showing ${shown} of ${ranked.length} word${ranked.length === 1 ? '' : 's'}.`;

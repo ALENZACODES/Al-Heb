@@ -16,7 +16,7 @@ import { wordKey, hasDivineName, familyMatch, letterPieces, patternOf } from './
 import { syllableClipId } from './drills.js';
 
 export const FILES = Object.freeze({ niqqud: 'data/pronunciation/niqqud.json', letters: 'data/letters/letters.json', tags: 'data/readlab/word-tags.json', clips: 'data/vocab/clip-lookup.json' });
-export const SYLLABLE_NOTE = 'Split by the app\'s syllable rules (draft, not checked by a teacher).';
+export const SYLLABLE_NOTE = "Split by the app's syllable rules.";
 const loader = (ctx) => (typeof ctx?.readlabLoad === 'function' ? ctx.readlabLoad : loadJSON);
 const soft = (p) => Promise.resolve(p).catch(() => null);
 
@@ -86,7 +86,7 @@ export function openSpotlight(host, ctx, word, o = {}) {
       const fam = m.family ? el('p', {}, 'Family letters: ', heText(m.family), m.familyHits ? ' (marked in the word above when you turn on family letters).' : ' (the app could not find all of them in this spelling, so nothing is marked).') : null;
       const pat = m.pattern ? el('p', {}, `Verb pattern: ${m.binyan}.`) : null;
       const link = m.tag?.id ? el('p', {}, el('a', { href: m.pattern ? `#/roots?verb=${encodeURIComponent(m.tag.id)}` : `#/roots?letters=${encodeURIComponent(m.family)}` }, 'Open it on the Roots page')) : null;
-      kids.push(el('h3', {}, 'Word Family'), fam, pat, link, el('p', { class: 'muted' }, 'From the app\'s word list (a dictionary source, not checked by a teacher). Matched by exact spelling only.'));
+      kids.push(el('h3', {}, 'Word Family'), fam, pat, link, el('p', { class: 'muted' }, 'From the app\'s word list. Matched by exact spelling only.'));
     }
     const audio = el('div', { class: 'rl-audio' });
     kids.push(el('h3', {}, 'Listen'), audio);

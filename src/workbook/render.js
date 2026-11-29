@@ -199,8 +199,8 @@ export function renderWorkbook(wb, opt = {}) {
     h('p', {}, 'Name: ______________________   Started: ____________'),
     wb.lessons.length ? h('p', {}, `Lessons: ${wb.lessons.map((l) => l.id).join(', ')}`) : wb.about ? h('p', {}, wb.about) : null,
     h('ol', { class: 'wb-note', style: 'text-align:start;display:inline-block' }, ...wb.chapters.map((c) => h('li', {}, c.title)), wb.key.length ? h('li', {}, 'Answers') : null),
-    h('p', { class: 'wb-note' }, opt.status || (wb.lessons.length ? 'DRAFT: made by the app from its own lessons. Stroke order and transliteration are not yet reviewed by a native teacher.'
-      : 'DRAFT: made by the app from its own word lists and tables. The Hebrew and the meanings are not yet reviewed by a native teacher.')));
+    h('p', { class: 'wb-note' }, opt.status || (wb.lessons.length ? 'Made from the Aleph lessons.'
+      : 'Made from the Aleph word lists and tables.')));
   const chapters = wb.chapters.map((c) => h('section', { class: 'wb-page', 'aria-labelledby': `wb-c-${c.id}` }, h('h2', { id: `wb-c-${c.id}` }, c.title), ...(BODY[c.id]?.(c) || [])));
   const key = wb.key.length ? h('section', { class: 'wb-page wb-key', 'aria-labelledby': 'wb-c-key' }, h('h2', { id: 'wb-c-key' }, 'Answers'),
     ...wb.key.map((k) => h('div', {}, h('h3', {}, k.title), ...k.lines.map((t) => h('p', {}, ...(Array.isArray(t) ? t : [t]).map((x) => (x && typeof x === 'object' ? he(x.he) : x))))))) : null;

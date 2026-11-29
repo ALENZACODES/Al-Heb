@@ -34,7 +34,7 @@ function setup(A) {
   const hints = A.h('p', { class: 'muted' });
   const found = A.h('ul', { class: 'g2-found', 'aria-label': 'Words found' });
   A.board.replaceChildren(host(A, 'rimon', 'Buzz! Use the middle letter every time.'), prompt, entry, hive, A.h('div', { class: 'g2-row' }, del, enter, mix), hints, found,
-    draftNote(A, 'The hive words are dictionary entries from the app\'s word lists; some are less common. A native reader has not checked them yet.'));
+    draftNote(A, 'The hive words are dictionary entries from the app\'s word lists; some are less common.'));
   start(A, (D, T) => {
     const h = shuffle(D.sets.hives || [], rnd)[0];
     const goal = Math.min(cfg.goal, h.words.length);

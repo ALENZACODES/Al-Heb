@@ -307,7 +307,7 @@ export function canonicalPath(path) {
 export const PLAIN_NAMES = Object.freeze({
   '/review': ['/learn', { review: '1' }], '/reviews': ['/learn', { review: '1' }], '/lessons': ['/learn'], '/home': ['/'],
   '/dictionary': ['/vocab'], '/words': ['/vocab'], '/flashcards': ['/vocab'], '/verbs': ['/roots', { mode: 'verbs' }],
-  '/prayers': ['/read'], '/siddur': ['/read'], '/alphabet': ['/letters'], '/stats': ['/progress'], '/profile': ['/progress'],
+  '/prayers': ['/read'], '/siddur': ['/read'], '/alphabet': ['/letters'], '/stats': ['/progress'], '/torah': ['/torahreader'], '/rhyme-lab': ['/rhymelab'], '/account': ['/profile'], '/ijl': ['/jewish-life'],
 });
 
 export function matchRoute(hash) {

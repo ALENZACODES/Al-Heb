@@ -333,6 +333,8 @@ Home shows a backup reminder after three finished lessons (`docs/progress/BACKUP
 | `trope-aliyah` | keep | Trope Practice by Aliyah (lane 6, 12 Nov): phrase-by-phrase stepping with the existing verse recording; no chant audio exists. Names not reviewed. |
 | `whats-new` | keep | What's New (lane platform, 12 Nov): the change list generated from the project history, new entries marked. |
 | `my-data` | keep | My Data (lane platform, 12 Nov): what is stored, the JSON backup and two CSV downloads. |
+| `profile` | keep | My Profile (29 Nov): first name, reason for learning and start date, kept on this device with the backup file. |
+| `jewish-life` | keep | New to Jewish Life (29 Nov): the newcomer path, Friday night in four moments, a first synagogue visit, words to know and the class notebook. |
 | `cram` | keep | Cram (lane platform, 12 Nov): a lesson review sized to the minutes available. |
 | `mastery` | keep | Mastery Map (lane platform, 12 Nov): every review card as new, learning, known or mastered by stated thresholds. |
 | `my-week` | keep | My Week (lane platform, 12 Nov): weekly report, the learner's own weekly goals and a shareable picture card. |

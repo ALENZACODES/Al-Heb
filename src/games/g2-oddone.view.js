@@ -29,7 +29,7 @@ function setup(A) {
   const row = A.h('div', { class: 'g2-row', role: 'group', 'aria-label': 'Words' });
   const after = A.h('p', { class: 'muted', 'aria-live': 'polite' });
   A.board.replaceChildren(host(A, 'noa', 'One of these is not like the others.'), prompt, row, after,
-    draftNote(A, 'Words and topics come from the app\'s word lists. A native reader has not checked them yet.'));
+    draftNote(A, 'Words and topics come from the app\'s word lists.'));
   numberKeys(A, () => row);
   start(A, (D, T) => {
     let n = 0;

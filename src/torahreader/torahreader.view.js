@@ -38,7 +38,7 @@ export const TORAH_AUDIO_LABEL = 'Listen to the Hebrew read aloud in Israeli pro
 export const TORAH_EN_AUDIO_LABEL = 'Listen to the English, chapter by chapter, from the JPS 1917 translation.';
 export const TORAH_READING_LABEL = 'Read in Israeli Hebrew.';
 export const TRANSLIT_LABEL = 'Transliteration computed from the vowel points — a reading aid, not a checked transcription.';
-export const DRAFT_LABEL = 'Draft, not checked by a rabbi or Hebrew teacher.';
+export const DRAFT_LABEL = '';
 const TRAD = { israeli: 1, sephardi: 1, ashkenazi: 1 };
 const PASSAGE_LABEL = { 'priestly-blessing': 'Priestly Blessing (Numbers 6:22-27)', shema: 'Shema and V’ahavta (Deuteronomy 6:4-9)' };
 const PASSAGE_SHORT = { 'priestly-blessing': 'Priestly Blessing', shema: 'Shema and V’ahavta' };
@@ -464,7 +464,7 @@ export function mount(root, ctx) {
       detail.replaceChildren(...[
         el('p', { class: 'trd-big', dir: 'rtl', lang: 'he' }, ...displayParts(it, { showTrope: true, showNiqqud: true }, largePositions(it.verse)).map((x) => (x.big ? el('span', { class: 'trd-lg' }, x.t) : x.t))),
         el('p', { class: 'trd-translit' }, el('strong', {}, 'Say it (' + trad + ' tradition): '), translit(plainOf(it)) || 'no transliteration'),
-        el('p', { class: 'trd-translit-note' }, `Respelling follows your ${TRAD_LABELS[trad]} setting. It is rule-generated, not checked by a native speaker, and does not mark which syllable is stressed.${trad === 'ashkenazi' ? '' : ' The Israeli and Sephardi settings give the same letters here.'}`),
+        el('p', { class: 'trd-translit-note' }, `Respelling follows your ${TRAD_LABELS[trad]} setting. It follows spelling rules and does not mark which syllable is stressed.${trad === 'ashkenazi' ? '' : ' The Israeli and Sephardi settings give the same letters here.'}`),
         it.token.gloss ? el('p', { class: 'trd-gloss' }, el('strong', {}, 'Literal gloss: '), it.token.gloss) : el('p', { class: 'trd-gloss' }, 'No literal gloss is stored for this word.'),
         row ? el('p', { class: 'trd-trope' }, el('strong', {}, 'Mark: '), `${tropeName(row, trad)} (${trad === 'ashkenazi' ? 'Ashkenazi' : 'Sephardi'} name), ${CLS_LABEL[row.cls] || row.cls}.`)
           : el('p', { class: 'trd-trope' }, el('strong', {}, 'Mark: '), 'none of its own.'),
@@ -777,7 +777,7 @@ export function mount(root, ctx) {
       toggle('Vowel points', 'showNiqqud', 'Vowel points shown.', 'Vowel points hidden.'),
       toggle('English', 'showEnglish', 'English shown.', 'English hidden.'),
       toggle('Pronunciation guide', 'showPronunciation', 'Pronunciation guide shown.', 'Pronunciation guide hidden.')));
-    if (state.showPronunciation) out.push(el('p', { class: 'trd-hint' }, 'Reading the English letters: a as in father; e as in bed; i as in machine; o as in go (without the final glide); u as in flute. Sh as in ship; ch and kh are the throat sound in Bach; tz as in cats. This generated guide does not mark syllable stress and still needs pronunciation review.'));
+    if (state.showPronunciation) out.push(el('p', { class: 'trd-hint' }, 'Reading the English letters: a as in father; e as in bed; i as in machine; o as in go (without the final glide); u as in flute. Sh as in ship; ch and kh are the throat sound in Bach; tz as in cats. The guide does not mark which syllable is stressed.'));
     out.push(...chapterAudioBar(!!sec));
     out.push(fingerGuide.controls());
     const versesBox = el('div', { class: 'trd-chapter-verses' });
@@ -845,7 +845,7 @@ export function mount(root, ctx) {
     if (screen === 'study') refreshRun();
     if (screen === 'study' || screen === 'legend') {
       const p = screen === 'study' ? passage() : null;
-      footer.replaceChildren(el('p', {}, p ? p.attribution : 'Mark names: a project table built from common Ashkenazi and Sephardi lists; no cantor has reviewed it. Mark positions: Unicode/XML Leningrad Codex (Tanach.us, copy without restriction).'),
+      footer.replaceChildren(el('p', {}, p ? p.attribution : 'Mark names: a project table built from common Ashkenazi and Sephardi lists. Mark positions: Unicode/XML Leningrad Codex (Tanach.us, copy without restriction).'),
         el('p', {}, 'English: JPS 1917 (public domain; the label comes from Sefaria and was not independently checked). Literal glosses are original to this course.'));
     } else footer.replaceChildren();
   }

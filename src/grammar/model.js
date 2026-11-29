@@ -6,7 +6,7 @@
 export const STORE_KEY = 'grammar.v1';
 export const TOPIC_IDS = ['article', 'prefixes', 'construct', 'plurals', 'roots', 'openings'];
 export const LABELS = { rule: 'rule-based', corpus: 'corpus-attested' };
-export const DRAFT_NOTICE = 'Draft, unreviewed: these notes and practice questions were built by a program from the vocabulary list and the prayer library. No Hebrew teacher has checked them yet, so treat them as a study aid, not an authority.';
+export const DRAFT_NOTICE = '';
 export const QUESTIONS_PER_TOPIC = 6;
 export const EXAMPLES_PER_TOPIC = 6;
 

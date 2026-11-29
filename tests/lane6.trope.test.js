@@ -22,7 +22,7 @@ test('families: every disjunctive and conjunctive sign of the table is taught on
   assert.equal(new Set(taught).size, taught.length);
   for (const f of fams.slice(0, 4)) assert.ok(f.signs.every((s) => s.cls === 'disjunctive' && s.level === Number(f.id.slice(-1))));
   assert.ok(fams[4].signs.every((s) => s.cls === 'conjunctive'));
-  assert.equal(F.TROPE_NOTE, 'Trope names from the app’s table; not reviewed.');
+  assert.equal(F.TROPE_NOTE, '');
   assert.equal(F.NO_MELODY, 'melody audio not recorded yet');
 });
 
@@ -109,7 +109,7 @@ test('view: the families list, then one family with the sign, its name, real exa
   const { mount } = await import('../src/trope/practice.view.js');
   let r = new N('div'); let c = mkCtx({}); let un = mount(r, c);
   await waitFor(() => find(r, (n) => n.attrs.href === '#/trope/families/level-1'));
-  assert.match(r.text, /Trope names from the app’s table; not reviewed\./);
+  assert.doesNotMatch(r.text, /not reviewed/);
   un();
   r = new N('div'); c = mkCtx({ id: 'level-1' }); un = mount(r, c);
   await waitFor(() => find(r, (n) => n.attrs['data-sign'] === 'siluk'));

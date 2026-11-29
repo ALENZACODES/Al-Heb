@@ -16,6 +16,7 @@ export const BAND = Object.freeze({
   hebrew: 3,
   translit: 4,
   soundsLike: 4.5, // another common spelling of the same transliteration: after the exact spellings, before letter matches
+  near: 4.75, // one letter away from a transliteration (shlom for shalom): a likely typing slip, ahead of letter matches
   prefix: 5,
   substring: 6,
 });
@@ -83,6 +84,7 @@ export function matchBand(entry, query, translit = '') {
     // The same word spelled another common way (shalom, sholom, shalum, chalom) is still an exact transliteration match:
     // the dictionary stores one tradition's spelling, and "shalom" found nothing when it held "sholom" (review 4).
     if (tl && q.length >= 3 && (soundKey(tl) === soundKey(q) || (!q.includes(' ') && tl.split(' ').some((w) => soundKey(w) === soundKey(q))))) keep(BAND.soundsLike);
+    if (tl && q.length >= 4 && !q.includes(' ') && tl.split(' ').some((w) => Math.abs(w.length - q.length) <= 1 && w[0] === q[0] && editDistance(q, w, 1) <= 1)) keep(BAND.near);
     if (tl && q.length >= 3 && (tl.startsWith(q) || tl.split(' ').some((w) => w.startsWith(q)))) keep(BAND.prefix);
     if (q.length >= 2 && gloss.includes(q)) keep(BAND.substring);
     if (tl && q.length >= 3 && tl.includes(q)) keep(BAND.substring);

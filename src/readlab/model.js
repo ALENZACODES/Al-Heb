@@ -11,7 +11,7 @@ import { showName } from '../games/tg-core.js';
 import { lineWords } from './words.js';
 
 export const STORE_KEY = 'readlab.v1';
-export const DRAFT_NOTE = 'Draft: no Hebrew teacher has checked this practice. You say how your reading went; the app does not hear you.';
+export const DRAFT_NOTE = 'You say how your reading went; the app does not hear you.';
 
 // ---------- B1: vowel-mark levels ----------
 /** Four levels, from all marks to none. `mode` is the Torah course's shownWord mode. */

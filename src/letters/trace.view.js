@@ -29,7 +29,7 @@ export function reviewNotice(letter, script, t = (k, f) => f) {
   const block = letter && letter[script];
   if (!block) return { level: 'none', text: '' };
   if ((HIGH_DOUBT[letter.id] || []).includes(script)) {
-    return { level: 'high', text: t('trace.highDoubt', 'Caution: the ' + script + ' form of this letter may not be the one Israeli schools teach, and its stroke order is an unreviewed draft. Do not learn it from here until a teacher has confirmed it.') };
+    return { level: 'high', text: t('trace.highDoubt', 'Caution: the ' + script + ' form of this letter may not be the one Israeli schools teach. Check the stroke order with your teacher.') };
   }
   if (block.validated === false || block.needsNativeReview) {
     return { level: 'draft', text: t('trace.draftStrokes', 'Follow the arrows to write the letter.') };

@@ -12,7 +12,7 @@
  */
 import { resolveRanks } from '../curriculum/ranks.js';
 
-export const SOURCE_NOTE = 'The 28-skill IJL Graduate Benchmark list is not in this app, so it is not shown and no skill is made up. This map uses the benchmark list the app has: the goal of each rank (belt) of the reading path, from the course data. Each goal is the course authors\' own wording and has not been reviewed by a teacher.';
+export const SOURCE_NOTE = 'The 28-skill IJL Graduate Benchmark list is not in this app, so it is not shown and no skill is made up. This map uses the benchmark list the app has: the goal of each rank (belt) of the reading path, from the course data.';
 
 /** @returns {{id,label,gate,lessons:string[],done:number,proven:number,state:'proven'|'done-before'|'started'|'open'}[]} */
 export function benchmarkMap(beltsFile, lessons, completed = {}, checks = {}) {

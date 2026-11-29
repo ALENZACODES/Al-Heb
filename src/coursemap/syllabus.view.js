@@ -12,7 +12,7 @@ import { syllabus, intermediateSplit } from './model.js';
 import { resolveRanks, rankBadge } from '../curriculum/ranks.js';
 import { LESSONS, SCOPE } from '../lib/counts.js';
 
-export const NOTE = 'Draft and unreviewed: the goals below are the course authors\' own wording from the lesson data, and no Hebrew teacher has checked them. Minutes are estimates that were never measured on a learner.';
+export const NOTE = 'Minutes are estimates.';
 
 /** @param {HTMLElement} root @param {any} ctx @returns {() => void} unmount */
 export function mount(root, ctx) {

@@ -144,7 +144,7 @@
     ],
     [
      "src/curriculum/calendar.js",
-     20753,
+     21585,
      1
     ],
     [
@@ -184,7 +184,7 @@
     ],
     [
      "src/curriculum/dialogues.view.js",
-     4085,
+     3893,
      0
     ],
     [
@@ -224,7 +224,7 @@
     ],
     [
      "src/curriculum/gender.view.js",
-     12139,
+     12049,
      0
     ],
     [
@@ -249,7 +249,7 @@
     ],
     [
      "src/curriculum/ladder.view.js",
-     8147,
+     8082,
      0
     ],
     [
@@ -289,7 +289,7 @@
     ],
     [
      "src/curriculum/loanwords.view.js",
-     4135,
+     4005,
      0
     ],
     [
@@ -309,7 +309,7 @@
     ],
     [
      "src/curriculum/review.view.js",
-     20673,
+     20574,
      0
     ],
     [
@@ -329,7 +329,7 @@
     ],
     [
      "src/curriculum/spotit.view.js",
-     5121,
+     5001,
      0
     ],
     [
@@ -419,7 +419,7 @@
     ],
     [
      "src/pronunciation/forTradition.js",
-     9929,
+     9751,
      1
     ],
     [
@@ -464,7 +464,7 @@
     ],
     [
      "src/shell/audio-truth.js",
-     6162,
+     6026,
      1
     ],
     [
@@ -509,7 +509,7 @@
     ],
     [
      "src/shell/names.js",
-     9355,
+     9330,
      1
     ],
     [
@@ -524,12 +524,12 @@
     ],
     [
      "src/shell/plain-copy.js",
-     3611,
+     3463,
      1
     ],
     [
      "src/shell/platform-routes.js",
-     1128,
+     1284,
      1
     ],
     [
@@ -579,7 +579,7 @@
     ],
     [
      "src/shell/router.js",
-     50644,
+     50726,
      1
     ],
     [
@@ -666,7 +666,7 @@
     ],
     [
      "data/homepage/prayers.json",
-     47809,
+     47811,
      0
     ],
     [
@@ -721,12 +721,12 @@
     ],
     [
      "src/corpus/read.view.js",
-     39154,
+     38800,
      1
     ],
     [
      "src/curriculum/calendar.js",
-     20753,
+     21585,
      1
     ],
     [
@@ -751,7 +751,7 @@
     ],
     [
      "src/firstday/model.js",
-     5324,
+     5228,
      1
     ],
     [
@@ -781,7 +781,7 @@
     ],
     [
      "src/pronunciation/forTradition.js",
-     9929,
+     9751,
      1
     ],
     [
@@ -806,7 +806,7 @@
     ],
     [
      "src/service/model.js",
-     8991,
+     8961,
      0
     ],
     [
@@ -831,7 +831,7 @@
     ],
     [
      "src/shell/names.js",
-     9355,
+     9330,
      1
     ],
     [
@@ -841,7 +841,7 @@
     ],
     [
      "src/shell/silent-reading.js",
-     3167,
+     3123,
      1
     ],
     [
@@ -988,7 +988,7 @@
     ],
     [
      "src/curriculum/calendar.js",
-     20753,
+     21585,
      1
     ],
     [
@@ -1068,7 +1068,7 @@
     ],
     [
      "src/curriculum/review.view.js",
-     20673,
+     20574,
      0
     ],
     [
@@ -1148,7 +1148,7 @@
     ],
     [
      "src/pronunciation/forTradition.js",
-     9929,
+     9751,
      1
     ],
     [
@@ -1188,7 +1188,7 @@
     ],
     [
      "src/shell/audio-truth.js",
-     6162,
+     6026,
      1
     ],
     [
@@ -1213,12 +1213,12 @@
     ],
     [
      "src/shell/names.js",
-     9355,
+     9330,
      1
     ],
     [
      "src/shell/plain-copy.js",
-     3611,
+     3463,
      1
     ],
     [

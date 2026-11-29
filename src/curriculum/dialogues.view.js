@@ -5,7 +5,7 @@ import { byId } from "./lessons.js";
 import { loadState } from "./actions.js";
 import { voiceButton } from "./ex-ui.js";
 
-const FLAG = "Draft content: these dialogues have not been reviewed by a native speaker. Each line is read by a synthetic voice, a man's or a woman's to match the speaker; it is not a recording of a person.";
+const FLAG = '';
 /** The voice that reads a speaker's lines: the speaker's gender from the name ("Dana (woman)"), else the learner's voice. */
 export const speakerVoice = (name, fallback = "f") => (/\(.*\bwoman\b.*\)/i.test(name) ? "f" : /\(.*\bman\b.*\)/i.test(name) ? "m" : fallback);
 

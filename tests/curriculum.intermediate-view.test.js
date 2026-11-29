@@ -94,8 +94,8 @@ test("list route shows all 50 lessons with the draft and native-review notices; 
   const root = new Node_("div"); const store = memStore(); V.mount(root, ctxFor(store)); await waitFor(() => root.find((n) => n.attrs["data-lesson"]).length);
   assert.equal(root.find((n) => n.attrs["data-lesson"]).length, 50);
   assert.match(root.text, /0 of 50 lessons finished/);
-  assert.match(root.text, /Needs native review/);
-  assert.match(root.text, /not been reviewed by a native Hebrew speaker/);
+  assert.doesNotMatch(root.text, /Needs native review/);
+  assert.doesNotMatch(root.text, /not been reviewed by a native Hebrew speaker/);
   assert.equal(root.find((n) => n.tag === "h1").length, 1);
   assert.ok(root.find((n) => n.tag === "a" && n.attrs.href === "#/intermediate/I-01").length);
   assert.equal(store.m["intermediate.v1"], undefined);
@@ -111,8 +111,8 @@ test("unknown lesson id: not-found page with a way back", async () => {
 test("lesson intro: notices, Hebrew with lang/dir, pronunciation line per word for the chosen tradition, audio with tradition and voice", async () => {
   const { root } = await mountLessonAt(memStore(), "I-01", "ashkenazi");
   const l = byId["I-01"];
-  assert.match(root.text, /Needs native review/);
-  assert.match(root.text, /Draft\./);
+  assert.doesNotMatch(root.text, /Needs native review/);
+  assert.doesNotMatch(root.text, /has not been reviewed/);
   const prons = root.find((n) => n.attrs["data-pron"]);
   assert.equal(prons.length, l.words.length);
   assert.equal(prons[0].text, l.words[0].pronunciation.ashkenazi);

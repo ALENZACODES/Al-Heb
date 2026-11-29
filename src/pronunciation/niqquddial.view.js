@@ -49,7 +49,7 @@ export function mount(root, ctx = {}) {
         chk.same ? 'The everyday spelling has exactly the letters of the pointed spelling.'
           : `The everyday spelling has an extra vowel letter (${chk.extra.join(', ')}) that the pointed spelling does not write. ${w.plene?.note ?? 'NO EXPLANATION RECORDED'}`));
       if (level === 'full') {
-        out.append(h('p', {}, h('strong', {}, `Respelling (${ui.tradition}): `), ui.ipaEl(spell(w)), h('span', { class: 'muted' }, ' (Latin approximation, unreviewed)')));
+        out.append(h('p', {}, h('strong', {}, `Respelling (${ui.tradition}): `), ui.ipaEl(spell(w)), h('span', { class: 'muted' }, ' (Latin approximation)')));
         for (const b of traditionBadges(w.full, niqqud, consonants)) {
           const vals = Object.entries(b.ipa).map(([t, v]) => `${t} ${v}`).join('; ');
           out.append(h('p', {}, h('span', { class: 'badge' }, 'differs by tradition'), ' ', ui.he(b.shape, 'he-small'), ` ${b.id}: ${vals}${b.note ? '. ' + b.note : ''}`));

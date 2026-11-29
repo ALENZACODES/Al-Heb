@@ -32,7 +32,7 @@ function setup(A) {
   const area = A.h('div');
   const after = A.h('p', { class: 'muted', 'aria-live': 'polite' });
   A.board.replaceChildren(host(A, 'noa', 'Touch the part of the body.'), prompt, big, area, maps, after,
-    draftNote(A, 'Words come from the app\'s word lists; a native reader has not checked them yet.'));
+    draftNote(A, 'Words come from the app\'s word lists.'));
   numberKeys(A, () => area.querySelector('.arc-choices'));
   start(A, (D, T) => {
     const parts = cfg.maps.flatMap((m) => (D.sets.body?.[m] || []).map((p) => ({ ...p, map: m, w: D.word(p.he) })));

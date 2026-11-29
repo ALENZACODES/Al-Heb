@@ -25,7 +25,7 @@ export const RESULTS_URL = "data/curriculum/practical/gcloud-results.json";
 export const HIDDEN_URL = "data/curriculum/practical/hidden-items.json";
 export const CLIP_MAP_URL = "data/curriculum/practical/clip-map.json";
 export const COVERS_URL = "data/curriculum/practical/covers.json";
-export const DRAFT_TEXT = "Short practice pages for real situations. They add practice to your lessons and do not change them. A native speaker has not checked them yet.";
+export const DRAFT_TEXT = "Short practice pages for real situations. They add practice to your lessons and do not change them.";
 /** Sentences of a draft note that describe where the data came from, not the Hebrew. Learners never see them. */
 const FILE_TALK = /\b[a-z]+(?:-[a-z]+)*-\d{2}\b|data\/|\.json|stored in|already in the sources|only name forms|copied from|phrasebook|first line:/i;
 /** A draft grammar note with its file-talk sentences removed ("" if nothing is left). */
@@ -138,7 +138,7 @@ function renderList(root, ctx, index, covers, progress, results, written) {
       el("h1", { id: "view-title", tabindex: "-1" }, "Practical"),
       el("p", {}, ctx?.hasRoute?.("curriculum") ? el("a", { href: "#/curriculum" }, "Curriculum: where these pages sit in the course") : null, ctx?.hasRoute?.("curriculum") ? " · " : null,
         el("a", { href: "#/books" }, "Little books"), " · ", el("a", { href: "#/phrases" }, "Common phrases")),
-      el("p", {}, DRAFT_TEXT),
+      DRAFT_TEXT ? el("p", {}, DRAFT_TEXT) : null,
       el("p", { class: "muted" },
         `${totals.units ?? ""} units of short pages, grouped by level. Each page has a grammar note, spaced review, listening and speaking.`),
       ...levels.map((lv) => el("section", { "data-level": lv.id },
@@ -226,7 +226,7 @@ async function speakBlock(ctx, setId, fallbackNote) {
   const intro = el("p", { class: "muted", "data-speak-check-intro": "" }), slots = [];
   const section = el("section", { class: "alef-practical-speak" },
     el("h3", {}, "Speaking"),
-    el("p", { class: "muted" }, fallbackNote || "Say each line aloud. These lines have not been checked by a native speaker yet."),
+    el("p", { class: "muted" }, fallbackNote || "Say each line aloud."),
     el("p", {}, el("a", { href: "#/speak" }, "Open the Say it page"), " for more speaking practice."),
     set ? intro : null,
     set ? el("ul", {}, ...(set.items || []).map((it) => { const slot = el("div", {}); if (typeof it.he === "string") slots.push([slot, it.he, it.id]); return el("li", { "data-speak": it.id },
@@ -267,7 +267,7 @@ function renderUnit(root, ctx, index, unit, { covers, progress, results } = {}) 
       el("h1", { id: "view-title", tabindex: "-1" }, unit.title),
       ring(progressFraction(doneN, pages.length), `${doneN} of ${pages.length} pages done`),
       el("span", { class: "muted" }, `${doneN} of ${pages.length} pages done`),
-      el("p", { class: "muted" }, DRAFT_TEXT),
+      DRAFT_TEXT ? el("p", { class: "muted" }, DRAFT_TEXT) : null,
       cleanNote(unit.grammarNote) ? el("p", { "data-grammar": "true" }, cleanNote(unit.grammarNote)) : null,
       unit.note ? el("p", { class: "muted", "data-unit-note": "true" }, unit.note) : null,
       el("h2", {}, "Pages"),

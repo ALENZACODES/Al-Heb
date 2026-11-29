@@ -9,7 +9,7 @@ import { loadTropeData } from './loader.js';
 import { SETTING_LABELS } from '../traditions/model.js';
 import { STORE_KEY, systemFor, nameMap, collectWords, frequency, buildQuestion, normaliseState, applyAnswer } from './model.js';
 
-export const DRAFT_NOTICE = 'Draft, unreviewed: the words and mark names come from a machine parse of the Leningrad Codex text (UXLC). No cantor or Hebrew teacher has checked them yet.';
+export const DRAFT_NOTICE = '';
 export const MELODY_NOTE = 'Melodies differ by community, and this trainer teaches only the names of the marks, not how they sound. There is no audio yet; ask your cantor or teacher for the tune your community uses.';
 const CSS = `
 .alef-trope{max-inline-size:36rem;margin-inline:auto;overflow-wrap:anywhere}

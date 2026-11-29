@@ -112,7 +112,7 @@ test('view: draft note, labelled 44px controls, tap-to-reveal records an aided r
   store.m[M.STORE_KEY] = { stage: 3, auto: false, words: {}, recent: [] };
   const un = V.mount(root, { store, nikkudfadeData: { set: { items: PLAIN.slice(0, 5) }, schedule: sched } });
   await tick();
-  assert.match(root.textContent, /Draft and unreviewed/);
+  assert.doesNotMatch(root.textContent, /unreviewed/);
   assert.match(root.textContent, /does not grade/);
   const first = root.queryAll('.nf-big')[0].textContent;
   assert.equal(first, M.stripPoints(first), 'stage 3 word has no points');
@@ -142,7 +142,7 @@ test('view: reading without reveal is stored as unaided; Not yet is aided; load 
   const bad = new N('main');
   const un2 = V.mount(bad, { store: memStore(), nikkudfadeData: { set: null } });
   await tick(80);
-  assert.ok(bad.queryAll('[role="alert"]').length || /Draft/.test(bad.textContent));
+  assert.ok(bad.queryAll('[role="alert"]').length || /does not grade/.test(bad.textContent));
   un2();
 });
 

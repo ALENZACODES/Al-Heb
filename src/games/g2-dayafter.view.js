@@ -41,7 +41,7 @@ function setup(A) {
   const area = A.h('div');
   const after = A.h('p', { class: 'muted', 'aria-live': 'polite' });
   A.board.replaceChildren(host(A, 'rimon', 'Round and round the calendar.'), prompt, big, area, after,
-    draftNote(A, 'Day, month and season words come from the app\'s word lists (Friday from the reading books). A native reader has not checked them yet.'));
+    draftNote(A, 'Day, month and season words come from the app\'s word lists (Friday from the reading books).'));
   numberKeys(A, () => area.querySelector('.arc-choices'));
   start(A, (D, T) => {
     let n = 0;

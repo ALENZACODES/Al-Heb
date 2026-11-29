@@ -76,7 +76,7 @@ test("every lesson page: real content, a way back to the list, a start button, t
     assert.ok(!/not found|Could not/.test(root.text), id);
     const start = root.find((n) => n.attrs.id === "alef-int-start")[0];
     assert.ok(start && !start.disabled, `${id}: start enabled`);
-    assert.match(root.text, /Draft\./, `${id}: labelled draft`);
+    assert.doesNotMatch(root.text, /not been reviewed/, `${id}: no review notice`);
     assert.ok(hrefs(root).includes("#/intermediate"), `${id}: way back to the list`);
     assert.ok(byId[id].words.length && byId[id].exercises.length, `${id}: has words and exercises`);
     // Skipping every exercise reaches the round summary without recording anything.
@@ -107,7 +107,7 @@ test("grammar: list links resolve to the six topics, each topic has real example
     await waitFor(() => r.find((n) => n.attrs.id === "gr-start").length);
     assert.equal(r.find((n) => n.tag === "li" && /id: /.test(n.text)).length, 6, `${t}: six examples`);
     assert.ok(hrefs(r).includes("#/grammar"), `${t}: way back`);
-    assert.match(r.text, /Draft|draft|unreviewed/i, `${t}: labelled draft`);
+    assert.doesNotMatch(r.text, /unreviewed/i, `${t}: no review notice`);
   }
   const bad = new N("div"); G.mount(bad, ctxFor({ topic: "nope" }, { grammarData: gdata }));
   await waitFor(() => /no grammar topic/.test(bad.text));

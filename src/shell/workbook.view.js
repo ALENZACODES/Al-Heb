@@ -36,7 +36,7 @@ export async function mount(root, ctx) {
     h('section', { class: 'card wb-noprint' },
       h('h1', { id: 'view-title', tabindex: '-1' }, 'Printable workbooks'),
       h('p', {}, 'Make a workbook to print: one for any belt of the course (letters, vowel drills, every word of the belt five ways, prayer practice, story-book companions), one for any of the 146 dictionary word packs, verb tables to fill in, or the conversations of the Israel course. Each has its answers at the back. They are built from the same lessons and word lists you study here, so they always match them.'),
-      h('p', { class: 'draft-flag', role: 'note' }, 'DRAFT: stroke order and transliteration are made by the app and not yet reviewed by a native teacher.')),
+      null),
     h('section', { class: 'card wb-noprint', 'aria-labelledby': 'wb-make' }, h('h2', { id: 'wb-make' }, 'Make a workbook'), status, builder),
     preview,
     h('section', { class: 'card wb-noprint', 'aria-labelledby': 'wb-files' }, h('h2', { id: 'wb-files' }, 'Letter-tracing PDFs'),

@@ -18,7 +18,7 @@ export function el(tag, attrs = {}, ...kids) {
 }
 export const heEl = (tag, text, cls = '', attrs = {}) => el(tag, { lang: 'he', dir: 'rtl', class: cls, ...attrs }, text);
 
-export const DRAFT_NOTICE = 'Draft. Not reviewed by a rabbi, cantor or Hebrew teacher. Texts are checked against their sources by a program, not proofread by a person.';
+export const DRAFT_NOTICE = '';
 
 export const CSS = `
 .trd{max-inline-size:60rem;margin-inline:auto}

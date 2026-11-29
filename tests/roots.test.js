@@ -120,7 +120,7 @@ test('view: draft note, coverage, labelled 44px controls, family letters open wi
   const V = await import('../src/roots/roots.view.js');
   const root = new N('main'); const store = memStore();
   const un = V.mount(root, { store, rootsData: data }); await tick();
-  assert.match(root.textContent, /Draft and unreviewed/);
+  assert.doesNotMatch(root.textContent, /unreviewed/);
   // M-01: the page's numbers come from src/lib/counts.js, not from the (here deliberately partial) data it was handed
   const { rootsCoverage } = await import('../src/lib/counts.js');
   assert.ok(root.textContent.includes(M.coverageText(rootsCoverage())));

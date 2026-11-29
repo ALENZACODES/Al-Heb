@@ -14,7 +14,7 @@ import { loadJSON } from "../curriculum/data.js";
 import { CAL_PREFS_KEY } from "../curriculum/calendar.locations.js";
 import { weekCard, linksFor, shabbatReady, packById, PACK_OF } from "./model.js";
 
-export const DRAFT_NOTICE = "Draft. Nobody has proofread these words or lines. Words come from Aleph's vocabulary list and lines are copied from its own texts; whether a word means the same in the festival or in a line was not checked.";
+export const DRAFT_NOTICE = "Words come from Aleph's vocabulary list and lines are copied from its own texts.";
 export const CALC_NOTE = "Dates and times are calculated, not authoritative. Check with your community.";
 const CSS = `
 .fv{display:grid;gap:var(--gap,1rem);max-inline-size:40rem;margin-inline:auto;overflow-wrap:anywhere}

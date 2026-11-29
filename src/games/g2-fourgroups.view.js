@@ -39,7 +39,7 @@ function setup(A) {
   const clear = A.h('button', { type: 'button', class: 'btn secondary' }, 'Clear');
   const after = A.h('p', { class: 'muted', 'aria-live': 'polite' });
   A.board.replaceChildren(host(A, 'ari', 'Which words belong together?'), prompt, solved, grid, A.h('div', { class: 'g2-row' }, check, clear), after,
-    draftNote(A, 'Words and topics come from the app\'s word lists. A native reader has not checked them yet.'));
+    draftNote(A, 'Words and topics come from the app\'s word lists.'));
   start(A, (D, T) => {
     A.setLives(cfg.lives);
     const groups = pickGroups(D, cfg.groups, cfg.size, rnd, cfg.close);

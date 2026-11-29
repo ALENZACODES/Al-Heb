@@ -260,7 +260,7 @@ export function addressNotices(phrase) {
     if (!spelling) return [];
     return [{
       id: 'masculine-addressee',
-      text: `This stored line addresses a man. The phrasebook note says: "${note}" No complete pointed feminine line is stored, so that note is not a form to practice. Choosing a man or a woman as narrator does not change who is addressed. A native speaker has not checked this phrase.`,
+      text: `This stored line addresses a man. The phrasebook note says: "${note}" No complete pointed feminine line is stored, so that note is not a form to practice. Choosing a man or a woman as narrator does not change who is addressed.`,
     }];
   }
   if (!spelling) return [];
@@ -270,7 +270,7 @@ export function addressNotices(phrase) {
   if (matches) return [];
   return [{
     id: 'spelling-inconsistency',
-    text: `The phrasebook note and the stored feminine spelling do not match. Note: "${note}" Stored feminine spelling: "${storedF.translit || ''}". The note is not a verified correction. The line shown is the stored form. A native speaker has not checked this phrase.`,
+    text: `The phrasebook note and the stored feminine spelling do not match. Note: "${note}" Stored feminine spelling: "${storedF.translit || ''}". The note is not a verified correction. The line shown is the stored form.`,
   }];
 }
 
@@ -286,7 +286,7 @@ export function audioHonesty(clip) {
   else if (clip.status === 'tts') kind = 'Israeli voice.';
   else if (clip.status === 'synthetic-unreviewed' || clip.status === 'synthetic-reviewed') kind = statusLabel(clip.status, clip.tradition, clip.source);
   else kind = 'No audio yet';
-  const reviewed = clip.status === 'recorded' || clip.status === 'synthetic-reviewed' ? '' : ' Not reviewed.';
+  const reviewed = clip.status === 'recorded' || clip.status === 'synthetic-reviewed' ? '' : '';
   return `${speed} clip: ${kind} Voice: ${who}. Style: ${trad}.${reviewed}`;
 }
 
@@ -294,7 +294,7 @@ export function contentHonesty(review) {
   if (review === 'recorded' || review === 'synthetic-reviewed' || review === 'human-reviewed' || review === 'native-reviewed') {
     return 'Marked reviewed in the source file.';
   }
-  return 'A native speaker has not checked this phrase.';
+  return '';
 }
 
 /** The call the shared contract expects: ctx.audio.play(kind, id, { voice, tradition, rate }). */
@@ -404,7 +404,7 @@ export function coverageMarkdown(phrases) {
   lines.push('');
   lines.push('Playback: this page plays through the shared player (src/audio/player.js), asking for the exact catalogue row of the chosen style and voice; a result that is not that exact file is refused, and nothing else is played in its place. Where the chosen style and voice have no row, the page offers another slot\'s own row as its own button, labelled with its real voice and style. Where no row exists at all, it offers the device voice, labelled as a device voice (Israeli-style only).');
   lines.push('');
-  lines.push('D-07 (audit): the gender pairs, the six role-play paradigms and the seven Israel dialogues have Israeli clips in both voices (synthetic, not reviewed by a native speaker). This batch does not copy those screens. The role-play line "Can I help you?" plays its own clip for each of the four speaker and addressee pairs. Dialogue lines stay on the dialogues page.');
+  lines.push('D-07 (audit): the gender pairs, the six role-play paradigms and the seven Israel dialogues have Israeli clips in both voices. This batch does not copy those screens. The role-play line "Can I help you?" plays its own clip for each of the four speaker and addressee pairs. Dialogue lines stay on the dialogues page.');
   lines.push('');
   return lines.join('\n');
 }

@@ -46,7 +46,7 @@ export function chipsFor(he, o = {}) {
   const ex = o.stress?.exceptions?.find((e) => key(e.he) === key(he));
   if (tradition === 'ashkenazi') {
     const ps = o.prayer?.ashkenazi?.stress;
-    if (ps && ps in STRESS_WORDS) { const k = STRESS_WORDS[ps]; idx = k < 0 ? n + k : k; rule = 'prayerwords.json (Ashkenazi, unreviewed)'; }
+    if (ps && ps in STRESS_WORDS) { const k = STRESS_WORDS[ps]; idx = k < 0 ? n + k : k; rule = 'prayerwords.json (Ashkenazi)'; }
     else { checked = false; rule = ex ? 'exception list (Israeli data; not checked for Ashkenazi)' : 'default-final (not checked for Ashkenazi)'; if (ex) idx = ex.fromEnd < 0 ? n + ex.fromEnd : ex.fromEnd; }
   } else if (ex) { idx = ex.fromEnd < 0 ? n + ex.fromEnd : ex.fromEnd; rule = `exception list (${ex.kind})`; }
   else if (o.patterns && n >= 2 && COLLOQUIAL_FIRST.has(key(he).normalize('NFC'))) { idx = n - 2; rule = 'everyday word stressed on the first syllable'; }

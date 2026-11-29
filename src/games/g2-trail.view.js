@@ -45,7 +45,7 @@ function setup(A) {
   const back = A.h('button', { type: 'button', class: 'btn secondary' }, 'Step back');
   const after = A.h('p', { class: 'muted', 'aria-live': 'polite' });
   A.board.replaceChildren(host(A, 'noa', 'Only the topic stones hold you up.'), prompt, grid, A.h('div', { class: 'g2-row' }, back), after,
-    draftNote(A, 'Words and topics come from the app\'s word lists. A native reader has not checked them yet.'));
+    draftNote(A, 'Words and topics come from the app\'s word lists.'));
   start(A, (D, T) => {
     let b = 0, steps = [], target = null, board = null, buttons = [], earned = new Set();
     const draw = () => {

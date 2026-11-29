@@ -39,16 +39,19 @@ export function mount(root, ctx) {
       h('ul', { class: 'tiles', style: 'grid-template-columns:repeat(auto-fit,minmax(min(4.5rem,100%),1fr));gap:.5rem;margin:0;padding:0' },
         ctx.hasRoute?.('books') ? h('li', {}, h('a', { class: 'tile', href: '#/books' }, medalFor('books', 40), h('span', {}, 'Little Books'))) : null,
         ctx.hasRoute?.('practical') ? h('li', {}, h('a', { class: 'tile', href: '#/practical' }, medalFor('practical', 40), h('span', {}, 'Practical'))) : null)));
+  const newcomer = () => (ctx.hasRoute?.('jewish-life') ? h('p', {}, h('a', { class: 'btn secondary', id: 'home-jewish-life', href: '#/jewish-life' }, 'New to Jewish life? Start here')) : null);
   const babyRest = () => [
+    newcomer(),
     h('p', {}, h('button', { class: 'btn secondary', type: 'button', id: 'home-more', 'aria-controls': 'nav-more', onclick: openMenu }, 'More'))];
   const fullRest = () => {
     return [
+    newcomer(),
     ctx.hasRoute?.('progress') ? h('p', {}, h('a', { class: 'btn secondary', href: '#/progress' }, 'See your progress')) : null,
     // One way to every page (25 Nov 2026 critique, item 11: the top bar, the More menu and a 37-link "Go to" wall on Home were three
     // overlapping menus). Home keeps its five destinations above and sends everything else to the More menu, which lists every page
     // by section, with the unfinished ones in their own closed group at the bottom.
     h('nav', { class: 'card', 'aria-labelledby': 'h-quick', id: 'home-all-pages' }, h('h2', { id: 'h-quick' }, t('home.quick')),
-      h('p', {}, 'Every page is in one place, by section: the More menu. Unfinished pages sit in their own closed Preview group at the bottom.'),
+      h('p', {}, 'Every page is in one place, by section: the More menu.'),
       h('p', {}, h('button', { class: 'btn secondary', type: 'button', id: 'home-all', 'aria-controls': 'nav-more', onclick: openMenu }, 'All pages'))),
     h('section', { class: 'card', 'aria-labelledby': 'h-ref' }, h('h2', { id: 'h-ref' }, t('home.reflect')),
       h('a', { class: 'btn secondary', href: '#/calendar' }, t('home.reflect.link'))),
@@ -82,6 +85,9 @@ export function mount(root, ctx) {
       if (s && ctx.hasRoute?.('israel')) out.push({ href: '#/israel', text: `${s} Say it ${s === 1 ? 'item' : 'items'}` });
       return out; };
     if (!alive) return;
+    // The learner's own name, from My Profile (kept on this device), greets them under the title.
+    try { const { greeting, PROFILE_KEY } = await import('../platform/profile.view.js'); const hello = greeting(await get(PROFILE_KEY)); if (alive && hello) header.append(h('p', { id: 'home-hello' }, hello, ' ', h('a', { href: '#/profile' }, 'My profile'))); } catch { /* the greeting is a courtesy */ }
+    if (!alive) return;
     let goalNow = dailyGoal;
     const draw = () => {
       const today = buildToday({
@@ -109,6 +115,11 @@ export function mount(root, ctx) {
         if (box && typeof box.insertBefore === 'function' && header.nextSibling !== todayHost) box.insertBefore(todayHost, showcase);
         const first = showcase.querySelector?.('.show-btn[href="#/firstday"]'); if (first) { first.hidden = true; first.setAttribute('hidden', ''); }
         const startHere = showcase.querySelector?.('.show-start-here'); if (startHere) { startHere.hidden = true; startHere.setAttribute('hidden', ''); }
+        // One next step for a returning learner: the rest of Home folds into one closed group under the Today card.
+        if (box && typeof box.insertBefore === 'function' && showcase.parentNode === box && typeof showcase.querySelector === 'function') {
+          const fold = h('details', { id: 'home-explore', class: 'card' }, h('summary', {}, h('strong', {}, 'Explore Aleph'), ' · stories, games, prayers and the word builder'));
+          box.insertBefore(fold, showcase); fold.append(showcase);
+        }
       }
       todayHost.replaceChildren(renderToday(today, t, (m) => { goalNow = m; try { store.set(DAILY_GOAL_KEY, m); } catch { /* best effort */ } const wasOpen = todayHost.querySelector('#today-goal-box')?.open === true; draw(); const box = todayHost.querySelector('#today-goal-box'); if (box && wasOpen) box.open = true; /* the redraw makes a new, closed <details>; a hidden button cannot take focus */ const b = todayHost.querySelector(`[data-goal="${m}"]`); b?.focus?.(); goalStatus.textContent = `Daily goal: ${m} minutes.`; }, { calm: calmOn(ctx), showStreak: streakVisible(ctx), otherDue: otherDue() }));
     };

@@ -42,7 +42,7 @@ function setup(A) {
   const passBtn = A.h('button', { type: 'button', class: 'btn secondary' }, 'Not a pair');
   const after = A.h('p', { class: 'muted', 'aria-live': 'polite' });
   A.board.replaceChildren(host(A, 'ari', 'Same topic? Snap!'), prompt, table, A.h('div', { class: 'g2-row' }, snapBtn, passBtn), after,
-    draftNote(A, 'Words and topics come from the app\'s word lists. A native reader has not checked them yet.'));
+    draftNote(A, 'Words and topics come from the app\'s word lists.'));
   start(A, (D, T) => {
     const ids = pickTopics(D, cfg.close ? 3 : 5, rnd, cfg.close);
     let n = 0, cur = null, left = 0, busy = false;

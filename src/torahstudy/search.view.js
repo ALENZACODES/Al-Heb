@@ -5,7 +5,7 @@ import { h, heSpan } from '../shell/ui.js';
 import { search, queryWords, rootForms, readerHref, refLabel, MAX_SHOWN } from './search.js';
 import * as NB from './notebook.js';
 
-export const ROOT_NOTE = 'Root search looks for the word forms that Aleph\'s root lists hold for that root (they come from its dictionary and are not reviewed). The Torah has many forms those lists do not hold, so this finds some verses with the root, not all of them.';
+export const ROOT_NOTE = "Root search looks for the word forms that Aleph's root lists hold for that root. The Torah has many forms those lists do not hold, so this finds some verses with the root, not all of them.";
 const load = async (ctx, rel) => { const r = await (ctx?.fetchFn ?? fetch)(new URL('../../' + rel, import.meta.url)); if (!r || r.ok === false) throw new Error(rel); return r.json(); };
 
 export function mount(root, ctx) {

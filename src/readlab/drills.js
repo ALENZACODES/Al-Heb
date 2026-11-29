@@ -145,7 +145,7 @@ export function stressSet(items, { size = 10, seed = 1, source = 'ipa' } = {}) {
   return shuffle(items.filter((i) => source === 'any' || i.source === source), rng(seed)).slice(0, size);
 }
 export const STRESS_SOURCE_TEXT = Object.freeze({
-  ipa: 'Stress from the word list\'s pronunciation key (a dictionary source, not checked by a teacher).',
+  ipa: 'Stress from the word list\'s pronunciation key.',
   computed: 'Computed: the app\'s own rule (most words stress the last syllable, with a short list of exceptions). Not taken from a dictionary.',
 });
 

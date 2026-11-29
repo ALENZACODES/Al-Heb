@@ -73,11 +73,11 @@ test('every counted clip has its mp3 on disk, and there is no mp3 the summary do
 });
 
 test('the statement: exact wording, count and coverage read from the summary', () => {
-  assert.equal(audioTruthLine(summary), `${summary.spoken.toLocaleString('en-US')} Hebrew clips in a synthetic voice (a man's and a woman's; no recorded teacher, unreviewed by native speakers) cover letters, vowels, syllables, words, lines, prayers, book pages and games; where none exists the app uses your device voice when it has a Hebrew voice.`);
+  assert.equal(audioTruthLine(summary), `${summary.spoken.toLocaleString('en-US')} Hebrew clips in a synthetic voice (a man's and a woman's) cover letters, vowels, syllables, words, lines, prayers, book pages and games; where none exists the app uses your device voice when it has a Hebrew voice.`);
   assert.equal(clipCoverage(summary), 'letters, vowels, syllables, words, lines, prayers, book pages and games');
   for (const k of ['letter', 'vowel', 'syllable', 'word', 'line', 'prayer']) assert.ok(summary.kinds[k] > 0, `${k} clips exist, so the list may name them`);
   for (const k of ['book', 'games']) assert.ok(summary.extra[k] > 0, `${k} clips exist, so the list may name them`);
-  assert.equal(audioTruthLine({ total: 10, recorded: 0, tts: 3 }), "3 Hebrew clips in a synthetic voice (a man's and a woman's; no recorded teacher, unreviewed by native speakers); where none exists the app uses your device voice when it has a Hebrew voice.");
+  assert.equal(audioTruthLine({ total: 10, recorded: 0, tts: 3 }), "3 Hebrew clips in a synthetic voice (a man's and a woman's); where none exists the app uses your device voice when it has a Hebrew voice.");
   assert.match(audioTruthLine({ total: 10, recorded: 0, tts: 1 }), /^1 Hebrew clip in /);
   assert.equal(clipCoverage({ kinds: { word: 2 }, extra: { games: 1 } }), 'words and games');
   assert.equal(clipCoverage({ kinds: { word: 2 } }), 'words');

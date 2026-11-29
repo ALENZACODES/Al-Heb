@@ -28,3 +28,4 @@ Held, not approved:
 
 - `WL_070_city`: the skyline is a real one, with a gold dome and a tower topped by a cross. The brief asked for a plain city
   skyline with towers and a tram. Kept out until the owner decides; the word shows without a picture meanwhile.
+  Redone on 29 November 2026 as a plain skyline of apartment and office towers with a tram, and approved (see `REDO-2026-11-29.md`).

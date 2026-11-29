@@ -187207,15 +187207,15 @@
    "block": "J",
    "prompt": "STYLE GUIDE v1: flat vector illustration, thick rounded outlines, soft paper-cream background (#F6F1E7), palette of deep sea blue (#1F3A5F), pomegranate red (#B0373B), olive green (#6B7F3A), warm gold (#D9A441) and charcoal (#2B2B2B); no gradients, no photoreal, no text of any kind (no Hebrew, no nikkud, no Latin letters, no numerals); square 1024x1024 unless stated; every object centred with 10% margin; consistent 3/4 top-down light from upper left. A generic stylised figure, seen from behind or from a distance with no individual face, clearly performing the action \"load\" in an everyday setting. Square 1:1. No text of any kind anywhere: no letters, numerals, writing, logos or signage; every sign, board, awning and label completely blank. No real people, no individual faces; sacred books and scrolls stay blank.",
    "promptSha256": "47eb2c846c94d2ee8bc0beb9d9baf26275d32f9279f4a77b85c41618d4a35ef5",
-   "tool": "image generator (manual run, files uploaded by the author)",
+   "tool": "image generator, manual run",
    "model": null,
-   "ingestedAt": "2026-11-27T01:01:25.126Z",
+   "ingestedAt": "2026-11-29T05:55:44.099Z",
    "sourceFile": "J-0902.png",
-   "sourceFileDate": "2026-11-27T01:01:24.522Z",
+   "sourceFileDate": "2026-11-29T05:55:14.174Z",
    "matchedBy": "exact-name",
-   "originalSha256": "14250cdaf9f3cacf5569bfe4b55eec0d9974e451d8d3889b92f33aef26912f8b",
+   "originalSha256": "042278f5c28a88c75acfea5d505e89c0c292dd7d40fef82d173321cdc9f21d32",
    "originalFormat": "PNG",
-   "originalBytes": 1373020,
+   "originalBytes": 1028697,
    "originalFile": "J-0902.png",
    "width": 1024,
    "height": 1024,
@@ -187234,14 +187234,14 @@
      "file": "J-0902.800.webp",
      "width": 800,
      "height": 800,
-     "bytes": 57828
+     "bytes": 42968
     },
     {
      "edge": 1024,
      "file": "J-0902.1024.webp",
      "width": 1024,
      "height": 1024,
-     "bytes": 73830
+     "bytes": 55886
     }
    ],
    "ocr": {
@@ -187255,7 +187255,7 @@
     "possibleLetters": []
    },
    "flags": [],
-   "humanApproved": false
+   "humanApproved": true
   },
   "J-0903": {
    "id": "J-0903",
@@ -189622,15 +189622,15 @@
    "block": "J",
    "prompt": "STYLE GUIDE v1: flat vector illustration, thick rounded outlines, soft paper-cream background (#F6F1E7), palette of deep sea blue (#1F3A5F), pomegranate red (#B0373B), olive green (#6B7F3A), warm gold (#D9A441) and charcoal (#2B2B2B); no gradients, no photoreal, no text of any kind (no Hebrew, no nikkud, no Latin letters, no numerals); square 1024x1024 unless stated; every object centred with 10% margin; consistent 3/4 top-down light from upper left. Two plain objects that make the quality \"far\" obvious at a glance (one clearly far, one clearly the opposite), no people. Square 1:1. No text of any kind anywhere: no letters, numerals, writing, logos or signage; every sign, board, awning and label completely blank. No real people, no individual faces; sacred books and scrolls stay blank.",
    "promptSha256": "06d5facbf5599fa838f9da133e0d224ec7e77fcea2ea60ff8143555ff7223df4",
-   "tool": "image generator (manual run, files uploaded by the author)",
+   "tool": "image generator, manual run",
    "model": null,
-   "ingestedAt": "2026-11-27T01:01:25.126Z",
+   "ingestedAt": "2026-11-29T05:55:44.099Z",
    "sourceFile": "J-0943.png",
-   "sourceFileDate": "2026-11-27T01:00:38.720Z",
+   "sourceFileDate": "2026-11-29T05:55:14.178Z",
    "matchedBy": "exact-name",
-   "originalSha256": "5d1108680807195e2fabc8cfa3cf8caeac4d0fe6d8994590b637b5fbe0e4dd1d",
+   "originalSha256": "7a43801a958a3e57225f0671dea6313532b4a910d27931d4daec952c30712dbc",
    "originalFormat": "PNG",
-   "originalBytes": 374308,
+   "originalBytes": 877775,
    "originalFile": "J-0943.png",
    "width": 1024,
    "height": 1024,
@@ -189649,14 +189649,14 @@
      "file": "J-0943.800.webp",
      "width": 800,
      "height": 800,
-     "bytes": 21938
+     "bytes": 29030
     },
     {
      "edge": 1024,
      "file": "J-0943.1024.webp",
      "width": 1024,
      "height": 1024,
-     "bytes": 29966
+     "bytes": 38166
     }
    ],
    "ocr": {
@@ -189670,7 +189670,7 @@
     "possibleLetters": []
    },
    "flags": [],
-   "humanApproved": false
+   "humanApproved": true
   },
   "J-0944": {
    "id": "J-0944",
@@ -196573,24 +196573,23 @@
    "block": "H",
    "prompt": "STYLE GUIDE v1: flat vector illustration, thick rounded outlines, soft paper-cream background (#F6F1E7), palette of deep sea blue (#1F3A5F), pomegranate red (#B0373B), olive green (#6B7F3A), warm gold (#D9A441) and charcoal (#2B2B2B); no gradients, no photoreal, no text of any kind (no Hebrew, no nikkud, no Latin letters, no numerals); square 1024x1024 unless stated; every object centred with 10% margin; consistent 3/4 top-down light from upper left. Wide 1792x1024 scene: a seller holding up fingers to show a price while smiling broadly. Any other people are simple small figures with plain friendly faces. Any sign, screen, page, book, label, scroll or parchment in the picture stays completely blank. No text, letters or numerals anywhere in the image.",
    "promptSha256": "992b298049774ef65d4b206ceba1ecb5b724c6fb4a6ccd2434819f93a7e0719a",
-   "tool": "image generator (manual run, files uploaded by the author)",
+   "tool": "image generator, manual run",
    "model": null,
-   "ingestedAt": "2026-11-27T01:01:25.126Z",
+   "ingestedAt": "2026-11-29T05:55:44.099Z",
    "sourceFile": "STR_haggle_02.png",
-   "sourceFileDate": "2026-11-27T01:00:37.789Z",
+   "sourceFileDate": "2026-11-29T05:55:14.182Z",
    "matchedBy": "exact-name",
-   "originalSha256": "c4e205493a776a3c617f2144fc250c2de685d0e87031c83ef7f98a82296cef3c",
+   "originalSha256": "2cc15e280ade48298d4af4b157f9aa319f881e121918fe5d8e22223793cd97e9",
    "originalFormat": "PNG",
-   "originalBytes": 411880,
+   "originalBytes": 3078313,
    "originalFile": "STR_haggle_02.png",
-   "width": 1536,
+   "width": 1792,
    "height": 1024,
    "expected": {
     "w": 1792,
     "h": 1024
    },
-   "aspect": "substituted",
-   "aspectNote": "manifest asks 1792x1024; got 1536x1024 (native landscape aspect). Not cropped or stretched.",
+   "aspect": "exact",
    "hasAlpha": false,
    "c2paMarker": false,
    "metadataStripped": true,
@@ -196600,15 +196599,15 @@
      "edge": 800,
      "file": "STR_haggle_02.800.webp",
      "width": 800,
-     "height": 533,
-     "bytes": 97476
+     "height": 457,
+     "bytes": 83004
     },
     {
-     "edge": 1536,
-     "file": "STR_haggle_02.1536.webp",
-     "width": 1536,
-     "height": 1024,
-     "bytes": 217652
+     "edge": 1600,
+     "file": "STR_haggle_02.1600.webp",
+     "width": 1600,
+     "height": 914,
+     "bytes": 186606
     }
    ],
    "ocr": {
@@ -196619,12 +196618,14 @@
     ],
     "blobCount": 0,
     "blobs": [],
-    "possibleLetters": []
+    "possibleLetters": [
+     "ו"
+    ]
    },
    "flags": [
-    "aspect_substituted"
+    "possible_text"
    ],
-   "humanApproved": false
+   "humanApproved": true
   },
   "STR_haggle_05": {
    "id": "STR_haggle_05",
@@ -196634,24 +196635,23 @@
    "block": "H",
    "prompt": "STYLE GUIDE v1: flat vector illustration, thick rounded outlines, soft paper-cream background (#F6F1E7), palette of deep sea blue (#1F3A5F), pomegranate red (#B0373B), olive green (#6B7F3A), warm gold (#D9A441) and charcoal (#2B2B2B); no gradients, no photoreal, no text of any kind (no Hebrew, no nikkud, no Latin letters, no numerals); square 1024x1024 unless stated; every object centred with 10% margin; consistent 3/4 top-down light from upper left. Wide 1792x1024 scene: a seller adding an extra handful of dates into a bag as a bonus. Any other people are simple small figures with plain friendly faces. Any sign, screen, page, book, label, scroll or parchment in the picture stays completely blank. No text, letters or numerals anywhere in the image.",
    "promptSha256": "7fff3c97e997bf52a0084bd5cf4e32cbbbd727cd2349eb5c863ebeb2e04d4437",
-   "tool": "image generator (manual run, files uploaded by the author)",
+   "tool": "image generator, manual run",
    "model": null,
-   "ingestedAt": "2026-11-27T01:01:25.126Z",
+   "ingestedAt": "2026-11-29T05:55:44.099Z",
    "sourceFile": "STR_haggle_05.png",
-   "sourceFileDate": "2026-11-27T01:00:37.893Z",
+   "sourceFileDate": "2026-11-29T05:55:14.186Z",
    "matchedBy": "exact-name",
-   "originalSha256": "9b1f4247cd08302695f029f327f3384968a0a782858e882752eedea5397fc44c",
+   "originalSha256": "19716b33eaeeeee48aa3de3d88739d16aae263fe6e7db51584ee5656f61b452a",
    "originalFormat": "PNG",
-   "originalBytes": 423285,
+   "originalBytes": 3114802,
    "originalFile": "STR_haggle_05.png",
-   "width": 1536,
+   "width": 1792,
    "height": 1024,
    "expected": {
     "w": 1792,
     "h": 1024
    },
-   "aspect": "substituted",
-   "aspectNote": "manifest asks 1792x1024; got 1536x1024 (native landscape aspect). Not cropped or stretched.",
+   "aspect": "exact",
    "hasAlpha": false,
    "c2paMarker": false,
    "metadataStripped": true,
@@ -196661,15 +196661,15 @@
      "edge": 800,
      "file": "STR_haggle_05.800.webp",
      "width": 800,
-     "height": 533,
-     "bytes": 94024
+     "height": 457,
+     "bytes": 81794
     },
     {
-     "edge": 1536,
-     "file": "STR_haggle_05.1536.webp",
-     "width": 1536,
-     "height": 1024,
-     "bytes": 211084
+     "edge": 1600,
+     "file": "STR_haggle_05.1600.webp",
+     "width": 1600,
+     "height": 914,
+     "bytes": 187438
     }
    ],
    "ocr": {
@@ -196678,21 +196678,12 @@
      "heb",
      "eng"
     ],
-    "blobCount": 1,
-    "blobs": [
-     {
-      "t": "lax",
-      "conf": 83.6,
-      "lang": "eng"
-     }
-    ],
+    "blobCount": 0,
+    "blobs": [],
     "possibleLetters": []
    },
-   "flags": [
-    "aspect_substituted",
-    "contains_text"
-   ],
-   "humanApproved": false
+   "flags": [],
+   "humanApproved": true
   },
   "STR_haggle_06": {
    "id": "STR_haggle_06",
@@ -196702,24 +196693,23 @@
    "block": "H",
    "prompt": "STYLE GUIDE v1: flat vector illustration, thick rounded outlines, soft paper-cream background (#F6F1E7), palette of deep sea blue (#1F3A5F), pomegranate red (#B0373B), olive green (#6B7F3A), warm gold (#D9A441) and charcoal (#2B2B2B); no gradients, no photoreal, no text of any kind (no Hebrew, no nikkud, no Latin letters, no numerals); square 1024x1024 unless stated; every object centred with 10% margin; consistent 3/4 top-down light from upper left. Wide 1792x1024 scene: a scale balancing a pile of tomatoes against brass weights. Any other people are simple small figures with plain friendly faces. Any sign, screen, page, book, label, scroll or parchment in the picture stays completely blank. No text, letters or numerals anywhere in the image.",
    "promptSha256": "1e5c8523fd6fd6d142092ebeaa644b6f6f0e4b64f91d630ba48591df4eba5deb",
-   "tool": "image generator (manual run, files uploaded by the author)",
+   "tool": "image generator, manual run",
    "model": null,
-   "ingestedAt": "2026-11-27T01:01:25.126Z",
+   "ingestedAt": "2026-11-29T05:55:44.099Z",
    "sourceFile": "STR_haggle_06.png",
-   "sourceFileDate": "2026-11-27T01:00:37.773Z",
+   "sourceFileDate": "2026-11-29T05:55:14.192Z",
    "matchedBy": "exact-name",
-   "originalSha256": "7f2d300cb3d4648013294f62860f972c0699df1d76127facedfcaf39e2783d7a",
+   "originalSha256": "5fc37716872a021dd75e2395ad1b5ad74ba9565f4934981769713b8554673108",
    "originalFormat": "PNG",
-   "originalBytes": 386497,
+   "originalBytes": 2335931,
    "originalFile": "STR_haggle_06.png",
-   "width": 1536,
+   "width": 1792,
    "height": 1024,
    "expected": {
     "w": 1792,
     "h": 1024
    },
-   "aspect": "substituted",
-   "aspectNote": "manifest asks 1792x1024; got 1536x1024 (native landscape aspect). Not cropped or stretched.",
+   "aspect": "exact",
    "hasAlpha": false,
    "c2paMarker": false,
    "metadataStripped": true,
@@ -196729,15 +196719,15 @@
      "edge": 800,
      "file": "STR_haggle_06.800.webp",
      "width": 800,
-     "height": 533,
-     "bytes": 90354
+     "height": 457,
+     "bytes": 55958
     },
     {
-     "edge": 1536,
-     "file": "STR_haggle_06.1536.webp",
-     "width": 1536,
-     "height": 1024,
-     "bytes": 200654
+     "edge": 1600,
+     "file": "STR_haggle_06.1600.webp",
+     "width": 1600,
+     "height": 914,
+     "bytes": 121916
     }
    ],
    "ocr": {
@@ -196750,10 +196740,8 @@
     "blobs": [],
     "possibleLetters": []
    },
-   "flags": [
-    "aspect_substituted"
-   ],
-   "humanApproved": false
+   "flags": [],
+   "humanApproved": true
   },
   "STR_haggle_08": {
    "id": "STR_haggle_08",
@@ -196763,24 +196751,23 @@
    "block": "H",
    "prompt": "STYLE GUIDE v1: flat vector illustration, thick rounded outlines, soft paper-cream background (#F6F1E7), palette of deep sea blue (#1F3A5F), pomegranate red (#B0373B), olive green (#6B7F3A), warm gold (#D9A441) and charcoal (#2B2B2B); no gradients, no photoreal, no text of any kind (no Hebrew, no nikkud, no Latin letters, no numerals); square 1024x1024 unless stated; every object centred with 10% margin; consistent 3/4 top-down light from upper left. Wide 1792x1024 scene: a spice stall with open sacks of coloured powders and a scoop. Any other people are simple small figures with plain friendly faces. Any sign, screen, page, book, label, scroll or parchment in the picture stays completely blank. No text, letters or numerals anywhere in the image.",
    "promptSha256": "86f6d3c28da76ec0bcac96b7086aa3da938fff5f94fff0fb60a83ff6da9600a5",
-   "tool": "image generator (manual run, files uploaded by the author)",
+   "tool": "image generator, manual run",
    "model": null,
-   "ingestedAt": "2026-11-27T01:01:25.126Z",
+   "ingestedAt": "2026-11-29T05:55:44.099Z",
    "sourceFile": "STR_haggle_08.png",
-   "sourceFileDate": "2026-11-27T01:00:37.806Z",
+   "sourceFileDate": "2026-11-29T05:55:14.195Z",
    "matchedBy": "exact-name",
-   "originalSha256": "7264d52e359f542cb58381b7302b908362fb4a4af0c5eac4135b1807ef917644",
+   "originalSha256": "ce8ee2e7674b7ec22470370a999f6d79396b3f30c021cfc3a5c8607470af7a28",
    "originalFormat": "PNG",
-   "originalBytes": 452408,
+   "originalBytes": 3122334,
    "originalFile": "STR_haggle_08.png",
-   "width": 1536,
+   "width": 1792,
    "height": 1024,
    "expected": {
     "w": 1792,
     "h": 1024
    },
-   "aspect": "substituted",
-   "aspectNote": "manifest asks 1792x1024; got 1536x1024 (native landscape aspect). Not cropped or stretched.",
+   "aspect": "exact",
    "hasAlpha": false,
    "c2paMarker": false,
    "metadataStripped": true,
@@ -196790,15 +196777,15 @@
      "edge": 800,
      "file": "STR_haggle_08.800.webp",
      "width": 800,
-     "height": 533,
-     "bytes": 107070
+     "height": 457,
+     "bytes": 79918
     },
     {
-     "edge": 1536,
-     "file": "STR_haggle_08.1536.webp",
-     "width": 1536,
-     "height": 1024,
-     "bytes": 257314
+     "edge": 1600,
+     "file": "STR_haggle_08.1600.webp",
+     "width": 1600,
+     "height": 914,
+     "bytes": 183320
     }
    ],
    "ocr": {
@@ -196811,10 +196798,8 @@
     "blobs": [],
     "possibleLetters": []
    },
-   "flags": [
-    "aspect_substituted"
-   ],
-   "humanApproved": false
+   "flags": [],
+   "humanApproved": true
   },
   "STR_haggle_10": {
    "id": "STR_haggle_10",
@@ -196824,26 +196809,25 @@
    "block": "H",
    "prompt": "STYLE GUIDE v1: flat vector illustration, thick rounded outlines, soft paper-cream background (#F6F1E7), palette of deep sea blue (#1F3A5F), pomegranate red (#B0373B), olive green (#6B7F3A), warm gold (#D9A441) and charcoal (#2B2B2B); no gradients, no photoreal, no text of any kind (no Hebrew, no nikkud, no Latin letters, no numerals); square 1024x1024 unless stated; every object centred with 10% margin; consistent 3/4 top-down light from upper left. Wide 1792x1024 scene: a crowded alley between stalls with hanging scarves and baskets overhead. Any other people are simple small figures with plain friendly faces. Any sign, screen, page, book, label, scroll or parchment in the picture stays completely blank. No text, letters or numerals anywhere in the image.",
    "promptSha256": "1a048b483063809a72d4bbefbf4f190764fbb4f7cc2b6741d01edb001f17fd4e",
-   "tool": "image generator (manual run, files uploaded by the author)",
+   "tool": "image generator, manual run",
    "model": null,
-   "ingestedAt": "2026-11-27T01:01:25.126Z",
+   "ingestedAt": "2026-11-29T05:55:44.099Z",
    "sourceFile": "STR_haggle_10.png",
-   "sourceFileDate": "2026-11-27T01:00:37.875Z",
+   "sourceFileDate": "2026-11-29T05:55:14.198Z",
    "matchedBy": "exact-name",
-   "originalSha256": "e8af68fbf9eb13771bac259044e9be581ad65c9717cb46a9ff2f4e3ea872f052",
+   "originalSha256": "21d70ee6b1045f5dee0c60e0bb855555dbf7e60cc5403858240e7eeef5887de3",
    "originalFormat": "PNG",
-   "originalBytes": 2385210,
+   "originalBytes": 3506615,
    "originalFile": "STR_haggle_10.png",
-   "width": 1536,
+   "width": 1792,
    "height": 1024,
    "expected": {
     "w": 1792,
     "h": 1024
    },
-   "aspect": "substituted",
-   "aspectNote": "manifest asks 1792x1024; got 1536x1024 (native landscape aspect). Not cropped or stretched.",
+   "aspect": "exact",
    "hasAlpha": false,
-   "c2paMarker": true,
+   "c2paMarker": false,
    "metadataStripped": true,
    "iccConvertedToSrgb": false,
    "variants": [
@@ -196851,15 +196835,15 @@
      "edge": 800,
      "file": "STR_haggle_10.800.webp",
      "width": 800,
-     "height": 533,
-     "bytes": 135466
+     "height": 457,
+     "bytes": 107028
     },
     {
-     "edge": 1536,
-     "file": "STR_haggle_10.1536.webp",
-     "width": 1536,
-     "height": 1024,
-     "bytes": 330874
+     "edge": 1600,
+     "file": "STR_haggle_10.1600.webp",
+     "width": 1600,
+     "height": 914,
+     "bytes": 257140
     }
    ],
    "ocr": {
@@ -196872,10 +196856,8 @@
     "blobs": [],
     "possibleLetters": []
    },
-   "flags": [
-    "aspect_substituted"
-   ],
-   "humanApproved": false
+   "flags": [],
+   "humanApproved": true
   },
   "STR_train_02": {
    "id": "STR_train_02",
@@ -197509,26 +197491,25 @@
    "block": "H",
    "prompt": "STYLE GUIDE v1: flat vector illustration, thick rounded outlines, soft paper-cream background (#F6F1E7), palette of deep sea blue (#1F3A5F), pomegranate red (#B0373B), olive green (#6B7F3A), warm gold (#D9A441) and charcoal (#2B2B2B); no gradients, no photoreal, no text of any kind (no Hebrew, no nikkud, no Latin letters, no numerals); square 1024x1024 unless stated; every object centred with 10% margin; consistent 3/4 top-down light from upper left. Wide 1792x1024 scene: a Chabad house with a long table of friends and plates of food. Any other people are simple small figures with plain friendly faces. Any sign, screen, page, book, label, scroll or parchment in the picture stays completely blank. No text, letters or numerals anywhere in the image.",
    "promptSha256": "2ec0f223196bd650ec9c96313dcfdd956a4ee433c7164a2feb8abac00ec3b2ee",
-   "tool": "image generator (manual run, files uploaded by the author)",
+   "tool": "image generator, manual run",
    "model": null,
-   "ingestedAt": "2026-11-27T01:01:25.126Z",
+   "ingestedAt": "2026-11-29T05:55:44.099Z",
    "sourceFile": "TRD_congregations_06.png",
-   "sourceFileDate": "2026-11-27T01:00:36.104Z",
+   "sourceFileDate": "2026-11-29T05:55:14.198Z",
    "matchedBy": "exact-name",
-   "originalSha256": "5d627e116a05c1a1fb9a986c8062cfd1f23c12ef1241ab1ca73ad4c663a91ac6",
+   "originalSha256": "4942cce978683f93a5c4c609aa913dbb8fb91cbe28bd9428a43410ad72bc273c",
    "originalFormat": "PNG",
-   "originalBytes": 1954110,
+   "originalBytes": 2660025,
    "originalFile": "TRD_congregations_06.png",
-   "width": 1536,
+   "width": 1792,
    "height": 1024,
    "expected": {
     "w": 1792,
     "h": 1024
    },
-   "aspect": "substituted",
-   "aspectNote": "manifest asks 1792x1024; got 1536x1024 (native landscape aspect). Not cropped or stretched.",
+   "aspect": "exact",
    "hasAlpha": false,
-   "c2paMarker": true,
+   "c2paMarker": false,
    "metadataStripped": true,
    "iccConvertedToSrgb": false,
    "variants": [
@@ -197536,15 +197517,15 @@
      "edge": 800,
      "file": "TRD_congregations_06.800.webp",
      "width": 800,
-     "height": 533,
-     "bytes": 103152
+     "height": 457,
+     "bytes": 69944
     },
     {
-     "edge": 1536,
-     "file": "TRD_congregations_06.1536.webp",
-     "width": 1536,
-     "height": 1024,
-     "bytes": 233578
+     "edge": 1600,
+     "file": "TRD_congregations_06.1600.webp",
+     "width": 1600,
+     "height": 914,
+     "bytes": 165298
     }
    ],
    "ocr": {
@@ -197553,26 +197534,12 @@
      "heb",
      "eng"
     ],
-    "blobCount": 2,
-    "blobs": [
-     {
-      "t": "E59,",
-      "conf": 69.4,
-      "lang": "eng"
-     },
-     {
-      "t": "hay",
-      "conf": 64.1,
-      "lang": "eng"
-     }
-    ],
+    "blobCount": 0,
+    "blobs": [],
     "possibleLetters": []
    },
-   "flags": [
-    "aspect_substituted",
-    "contains_text"
-   ],
-   "humanApproved": false
+   "flags": [],
+   "humanApproved": true
   },
   "TRD_congregations_07": {
    "id": "TRD_congregations_07",
@@ -201267,15 +201234,15 @@
    "block": "L",
    "prompt": "Picture for the dictionary word עִיר = city: A city skyline with towers and a tram. No writing of any kind.",
    "promptSha256": "b3966b39eab9c68ca8283360578899df6ad4cba5e6eb0a0e712b09b61d7866f7",
-   "tool": "image generator (manual run, files uploaded by the author)",
+   "tool": "image generator, manual run",
    "model": null,
-   "ingestedAt": "2026-11-28T20:54:17.750Z",
+   "ingestedAt": "2026-11-29T05:55:44.099Z",
    "sourceFile": "WL_070_city.png",
-   "sourceFileDate": "2026-11-28T20:52:56.500Z",
+   "sourceFileDate": "2026-11-29T05:55:14.204Z",
    "matchedBy": "exact-name",
-   "originalSha256": "c8266fc04241e8f66e3d9d827fd10132df1ce170f3b3dd05e06333c69b2a073a",
+   "originalSha256": "bab40d7f8628fb833232759ad8f43f9a224c6f6a38bd9b7d0da557168078cb80",
    "originalFormat": "PNG",
-   "originalBytes": 1456805,
+   "originalBytes": 2785481,
    "originalFile": "WL_070_city.png",
    "width": 1024,
    "height": 1024,
@@ -201294,14 +201261,14 @@
      "file": "WL_070_city.800.webp",
      "width": 800,
      "height": 800,
-     "bytes": 112484
+     "bytes": 199060
     },
     {
      "edge": 1024,
      "file": "WL_070_city.1024.webp",
      "width": 1024,
      "height": 1024,
-     "bytes": 169186
+     "bytes": 298796
     }
    ],
    "ocr": {
@@ -201310,12 +201277,17 @@
      "heb",
      "eng"
     ],
-    "blobCount": 1,
+    "blobCount": 2,
     "blobs": [
      {
-      "t": "why",
-      "conf": 79.6,
-      "lang": "eng"
+      "t": "ווו",
+      "conf": 82.6,
+      "lang": "heb"
+     },
+     {
+      "t": "הסבוה",
+      "conf": 18.1,
+      "lang": "heb"
      }
     ],
     "possibleLetters": []
@@ -201323,7 +201295,7 @@
    "flags": [
     "contains_text"
    ],
-   "humanApproved": false
+   "humanApproved": true
   },
   "WL_072_work": {
    "id": "WL_072_work",

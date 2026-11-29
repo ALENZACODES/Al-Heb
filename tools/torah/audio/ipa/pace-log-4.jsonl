@@ -548,3 +548,53 @@
 {"id": "torah-leviticus-19-37", "voice": "m", "syllables": 25, "takes": [5.08, 5.12, 5.14, 5.56], "kept": 5.08, "tempo": 0.906, "after": 4.55}
 {"id": "torah-leviticus-20-6", "voice": "m", "syllables": 48, "takes": [6.82, 5.63, "HTTP Error 429: Too Many Requests", 6.69], "kept": 5.63, "tempo": 0.85, "after": 4.89}
 {"id": "torah-leviticus-20-12", "voice": "m", "syllables": 24, "takes": [6.0, 6.0, 5.41, 5.85], "kept": 5.41, "tempo": 0.85, "after": 4.63}
+{"id": "torah-leviticus-20-18", "voice": "m", "syllables": 48, "takes": [5.16, 4.68], "kept": 4.68, "tempo": 0.983, "after": 4.62}
+{"id": "torah-leviticus-20-24", "voice": "m", "syllables": 55, "takes": [6.34, 5.65, 6.07, 6.07], "kept": 5.65, "tempo": 0.85, "after": 4.79}
+{"id": "torah-leviticus-21-3", "voice": "m", "syllables": 26, "takes": [7.03, 6.37, 7.3, 5.96], "kept": 5.96, "tempo": 0.85, "after": 5.1}
+{"id": "torah-leviticus-21-9", "voice": "m", "syllables": 24, "takes": ["HTTP Error 429: Too Many Requests", 5.36, 5.88, 4.94], "kept": 4.94, "tempo": 0.931, "after": 4.88}
+{"id": "torah-leviticus-21-15", "voice": "m", "syllables": 20, "takes": [7.46, 7.41, 7.46, 7.46], "kept": 7.41, "tempo": 0.85, "after": 6.29}
+{"id": "torah-leviticus-21-21", "voice": "m", "syllables": 41, "takes": [5.79, 5.26, 5.87, 6.17], "kept": 5.26, "tempo": 0.875, "after": 4.62}
+{"id": "torah-leviticus-22-3", "voice": "m", "syllables": 64, "takes": [6.1, 5.9, 6.1, 6.58], "kept": 5.9, "tempo": 0.85, "after": 5.11}
+{"id": "torah-leviticus-22-9", "voice": "m", "syllables": 33, "takes": ["HTTP Error 429: Too Many Requests", 6.0, 5.03, 6.0], "kept": 5.03, "tempo": 0.915, "after": 4.61}
+{"id": "torah-leviticus-22-15", "voice": "m", "syllables": 24, "takes": [6.9, 6.63, 6.42, 6.06], "kept": 6.06, "tempo": 0.85, "after": 5.15}
+{"id": "torah-leviticus-22-21", "voice": "m", "syllables": 42, "takes": [4.73], "kept": 4.73, "tempo": 0.973, "after": 4.6}
+{"id": "torah-leviticus-22-27", "voice": "m", "syllables": 43, "takes": [5.43, 6.23, 5.96, 6.23], "kept": 5.43, "tempo": 0.85, "after": 4.65}
+{"id": "torah-leviticus-22-33", "voice": "m", "syllables": 23, "takes": [5.67, 4.75], "kept": 4.75, "tempo": 0.968, "after": 4.62}
+{"id": "torah-leviticus-23-6", "voice": "m", "syllables": 30, "takes": [5.24, 5.28, 6.07, 6.07], "kept": 5.24, "tempo": 0.878, "after": 4.6}
+{"id": "torah-leviticus-23-12", "voice": "m", "syllables": 28, "takes": [5.26, 5.88, "HTTP Error 429: Too Many Requests", 5.51], "kept": 5.26, "tempo": 0.875, "after": 4.64}
+{"id": "torah-leviticus-23-18", "voice": "m", "syllables": 60, "takes": [5.65, 6.15, 5.22, 5.56], "kept": 5.22, "tempo": 0.881, "after": 4.58}
+{"id": "torah-leviticus-23-24", "voice": "m", "syllables": 39, "takes": [5.56, 5.56, 4.97, 5.08], "kept": 4.97, "tempo": 0.926, "after": 4.64}
+{"id": "torah-leviticus-23-30", "voice": "m", "syllables": 37, "takes": [6.61, 6.61, 6.01, 6.61], "kept": 6.01, "tempo": 0.85, "after": 5.26}
+{"id": "torah-leviticus-23-36", "voice": "m", "syllables": 52, "takes": [6.27, 6.22, 6.22, 6.27], "kept": 6.22, "tempo": 0.85, "after": 5.28}
+{"id": "torah-leviticus-23-42", "voice": "m", "syllables": 22, "takes": ["HTTP Error 429: Too Many Requests", 5.79, 5.98, 5.85], "kept": 5.79, "tempo": 0.85, "after": 4.89}
+{"id": "torah-leviticus-24-4", "voice": "m", "syllables": 23, "takes": [5.58, 6.85, 5.99, 6.22], "kept": 5.58, "tempo": 0.85, "after": 4.66}
+{"id": "torah-leviticus-24-10", "voice": "m", "syllables": 44, "takes": [5.9, 5.26, 5.47, 4.94], "kept": 4.94, "tempo": 0.931, "after": 4.7}
+{"id": "torah-leviticus-24-16", "voice": "m", "syllables": 31, "takes": [5.0, 6.46, 4.98, 6.46], "kept": 4.98, "tempo": 0.924, "after": 4.6}
+{"id": "torah-leviticus-24-22", "voice": "m", "syllables": 25, "takes": ["HTTP Error 429: Too Many Requests", 4.51], "kept": 4.51, "tempo": 1.02, "after": 4.56}
+{"id": "torah-leviticus-25-5", "voice": "m", "syllables": 32, "takes": [4.83], "kept": 4.83, "tempo": 0.952, "after": 4.61}
+{"id": "torah-leviticus-25-11", "voice": "m", "syllables": 39, "takes": [5.84, 5.84, 5.37, 6.19], "kept": 5.37, "tempo": 0.857, "after": 4.6}
+{"id": "torah-leviticus-25-17", "voice": "m", "syllables": 28, "takes": [6.93, 6.51, 6.64, 6.51], "kept": 6.51, "tempo": 0.85, "after": 5.51}
+{"id": "torah-leviticus-25-23", "voice": "m", "syllables": 28, "takes": [5.07, 5.07, 4.95], "kept": 4.95, "tempo": 0.929, "after": 4.62}
+{"id": "torah-leviticus-25-29", "voice": "m", "syllables": 33, "takes": [5.43, 5.17, 4.94], "kept": 4.94, "tempo": 0.931, "after": 4.61}
+{"id": "torah-leviticus-25-35", "voice": "m", "syllables": 28, "takes": [5.79, 5.49, 5.79, 6.31], "kept": 5.49, "tempo": 0.85, "after": 4.62}
+{"id": "torah-leviticus-25-41", "voice": "m", "syllables": 28, "takes": [5.98, "HTTP Error 429: Too Many Requests", 6.25, 5.93], "kept": 5.93, "tempo": 0.85, "after": 5.04}
+{"id": "torah-leviticus-25-47", "voice": "m", "syllables": 35, "takes": [4.9], "kept": 4.9, "tempo": 0.939, "after": 4.64}
+{"id": "torah-leviticus-25-53", "voice": "m", "syllables": 22, "takes": [6.18, 6.51, 6.43, 6.51], "kept": 6.18, "tempo": 0.85, "after": 5.29}
+{"id": "torah-leviticus-26-4", "voice": "m", "syllables": 28, "takes": [5.58, 5.6, 5.58, 6.03], "kept": 5.58, "tempo": 0.85, "after": 4.75}
+{"id": "torah-leviticus-26-10", "voice": "m", "syllables": 19, "takes": [5.25, 5.9, 4.95], "kept": 4.95, "tempo": 0.929, "after": 4.59}
+{"id": "torah-leviticus-26-16", "voice": "m", "syllables": 57, "takes": [5.42, 6.21, 6.21, 5.36], "kept": 5.36, "tempo": 0.858, "after": 4.81}
+{"id": "torah-leviticus-26-22", "voice": "m", "syllables": 40, "takes": [6.31, "HTTP Error 429: Too Many Requests", 6.25, 5.81], "kept": 5.81, "tempo": 0.85, "after": 5.04}
+{"id": "torah-leviticus-26-28", "voice": "m", "syllables": 28, "takes": [6.09, 5.34, 5.71, 6.22], "kept": 5.34, "tempo": 0.861, "after": 4.56}
+{"id": "torah-leviticus-26-34", "voice": "m", "syllables": 42, "takes": [5.9, 5.9, 5.59, 5.75], "kept": 5.59, "tempo": 0.85, "after": 4.76}
+{"id": "torah-leviticus-26-40", "voice": "m", "syllables": 35, "takes": [5.16, 4.44], "kept": 4.44, "tempo": 1.036, "after": 4.55}
+{"id": "torah-leviticus-26-46", "voice": "m", "syllables": 38, "takes": [6.09, 6.57, 6.21, "HTTP Error 429: Too Many Requests"], "kept": 6.09, "tempo": 0.85, "after": 5.19}
+{"id": "torah-leviticus-27-6", "voice": "m", "syllables": 46, "takes": [5.2, 5.56, 5.56, 6.23], "kept": 5.2, "tempo": 0.885, "after": 4.59}
+{"id": "torah-leviticus-27-12", "voice": "m", "syllables": 24, "takes": [5.66, 6.9, 5.83, 4.6], "kept": 4.6, "tempo": 1.0, "after": 4.6}
+{"id": "torah-leviticus-27-18", "voice": "m", "syllables": 45, "takes": [4.84], "kept": 4.84, "tempo": 0.95, "after": 4.7}
+{"id": "torah-leviticus-27-24", "voice": "m", "syllables": 29, "takes": [5.31, 5.31, 5.73, 5.75], "kept": 5.31, "tempo": 0.866, "after": 4.57}
+{"id": "torah-leviticus-27-30", "voice": "m", "syllables": 29, "takes": [5.07, 5.8, 5.29, 5.8], "kept": 5.07, "tempo": 0.907, "after": 4.6}
+{"id": "torah-numbers-1-2", "voice": "m", "syllables": 35, "takes": ["HTTP Error 429: Too Many Requests", 4.48], "kept": 4.48, "tempo": 1.027, "after": 4.59}
+{"id": "torah-numbers-1-8", "voice": "m", "syllables": 10, "takes": [5.38, 5.26, 5.26, 5.26], "kept": 5.26, "tempo": 0.875, "after": 4.59}
+{"id": "torah-numbers-1-14", "voice": "m", "syllables": 9, "takes": [5.84, 5.49, 5.49, 5.42], "kept": 5.42, "tempo": 0.85, "after": 4.64}
+{"id": "torah-numbers-1-20", "voice": "m", "syllables": 53, "takes": [5.14, 5.14, 5.18, 5.24], "kept": 5.14, "tempo": 0.895, "after": 4.57}
+{"id": "torah-numbers-1-26", "voice": "m", "syllables": 37, "takes": [5.27, 6.15, 5.39, 4.89], "kept": 4.89, "tempo": 0.941, "after": 4.76}

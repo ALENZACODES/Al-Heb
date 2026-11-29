@@ -10,6 +10,7 @@ import { PLATFORM_ROUTES } from './platform-routes.js';
 import { WRITING_SECTIONS } from './writing-routes.js'; // writing lane
 import { TOGETHER_ROUTES } from './together-routes.js';
 import { COLLECTION_ROUTES } from './collection-routes.js';
+import { COMMUNITY_SECTION } from './community-routes.js';
 import { GB_SECTION, GB_HIDDEN, GB_PARENT } from './gb-routes.js';
 import { STUDY_SECTION, STUDY_PARENT } from './study-routes.js';
 import { COURSE_SECTIONS } from './course-routes.js'; // course lane
@@ -66,6 +67,7 @@ for (const r of PLATFORM_ROUTES) SECTION_ROUTES[r.section].push(r.name); // lane
 for (const [sec, names] of Object.entries(WRITING_SECTIONS)) SECTION_ROUTES[sec].push(...names); // writing lane
 for (const r of TOGETHER_ROUTES) SECTION_ROUTES[r.section].push(r.name); // together lane (12 Nov)
 for (const r of COLLECTION_ROUTES) SECTION_ROUTES[r.section].push(r.name);
+SECTION_ROUTES.read.push(...COMMUNITY_SECTION('read')); // prayer and community
 SECTION_ROUTES.learn.push('readlab', 'readlab-tool'); // reading lane (12 Nov): Reading Tools
 SECTION_ROUTES.learn.push('import'); // group Q (12 Nov): Read Your Own Text
 SECTION_ROUTES.learn.push(...GB_SECTION('learn')); SECTION_ROUTES.read.push(...GB_SECTION('read'));

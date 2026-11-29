@@ -508,6 +508,11 @@
      1
     ],
     [
+     "src/shell/community-routes.js",
+     810,
+     1
+    ],
+    [
      "src/shell/course-routes.js",
      1691,
      1
@@ -539,7 +544,7 @@
     ],
     [
      "src/shell/nav-model.js",
-     13946,
+     14085,
      1
     ],
     [
@@ -604,7 +609,7 @@
     ],
     [
      "src/shell/router.js",
-     52039,
+     52160,
      1
     ],
     [

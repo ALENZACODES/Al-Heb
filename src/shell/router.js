@@ -11,6 +11,7 @@
  */
 /** @type {RouteDef[]} Module paths are relative to src/shell/. */
 import { G4_ROUTES } from './g4-routes.js'; // lane 4 (g4)
+import { COMMUNITY_ROUTES } from './community-routes.js'; // prayer and community: My Prayer Book
 import { PLATFORM_ROUTES } from './platform-routes.js'; // lane platform
 import { TOGETHER_ROUTES } from './together-routes.js'; // together lane (R1 to R10)
 import { COLLECTION_ROUTES } from './collection-routes.js';
@@ -275,6 +276,7 @@ export const ROUTES = [
   { name: 'trope-family', pattern: '/trope/families/:id', module: '../trope/practice.view.js', title: 'Trope Families', owner: 'lane6', paramQuery: { id: 'id' } },
   ...COURSE_ROUTES,
   ...TRIP_ROUTES, // Israel trip lane (12 Nov): Israel Trip
+  ...COMMUNITY_ROUTES,
   { name: 'trope-aliyah', pattern: '/trope/aliyah', module: '../trope/practice.view.js', title: 'Trope Practice by Aliyah', owner: 'lane6', group: 'learn', quick: 'nav.route.trope-aliyah', query: { sec: 'aliyah' } },
   ...TOGETHER_ROUTES, // together lane (12 Nov): Profiles, Study Hall, Challenge A Friend, Buddy Pairing, Gift A Lesson, My Ratings
   ...COLLECTION_ROUTES,

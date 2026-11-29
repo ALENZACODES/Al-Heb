@@ -10,11 +10,11 @@
 //  - The sparkline plots DATED activity per week: lessons finished, timed reads, speaking-practice attempts, checkpoints and
 //    loanword marks. Review cards are left out on purpose (only their latest review is dated, so older weeks would read low).
 //  - Rest days are shown only when the streak record froze them (Shabbat / Yom Tov with the setting on, or days the learner declared).
-import { weekStrip, projectStreak, GOAL_SECONDS } from '../curriculum/streak.js';
+import { projectStreak, GOAL_SECONDS } from '../curriculum/streak.js';
 import { cleanState as cleanTimedReads } from '../timedread/model.js';
 import { coerceState } from '../speak/model.js';
 import { dayKey } from './model.js';
-import { reviewCardsThisWeek, newWordsThisWeek } from '../lib/counts.js';
+import { weekDays, reviewCardsThisWeek, newWordsThisWeek } from '../lib/counts.js';
 
 export const WEEKS = 8;
 const DAY = 86400000;
@@ -46,14 +46,14 @@ export function datedActivity(s) {
  */
 export function weeklySummary(s, now) {
   const today = dayKey(now);
-  const strip = weekStrip(s.streak, now, s.rest);
+  const strip = weekDays(s.streak, s.retention, now, s.rest);
   const proj = projectStreak(s.streak, now, s.rest);
   const done = strip.filter((x) => x.state === 'done');
   const pastDone = done.filter((x) => x.date !== today).length;
   // Today is the measured time (the header's minutes). todaySeconds is raised to five minutes by a passed lesson, which made this
   // card say "at least 5 minutes" beside a header at 1 of 5.
   const seconds = pastDone * GOAL_SECONDS + (proj.activeSeconds ?? proj.todaySeconds ?? 0);
-  const frozen = strip.filter((x) => x.state === 'frozen');
+  const frozen = strip.filter((x) => x.state === 'rest');
   const rest = { shabbat: frozen.filter((x) => x.restKind === 'shabbat').length, yomtov: frozen.filter((x) => x.restKind === 'yomtov').length, declared: frozen.filter((x) => !x.restKind).length, total: frozen.length,
     studied: strip.filter((x) => x.studiedOnRest).length };
 

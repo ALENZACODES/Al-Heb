@@ -40,6 +40,7 @@ export function readSnapshot(store) {
   return {
     completed: obj(obj(g(KEYS.completed, {})).completed),
     cards: cardMap(g(KEYS.cards, {})),
+    retention: g('retention.v1', null),
     vocab: cardMap(g(KEYS.vocab, {})),
     streak: obj(g(KEYS.streak, {})),
     traced: obj(g(KEYS.traced, {})),

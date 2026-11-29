@@ -92,13 +92,13 @@ test('reviews due counts what "Review now" reviews; review cards this week is on
 });
 
 // ---------- streak, week dots, restore ----------
-test('week dots: Home, the Morning Verse and Progress share one model (free Friday rest, freezes)', () => {
+test('week dots: Home, the Morning Verse and Progress share one model (Shabbat, weekdays and freezes)', () => {
   const s = streakRec({ count: 2, best: 2, last: '2026-11-10', doneDates: ['2026-11-09', '2026-11-10'] });
   const r = ret({ freezes: { held: 0, used: ['2026-11-05'], evaluatedThrough: null, unseen: false } });
   const days = C.weekDays(s, r, NOW);
   assert.equal(days.length, 7); assert.equal(days[6].date, today);
   const by = Object.fromEntries(days.map((d) => [d.date, d.state]));
-  assert.equal(by['2026-11-07'], 'rest', 'Saturday'); assert.equal(by['2026-11-06'], 'rest', 'Friday is a free rest day');
+  assert.equal(by['2026-11-07'], 'rest', 'Saturday'); assert.equal(by['2026-11-06'], 'open', 'Friday daytime is a study day');
   assert.equal(by['2026-11-05'], 'freeze'); assert.equal(by['2026-11-10'], 'done'); assert.equal(by[today], 'today');
   assert.deepEqual(weekDots(s, r, NOW).map((d) => d.state), days.map((d) => d.state), 'retention strip = counts');
   const strip = weekModel(s, NOW, undefined, r).map((d) => d.state);

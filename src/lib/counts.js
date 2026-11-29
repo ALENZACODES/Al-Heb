@@ -112,12 +112,12 @@ export function weekDays(streakRaw, ret, now = Date.now(), extraRest) {
     if (d.state !== 'done') {
       if (used.includes(d.date)) state = 'freeze';
       else if (travel.includes(d.date)) state = 'travel';
-      else if (d.date !== today && isFreeRestDay(d.date, mode)) state = 'rest';
-      else if (d.date === today && isRestDay(d.date, mode)) state = 'rest';
+      // An excused evening protects a streak without making Friday daytime a rest day.
+      else if (state === 'rest' && !d.restKind && isFreeRestDay(d.date, mode) && !extraRest?.includes(d.date)) state = d.date === today ? 'today' : 'open';
     }
     const what = { done: 'done', freeze: 'covered by a streak freeze', travel: 'travel day', rest: 'rest day', today: 'today, not done yet', open: 'no lesson' }[state];
     return { date: d.date, weekday: d.weekday, state, restKind: d.restKind || null, studiedOnRest: d.studiedOnRest || null,
-      label: `${WEEKDAY[d.weekday]}: ${what}` };
+      label: `${WEEKDAY[d.weekday]}: ${d.restKind === 'shabbat' ? 'Shabbat, from Friday sunset to Saturday night' : what}` };
   });
 }
 

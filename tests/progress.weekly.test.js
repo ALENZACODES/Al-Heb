@@ -63,7 +63,7 @@ test('Yom Tov on a weekday is reported as Yom Tov, not Shabbat', () => {
 test('Shabbat is a rest day even in an old record that counted it as studied: one rule on every screen (28 Nov 2026)', () => {
   const w = weeklySummary(snap((st) => st.set('streak', rec({ count: 1, best: 1, last: '2026-11-07', doneDates: ['2026-11-07'], freeze: true }))), NOW); // studied on Shabbat, before the rule
   assert.equal(w.engagedDays, 0); assert.equal(w.rest.shabbat, 1);
-  assert.equal(w.days.find((d) => d.date === '2026-11-07').state, 'frozen');
+  assert.equal(w.days.find((d) => d.date === '2026-11-07').state, 'rest');
 });
 
 test('reviews, new words, reads and lessons in the last 7 days only (boundaries inclusive of today and day -6)', () => {

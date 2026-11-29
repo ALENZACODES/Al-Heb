@@ -105,7 +105,7 @@ export function mountChunkedLesson(root, ctx, lessonId) {
       const pb = progressBar("Lesson parts");
       pb.update((cur + 1) / plan.length, `Part ${cur + 1} of ${plan.length}`);
       return [el("h2", { id: "alef-part-title", tabindex: "-1" }, `Part ${cur + 1} of ${plan.length}`),
-        el("p", { class: "muted" }, "Stop whenever you like. Your place is saved."),
+        el("p", { class: "muted" }, `Full lesson about ${lesson.estMinutes} min. Stop whenever you like. Your place is saved.`),
         // C-01 / S-13: the pass rule is stated on the first part, before any question
         cur === 0 && questions.length ? el("p", { class: "alef-check-rule", id: "alef-check-rule", role: "note" }, `This lesson has ${questions.length} question${questions.length === 1 ? "" : "s"} in its parts. ${passRuleText(questions.length)}`) : null, pb.node];
     }

@@ -78,8 +78,12 @@ export function goalRingNode(R) {
     if (st.state === 'freeze-used') R.freezeNoteShown();
   };
   // The low-friction start: the learner's next lesson in short parts. The link is filled in once the lesson list has loaded.
-  const quick = h('a', { class: 'btn ret-quick', href: '#/learn' }, '3-minute lesson');
-  nextLessonId(R.ctx).then((id) => { if (id) quick.setAttribute('href', `#/learn?lesson=${encodeURIComponent(id)}&quick=1`); }).catch(() => {});
+  const quick = h('a', { class: 'btn ret-quick', href: '#/learn' }, 'Practise in short parts');
+  nextPracticeLesson(R.ctx).then((lesson) => {
+    if (!lesson) return;
+    quick.textContent = `Practise in short parts · full lesson about ${lesson.estMinutes} min`;
+    quick.setAttribute('href', `#/learn?lesson=${encodeURIComponent(lesson.id)}&quick=1`);
+  }).catch(() => {});
   const on = () => { if (wrap.isConnected) { try { draw(); } catch { /* keep the last drawing */ } } else document.removeEventListener('alef:retention', on); };
   document.addEventListener('alef:retention', on);
   draw();
@@ -94,10 +98,10 @@ function stripNode(R) {
     h('span', { class: 'ret-dot-mark', 'aria-hidden': 'true' }, DOT_MARK[d.state]), h('span', { class: 'ret-dot-day', 'aria-hidden': 'true' }, DAY_INITIAL[d.weekday]))));
 }
 /** The learner's next lesson id, from the same lesson list and progress the Learn screen uses. */
-async function nextLessonId(ctx) {
+async function nextPracticeLesson(ctx) {
   const [cur, act, nx] = await Promise.all([import('../curriculum/lessons.js'), import('../curriculum/state.js'), import('../home/nextlesson.js')]);
   const st = await act.loadState(ctx);
-  return nx.nextLesson({ lessons: cur.lessons, done: Object.keys(st.completed || {}), goal: ctx.settings?.get?.('goal'), available: cur.available })?.id || null;
+  return nx.nextLesson({ lessons: cur.lessons, done: Object.keys(st.completed || {}), goal: ctx.settings?.get?.('goal'), available: cur.available });
 }
 /** Download a daily calendar reminder (the fallback where a closed app cannot be reminded). */
 export async function downloadReminder(R) {

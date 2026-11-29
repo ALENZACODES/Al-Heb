@@ -86,7 +86,7 @@ function setup(A) {
     const r = hr + dr, c = hc + dc;
     // A wall or the tail costs one life and the snake starts again from the middle (it used to end the run with lives left).
     if (r < 0 || c < 0 || r >= n || c >= n || snake.some(([a, b]) => a === r && b === c)) {
-      A.sfx('error'); snake = fresh(); dir = 'right'; restarting = true;
+      snake = fresh(); dir = 'right'; restarting = true;
       // Keep the head, initial body, and every possible first step clear on restart.
       const safe = ([r, c]) => Math.abs(r - centre[0]) + Math.abs(c - centre[1]) <= 2;
       for (const [key, fruit] of [...food]) {
@@ -95,6 +95,7 @@ function setup(A) {
         const spots = free().filter((spot) => !safe(spot));
         food.set(spots[randInt(rnd, spots.length)].join(','), fruit);
       }
+      A.sfx('error');
       if (A.miss()) { draw(); return; }
       A.announce('The snake hit something and lost a life. It is back in the middle: press a direction to go again.'); draw(); return;
     }

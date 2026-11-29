@@ -159,7 +159,7 @@ tip:"Ask the fishmonger for the heads and bones and simmer them for the stock. I
 ];
 const R2 = [
 {id:"shakshuka",n:"Shakshuka",he:"שקשוקה",tr:"Hebrew · shak-SHOO-ka",v:4,r:"Tunisia · Libya · Israel",k:"pareve",s:4,u:"servings",t:"35 min",o:["Everyday"],p:1,
-sig:"Jews from Tunisia and Libya carried this dish to Israel in the 1950s, where it became a national breakfast. It has no ritual role. It tells the story of North African Jewish migration in one pan.",
+sig:"Jews from Tunisia and Libya brought shakshuka to Israel in the 1950s. Workers’ cafés served it straight from the pan, and it became an everyday breakfast.",
 i:["6||eggs","800|g|crushed tomatoes","2||red peppers, diced","1||onion, diced","4||garlic cloves, sliced","2|tsp|sweet paprika","1|tsp|ground cumin","0.5|tsp|chilli flakes","3|tbsp|olive oil","||coriander leaves and bread, to serve"],
 st:["Soften onion and peppers in the oil for 10 minutes.","Add garlic and spices and cook 1 minute.","Add tomatoes and a teaspoon of salt. Simmer 15 minutes until thick.","Make 6 wells and crack an egg into each. Cover and cook 5 to 7 minutes until the whites set and the yolks stay soft.","Scatter with coriander and bring the pan to the table."],
 tip:"Feta on top is common now, and makes the dish dairy.",look:"a black cast-iron pan of brick-red pepper and tomato sauce with six eggs, bright runny yolks, fresh coriander, torn challah beside"},
@@ -459,7 +459,7 @@ const OS = {
 "schalet":"Schalet is the western form of the word that became cholent in the east. In Germany and Alsace it named the Shabbat dish baked overnight, and later a sweet pudding of bread or noodles with apples. Heinrich Heine wrote of it with affection in the 1800s.",
 "cholent":"A sealed Shabbat stew is recorded among the Jews of France and Germany in the twelfth century. The name is thought to come from Old French words for warm and slow. It travelled east with the Ashkenazim, taking on barley, beans and later potatoes.",
 "gefilte":"Gefilte means stuffed. In medieval Germany, minced fish was packed back into the skin of a pike or carp and roasted. Over time the skin was dropped and the mixture was poached as balls. It moved east into Poland, Lithuania and Ukraine, where it became the Shabbat first course.",
-"shakshuka":"Shakshuka belongs to the Maghreb, most often credited to Tunisia and Libya, and its name comes from a word for mixture. Jews from those countries brought it to Israel in the 1950s, where workers' cafés served it from the pan and it became a national breakfast.",
+"shakshuka":"Shakshuka belongs to the Maghreb, most often credited to Tunisia and Libya, and its name comes from a word for mixture.",
 "bourekas":"When Jews expelled from Spain in 1492 settled in the Ottoman Empire, they met the Turkish börek and gave it the Spanish ending of their own empanadas. The result, borekas, became the Shabbat-morning pastry of Sephardic homes from Istanbul to Salonica and Jerusalem.",
 "chraime":"Chraime is the Friday-night fish of the Jews of Tripoli in Libya, with close relatives in Tunisia and Morocco. Its name comes from the Arabic for hot. Libyan Jews brought it to Israel and Italy after leaving between 1949 and 1967.",
 "dafina":"Dafina, also called skhina, is the Moroccan form of the buried Shabbat stew that Spanish Jews knew as adafina before 1492. During the Inquisition, cooking such a pot on Friday was used as evidence against secret Jews. In Morocco it gained chickpeas, wheat, dates and whole eggs.",

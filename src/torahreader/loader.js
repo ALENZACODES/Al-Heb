@@ -8,7 +8,7 @@ export function loadJson(rel) {
       const [{ readFile }, { fileURLToPath }] = await Promise.all([import('node:fs/promises'), import('node:url')]);
       return JSON.parse(await readFile(fileURLToPath(url), 'utf8'));
     }
-    const r = await fetch(url);
+    const r = await fetch(url, { signal: AbortSignal.timeout(4800) });
     if (!r.ok) throw new Error(`could not load ${rel}: HTTP ${r.status}`);
     return r.json();
   })();

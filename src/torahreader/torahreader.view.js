@@ -49,6 +49,8 @@ const CSS = FINGER_CSS + `
 .alef-trd *{box-sizing:border-box}
 .alef-trd .trd-notice{border-inline-start:6px solid currentColor;padding-inline-start:.6rem;margin-block:.75rem}
 .alef-trd .trd-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-block:.75rem}
+body:has(.trd-recording-speeds) .alef-nowbar .nb-speed{display:none}
+body:has(.trd-recording-speeds) .alef-nowbar .nb-prog{grid-column:1/-1}
 .alef-trd .trd-top{margin-block:.25rem .5rem}
 .alef-trd .trd-top .trd-tab{flex:1 1 9rem;min-inline-size:0}
 .alef-trd h1{font-size:1.4rem;line-height:1.25;margin-block:.4rem}
@@ -127,6 +129,13 @@ export function mount(root, ctx) {
   let torah = null, torahManifest = [], chapterData = null, chapterKey = '', weekPortion = undefined, calendarPrefsRaw = null;
   let chapterPlay = null, targetVerse = null;
   let chapterRequest = 0, chapterActive = false;
+  let studyRequest, manifestRequest, loadingChapter = false;
+  function loadStudy() {
+    return studyRequest ||= loadAll(load).then((result) => { data = result; }, () => { error = true; }).then(render);
+  }
+  function loadChapterAudio() {
+    return manifestRequest ||= loadTorahManifest(load).then((rows) => { torahManifest = rows; });
+  }
   let chapterMedia = null;
   let chapterRate = 1;
   let keepReading = true, carryOn = false; // keep reading: when a chapter recording ends, the next chapter starts by itself, through Deuteronomy 34
@@ -138,11 +147,23 @@ export function mount(root, ctx) {
   const passage = () => data.passages[state.passage];
   const voiceOf = () => { try { const v = ctx?.settings?.get ? ctx.settings.get('voice') : ctx?.settings?.voice; return v === 'f' ? 'f' : 'm'; } catch { return 'm'; } };
   const manifestHas = (kind, id) => torahManifest.some((e) => e && e.kind === kind && e.id === id && e.voice === voiceOf() && e.status && e.status !== 'missing');
-  async function ensureChapter() {
+  async function ensureChapter({ continuing = false } = {}) {
     const key = `${state.book}/${state.chapter}`;
-    if (chapterKey === key) return;
-    chapterKey = key; chapterData = null;
-    try { chapterData = await loadTorahChapter(state.book, state.chapter, load); } catch { chapterData = null; }
+    if (chapterKey === key && chapterData) return;
+    chapterKey = key; chapterData = null; loadingChapter = true;
+    fingerGuide.begin(key);
+    say('');
+    render();
+    const audioReady = loadChapterAudio();
+    try {
+      const chapter = await loadTorahChapter(state.book, state.chapter, load);
+      if (chapterKey !== key || !alive) return;
+      chapterData = chapter;
+    } catch { /* The chapter panel provides a retry. */ }
+    if (chapterKey !== key || !alive) return;
+    loadingChapter = false;
+    if (!continuing) render();
+    await audioReady;
   }
   function shellLocation() {
     try {
@@ -328,7 +349,7 @@ export function mount(root, ctx) {
   }
   async function playTorahVerse(v) {
     stopChapterAudio();
-    await playAudio('line', torahVerseId(state.book, state.chapter, v.n), spokenText(v.he), `${chapterData.ref}:${v.n} in Hebrew`, { tradition: 'israeli', onMedia: followFor(v) });
+    await playAudio('line', torahVerseId(state.book, state.chapter, v.n), spokenText(v.he), `${chapterData.ref}:${v.n} in Hebrew`, { tradition: 'israeli', rate: chapterRate, onMedia: followFor(v) });
   }
   /** The finger guide's follower for one verse clip; real per-word times (v.wordMs[voice], from an offline alignment) win over the estimate. */
   function followFor(v) {
@@ -507,7 +528,7 @@ export function mount(root, ctx) {
   const rangeLabel = (p) => `${bookName(p.from.book)} ${p.from.chapter}:${p.from.verse} – ${bookName(p.to.book)} ${p.to.chapter}:${p.to.verse}`;
   async function goChapter(book, chapter, portionId = null) {
     stopTimer(); stopChapterAudio(); targetVerse = null; shownTranslit.clear(); hiddenEnglish.clear();
-    setState({ screen: 'chapter', book, chapter, portionId });
+    say(''); setState({ screen: 'chapter', book, chapter, portionId });
     await ensureChapter();
     if (alive) render();
   }
@@ -523,7 +544,7 @@ export function mount(root, ctx) {
     if (!next) { say('The reading has reached the end of the Torah.'); return; }
     stopTimer(); stopChapterAudio(); targetVerse = null; shownTranslit.clear(); hiddenEnglish.clear();
     setState({ screen: 'chapter', book: next.book, chapter: next.chapter, portionId: null });
-    await ensureChapter();
+    await ensureChapter({ continuing: true });
     if (!alive) return;
     carryOn = true; render(); carryOn = false;
   }
@@ -683,8 +704,10 @@ export function mount(root, ctx) {
       chapterMedia = null;
     }
     if (recording && !chapterMedia) {
-      chapterMedia = el('audio', { controls: true, preload: 'metadata', src: recording.path, style: 'display:block;width:100%;margin-block:.6rem', 'aria-label': `${chapterData.ref} ${lang === 'en' ? 'English' : 'Hebrew'} recording` });
-      chapterMedia.addEventListener('playing', () => say(`Playing ${chapterData.ref} in ${state.audioLang === 'en' ? 'English' : 'Hebrew'}.`));
+      chapterMedia = el('audio', { controls: true, controlslist: 'noplaybackrate', preload: 'metadata', src: recording.path, style: 'display:block;width:100%;margin-block:.6rem', 'aria-label': `${chapterData.ref} ${lang === 'en' ? 'English' : 'Hebrew'} recording` });
+      chapterMedia.defaultPlaybackRate = chapterRate;
+      chapterMedia.playbackRate = chapterRate;
+      chapterMedia.addEventListener('playing', () => say(`Playing ${chapterData.ref} in ${state.audioLang === 'en' ? 'English' : 'Hebrew'} · ${chapterMedia.playbackRate}×.`));
       chapterMedia.addEventListener('ended', () => { if (alive && keepReading) nextChapterAloud(); });
       // A long chapter can lose its download partway on the first play; pick it up again from the same second (up to 3 times)
       // instead of stopping, and only report a failure when the recording cannot load at all.
@@ -729,7 +752,7 @@ export function mount(root, ctx) {
         stopChapterAudio(false);
         for (const button of rateButtons) button.setAttribute('aria-pressed', String(Number(button.getAttribute('data-recording-rate')) === rate));
         ctx?.audio?.setPlaybackRate?.(rate);
-        if (chapterMedia) chapterMedia.playbackRate = rate;
+        if (chapterMedia) { chapterMedia.defaultPlaybackRate = rate; chapterMedia.playbackRate = rate; }
         say(`Recording speed: ${rate}×. When the finger guide follows a verse recording it keeps to this speed; its own pacing buttons set its pace otherwise.`);
       },
     }, rate === 0.75 ? 'Slower 0.75×' : rate === 1 ? 'Normal 1×' : 'Faster 1.25×'));
@@ -752,7 +775,9 @@ export function mount(root, ctx) {
   function renderChapter() {
     fingerGuide.begin(`${state.book}/${state.chapter}/${state.portionId || ''}`);
     if (!torah) return [el('p', { class: 'trd-error', role: 'alert' }, 'The Torah text could not be loaded. Check your connection and reload.')];
-    if (!chapterData) return [el('p', { class: 'trd-error', role: 'alert' }, 'This chapter could not be loaded. Check your connection and reload.')];
+    if (!chapterData) return [loadingChapter
+      ? el('p', { role: 'status' }, `Opening ${bookName(state.book)} ${state.chapter}…`)
+      : el('button', { class: 'trd-error', onclick: () => goChapter(state.book, state.chapter, state.portionId) }, 'This chapter could not be loaded. Retry')];
     const bookRow = torah.books.find((b) => b.id === state.book) || torahBook(state.book);
     const portion = state.portionId ? torah.parshiyot.find((p) => p.id === state.portionId) : null;
     const sec = portion ? portionChapter(torah, portion, state.book, state.chapter) : null;
@@ -797,6 +822,10 @@ export function mount(root, ctx) {
       versesBox.append(verseRow(v));
     }
     fingerGuide.bind(versesBox);
+    if (fingerGuide.enabled()) {
+      const count = versesBox.querySelectorAll?.('[data-finger-word]')?.length;
+      if (count) versesBox.append(el('p', { class: 'trd-guide-count' }, `${chapterData.ref} · ${count} words in the finger guide.`));
+    }
     if (verseSeq && !verseSeq.paused) markPlaying(verseSeq.list[verseSeq.index].n); // a redraw mid-chapter keeps the highlight
     out.push(versesBox);
     out.push(labelBlock());
@@ -833,8 +862,16 @@ export function mount(root, ctx) {
 
   function render() {
     if (!alive) return;
-    if (error) { body.replaceChildren(el('p', { class: 'trd-error', role: 'alert' }, 'The reader data could not be loaded. Check your connection and reload.')); return; }
-    if (!data) { body.replaceChildren(el('p', {}, 'Loading…')); return; }
+    if (state.screen === 'study' || state.screen === 'legend') {
+      if (error || !data) {
+        body.replaceChildren(tabs(true), error
+          ? el('div', { class: 'trd-error', role: 'alert' }, 'Study data could not be loaded. ', el('button', { onclick: () => { error = null; studyRequest = null; render(); } }, 'Retry'))
+          : el('p', { role: 'status' }, 'Opening the study passage…'));
+        footer.replaceChildren();
+        if (!error) loadStudy();
+        return;
+      }
+    }
     if (state.screen !== 'study') stopTimer();
     if (state.screen !== 'chapter') { stopChapterAudio(); fingerGuide.pause(); }
     wrap.setAttribute('style', `--trd-scale:${sizeScale(state.size)}`);
@@ -875,14 +912,14 @@ export function mount(root, ctx) {
       if (b && Number.isInteger(ch) && ch >= 1 && ch <= b.chapters) state.chapter = ch;
     }
     if (q.verse != null) { const vn = Number(q.verse); if (Number.isInteger(vn) && vn >= 1) targetVerse = vn; }
-    try { data = await loadAll(load); } catch (e) { error = e?.message || String(e); }
-    if (!error) {
-      try { torah = await loadTorahIndex(load); } catch { torah = null; }
-      torahManifest = await loadTorahManifest(load);
-      try { calendarPrefsRaw = await storeGet(ctx, CAL_PREFS_KEY, null); } catch { calendarPrefsRaw = null; }
-      computeWeek();
-      if (state.screen === 'chapter') await ensureChapter();
-    }
+    const indexReady = Promise.all([loadTorahIndex(load), storeGet(ctx, CAL_PREFS_KEY, null)]).then(([index, prefs]) => {
+      torah = index; calendarPrefsRaw = prefs; computeWeek();
+    }).catch(() => {});
+    const studying = state.screen === 'study' || state.screen === 'legend';
+    const contentReady = studying ? loadStudy() : state.screen === 'chapter' ? ensureChapter() : null;
+    await indexReady;
+    render();
+    await contentReady;
     render();
     try { h1.focus?.(); } catch { /* ignore */ }
   })();

@@ -7,9 +7,12 @@ export const HELP_FOR_ROUTE = Object.freeze({
   shop: 'hearts', league: 'gems', awards: 'awards', progress: 'goals', daily: 'goals', calendar: 'streak', vocab: 'dictionary', roots: 'verbs',
   workbook: 'print', games: 'games', letters: 'letters', books: 'books', settings: 'style', move: 'move', offline: 'offline',
   packs: 'offline', placement: 'skip', accessibility: 'text', privacy: 'saved', search: 'search', read: 'slow',
+  reminders: 'reminders', install: 'install', typing: 'typing', trope: 'trope', 'record-compare': 'record', share: 'share', certificate: 'share',
+  sounds: 'marks', vowelboard: 'marks',
 });
 /** Where the header's Help link goes from this page. @param {string} routeName @param {string} [hash] */
-export function helpHref(routeName, hash = '') {
-  const id = /[?&]review=1/.test(hash) ? 'review' : HELP_FOR_ROUTE[routeName];
+export function helpHref(routeName, hash = '', modulePath = '') {
+  // A game page (any view under src/games) opens the answer about levels: the padlocks are what a player asks about there.
+  const id = /[?&]review=1/.test(hash) ? 'review' : HELP_FOR_ROUTE[routeName] || (/\/games\//.test(modulePath) ? 'levels' : undefined);
   return id ? `#/help?a=${id}` : '#/help';
 }

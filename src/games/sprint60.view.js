@@ -21,7 +21,7 @@ export function mount(root, ctx) {
   const paintHud = () => { hud.textContent = `⏱ ${left}s · Score ${st?.score || 0} · Combo ×${st?.mult || 1}${st?.streak ? ` (${st.streak} in a row)` : ''}`; };
 
   function end() {
-    stop();
+    stop(); playing(false);
     const stars = starsFor(st.right), prev = get(STORE_KEY) || {};
     set(STORE_KEY, { best: Math.max(prev.best || 0, st.score), plays: (prev.plays || 0) + 1, lastStars: stars });
     recordScore(ctx?.store, 'sprint60', st.score, stars);
@@ -48,8 +48,9 @@ export function mount(root, ctx) {
     status.textContent = ok ? `Right${st.mult > 1 ? `, combo ×${st.mult}` : ''}: +${st.gained}.` : `Not that one: ${q.target.he} means "${q.target.en}". The combo starts again.`;
     paintHud(); ask();
   }
+  const playing = (on) => { try { page.classList?.toggle('is-playing', !!on); } catch { /* no class list here */ } };
   function begin() {
-    stop(); st = { score: 0, streak: 0, right: 0, wrong: 0, bestStreak: 0, mult: 1, gained: 0 }; left = SPRINT_SECONDS; paintHud();
+    playing(true); stop(); st = { score: 0, streak: 0, right: 0, wrong: 0, bestStreak: 0, mult: 1, gained: 0 }; left = SPRINT_SECONDS; paintHud();
     timer = clock.setInterval(() => {
       if (!alive) return stop();
       if (globalThis.document?.hidden) return; // the clock waits while the page is hidden
@@ -58,11 +59,12 @@ export function mount(root, ctx) {
     status.textContent = `Go! ${SPRINT_SECONDS} seconds. Three right in a row raises the combo, up to ×${MAX_MULT}.`;
     ask();
   }
-  root.replaceChildren(h('article', { class: 'card game-card gb-lib' },
+  const page = h('article', { class: 'card game-card gb-lib s60' },
     h('h1', { id: 'view-title', tabindex: '-1' }, 'Sixty-Second Sprint ', heSpan('דַּקָּה')),
-    h('p', {}, 'A Hebrew word appears: pick its meaning. One minute. Every three right answers in a row raise your combo multiplier; a wrong answer resets it. Nothing is lost for a wrong answer.'),
-    h('p', { class: 'muted' }, 'This is a timed game. For untimed review, use the five-minute ', h('a', { href: '#/sprint' }, 'Word Sprint'), ' or your lesson reviews.'),
-    status, hud, board));
+    h('p', { class: 's60-intro' }, 'A Hebrew word appears: pick its meaning. One minute. Every three right answers in a row raise your combo multiplier; a wrong answer resets it. Nothing is lost for a wrong answer.'),
+    h('p', { class: 'muted s60-intro' }, 'This is a timed game. For untimed review, use the five-minute ', h('a', { href: '#/sprint' }, 'Word Sprint'), ' or your lesson reviews.'),
+    status, hud, board);
+  root.replaceChildren(page);
   (async () => {
     try {
       const r = await (ctx?.fetchFn ?? fetch)(new URL('../../data/curriculum/lessons.json', import.meta.url));

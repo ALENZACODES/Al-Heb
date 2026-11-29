@@ -304,6 +304,7 @@ export function mount(root, ctx) {
     const mins = Math.max(1, Math.round((Date.now() - startedAt) / 60000));
     setMeter(units(), 'Lesson complete');
     const stat = (big, small) => el('li', { class: 'fd-stat' }, el('span', { class: 'fd-stat-big' }, big), ' ', el('span', { class: 'fd-stat-small' }, small));
+    const repeat = !practice && !!(nextLesson && lesson && nextLesson.id === lesson.id);
     body.replaceChildren(
       el('div', { class: 'fd-done' },
         cheer ? el('div', { class: 'fd-cheer' }, cheer.el) : el('div', { class: 'fd-medal', 'aria-hidden': 'true' }, el('span', {}, '✓')),
@@ -315,9 +316,10 @@ export function mount(root, ctx) {
           stat(`${mins} min`, 'this visit')),
         practice ? null : flame,
         el('p', { class: 'fd-card alef-card' }, heText(onramp.steps.find((s) => s.kind === 'word')?.he || '', 'alef-he alef-huge fd-big')),
-        el('p', {}, d.body || ''),
+        // When the answers did not credit lesson 1, the next step is that same lesson in full: say so, instead of promising a new letter (28 Nov 2026 walk).
+        el('p', { id: 'fd-done-body' }, (repeat && d.bodyRepeat) || d.body || ''),
         practice ? null : el('div', { class: 'visually-hidden' }, streakLine),
-        practice ? null : el('p', {}, nextLesson ? 'That is enough for one day. Go on now if you like, or come back tomorrow for your next letter.' : (d.tomorrow || 'Come back tomorrow for your next letter.'),
+        practice ? null : el('p', {}, repeat ? 'That is enough for one day. Go on now if you like, or come back tomorrow: the full lesson on these two letters is next.' : nextLesson ? 'That is enough for one day. Go on now if you like, or come back tomorrow for your next letter.' : (d.tomorrow || 'Come back tomorrow for your next letter.'),
           ctx?.hasRoute?.('reminders') !== false ? [' ', el('a', { href: '#/reminders', id: 'fd-remind' }, 'Remind me tomorrow')] : null),
         el('p', { class: 'fd-done-more' }, el('button', { class: 'btn secondary', type: 'button', id: 'fd-again', onclick: () => { practice = true; progress = migrateProgress(null); tried.clear(); ssSet(SS_TRIED, null); save(); answered = null; stage = 'learn'; verdict = null; sel = null; say(''); renderStep(); focus(); } }, 'Do the steps again'),
           d.preview ? [' ', el('a', { class: 'btn secondary', id: 'fd-preview', href: '#/firstday?part=preview', title: d.preview }, 'Read shalom today')] : null),

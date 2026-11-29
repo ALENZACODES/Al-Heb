@@ -1,6 +1,6 @@
 /* Aleph mini-games — scoped styles (.game-*, .tug-*, .catcher-*). */
 
-.game-card { overflow: hidden; }
+.game-card { overflow: hidden; overflow: clip; } /* clip, where the browser has it: nothing spills, and a sticky tray inside can still follow the screen */
 .game-status { font-weight: 600; margin-block: .5rem; }
 .game-prompt { font-size: 1.1rem; }
 .game-he { font-size: 1.9rem; font-weight: 700; }
@@ -296,3 +296,36 @@ button.game-laser-mirror.btn .he { color: #1a1305; }
 .game-laser-beam { stroke: #e2362b; } .game-laser-glow { stroke: rgba(226,54,43,.3); }
 
 .game-catcher-score { display: inline-block; margin: .2rem 0; padding: .2rem .7rem; border-radius: 999px; font-weight: 700; background: #123a1f; color: #ffe9a8; }
+
+/* Scene games on a phone (28 Nov 2026 sweep): the banner becomes a short strip and the stage pictures shrink, so the
+   choices sit on the first screen instead of a screen and a half down. */
+@media (max-width: 480px) {
+  .game-card:not(.arcade) > h1 { font-size: 1.5rem; line-height: 1.2; margin-block-end: .4rem; }
+  .game-card:not(.arcade) > p { margin-block: 0 .5rem; }
+  .game-card:not(.arcade) > p.muted { font-size: .88rem; line-height: 1.4; }
+  .game-card:not(.arcade) .game-env { max-block-size: 5.25rem; object-fit: cover; object-position: center 35%; margin-block-end: .5rem; }
+  .game-arch-reference,.game-laser-target,.game-root-branch,.game-bridge-entry,.game-shadow-stage,
+  .game-cipher-prompt,.game-taxi-dashboard,.game-barter-stall,.game-clinic-scene,
+  .game-rental-requirement,.game-bumper-dashboard,.game-train-station,.game-museum-artifact,
+  .game-weather-stage,.game-sonar-stage,.game-rhyme-lab,.game-karaoke-tokens { padding: .5rem; margin: .4rem 0; gap: .5rem; }
+  .game-card:not(.arcade) .game-board :is(.game-arch-reference,.game-barter-stall,.game-clinic-scene,.game-weather-stage,.game-museum-artifact,.game-train-station,.game-rental-requirement) img { max-block-size: 8.5rem; inline-size: auto; max-inline-size: 100%; object-fit: contain; }
+  .game-arch-svg { max-height: 190px; }
+  .game-card:not(.arcade) .game-board p { margin-block: .3rem; }
+}
+@media (max-width: 480px) {
+  .game-card:not(.arcade) .game-board > .game-env { display: none; }
+  .game-arch-svg { max-height: 160px; }
+  .game-cipher-prompt { font-size: 1.15rem; line-height: 1.6; }
+}
+/* Sixty-Second Sprint: during the minute a phone shows the clock, the word and the four answers, not the introduction. */
+.s60 .gb-sprint-word { text-align: center; margin: .4rem 0 .6rem; }
+.s60 .gb-sprint-word .gb-big { font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.5; }
+.s60.is-playing .gb-filters { display: grid; grid-template-columns: 1fr; gap: .55rem; }
+.s60.is-playing .gb-filters .btn { inline-size: 100%; min-block-size: 52px; text-align: center; white-space: normal; }
+@media (min-width: 620px) { .s60.is-playing .gb-filters { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 760px) {
+  .s60.is-playing .s60-intro { display: none; }
+  .s60.is-playing > h1 { font-size: 1.15rem; margin-block: 0 .25rem; }
+  .s60.is-playing .gb-status { font-size: .92rem; margin-block: 0 .2rem; min-block-size: 2.6rem; }
+  body:has(.s60.is-playing) #alef-companions { display: none !important; }
+}

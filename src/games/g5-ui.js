@@ -73,6 +73,8 @@ export function ensureStyle() {
 .g5-beats.is-on{font-weight:700;outline:2px solid currentColor;border-radius:.4rem}
 .g5-plate{display:grid;grid-template-columns:repeat(3,1fr);gap:.4rem;max-inline-size:26rem;margin:.6rem auto;padding:.6rem;border:3px solid currentColor;border-radius:50%;aspect-ratio:1}
 .g5-plate button{border-radius:50%;min-block-size:4.2rem}
+.g5-plate button small{font-size:.8rem;line-height:1.2;display:block}
+@media (max-width:480px){.g5-plate{border-radius:2.4rem;aspect-ratio:auto;padding:.5rem}.g5-plate button{border-radius:1.1rem;padding:.3rem .25rem;min-inline-size:0;font-size:1rem}.g5-plate button small{font-size:.78rem;line-height:1.2;display:block;overflow-wrap:anywhere}}
 .g5-slot-empty{opacity:.75;border-style:dashed}
 .g5-line{display:flex;flex-wrap:wrap;gap:.35rem;justify-content:center;direction:rtl;margin:.6rem 0}
 .g5-line button{font-size:1.25rem;min-inline-size:3rem}
@@ -92,6 +94,8 @@ export function ensureStyle() {
 .g5-lanes{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
 .g5-lanes ol{min-block-size:3rem;border:1px dashed currentColor;border-radius:.5rem;padding:.4rem .4rem .4rem 1.6rem;margin:0}
 .g5-step{display:flex;gap:.4rem;align-items:center}
+/* Seder Steps on a phone: the cards to choose from stay above the tab bar while the fifteen steps scroll behind them. */
+@media (max-width:480px){.g5-steps-list{grid-template-columns:1fr 1fr;gap:.25rem .4rem}.g5-steps-list li{font-size:.9rem}.g5-steps-list .arc-choice{min-block-size:44px;font-size:1rem;padding:.2rem .5rem}.g5-steps-tray{position:sticky;inset-block-end:calc(4.6rem + env(safe-area-inset-bottom));z-index:2;background:var(--card-solid,var(--bg,#10241a));border:1px solid var(--line,#8a8a8a66);border-radius:14px;padding:.4rem;box-shadow:0 -6px 14px #0006}.g5-steps-tray .arc-choice{min-block-size:44px;padding:.25rem .4rem}}
 .g5-count{font-size:1.4rem;min-inline-size:2.4rem;text-align:center;font-weight:700}
 @media (prefers-reduced-motion: no-preference){.g5-sky button:not(.g5-empty){transition:transform .2s}.g5-beats.is-on{transition:outline-color .15s}}`;
   d.head.append(s);

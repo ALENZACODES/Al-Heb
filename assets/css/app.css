@@ -619,3 +619,4 @@ main input[type="radio"], main input[type="checkbox"] { inline-size: 1.25rem; bl
   .site-nav .nav-ico { inline-size: 1.7rem; block-size: 1.7rem; flex: 0 0 auto; }
   .site-nav .nav-he { display: none; }
 }
+.game-card:not(.arcade) .game-board { scroll-margin-top: 1rem; }

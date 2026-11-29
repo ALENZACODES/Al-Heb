@@ -260,7 +260,7 @@ async function show(match, ctxBase, { quiet = false } = {}) {
   try { statbar?.refresh(); } catch { /* the bar is decoration */ }
   document.title = route.name === 'home' ? 'Aleph' : `${titleCase(route.title)} - Aleph`;
   // The header's Help link opens on this page's own answer when Help has one (28 Nov 2026).
-  try { const hl = document.querySelector('.hdr-help'); if (hl) hl.setAttribute('href', helpHref(route.name, location.hash)); } catch { /* the link keeps #/help */ }
+  try { const hl = document.querySelector('.hdr-help'); if (hl) hl.setAttribute('href', helpHref(route.name, location.hash, route.module || '')); } catch { /* the link keeps #/help */ }
   const ctx = { ...ctxBase, params, query, path, routeName: route.name };
   // A page opened before the picture list has loaded draws without pictures. Note which page asked for one, so boot can
   // redraw it once (quietly, and only if the learner has not touched it) when the list arrives.

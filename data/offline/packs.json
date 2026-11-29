@@ -164,7 +164,7 @@
     ],
     [
      "src/curriculum/chunks.js",
-     4454,
+     4648,
      1
     ],
     [
@@ -254,7 +254,12 @@
     ],
     [
      "src/curriculum/learn.view.js",
-     18809,
+     19413,
+     1
+    ],
+    [
+     "src/curriculum/lesson-place.js",
+     3257,
      1
     ],
     [
@@ -264,7 +269,7 @@
     ],
     [
      "src/curriculum/lesson.view.js",
-     22179,
+     22642,
      1
     ],
     [

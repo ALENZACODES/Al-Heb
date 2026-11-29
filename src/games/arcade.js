@@ -99,7 +99,7 @@ export async function createArcade(root, ctx, spec) {
   const titleEl = h('h1', { id: 'view-title', tabindex: '-1' }, spec.title + ' ', heSpan(spec.titleHe));
   const levelBar = h('div', { class: 'arc-levels', role: 'group', 'aria-label': 'Level' });
   const hudScore = h('span', { class: 'arc-hud-item' }, 'Score 0');
-  const hudBest = h('span', { class: 'arc-hud-item muted' });
+  const hudBest = h('span', { class: 'arc-hud-item arc-hud-best muted' });
   const hudLives = h('span', { class: 'arc-hud-item' });
   const hudTime = h('span', { class: 'arc-hud-item', role: 'timer', 'aria-live': 'off' });
   // Rimon on the board reacts to right and wrong answers (25 Nov 2026 critique, item 8). Art: cast/rimon-cheer.png and
@@ -118,7 +118,8 @@ export async function createArcade(root, ctx, spec) {
       clearTimeout(reactTimer); reactTimer = setTimeout(() => { reactImg.hidden = true; }, 1100);
     } catch { /* no picture */ }
   };
-  const hud = h('div', { class: 'arc-hud' }, hudScore, ' · ', hudBest, ' · ', hudLives, ' ', hudTime, reactImg); // separators: copied or read as text the HUD said "Score 13No best yet" (25 Nov audit)
+  const sep = () => h('span', { class: 'arc-sep' }, ' · '); // in elements so a phone round can drop one with the best score
+  const hud = h('div', { class: 'arc-hud' }, hudScore, sep(), hudBest, sep(), hudLives, ' ', hudTime, reactImg); // separators: copied or read as text the HUD said "Score 13No best yet" (25 Nov audit)
   const status = h('p', { class: 'arc-status', role: 'status', 'aria-live': 'polite' }, 'Loading…');
   const board = h('div', { class: 'arc-board', id: `arc-${spec.id}-board` });
   const controls = h('div', { class: 'arc-controls' });

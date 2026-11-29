@@ -154,13 +154,51 @@ async function fillShell() {
   }
 }
 
+// On this release the first gesture also starts the companion. If it is the Reload gesture,
+// the old worker can restart for these requests just as it is giving up control. It searches
+// all named caches. Let it find the same bytes locally while the update is waiting.
+const LEGACY_SHELL = 'alef-shell-a6bbc073b254';
+const LEGACY_GESTURE_FILES = [
+  ['src/shell/rimon-stage.js', 'sha256-nsVwUM2z+80h0MjAdUdZji2QxX8alY8Ky4rrhIUqTSU='],
+  ['src/shell/rimon-triggers.js', 'sha256-xfTYy0dW1NY581etJ7xBVl/80WTBPKuyWZ5f7QI0Ki4='],
+  ['src/shell/rimon-stills.generated.js', 'sha256-d2PkN+TrO+n8oFtl0k2CtWZELI0q9FTmHXds3/vwDvg='],
+  ['data/images/rimon/present.json', 'sha256-u5iBgXvwQobkoW4w1v60yq0wpYjj7AawllnhBmqIepc='],
+  ['assets/css/rimon-stills.css', 'sha256-DXOJC8GltpSafPh0b/Y1cUhOCDjF4B6FOc6iDPKIV5Q='],
+];
+async function warmLegacyGesture() {
+  const controller = new AbortController();
+  let timer;
+  const deadline = new Promise((done) => {
+    timer = setTimeout(() => { controller.abort(); done(); }, 4000);
+  });
+  const warm = async () => {
+    if (!(await caches.has(LEGACY_SHELL))) return;
+    const cache = await caches.open(DATA);
+    const requests = LEGACY_GESTURE_FILES.map(([path, integrity]) =>
+      new Request(new URL(path, self.registration.scope), { integrity, signal: controller.signal }));
+    await cache.addAll(requests);
+  };
+  try { await Promise.race([warm(), deadline]); }
+  catch { /* Offline or changed files can be fetched normally on demand. */ }
+  finally { clearTimeout(timer); }
+}
+
 self.addEventListener('install', (event) => {
-  event.waitUntil(fillShell());
+  // Prioritize the small legacy batch so the shell's hundreds of requests cannot exhaust its deadline.
+  event.waitUntil(self.registration?.active ? warmLegacyGesture().then(fillShell) : fillShell());
 });
-// Consent-only takeover: the page's update banner posts this after the learner presses Reload (and not mid-exercise).
+// The gesture that applies an update can also start loading deferred modules in the old tab.
+// Give those requests time to reach its worker before asking the browser to switch controllers.
+const UPDATE_SETTLE_MS = 800;
+let pendingUpdate = null;
 self.addEventListener('message', (event) => {
   const d = event.data;
-  if (d && (d === 'SKIP_WAITING' || d.type === 'SKIP_WAITING')) event.waitUntil(self.skipWaiting());
+  if (d && (d === 'SKIP_WAITING' || d.type === 'SKIP_WAITING')) {
+    if (!pendingUpdate) {
+      pendingUpdate = wait(UPDATE_SETTLE_MS).then(() => self.skipWaiting()).finally(() => { pendingUpdate = null; });
+    }
+    event.waitUntil(pendingUpdate);
+  }
   if (d && d.type === 'RELEASE_BACKGROUND') releaseBackground();
 });
 self.addEventListener('activate', (event) => {

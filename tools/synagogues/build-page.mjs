@@ -3,7 +3,7 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
-import { directoryTitle, mergeDirectories, normaliseSources, SOURCES_FILE } from '../../src/synagogues/directory.js';
+import { directoryTitle, googleMapLinks, mergeDirectories, normaliseSources, SOURCES_FILE } from '../../src/synagogues/directory.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const read = (file) => JSON.parse(readFileSync(join(root, file), 'utf8'));
@@ -17,7 +17,11 @@ export function buildPage() {
       const im = c.images[0];
       // no photo that verifies the congregation: a neutral card, never a stand-in picture (M-03)
       const pic = im ? `<img src="../assets/synagogues/${esc(c.id)}/thumb/${esc(im.file)}" alt="${esc(im.alt)}" width="240" height="160" loading="lazy">` : '<span class="soon">Photo to come</span>';
-      return `<li>\n<a href="../#/synagogues/${esc(c.id)}">${pic}<span class="name">${esc(c.name)}</span><span class="city">${esc([c.city, c.country === 'US' ? c.state : '', c.siteLabel].filter(Boolean).join(', '))}</span></a>\n<p>${esc(c.summary)}</p>\n</li>`;
+      const maps = googleMapLinks(c).map(({ label, href }) => `<a class="map" href="${esc(href)}">${esc(label)}</a>`).join(' ');
+      const history = (c.story || []).map((p) => `<p>${esc(p)}</p>`).join('');
+      const sources = (c.sources || []).map((source) => `<li><a href="${esc(source.url)}">${esc(source.label)}</a></li>`).join('');
+      const details = history ? `<details class="history"><summary>Read history</summary>${history}<ul aria-label="Historical sources">${sources}</ul></details>` : '';
+      return `<li>\n<a href="../#/synagogues/${esc(c.id)}">${pic}<span class="name">${esc(c.name)}</span><span class="city">${esc([c.city, c.country === 'US' ? c.state : '', c.siteLabel].filter(Boolean).join(', '))}</span></a>\n<p>${esc(c.summary)}</p>\n${details}\n<div class="maps">${maps}</div>\n</li>`;
   };
   const current = D.congregations.filter((c) => c.status !== 'legacy');
   const former = D.congregations.filter((c) => c.status === 'legacy');
@@ -51,6 +55,7 @@ li p{margin:.4rem .8rem .8rem;font-size:.92rem}
 .open{display:inline-block;margin:.6rem 0;color:var(--accent);font-weight:650}
 .note{color:var(--muted);font-size:.9rem;margin-top:2rem}
 .soon{display:flex;align-items:center;justify-content:center;aspect-ratio:3/2;background:var(--bg);color:var(--muted);font-size:.95rem;border-bottom:1px solid var(--line)}
+.maps,.history{margin:.6rem .8rem 1rem}.maps{display:flex;flex-wrap:wrap;gap:.6rem}.maps a,.history a{color:var(--accent);text-decoration:underline}.history summary{cursor:pointer;font-weight:600}.history p{margin:.6rem 0}.history ul{display:block;list-style:disc;padding-inline-start:1.2rem}.history li{background:none;border:0;margin:.3rem 0}.history li a{display:inline}
 </style>
 </head>
 <body>

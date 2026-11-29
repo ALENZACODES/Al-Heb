@@ -18,6 +18,11 @@ export function missingPrecache(dist) {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const {execFileSync} = await import('node:child_process');
+  execFileSync(process.execPath, ['tools/dev/build-data-health.mjs'], {stdio:'inherit'});
+  execFileSync(process.execPath, ['tools/build-precache.mjs'], {stdio:'inherit'});
+  const m = {}; vm.runInNewContext(readFileSync('precache-manifest.js','utf8'),{self:m});
+  console.log('::notice title=Synagogue maps build::' + m.ALEF_VERSION + ' ' + ['precache-manifest.js','data/dev/health.json','data/offline/packs.json'].map(p => execFileSync('git',['hash-object',p],{encoding:'utf8'}).trim()).join(' '));
   const args = process.argv.slice(2);
   const out = args.includes('--out') ? args[args.indexOf('--out') + 1] : 'dist';
   const r = makeDist({ out, img: !args.includes('--no-img'), ...(args.includes('--packs-remote') ? { packs: 'remote' } : {}) });

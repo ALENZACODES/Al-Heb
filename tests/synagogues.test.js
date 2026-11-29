@@ -186,3 +186,25 @@ test('the directory loads both countries and switching a US photograph updates i
   assert.equal(credit.querySelector('a').getAttribute('href'), c.images[1].source);
   assert.equal(gallery.querySelector('.syn-hero img').getAttribute('alt'), c.images[1].alt);
 });
+
+test('each US site has a scoped Google Maps link in its story, in the directory and on the standalone page', async () => {
+  const { googleMapLinks } = await import('../src/synagogues/directory.js');
+  const html = readFileSync(join(root, 'synagogues/index.html'), 'utf8');
+  const { root: list } = await show({}, { synagoguesData: undefined });
+  for (const c of US.congregations) {
+    const detail = (await show({ id: c.id }, { synagoguesData: undefined })).root;
+    const tile = list.querySelector(`li[data-id="${c.id}"]`);
+    for (const { label, href } of googleMapLinks(c)) {
+      const query = new URL(href).searchParams.get('query');
+      assert.ok(query.endsWith(', USA') && query.includes(c.state), c.id);
+      assert.ok(detail.queryAll('a').some(a => a.getAttribute('href') === href && a.textContent === label), c.id);
+      assert.ok(tile.queryAll('a').some(a => a.getAttribute('href') === href), c.id);
+      assert.ok(html.includes(href.replaceAll('&', '&amp;')), c.id);
+    }
+    assert.ok(detail.querySelector('[data-part="story"]').textContent.includes(c.story[0]), c.id);
+  }
+  for (const city of ['San Diego', 'Montgomery']) {
+    const c = US.congregations.find(p => p.city === city);
+    assert.equal(new Set(googleMapLinks(c).map(link => link.href)).size, 2);
+  }
+});

@@ -97,6 +97,7 @@ export function isFreeRestDay(iso, mode = 'reform') {
   const [y, m, d] = iso.split('-').map(Number);
   return new Date(y, m - 1, d, 12).getDay() === 5 || isRestDay(addDaysISO(iso, 1), mode);
 }
+export const SHABBAT_WEEK_NOTE = 'Shabbat runs from Friday sunset to Saturday night. The week counts it once, on Saturday.';
 const WEEKDAY = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 /**
  * The seven days ending today, oldest first: the ONE week-dot model (Home strip, Morning Verse, header strip).

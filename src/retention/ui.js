@@ -3,7 +3,7 @@
 // ring on Home, the end-of-lesson reward panel, and the out-of-hearts gate. Text always sits beside every drawing.
 import { h, confetti, setKids } from './dom.js';
 import { GOALS, setGoal } from './xp.js';
-import { xpGoal, streakText, count } from '../lib/counts.js';
+import { xpGoal, streakText, count, SHABBAT_WEEK_NOTE } from '../lib/counts.js';
 import { gemsText, PRICES } from './gems.js';
 import { REFILL_ROUTE, nextHeartInMs, refillByGems } from './hearts.js';
 import { streakLine, STREAK } from './streak.js';
@@ -67,7 +67,7 @@ export function goalRingNode(R) {
         h('div', {}, h('h2', { id: 'ret-goal-h' }, 'Daily XP Goal'),
           h('p', { class: 'ret-goal-text', 'data-xp': p.xp, 'data-goal': p.goal }, p.text),
           R.streakShown() ? h('p', { class: 'muted' }, streakLine(st, Math.max(0, p.goal - p.xp))) : null)),
-      R.streakShown() ? stripNode(R) : null,
+      R.streakShown() ? [stripNode(R), h('p', { class: 'small muted' }, SHABBAT_WEEK_NOTE)] : null,
       h('div', { class: 'row ret-goal-actions' }, quick,
         st.repair ? h('a', { class: 'btn secondary', href: '#/shop' }, `Bring back your ${streakText(st.repair.prev)} (free)`) : null,
         R.streakShown() && !st.repair && rec.freezes.held < STREAK.freezeMax && rec.gems.balance >= PRICES.freeze ? h('a', { class: 'btn secondary', href: '#/shop' }, 'Get a streak freeze') : null),

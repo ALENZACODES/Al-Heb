@@ -15,7 +15,7 @@ import { restDay, restLine } from '../lib/restday.js';
 import { weekStripNode } from '../shell/weekstrip.js';
 import { DAILY_GOAL_KEY } from '../home/today.js';
 import { rankBadge } from '../curriculum/ranks.js';
-import { reviewsDue, wordsDue, SCOPE, LESSONS, count, KEYS, serviceRing, servicePrayers, SERVICE_KEYS, todayLine, xpGoal, GOAL_GLOSSARY } from '../lib/counts.js';
+import { reviewsDue, wordsDue, SCOPE, LESSONS, count, KEYS, serviceRing, servicePrayers, SERVICE_KEYS, todayLine, xpGoal, GOAL_GLOSSARY, SHABBAT_WEEK_NOTE } from '../lib/counts.js';
 
 const CSS = `
 .pg { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--gap, 1rem); max-inline-size: 100%; overflow-wrap: anywhere; }
@@ -200,6 +200,7 @@ export async function mount(root, ctx) {
     spark.innerHTML = sparklineSVG(wk.series);
     sections.push(h('section', { class: 'card', 'aria-labelledby': 'pg-h-week', 'data-week': '1' }, h('h2', { id: 'pg-h-week' }, 'This week'),
       h('p', { class: 'small muted' }, `${wk.from} to ${wk.to}. Counted from what the app stored; where it cannot be exact the line says "at least".`),
+      h('p', { class: 'small muted' }, SHABBAT_WEEK_NOTE),
       h('ul', { class: 'pg-week' },
         h('li', { 'data-w': 'minutes' }, ws.minutes), h('li', { 'data-w': 'days' }, ws.days), h('li', { 'data-w': 'words' }, ws.words),
         h('li', { 'data-w': 'reviews' }, ws.reviews), h('li', { 'data-w': 'reads' }, ws.reads), h('li', { 'data-w': 'streak' }, ws.streak), h('li', { 'data-w': 'rest' }, ws.rest[0].toUpperCase() + ws.rest.slice(1))),

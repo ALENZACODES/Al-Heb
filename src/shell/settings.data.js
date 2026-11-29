@@ -2,6 +2,8 @@
 // Data safety actions behind Settings -> Back up / Restore / Delete (no DOM here, so Node tests can run them).
 // Backup and restore themselves live in src/store.js (versioned, checksummed, validated, all-or-nothing).
 
+import { REG_KEY } from './profile-slots.js';
+
 export const CONFIRM_WORD = 'DELETE';
 /** @param {string} typed */
 export const confirmMatches = (typed) => String(typed ?? '').trim().toUpperCase() === CONFIRM_WORD;
@@ -46,7 +48,7 @@ export async function wipeAllData(o) {
   try { o.store.clear(); rep.store = o.store.keys().length === 0; } catch (e) { rep.errors.push('saved data: ' + (/** @type {any} */ (e)?.message || e)); }
   try { // direct keys outside the store (for example a dismissed-banner flag); prefixes "alef:" (store) and "alef." (flags)
     const st = o.storage; if (st && typeof st.key === 'function') {
-      const names = []; for (let i = 0; i < st.length; i++) { const k = st.key(i); if (k && (k.startsWith('alef.') || k.startsWith('alef:'))) names.push(k); }
+      const names = []; for (let i = 0; i < st.length; i++) { const k = st.key(i); if (k && (k.startsWith('alef.') || k.startsWith('alef:') || k.startsWith('alefp:') || k === REG_KEY)) names.push(k); }
       for (const k of names) { st.removeItem(k); rep.extraKeys++; }
     }
   } catch (e) { rep.errors.push('local flags: ' + (/** @type {any} */ (e)?.message || e)); }

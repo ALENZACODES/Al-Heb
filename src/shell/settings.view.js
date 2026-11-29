@@ -102,6 +102,10 @@ export function mount(root, ctx) {
     wipeGo.disabled = true;
     const r = await wipeAllData({ store, caches: globalThis.caches, navigator: globalThis.navigator, storage: (() => { try { return globalThis.localStorage; } catch { return null; } })(), unregisterServiceWorker: wipeSw.checked });
     wipeInput.value = ''; settings.reload();
+    if (!r.errors.length) {
+      // Recreate controls and profile-bound stores with their fresh defaults.
+      globalThis.location?.reload?.();
+    }
     status.textContent = r.errors.length ? 'Some data could not be deleted (' + r.errors.join('; ') + '). Try again, or clear site data in your browser settings.' : `Deleted all saved progress and settings from this device${r.caches ? ', and ' + r.caches + ' offline cache' + (r.caches === 1 ? '' : 's') : ''}${r.serviceWorkers ? ', and removed the offline service worker' : ''}. Reload the page to start fresh.`;
   } }, 'Delete all my data');
   wipeInput.addEventListener('input', () => { wipeGo.disabled = !confirmMatches(wipeInput.value); });
@@ -172,7 +176,7 @@ export function mount(root, ctx) {
     h('div', { class: 'teacher-row', id: 's-teachers' },
       h('figure', { class: 'teacher' }, ctx.img?.(h, { kind: 'id', id: 'CHAR_noa_listen', width: 300, class: 'teacher-pic' }) ?? null, h('figcaption', {}, 'Noa — the woman’s voice')),
       h('figure', { class: 'teacher' }, ctx.img?.(h, { kind: 'id', id: 'CHAR_ari_listen', width: 300, class: 'teacher-pic' }) ?? null, h('figcaption', {}, 'Ari — the man’s voice'))),
-    h('p', { class: 'muted', id: 's-pron-help' }, 'Pronunciation style is the way Hebrew sounds are said. It changes the sounds you hear and read. Pick the one your synagogue or teacher uses.'),
+    h('p', { class: 'muted', id: 's-pron-help' }, 'Ashkenazi and Sephardi voices will be recorded by readers from those traditions — not synthesized. Until then you hear the Israeli voice with your tradition\'s reading and transliteration.'),
     radioGroup('congregation', 'settings.congregation'),
     radioGroup('goal', 'settings.goal'),
     // what the choice changes, in one sentence, like the pronunciation choice above (27 Nov 2026 review: "Saved" said nothing)

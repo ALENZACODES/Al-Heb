@@ -159,7 +159,7 @@ test('two tabs: settings changes in different fields are both kept; the other ta
 test('delete all: typed confirmation required; clears store, flags, caches; unregisters the service worker only when asked', async () => {
   assert.equal(confirmMatches(''), false); assert.equal(confirmMatches('delet'), false); assert.equal(confirmMatches(' delete '), true); assert.equal(confirmMatches('DELETE'), true);
   const mkEnv = () => {
-    const ls = createMemoryStorage(); const t = createStore({ storage: ls, window: null }); t.set('settings', { voice: 'm' }); t.set('srs.cards', { a: 1 }); ls.setItem('alef.audioBannerSeen.v1', '1'); ls.setItem('other.site', 'x');
+    const ls = createMemoryStorage(); const t = createStore({ storage: ls, window: null }); t.set('settings', { voice: 'm' }); t.set('srs.cards', { a: 1 }); ls.setItem('alef.audioBannerSeen.v1', '1'); ls.setItem('alefp:p2:settings', '{}'); ls.setItem('alef-profiles', '{}'); ls.setItem('other.site', 'x');
     const cs = new Set(['alef-shell-v1', 'alef-runtime-v1', 'alef-audio']); const caches = { keys: async () => [...cs], delete: async (k) => cs.delete(k) };
     let unreg = 0; const navigator = { serviceWorker: { getRegistrations: async () => [{ unregister: async () => { unreg++; return true; } }] } };
     return { ls, t, caches, navigator, cs, unreg: () => unreg };
@@ -167,7 +167,7 @@ test('delete all: typed confirmation required; clears store, flags, caches; unre
   let e = mkEnv(); let r = await wipeAllData({ store: e.t, caches: e.caches, navigator: e.navigator, storage: e.ls });
   assert.deepEqual([r.store, r.extraKeys > 0, r.caches, r.serviceWorkers, r.errors], [true, true, 1, 0, []]);
   assert.deepEqual([...e.cs].sort(), ['alef-runtime-v1', 'alef-shell-v1']); // app copy and static runtime cache kept (no learner data in them)
-  assert.equal(e.t.keys().length, 0); assert.equal(e.ls.getItem('other.site'), 'x'); assert.equal(e.ls.getItem('alef.audioBannerSeen.v1'), null); assert.equal(e.unreg(), 0);
+  assert.equal(e.t.keys().length, 0); assert.equal(e.ls.getItem('other.site'), 'x'); assert.equal(e.ls.getItem('alef.audioBannerSeen.v1'), null); assert.equal(e.ls.getItem('alefp:p2:settings'), null); assert.equal(e.ls.getItem('alef-profiles'), null); assert.equal(e.unreg(), 0);
   e = mkEnv(); r = await wipeAllData({ store: e.t, caches: e.caches, navigator: e.navigator, storage: e.ls, unregisterServiceWorker: true });
   assert.equal(r.serviceWorkers, 1); assert.equal(e.cs.size, 0); // worker removed: its caches go too
   e = mkEnv(); r = await wipeAllData({ store: e.t, caches: { keys: async () => { throw new Error('no caches'); } }, navigator: e.navigator, storage: e.ls });

@@ -53,7 +53,9 @@ function setup(A) {
         const st = d.steps[s++];
         prompt.textContent = `Sukkah ${k} of ${cfg.n}, step ${s} of ${d.steps.length}: ${st.ask}`;
         area.replaceChildren(...shuffle(st.options, rnd).map((o) => button(A, card(A, null, o.en), (b) => {
-          grade(A, o.ok, { right: `${o.en}: fine.`, wrong: d.rules[o.rule] });
+          const rule = d.rules[{ place: 'sky', walls: 'walls', roof: 'schach', cover: 'shade' }[st.id]];
+          grade(A, o.ok, { right: `${o.en}. ${rule}`, wrong: d.rules[o.rule] });
+          after.textContent = rule;
           if (o.ok) { picks[st.id] = o.id; built.append(A.h('li', {}, o.en)); lock(area); T.later(500, step); }
           else { b.disabled = true; b.append(A.h('span', { class: 'g5-tag' }, ` ✗ ${RULE_NAMES[o.rule]}`)); after.textContent = d.rules[o.rule]; }
         })));

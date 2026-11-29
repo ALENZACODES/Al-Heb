@@ -20,7 +20,7 @@ import { bookPage } from "./extras.js"; // lane games-books: difficulty, new-wor
 export const HELD_PAGE = "This page’s clip is held for review because the word checks flagged a possible mismatch. You can still read the page.";
 
 const fetchJson = async (ctx, url) => {
-  const r = await (ctx.fetchFn ?? fetch)(url);
+  const r = await (ctx.fetchFn ?? fetch)(url, { signal: AbortSignal.timeout(4800) });
   return r && r.ok !== false ? r.json() : null;
 };
 const bookId = (ctx) => {
@@ -44,7 +44,7 @@ export async function mount(root, ctx) {
   const book = await fetchJson(ctx, `data/books/${id}.json`).catch(() => null);
   if (!book || !Array.isArray(book.pages) || !book.pages.length) {
     root.append(h("h1", {}, "Book not found"));
-    root.append(h("p", { class: "muted" }, "This book could not be loaded."));
+    root.append(h("p", { class: "muted" }, "This book could not be loaded."), h("button", { class: "btn", onclick: () => { root.replaceChildren(); mount(root, ctx); } }, "Retry book"));
     return;
   }
   root.append(h("p", {}, h("a", { href: "#/books" }, "Back to all books")));
@@ -129,7 +129,7 @@ export async function mount(root, ctx) {
   const audioEl = h("audio", { preload: "metadata" });
   const prefVoice = () => { try { return ctx?.settings?.get?.("voice") === "m" ? "m" : "f"; } catch { return "f"; } };
   const quietData = () => { try { return isAudioFree(ctx) || !!globalThis.navigator?.connection?.saveData; } catch { return false; } };
-  let wanted = false, voiceNow = "";
+  let wanted = false, voiceNow = "", loadTimer = null;
   const warmed = new Set();
   const warmNext = () => {
     const u = nextClip(book.pages, page, voiceNow || prefVoice());
@@ -169,7 +169,7 @@ export async function mount(root, ctx) {
   audioEl.addEventListener("loadedmetadata", () => { timings = null; });
   // One shared state line for the book's voice (M-04): playing, finished, or why there is no sound.
   let playingLabel = "";
-  audioEl.addEventListener("playing", () => { audioState.textContent = `Playing: ${playingLabel || "this page"}.`; warmNext(); });
+  audioEl.addEventListener("playing", () => { clearTimeout(loadTimer); audioState.textContent = `Playing: ${playingLabel || "this page"}.`; warmNext(); });
   audioEl.addEventListener("ended", () => { audioState.textContent = "Finished. Tap Listen to hear it again."; });
   // registered after the Finished line, so a read-along page turn writes the last word on the status line
   audioEl.addEventListener("ended", () => {
@@ -182,13 +182,13 @@ export async function mount(root, ctx) {
     if (!np.audio || !np.audio[v]) { audioState.textContent = "Read-along stopped here. This page has no clip for the selected reader."; return; }
     startVoice(v);
   });
-  audioEl.addEventListener("error", () => { if (wanted && audioEl.getAttribute("src")) audioState.textContent = "This page’s clip did not load."; });
+  audioEl.addEventListener("error", () => { clearTimeout(loadTimer); if (wanted && audioEl.getAttribute("src")) audioState.textContent = "This page’s clip did not load."; });
 
   // C-04 (12 Nov site check): a page turn stops the voice, and the status line belongs to the page on screen. A play that
   // resolves after the page changed (a slow clip) is stopped too, so the old page never plays over the new one.
   let shownPage = -1, playToken = 0;
   const stopVoice = () => {
-    playToken++; wanted = false;
+    clearTimeout(loadTimer); playToken++; wanted = false;
     try { audioEl.pause(); } catch { /* already stopped */ }
     if (audioEl.getAttribute("src")) { audioEl.removeAttribute("src"); try { audioEl.load(); } catch { /* nothing loaded */ } }
     playingLabel = ""; audioState.textContent = "";
@@ -200,12 +200,18 @@ export async function mount(root, ctx) {
     if (!p.audio || !p.audio[voice]) { audioState.textContent = "This page has no clip for the selected reader."; return; }
     const tok = ++playToken, at = page;
     audioState.textContent = "Loading…";
+    clearTimeout(loadTimer);
+    loadTimer = setTimeout(() => {
+      if (tok !== playToken || at !== page) return;
+      stopVoice();
+      audioState.textContent = "The clip hasn’t started. Tap Listen to try again.";
+    }, 4800);
     playingLabel = voice === "m" ? "Ari" : "Noa";
     wanted = true; voiceNow = voice;
     if (audioEl.getAttribute("src") !== p.audio[voice]) audioEl.setAttribute("src", p.audio[voice]); // already primed: keep what has loaded
     applyReaderRate(audioEl, readerSlow()); // normal pace unless the learner chose Slower (this session only)
     try { await audioEl.play(); if (tok !== playToken || at !== page) { try { audioEl.pause(); } catch { /* stopped */ } } }
-    catch { if (tok === playToken && at === page) audioState.textContent = "The clip couldn’t play. Try the Listen button again."; }
+    catch { if (tok === playToken && at === page) { clearTimeout(loadTimer); audioState.textContent = "The clip couldn’t play. Try the Listen button again."; } }
   }
   const render = () => {
     if (page !== shownPage) { stopVoice(); shownPage = page; primeVoice(); }
@@ -216,10 +222,15 @@ export async function mount(root, ctx) {
       h("span", { class: "book-soon-banner" }, "Artwork coming soon"));
     if (p.hasImg) {
       // hasImg comes from the build; if the file is still missing on the host, swap the broken picture for the notice.
-      const img = h("img", { class: "book-page-img", src: p.img, alt: p.illustration || "" });
-      img.addEventListener("error", () => { if (img.isConnected) img.replaceWith(pending()); }, { once: true });
+      const frame = h("div", { class: "book-page-frame" });
+      const placeholder = h("span", { class: "book-art-placeholder", "aria-hidden": "true" }, "Illustration");
+      const img = h("img", { class: "book-page-img", src: p.img, alt: p.illustration || "", decoding: "async", width: 700, height: 400 });
+      const reveal = () => { placeholder.remove(); img.classList.add("book-art-ready"); };
+      img.addEventListener("load", reveal, { once: true });
+      img.addEventListener("error", () => { if (frame.isConnected) frame.replaceWith(pending()); }, { once: true });
       loadFocus().then((f) => applyFocus(img, f)).catch(() => {});
-      stage.append(img);
+      frame.append(placeholder, img); stage.append(frame);
+      if (img.complete && img.naturalWidth) reveal();
     } else {
       stage.append(pending());
     }
@@ -271,11 +282,15 @@ export async function mount(root, ctx) {
 
     book.pages.forEach((_, i) => {
       const d = h("button", { type: "button", class: "book-dot" + (i === page ? " on" : ""),
-        "aria-label": `Page ${i + 1}`, onclick: () => { page = i; render(); } }, "");
+        role: "tab", "aria-selected": String(i === page), "aria-label": `Page ${i + 1}`, onclick: () => {
+          page = i; render();
+          const line = stage.querySelector(".book-line");
+          if (line) { line.setAttribute("tabindex", "-1"); line.focus?.({ preventScroll: true }); line.scrollIntoView?.({ block: "start" }); }
+        } }, "");
       dots.append(d);
     });
   };
   root.append(stage, dots, audioEl);
   render();
-  return () => { try { audioEl.pause(); } catch { /* already stopped */ } };
+  return () => { stopVoice(); };
 }

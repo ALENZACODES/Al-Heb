@@ -2,7 +2,7 @@
 // a wrong syllable or a wall ends the run. Classic snake, with the word as the trail you leave behind.
 import { mountArcade, makeGrid, randInt } from './arcade.js';
 import { allSyllables } from './syllables.js';
-import { pickSeeded } from './arcade.model.js';
+import { pickSeeded, reachable } from './arcade.model.js';
 
 export const STORE_KEY = 'games.syllablesnake.v1';
 
@@ -37,8 +37,19 @@ function setup(A) {
   el.setAttribute('style', `--snake-size:${n};grid-template-columns:repeat(${n}, minmax(0, 1fr))`);
   A.board.replaceChildren(prompt, el);
   const free = () => { const out = []; for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (!snake.some(([a, b]) => a === r && b === c) && !food.has(`${r},${c}`)) out.push([r, c]); return out; };
+  const openBoard = Array.from({ length: n }, () => Array(n).fill(0));
   const spawnNext = () => {
-    const spots = free();
+    const blocked = new Set([...food.keys(), ...snake.slice(1).map((segment) => segment.join(','))]);
+    const seen = reachable(openBoard, snake[0], blocked);
+    const available = free();
+    let spots = available.filter((square) => seen.has(square.join(',')));
+    if (!spots.length) {
+      // If a decoy closes the only exit, put the next syllable in its place.
+      const [hr, hc] = snake[0];
+      const exits = [[hr - 1, hc], [hr + 1, hc], [hr, hc - 1], [hr, hc + 1]];
+      spots = exits.filter((square) => food.has(square.join(',')));
+      if (!spots.length) spots = available;
+    }
     const [r, c] = spots[randInt(rnd, spots.length)];
     food.set(`${r},${c}`, { s: word[idx], i: idx });
   };
@@ -46,10 +57,10 @@ function setup(A) {
     word = pickSeeded(cards, cfg.syl, rnd);
     idx = 0;
     food.clear();
-    spawnNext();
     const decoys = pickSeeded(cards.filter((s) => !word.some((w) => w.he === s.he)), cfg.decoys, rnd);
     const spots = pickSeeded(free(), decoys.length, rnd);
     decoys.forEach((s, i) => food.set(spots[i].join(','), { s, i: -1 }));
+    spawnNext();
     showPrompt();
   };
   const showPrompt = () => {

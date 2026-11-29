@@ -31,7 +31,6 @@ export const NAV_EN = {
   'nav.route.songs': 'Songs',
   'nav.route.camera': 'Camera Translator',
   // games hub and every game
-  'nav.route.games': 'Games',
   'nav.route.library': 'Library', 'nav.route.pictures': 'Picture library', 'nav.route.libraryarticle': 'Library article',
   'nav.route.league': 'League', 'nav.route.shop': 'Shop',
   'nav.route.lab': 'Brain Lab', 'nav.route.labgame': 'Brain Lab drill',

@@ -61,9 +61,15 @@ export function mount(root, ctx) {
   // throwaway copy of the progress: nothing is saved, the recorded first
   // completion (its answers, cards and streak) is never touched.
   let practice = false;
+  // A practice round and the "heard or traced it" marks live for this tab only (sessionStorage). Trace it opens another page and
+  // comes back; without these the view came back from the saved record, which for a learner practising a finished lesson was the
+  // completion screen: "5 of 5 wins" with steps 3 to 5 never shown (review 5).
+  const SS_PRACTICE = 'alef:firstday.practice', SS_TRIED = 'alef:firstday.tried', PRACTICE_MS = 2 * 60 * 60 * 1000;
+  const ssGet = (k) => { try { return JSON.parse(globalThis.sessionStorage?.getItem(k) || 'null'); } catch { return null; } };
+  const ssSet = (k, v) => { try { if (v === null) globalThis.sessionStorage?.removeItem(k); else globalThis.sessionStorage?.setItem(k, JSON.stringify(v)); } catch { /* private mode: the round simply is not kept */ } };
   let offStreak = null; // store subscription for the live flame on the finish screen
   const say = (t) => { status.textContent = t; };
-  const save = () => (practice ? Promise.resolve() : storeSet(ctx, PROGRESS_KEY, progress));
+  const save = () => { if (practice) { ssSet(SS_PRACTICE, { progress, at: Date.now() }); return Promise.resolve(); } return storeSet(ctx, PROGRESS_KEY, progress); };
   const focus = () => { try { h1.focus(); } catch { /* ignore */ } };
   // after a quick-check answer or a rebuild: keep focus inside the screen (never drop it to body); only moves it if it was lost
   const focusLost = () => { const a = document.activeElement; return !a || a === document.body || !body.contains(a) || a.disabled; };
@@ -71,7 +77,8 @@ export function mount(root, ctx) {
   const hearNote = () => (isAudioFree(ctx) || tradition === 'israeli' ? el('span', { hidden: '' }) : el('p', { class: 'muted small fd-audio-note' }, audioNote(tradition)));
   // Steps whose Hear it or Trace it was used in this visit: Continue on a learn screen waits for one of them (27 Nov 2026 review:
   // the step that teaches the sound could be skipped without hearing it). Sound-free mode has no Hear it, so nothing waits there.
-  const tried = new Set(); let onTried = () => {};
+  const tried = new Set(Array.isArray(ssGet(SS_TRIED)) ? ssGet(SS_TRIED) : []); let onTried = () => {};
+  const markTried = (id) => { tried.add(id); ssSet(SS_TRIED, [...tried]); };
   const listen = (hook, label = 'Hear it') => isAudioFree(ctx) ? el('span', { hidden: '' }) : el('button', { class: 'btn', type: 'button', 'data-hear': '1', onclick: async () => {
     onTried();
     const r = await playHook(ctx?.audio, hook);
@@ -145,7 +152,7 @@ export function mount(root, ctx) {
     } catch { /* test DOMs and missing document: the letter still renders without the drawing */ }
     const tools = el('div', { class: 'fd-foot-tools' }, listen(hook));
     // Trace it opens the letter page with a way straight back to this step (27 Nov 2026 review: the only way back was the browser's Back).
-    if (s.kind === 'letter') tools.append(el('a', { class: 'btn secondary', href: `#/letters/${s.letter}?from=firstday`, id: 'fd-trace', onclick: () => { tried.add(s.id); } }, 'Trace it'));
+    if (s.kind === 'letter') tools.append(el('a', { class: 'btn secondary', href: `#/letters/${s.letter}?from=firstday`, id: 'fd-trace', onclick: () => { markTried(s.id); } }, 'Trace it'));
     // Instruction, Hear it and Trace it all live in the footer so Continue cannot cover them.
     // memory hooks and explanations stay behind "Why?"
     const why = [];
@@ -159,7 +166,7 @@ export function mount(root, ctx) {
     body.replaceChildren(...nodes);
     const needsTry = !isAudioFree(ctx) && !tried.has(s.id) && !isWon(progress, s.id);
     const gateNote = el('p', { class: 'fd-gate small', id: 'fd-gate', role: 'status' }, needsTry ? (s.kind === 'letter' ? 'Press Hear it or Trace it first, then Continue.' : 'Press Hear it first, then Continue.') : '');
-    onTried = () => { tried.add(s.id); const c = foot.querySelector('#fd-continue'); if (c) { c.disabled = false; c.removeAttribute?.('disabled'); c.removeAttribute?.('aria-disabled'); } gateNote.textContent = ''; };
+    onTried = () => { markTried(s.id); const c = foot.querySelector('#fd-continue'); if (c) { c.disabled = false; c.removeAttribute?.('disabled'); c.removeAttribute?.('aria-disabled'); } gateNote.textContent = ''; };
     footSet(el('p', { class: 'fd-action fd-foot-action' }, s.action), tools, gateNote, el('button', { class: 'btn fd-cta', type: 'button', id: 'fd-continue', ...(needsTry ? { disabled: '', 'aria-disabled': 'true', 'aria-describedby': 'fd-gate' } : {}), onclick: () => { if (!qs.length) { win(s); return; } stage = 'q'; answered = { qi: 0 }; sel = null; verdict = null; say(''); renderStep(); focusFirst(); } }, qs.length ? 'Continue' : 'Next'));
   }
 
@@ -190,6 +197,9 @@ export function mount(root, ctx) {
       return;
     }
     const go = () => {
+      // A miss does not move on: the right answer and the reason have just been shown, and the same question is asked again.
+      // The step is won only when its check has been answered right; the first try is what the lesson's record keeps.
+      if (verdict && !verdict.ok) { verdict = null; sel = null; renderStep(); focusFirst(); return; }
       verdict = null; sel = null;
       if (!last) { answered = { qi: qi + 1 }; renderStep(); focusFirst(); return; }
       stage = 'learn'; answered = null; win(s);
@@ -204,16 +214,16 @@ export function mount(root, ctx) {
         // every answer, the reason the right one is right. Both lines come from the question's data, never invented here.
         !verdict.ok && q.optionWhy?.[verdict.k] ? el('p', { class: 'fd-why-picked', 'data-why-picked': '1' }, q.optionWhy[verdict.k]) : null,
         q.why ? el('p', { class: 'fd-why-right', 'data-why-right': '1' }, q.why) : null,
-        last ? el('p', { class: 'fd-win' }, el('strong', {}, s.win)) : null),
-      last ? el('button', { class: 'btn fd-cta', type: 'button', id: 'fd-next', onclick: go }, verdict.ok ? 'Continue' : 'Got it')
-        : el('button', { class: 'btn fd-cta', type: 'button', id: 'fd-next-q', onclick: go }, verdict.ok ? 'Continue' : 'Got it'));
+        last && verdict.ok ? el('p', { class: 'fd-win' }, el('strong', {}, s.win)) : null),
+      last ? el('button', { class: 'btn fd-cta', type: 'button', id: 'fd-next', onclick: go }, verdict.ok ? 'Continue' : 'Got it: try it again')
+        : el('button', { class: 'btn fd-cta', type: 'button', id: 'fd-next-q', onclick: go }, verdict.ok ? 'Continue' : 'Got it: try it again'));
     try { foot.querySelector('button')?.focus({ preventScroll: true }); } catch { /* ignore */ }
 
     function pick(k) { if (verdict) return; sel = k; renderStep(); try { body.querySelector(`.fd-opt[data-n="${k + 1}"]`)?.focus({ preventScroll: true }); } catch { /* ignore */ } }
     function doCheck() {
       if (sel === null || verdict) return;
       const ok = sel === q.answerIndex;
-      progress = recordAnswer(progress, q.id, ok); save();
+      if (!(q.id in progress.answers)) { progress = recordAnswer(progress, q.id, ok); save(); } // the first try is the one that counts toward the lesson
       combo = ok ? combo + 1 : 0;
       verdict = { ok, k: sel, praise: PRAISE[(qi + i) % PRAISE.length] };
       chime(ok);
@@ -260,6 +270,7 @@ export function mount(root, ctx) {
   }
   const PRAISE = ['Yes! Well done.', 'Yes, that is right!', 'Exactly right.', 'Yes! You are reading Hebrew.'];
   function renderDone() {
+    ssSet(SS_TRIED, null); if (practice) ssSet(SS_PRACTICE, null);
     const d = onramp.done || {};
     // the streak record decides (a day counts after 5 minutes)
     const streakLine = el('p', { class: 'fd-streak', id: 'fd-streak' }, '');
@@ -308,7 +319,7 @@ export function mount(root, ctx) {
         practice ? null : el('div', { class: 'visually-hidden' }, streakLine),
         practice ? null : el('p', {}, nextLesson ? 'That is enough for one day. Go on now if you like, or come back tomorrow for your next letter.' : (d.tomorrow || 'Come back tomorrow for your next letter.'),
           ctx?.hasRoute?.('reminders') !== false ? [' ', el('a', { href: '#/reminders', id: 'fd-remind' }, 'Remind me tomorrow')] : null),
-        el('p', { class: 'fd-done-more' }, el('button', { class: 'btn secondary', type: 'button', id: 'fd-again', onclick: () => { practice = true; progress = migrateProgress(null); answered = null; stage = 'learn'; verdict = null; sel = null; say(''); renderStep(); focus(); } }, 'Do the steps again'),
+        el('p', { class: 'fd-done-more' }, el('button', { class: 'btn secondary', type: 'button', id: 'fd-again', onclick: () => { practice = true; progress = migrateProgress(null); tried.clear(); ssSet(SS_TRIED, null); save(); answered = null; stage = 'learn'; verdict = null; sel = null; say(''); renderStep(); focus(); } }, 'Do the steps again'),
           d.preview ? [' ', el('a', { class: 'btn secondary', id: 'fd-preview', href: '#/firstday?part=preview', title: d.preview }, 'Read shalom today')] : null),
         el('p', {}, el('a', { href: '#/' }, 'Back to Home'))));
     footSet(el('a', { class: 'btn fd-cta', id: 'fd-next-lesson', href: nextLesson ? `#/learn?lesson=${nextLesson.id}` : '#/learn' }, nextLesson ? `Continue: ${nextLesson.title}` : 'All lessons'));
@@ -397,6 +408,10 @@ export function mount(root, ctx) {
       if (d?.memoryChain !== undefined) chain = d.memoryChain;
       else loadMemoryChain().then((c) => { chain = c || null; upgradeCard(); }, () => { chain = null; upgradeCard(); });
       progress = migrateProgress(await storeGet(ctx, PROGRESS_KEY, null));
+      // a practice round that was under way in this tab (for example before Trace it) goes on from its own step
+      const pr = ssGet(SS_PRACTICE);
+      if (pr && pr.progress && Date.now() - (Number(pr.at) || 0) < PRACTICE_MS && onramp && onrampDone(onramp, progress) && !onrampDone(onramp, migrateProgress(pr.progress))) { practice = true; progress = migrateProgress(pr.progress); }
+      else if (pr) ssSet(SS_PRACTICE, null);
       const nextP = findNext().then((n) => { nextLesson = n; });
       const showsSteps = !(wantPreview() || !onramp || (progress.part === 'preview' && !onrampDone(onramp, progress)));
       if (!showsSteps || onrampDone(onramp, progress)) await nextP; // only the done screen and the preview need the next lesson; a step does not wait for it (the win path awaits findNext itself)

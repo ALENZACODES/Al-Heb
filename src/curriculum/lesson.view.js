@@ -15,7 +15,8 @@ import { isAudioFree } from "../shell/audiofree.js";
 import { displayHebrew } from "../shell/names.js";
 import { plain } from "../shell/plain-copy.js";
 import { chunkedLessons } from "../shell/comfort.js";
-import { RESUME_KEY, getResume, setResume, clearResume } from "./chunks.js";
+import { RESUME_KEY, getResume, setResume, clearResume, sanitizeResume } from "./chunks.js";
+import { keepPlace } from "./lesson-place.js";
 import { storeGet, storeSet, showSaveFailure } from "./dom.js";
 import { hookLine, hookNode } from "../letters/hookline.js";
 import { mountChunkedLesson } from "./lesson.parts.js";
@@ -36,7 +37,7 @@ export function mountLesson(root, ctx, lessonId) {
   const testOut = ctx?.query?.testout === "1";
   // Short sessions and calm mode: the lesson comes in small parts (lesson.parts.js)
   if (!testOut && (chunkedLessons(ctx) || ctx?.query?.quick === "1") && byId[lessonId]) return mountChunkedLesson(root, ctx, lessonId); // ?quick=1: the 3-minute lesson uses the same short parts
-  let alive = true, offQuiz = () => {};
+  let alive = true, offQuiz = () => {}, offPlace = () => {};
   const wrap = el("article", { class: "alef-lesson-page", "aria-labelledby": "view-title" });
   root.append(wrap);
   const lesson = byId[lessonId];
@@ -238,6 +239,8 @@ export function mountLesson(root, ctx, lessonId) {
     }
 
     replaceKeepingFocus(wrap, h1, ...parts);
+    // Pick up a long lesson where it was left: a note under the title offers the section the learner was in (lesson-place.js).
+    if (!isDone && !testOut) { try { offPlace(); offPlace = keepPlace(wrap, h1, { savedId: sanitizeResume(resumeAll)[lesson.id]?.sec || '', save: (sec) => saveResume({ sec }), make: el }); } catch { /* the lesson reads from the top */ } }
     if (!visited && lastPart && typeof IntersectionObserver === 'function') {
       try {
         const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { visited = true; try { io.disconnect(); } catch { /* ignore */ } syncGate(); } }, { rootMargin: '0px 0px -10% 0px' });
@@ -245,5 +248,5 @@ export function mountLesson(root, ctx, lessonId) {
       } catch { visited = true; syncGate(); }
     }
   })().catch((e) => { wrap.replaceChildren(h1, el("p", { role: "alert" }, "This lesson did not load. Please reload the page and try again.")); });
-  return () => { alive = false; offQuiz(); wrap.remove(); };
+  return () => { alive = false; offQuiz(); offPlace(); wrap.remove(); };
 }

@@ -373,7 +373,7 @@ export async function mount(root, ctx) {
       h('ul', { class: 'aw-links' }, ...GAME_STORE_KEYS.slice(0, 5).map((g) => h('li', {}, h('a', { class: 'aw-link', href: g.href }, g.title))))),
     h('section', { 'aria-labelledby': 'award-h-ladder' },
       h('h2', { id: 'award-h-ladder' }, 'Streak ladder'),
-      h('p', {}, 'One medallion per rung, from two counted days to a full year. The picture grows like a tree instead of showing a number. Days are counted by the streak engine, with Shabbat and festival days frozen so they never break the chain.'),
+      h('p', {}, 'One medallion per rung, from two counted days to a full year. The picture grows like a tree instead of showing a number. Shabbat and festival days are rest days: they never break the chain and are not counted as study days.'),
       h('ul', { class: 'aw-gallery' }, ...rows.filter((r) => r.category === 'milestones' && r.section === 'ladder').map((row) => h('li', {
         class: 'aw-badge', 'data-state': row.state, 'data-badge': row.id, 'data-category': 'ladder',
       },

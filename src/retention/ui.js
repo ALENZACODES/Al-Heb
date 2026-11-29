@@ -143,7 +143,7 @@ export function questsNode(R) {
     if (next === sig) return; sig = next;
     wrap.hidden = !v.on;
     setKids(wrap, h('h2', { id: 'ret-quests-h' }, "Today's Quests"),
-      v.rest ? h('p', {}, 'A rest day: no quests, and your streak is safe. Anything you study today still counts for your streak, XP and progress.')
+      v.rest ? h('p', {}, 'A rest day: no quests, and your streak is safe. Lessons and reviews you do today are saved; no XP or streak day is counted.')
         : h('ul', { class: 'ret-quest-list' }, ...v.items.map((q) => h('li', { class: q.done ? 'is-done' : '' },
           h('span', { class: 'ret-quest-mark', 'aria-hidden': 'true' }, q.done ? '\u2713' : ''), h('span', { class: 'ret-quest-text' }, q.text),
           h('span', { class: 'ret-quest-count', 'data-p': q.p, 'data-n': q.n }, q.done ? 'Done, +5 gems' : `${q.p} of ${q.n}`)))),

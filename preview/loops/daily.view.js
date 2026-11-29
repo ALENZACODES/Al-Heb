@@ -12,6 +12,7 @@ import { ensureStyle } from './celebrate.js';
 import { KEYS, XP_GOALS, xpGoal, streakNow, repairOffer, reviewCardsThisWeek, read as readCounts, daysText, SCOPE, activityText } from '../../src/lib/counts.js';
 import { save as saveRetention, load as loadRetention } from '../../src/retention/state.js';
 import { setGoal } from '../../src/retention/xp.js';
+import { restDay, restLine } from '../../src/lib/restday.js';
 import { repairStreak } from '../../src/retention/streak.js';
 import { streakShort } from '../../src/coursemap/rules.js'; // H8: the one streak rule, shared with the Shop and #/app-rules
 
@@ -55,12 +56,13 @@ export function mount(root, ctx) {
     const showRhythm = streakVisible(ctx);
     const c = readCounts(store), t = now();
     const xp = xpGoal(c.retention, t), st = streakNow(c.streak, t, c.rest), offer = repairOffer(c.retention, c.streak, t);
+    const rd = restDay(t, c.streak); // src/lib/restday.js: on Shabbat and festival days nothing is counted
 
     // goal: XP today against the daily XP goal, the same value and goal as Home's ring (src/lib/counts.js xpGoal)
     // the sentence beside the ring says the same, so a screen reader reads the ring once, as text
     const ringHost = h('span', { 'aria-hidden': 'true' }); ringHost.innerHTML = ringSVG(xp.xp, xp.goal).replace(/points today/, 'XP today');
     const goalCard = h('section', { class: 'card', 'aria-labelledby': 'lp-h-goal' }, h('h2', { id: 'lp-h-goal' }, 'Today'),
-      h('div', { class: 'lp-row' }, ringHost, h('div', {}, h('p', { id: 'lp-ring-text', style: 'font-weight:600;margin:0', 'data-xp': String(xp.xp) }, xp.text), h('p', { style: 'margin:.25rem 0 0' }, xp.done ? 'Anything more is a bonus, never a requirement.' : `${xp.goal - xp.xp} XP to today's goal. One lesson is 10 XP. Any amount helps.`))),
+      h('div', { class: 'lp-row' }, ringHost, h('div', {}, h('p', { id: 'lp-ring-text', style: 'font-weight:600;margin:0', 'data-xp': String(xp.xp) }, xp.text), rd.rest ? h('p', { id: 'lp-rest', style: 'margin:.25rem 0 0;font-weight:600' }, restLine(rd)) : h('p', { style: 'margin:.25rem 0 0' }, xp.done ? 'Anything more is a bonus, never a requirement.' : `${xp.goal - xp.xp} XP to today's goal. One lesson is 10 XP. Any amount helps.`))),
       h('div', { class: 'lp-row', role: 'group', 'aria-label': 'Daily XP goal' }, ...XP_GOALS.map((g) => h('button', { type: 'button', class: g === xp.goal ? 'btn' : 'btn secondary', 'data-goal': String(g), 'aria-pressed': String(g === xp.goal),
         onclick: () => { saveRetention(store, (r) => setGoal(r, g), now()); status.textContent = `Daily goal set to ${g} XP.`; render('lp-goal-' + g); }, id: 'lp-goal-' + g }, `${g} XP`))));
 

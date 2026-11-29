@@ -11,6 +11,7 @@ import { weakReport } from './weak.js';
 import { weeklySummary, weeklySentences, sparklineSVG, WEEKS } from './weekly.js';
 import { evaluateMilestones, milestoneRows } from './milestones.js';
 import { statModel } from '../shell/statbar.js';
+import { restDay, restLine } from '../lib/restday.js';
 import { weekStripNode } from '../shell/weekstrip.js';
 import { DAILY_GOAL_KEY } from '../home/today.js';
 import { rankBadge } from '../curriculum/ranks.js';
@@ -88,13 +89,18 @@ export async function mount(root, ctx) {
   function renderToday(focusId) {
     const s = readSnapshot(store), t = now(), st = streakInfo(s, t), g = goalInfo(s, t, d.milestones.settings.defaultGoal);
     const today = dayKey(t), yesterday = addDays(today, -1);
+    const calRest = restDay(t, s.streak); // Shabbat or a festival day: a rest day already, with nothing to declare or undo (src/lib/restday.js)
     const missedYesterday = !s.rest.includes(yesterday) && streakInfo({ ...s, rest: [...s.rest, yesterday] }, t).count > st.count;
     const streakLine = st.count > 0
       ? `${plural(st.count, 'day', 'days')} in a row${st.restToday ? ' (resting today)' : st.activeToday ? ', including today' : ''}. Best so far: ${st.best}.`
       : st.restToday ? 'Resting today. Your streak is waiting for you.' : plain('progressNoStreak');
-    const goalLine = g.lessonsToday > 0 ? `Today's review goal is met: you finished ${plural(g.lessonsToday, 'new lesson', 'new lessons')} today (a lesson you repeat is not counted twice).`
-      : g.cards >= g.target ? `Today's review goal is met: ${plural(g.cards, 'card', 'cards')} reviewed.`
-      : `${g.cards} of ${g.target} cards today. Any amount counts.`;
+    // The number here is different cards, so it can be lower than a session's own count: a card that comes back in the same
+    // session is one card (review 5: a 13-card session beside "10" read as a stuck counter). The line says so, and it always
+    // shows the cards, also on a day a lesson met the goal.
+    const cardsSaid = `${plural(g.cards, 'different card', 'different cards')} reviewed today (a card that comes back in a session counts once)`;
+    const goalLine = g.lessonsToday > 0 ? `Today's review goal is met: you finished ${plural(g.lessonsToday, 'new lesson', 'new lessons')} today (a lesson you repeat is not counted twice). ${cardsSaid[0].toUpperCase()}${cardsSaid.slice(1)}.`
+      : g.cards >= g.target ? `Today's review goal is met: ${cardsSaid}.`
+      : `${g.cards} of ${g.target} different cards today (a card that comes back in a session counts once). Any amount counts.`;
     const sel = h('select', { id: 'pg-goal', onchange: (e) => { try { setGoalTarget(store, Number(e.target.value)); status.textContent = `Review goal set to ${e.target.value} cards.`; renderToday('pg-goal'); } catch { status.textContent = 'Could not save the goal.'; } } },
       ...[...new Set([...d.milestones.settings.goalChoices, g.target])].sort((a, b) => a - b).map((n) => h('option', { value: String(n), selected: n === g.target ? true : null }, `${n} cards a day`)));
     // The same two numbers as the header: the streak flame and today's study minutes against the daily goal chosen at setup.
@@ -114,7 +120,7 @@ export async function mount(root, ctx) {
       h('div', { class: 'pg-row' },
         h('label', { for: 'pg-goal' }, 'Review goal '), sel),
       !showStreak ? null : h('div', { class: 'pg-row' },
-        h('button', { type: 'button', class: 'btn secondary', id: 'pg-rest', 'aria-pressed': st.restToday ? 'true' : 'false', onclick: () => { setRestDay(store, today, !st.restToday); status.textContent = st.restToday ? 'Rest day removed for today.' : 'Today is a rest day. Your streak is safe.'; renderToday('pg-rest'); } }, st.restToday ? 'Today is a rest day (tap to undo)' : 'Take today as a rest day'),
+        calRest.rest ? h('p', { id: 'pg-rest-note' }, h('strong', {}, restLine(calRest))) : h('button', { type: 'button', class: 'btn secondary', id: 'pg-rest', 'aria-pressed': st.restToday ? 'true' : 'false', onclick: () => { setRestDay(store, today, !st.restToday); status.textContent = st.restToday ? 'Rest day removed for today.' : 'Today is a rest day. Your streak is safe.'; renderToday('pg-rest'); } }, st.restToday ? 'Today is a rest day (tap to undo)' : 'Take today as a rest day'),
         missedYesterday ? h('button', { type: 'button', class: 'btn secondary', id: 'pg-rest-y', onclick: () => { setRestDay(store, yesterday, true); status.textContent = 'Yesterday counted as a rest day.'; renderToday('pg-rest-y'); } }, 'Count yesterday as a rest day') : null),
       status);
     if (focusId) todaySection.querySelector('#' + focusId)?.focus();
@@ -198,7 +204,7 @@ export async function mount(root, ctx) {
         h('li', { 'data-w': 'reviews' }, ws.reviews), h('li', { 'data-w': 'reads' }, ws.reads), h('li', { 'data-w': 'streak' }, ws.streak), h('li', { 'data-w': 'rest' }, ws.rest[0].toUpperCase() + ws.rest.slice(1))),
       h('h3', {}, `Dated activity, last ${WEEKS} weeks`), spark,
       h('p', { class: 'small', 'data-w': 'series' }, `Oldest week to this week: ${wk.series.join(', ')} (${wk.seriesTotal} in all).`),
-      h('p', { class: 'small muted' }, 'Minutes: the app keeps today\'s time and which past days reached the 5-minute goal, so past days count as 5 minutes each and the total is a floor. Review cards keep only their latest review, so cards reviewed and new words are floors too. The graph counts lessons finished, timed reads, speaking-practice attempts, checkpoints and loanword marks; review cards are left out because older reviews are not dated. Rest days appear only when your Shabbat and Yom Tov setting or you froze them. This is activity, not a measure of how well you read.')));
+      h('p', { class: 'small muted' }, 'Minutes: the app keeps today\'s time and which past days reached the 5-minute goal, so past days count as 5 minutes each and the total is a floor. Review cards keep only their latest review, so cards reviewed and new words are floors too. The graph counts lessons finished, timed reads, speaking-practice attempts, checkpoints and loanword marks; review cards are left out because older reviews are not dated. Shabbat and festival days are always rest days; days you declared as rest days are listed with them. This is activity, not a measure of how well you read.')));
 
     // 2a. tomorrow: a small plan for the next visit, computed only from what
     // this device has already saved (U-14 interim; the fuller "Your path"

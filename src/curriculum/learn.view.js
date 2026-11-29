@@ -160,7 +160,10 @@ function mountMap(root, ctx) {
     const still = !next ? "learn.continue.alldone" : doneCount === 0 ? "learn.continue.first" : streak > 1 && !st.streak.activeToday ? "learn.continue.streak" : "learn.continue.next";
     let pic; try { pic = rimonInline({ action: doneCount === 0 ? "wave" : "point", size: 96, label: "Rimon" }).el; pic.setAttribute("class", "rimon-inline alef-continue-rimon"); pic.setAttribute("data-rimon-still", still); } catch { pic = null; }
     if (!pic) pic = el("img", { class: "alef-continue-rimon", alt: "", width: "96", height: "96", "data-rimon-still": still, src: new URL("../../assets/img/gen/MASCOT_rimon.800.webp", import.meta.url).href });
+    // A learner who has been through "Your First 10 Minutes" has met the first letters: lesson 1 is then the full lesson, not a first meeting.
+    let metFirst = false; try { const fp = ctx?.store?.get?.("firstday.progress"); metFirst = !!(fp && (fp.done || (Array.isArray(fp.wins) && fp.wins.length))); } catch { /* no store */ }
     const say = !next ? "You finished every lesson in this track. Amazing!"
+      : doneCount === 0 && metFirst && next.id === "r01" ? "You have met Shin and Bet. The full first lesson goes over them properly: about " + next.estMinutes + " minutes, and you can stop and come back."
       : doneCount === 0 ? "Let's start! " + goalMinutes + " minutes counts for today. The whole first lesson takes about " + next.estMinutes + ", and you can stop and come back."
       : streak > 1 && !st.streak.activeToday ? `${streak} days in a row! One lesson keeps it going.`
       : "Ready for the next one? You're doing great.";
@@ -178,7 +181,7 @@ function mountMap(root, ctx) {
         next ? el("p", { class: "alef-continue-next" }, el("span", { class: "muted" }, "Next: "), el("strong", {}, next.title)) : null,
         el("div", { class: "alef-continue-bar", role: "progressbar", "aria-valuemin": "0", "aria-valuemax": String(total), "aria-valuenow": String(doneCount), "aria-valuetext": `${doneCount} of ${total} lessons done`, "aria-label": "Lessons done in this track" },
           el("span", { style: `inline-size:${pct}%` })),
-        next ? el("button", { type: "button", class: "alef-continue-go", onclick: () => ctx?.route?.(`/learn?lesson=${next.id}`) }, doneCount === 0 ? "Start your first lesson" : "Continue") : null));
+        next ? el("button", { type: "button", class: "alef-continue-go", onclick: () => ctx?.route?.(`/learn?lesson=${next.id}`) }, doneCount === 0 ? (metFirst && next.id === "r01" ? "Start the full first lesson" : "Start your first lesson") : "Continue") : null));
   }
 
   function beltStrip(done) {

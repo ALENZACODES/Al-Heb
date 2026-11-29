@@ -129,16 +129,31 @@ button.arc-cell:focus-visible { outline: 3px solid var(--accent, #2a6); outline-
 
 /* Start right under the title; and during a round on a phone, the board instead of the introduction (28 Nov 2026). */
 .arc-quick { margin: .35rem 0 .5rem; }
-.arc-hud { scroll-margin-top: 5.5rem; }
-.arc-results { scroll-margin-top: 5.5rem; }
+/* The page already keeps 4.5rem clear for the sticky header (scroll-padding), so only a small margin is added here. */
+.arc-hud { scroll-margin-top: 1rem; }
+.arc-results { scroll-margin-top: 1rem; }
 .arcade.is-playing .arc-quick { display: none !important; } /* important: the general rule that lays out one-button paragraphs is more specific */
 @media (max-width: 760px) {
   .arcade.is-playing > .arc-eyebrow, .arcade.is-playing > .arc-env, .arcade.is-playing > .arc-blurb, .arcade.is-playing > .arc-howto,
   .arcade.is-playing > .arc-levels, .arcade.is-playing .arc-daily, .arcade.is-playing > .arc-foot, .arcade.is-playing > .arc-streak { display: none; }
-  .arcade.is-playing > h1, .arcade.is-playing > h2 { font-size: 1.15rem; margin-block: 0 .25rem; }
+  /* The game's name steps aside while a round runs (it stays for screen readers); half a title under the header looked broken. */
+  .arcade.is-playing > h1, .arcade.is-playing > h2 { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; margin: 0; }
   /* Pause sits beside the score instead of taking a row of its own, so more of the board fits above the tab bar. */
   .arcade.is-playing > .arc-row { float: inline-end; margin: 0 0 .2rem .5rem; }
   .arcade.is-playing > .arc-row .arc-pause { min-block-size: 44px; padding-block: .3rem; }
-  .arcade.is-playing > .arc-status { clear: both; margin-block: .2rem .35rem; }
-  .arcade.is-playing > .arc-hud { margin-block: 0 .2rem; }
+  .arcade.is-playing > .arc-status { margin-block: .1rem .3rem; min-block-size: 1.4rem; }
+  .arcade.is-playing > .arc-board { clear: both; }
+  .arcade.is-playing > .arc-hud { scroll-margin-top: -.5rem; }
+  .arcade.is-playing > .arc-hud { margin-block: 0 .2rem; gap: .1rem .4rem; font-size: .95rem; align-items: center; }
+  /* One line of score, hearts and clock: the best score waits for the results card. */
+  .arcade.is-playing > .arc-hud .arc-hud-best, .arcade.is-playing > .arc-hud .arc-hud-best + .arc-sep { display: none; }
+  .arcade.is-playing > .arc-status { font-size: .92rem; }
+  /* The teachers' strip above the page gives its row to the board while a round runs. */
+  body:has(.arcade.is-playing) #alef-companions { display: none !important; }
+  /* The host's picture and line shrink to one compact row above the board. */
+  .arcade.is-playing .arc-host { gap: .45rem; justify-content: flex-start; }
+  .arcade.is-playing .arc-host .arc-cast, .arcade.is-playing .arc-host .arc-sprite-inline { max-height: 44px; }
+  .arcade.is-playing .arc-host .arc-prompt { font-size: 1rem; text-align: start; margin: .1rem 0; }
+  .arcade.is-playing .arc-prompt { margin-block: .25rem; }
+  .arcade.is-playing > .arc-board { margin-block: .25rem; }
 }

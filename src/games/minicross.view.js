@@ -28,7 +28,7 @@ function setup(A) {
   const typed = new Map();
   let active = cw.entries[0], cursor = 0;
   const key = (r, c) => `${r},${c}`;
-  const grid = A.h('div', { class: 'arc-grid', role: 'grid', 'aria-label': 'Crossword', style: `grid-template-columns: repeat(${cw.cols}, var(--arc-cell))` });
+  const grid = A.h('div', { class: 'arc-grid', role: 'grid', 'aria-label': 'Crossword', style: `direction: ltr; grid-template-columns: repeat(${cw.cols}, var(--arc-cell))` }); // left-to-right columns: the builder lays an across word from its right-hand square leftwards, so in the shared right-to-left grid every across word came out mirrored (review 5)
   const cellEls = new Map();
   for (let r = 0; r < cw.rows; r++) for (let c = 0; c < cw.cols; c++) {
     const k = key(r, c), inGrid = cw.cells.has(k);

@@ -55,7 +55,7 @@ export function applyRollover(streakRaw, ret, now = Date.now(), opt = {}) {
   const from = maxISO(addDaysISO(rec.last, 1), r.freezes.evaluatedThrough ? addDaysISO(r.freezes.evaluatedThrough, 1) : null);
   if (from > to) return finish(); // nothing new to judge (also: active today, or the clock moved back)
   const wasAlive = projectStreak(streak, localAt(from, 12 * 60)).count > 0; // was the chain still standing when this gap began?
-  const frozenByEngine = (d) => (rec.freeze && isRestDay(d, rec.mode)) || rec.frozenDates.includes(d);
+  const frozenByEngine = (d) => isRestDay(d, rec.mode) || rec.frozenDates.includes(d); // the engine's one rule: src/curriculum/streak.js
   const span = Math.min(daysBetween(from, to) + 1, STREAK.maxScanDays), tooLong = daysBetween(from, to) + 1 > STREAK.maxScanDays;
   let missed = [];
   for (let i = 0; i < span; i++) { const d = addDaysISO(from, i); if (!frozenByEngine(d)) missed.push(d); }

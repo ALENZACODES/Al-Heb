@@ -42,8 +42,8 @@ const synthEntry = (tradition, status = 'synthetic-unreviewed', extra = {}) => (
 const mkS = (tradition, entries, sp = null) => createAudio({ settings: { voice: 'f', congregation: tradition }, manifest: entries, AudioCtor: class {}, speech: sp, UtteranceCtor: sp ? Utt : undefined });
 test('synthetic Ashkenazi / Israeli file: level file, honest per-tradition label, not the recorded label; a present bank clip plays as itself', () => {
   const want = {
-    ashkenazi: 'Ashkenazi voice',
-    sephardi: 'Sephardi voice',
+    ashkenazi: 'Ashkenazi pronunciation, Israeli voice',
+    sephardi: 'Sephardi pronunciation, Israeli voice',
     israeli: 'Israeli voice',
   };
   // an admitted Ashkenazi clip (the Israeli voice reading the Ashkenazi respelling) plays as itself
@@ -77,7 +77,7 @@ test('device voice stays Israeli-only: an Ashkenazi learner with no clip gets no
 });
 test('audioButton for a synthetic Ashkenazi clip shows the honest label as the chip and in the aria-label', () => {
   const b = audioButton(h, { audio: mkS('ashkenazi', [synthEntry('ashkenazi', 'synthetic-unreviewed', { source: 'tts-respelled-israeli-voice' })]) }, { kind: 'word', id: 'bayit' });
-  const label = 'Ashkenazi voice';
+  const label = 'Ashkenazi pronunciation, Israeli voice';
   assert.equal(b.kids[0].attrs['data-audio-state'], 'file'); assert.ok(b.kids[0].attrs['aria-label'].includes(label)); assert.equal(b.kids[2].kids[0], label);
 });
 

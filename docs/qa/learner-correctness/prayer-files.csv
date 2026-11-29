@@ -1,0 +1,919 @@
+Reader title,Corpus ID,Line ID,Reading style,Voice,Source,File path,File duration (seconds),Playback start (seconds)
+"Priestly Blessing, line 1",bless-priestly-1,bless-priestly-1,israeli,Ari,file,audio/m/israeli/line/bless-priestly-1.mp3,2.847,0
+"Priestly Blessing, line 1",bless-priestly-1,bless-priestly-1,sephardi,Ari,file,audio/m/sephardi/line/bless-priestly-1.mp3,6.426,0
+"Priestly Blessing, line 1",bless-priestly-1,bless-priestly-1,ashkenazi,Ari,file,audio/m/ashkenazi/line/bless-priestly-1.mp3,3.657,0
+"Priestly Blessing, line 1",bless-priestly-1,bless-priestly-1,israeli,Noa,file,audio/f/israeli/line/bless-priestly-1.mp3,3.082,0
+"Priestly Blessing, line 1",bless-priestly-1,bless-priestly-1,sephardi,Noa,file,audio/f/sephardi/line/bless-priestly-1.mp3,6.74,0
+"Priestly Blessing, line 1",bless-priestly-1,bless-priestly-1,ashkenazi,Noa,file,audio/f/ashkenazi/line/bless-priestly-1.mp3,4.415,0
+"Priestly Blessing, line 2",bless-priestly-2,bless-priestly-2,israeli,Ari,file,audio/m/israeli/line/bless-priestly-2.mp3,3.056,0
+"Priestly Blessing, line 2",bless-priestly-2,bless-priestly-2,sephardi,Ari,file,audio/m/sephardi/line/bless-priestly-2.mp3,6.531,0
+"Priestly Blessing, line 2",bless-priestly-2,bless-priestly-2,ashkenazi,Ari,file,audio/m/ashkenazi/line/bless-priestly-2.mp3,4.336,0
+"Priestly Blessing, line 2",bless-priestly-2,bless-priestly-2,israeli,Noa,file,audio/f/israeli/line/bless-priestly-2.mp3,4.833,0
+"Priestly Blessing, line 2",bless-priestly-2,bless-priestly-2,sephardi,Noa,file,audio/f/sephardi/line/bless-priestly-2.mp3,6.792,0
+"Priestly Blessing, line 2",bless-priestly-2,bless-priestly-2,ashkenazi,Noa,file,audio/f/ashkenazi/line/bless-priestly-2.mp3,4.807,0
+"Priestly Blessing, line 3",bless-priestly-3,bless-priestly-3,israeli,Ari,file,audio/m/israeli/line/bless-priestly-3.mp3,4.885,0
+"Priestly Blessing, line 3",bless-priestly-3,bless-priestly-3,sephardi,Ari,file,audio/m/sephardi/line/bless-priestly-3.mp3,7.811,0
+"Priestly Blessing, line 3",bless-priestly-3,bless-priestly-3,ashkenazi,Ari,file,audio/m/ashkenazi/line/bless-priestly-3.mp3,4.754,0
+"Priestly Blessing, line 3",bless-priestly-3,bless-priestly-3,israeli,Noa,file,audio/f/israeli/line/bless-priestly-3.mp3,5.616,0
+"Priestly Blessing, line 3",bless-priestly-3,bless-priestly-3,sephardi,Noa,file,audio/f/sephardi/line/bless-priestly-3.mp3,7.993,0
+"Priestly Blessing, line 3",bless-priestly-3,bless-priestly-3,ashkenazi,Noa,file,audio/f/ashkenazi/line/bless-priestly-3.mp3,5.277,0
+Shema Yisrael,shema-1,shema-1,israeli,Ari,file,audio/m/israeli/line/shema-1.mp3,2.978,0
+Shema Yisrael,shema-1,shema-1,sephardi,Ari,file,audio/m/sephardi/line/shema-1.mp3,7.732,0
+Shema Yisrael,shema-1,shema-1,ashkenazi,Ari,file,audio/m/ashkenazi/line/shema-1.mp3,4.545,0
+Shema Yisrael,shema-1,shema-1,israeli,Noa,file,audio/f/israeli/line/shema-1.mp3,5.616,0
+Shema Yisrael,shema-1,shema-1,sephardi,Noa,file,audio/f/sephardi/line/shema-1.mp3,8.255,0
+Shema Yisrael,shema-1,shema-1,ashkenazi,Noa,file,audio/f/ashkenazi/line/shema-1.mp3,5.224,0
+"V'ahavta, verse 1",vahavta-1,vahavta-1,israeli,Ari,file,audio/m/israeli/line/vahavta-1.mp3,6.531,0
+"V'ahavta, verse 1",vahavta-1,vahavta-1,sephardi,Ari,file,audio/m/sephardi/line/vahavta-1.mp3,14.524,0
+"V'ahavta, verse 1",vahavta-1,vahavta-1,ashkenazi,Ari,file,audio/m/ashkenazi/line/vahavta-1.mp3,7.732,0
+"V'ahavta, verse 1",vahavta-1,vahavta-1,israeli,Noa,file,audio/f/israeli/line/vahavta-1.mp3,7.34,0
+"V'ahavta, verse 1",vahavta-1,vahavta-1,sephardi,Noa,file,audio/f/sephardi/line/vahavta-1.mp3,15.647,0
+"V'ahavta, verse 1",vahavta-1,vahavta-1,ashkenazi,Noa,file,audio/f/ashkenazi/line/vahavta-1.mp3,8.725,0
+"V'ahavta, verses 2-3",vahavta-2,vahavta-2-l1,israeli,Ari,file,audio/m/israeli/line/vahavta-2-l1.mp3,5.982,0
+"V'ahavta, verses 2-3",vahavta-2,vahavta-2-l2,israeli,Ari,file,audio/m/israeli/line/vahavta-2-l2.mp3,9.822,0
+"V'ahavta, verses 2-3",vahavta-2,vahavta-2-l1,sephardi,Ari,file,audio/m/sephardi/line/vahavta-2-l1.mp3,12.46,0
+"V'ahavta, verses 2-3",vahavta-2,vahavta-2-l2,sephardi,Ari,file,audio/m/sephardi/line/vahavta-2-l2.mp3,19.304,0
+"V'ahavta, verses 2-3",vahavta-2,vahavta-2-l1,ashkenazi,Ari,file,audio/m/ashkenazi/line/vahavta-2-l1.mp3,6.348,0
+"V'ahavta, verses 2-3",vahavta-2,vahavta-2-l2,ashkenazi,Ari,file,audio/m/ashkenazi/line/vahavta-2-l2.mp3,9.9,0
+"V'ahavta, verses 2-3",vahavta-2,vahavta-2-l1,israeli,Noa,file,audio/f/israeli/line/vahavta-2-l1.mp3,7.032,0
+"V'ahavta, verses 2-3",vahavta-2,vahavta-2-l2,israeli,Noa,file,audio/f/israeli/line/vahavta-2-l2.mp3,9.927,0
+"V'ahavta, verses 2-3",vahavta-2,vahavta-2-l1,sephardi,Noa,file,audio/f/sephardi/line/vahavta-2-l1.mp3,12.748,0
+"V'ahavta, verses 2-3",vahavta-2,vahavta-2-l2,sephardi,Noa,file,audio/f/sephardi/line/vahavta-2-l2.mp3,21.133,0
+"V'ahavta, verses 2-3",vahavta-2,vahavta-2-l1,ashkenazi,Noa,file,audio/f/ashkenazi/line/vahavta-2-l1.mp3,7.105,0
+"V'ahavta, verses 2-3",vahavta-2,vahavta-2-l2,ashkenazi,Noa,file,audio/f/ashkenazi/line/vahavta-2-l2.mp3,10.971,0
+V'ahavta,vahavta-full,vahavta-full-l1,israeli,Ari,file,audio/m/israeli/line/vahavta-full-l1.mp3,5.12,0
+V'ahavta,vahavta-full,vahavta-full-l2,israeli,Ari,file,audio/m/israeli/line/vahavta-full-l2.mp3,6.609,0
+V'ahavta,vahavta-full,vahavta-full-l3,israeli,Ari,file,audio/m/israeli/line/vahavta-full-l3.mp3,6.975,0
+V'ahavta,vahavta-full,vahavta-full-l4,israeli,Ari,file,audio/m/israeli/line/vahavta-full-l4.mp3,4.885,0
+V'ahavta,vahavta-full,vahavta-full-l5,israeli,Ari,file,audio/m/israeli/line/vahavta-full-l5.mp3,3.265,0
+V'ahavta,vahavta-full,vahavta-full-l1,sephardi,Ari,file,audio/m/sephardi/line/vahavta-full-l1.mp3,14.524,0
+V'ahavta,vahavta-full,vahavta-full-l2,sephardi,Ari,file,audio/m/sephardi/line/vahavta-full-l2.mp3,12.46,0
+V'ahavta,vahavta-full,vahavta-full-l3,sephardi,Ari,file,audio/m/sephardi/line/vahavta-full-l3.mp3,19.304,0
+V'ahavta,vahavta-full,vahavta-full-l4,sephardi,Ari,file,audio/m/sephardi/line/vahavta-full-l4.mp3,9.874,0
+V'ahavta,vahavta-full,vahavta-full-l5,sephardi,Ari,file,audio/m/sephardi/line/vahavta-full-l5.mp3,8.594,0
+V'ahavta,vahavta-full,vahavta-full-l1,ashkenazi,Ari,file,audio/m/ashkenazi/line/vahavta-full-l1.mp3,7.732,0
+V'ahavta,vahavta-full,vahavta-full-l2,ashkenazi,Ari,file,audio/m/ashkenazi/line/vahavta-full-l2.mp3,6.348,0
+V'ahavta,vahavta-full,vahavta-full-l3,ashkenazi,Ari,file,audio/m/ashkenazi/line/vahavta-full-l3.mp3,9.9,0
+V'ahavta,vahavta-full,vahavta-full-l4,ashkenazi,Ari,file,audio/m/ashkenazi/line/vahavta-full-l4.mp3,5.721,0
+V'ahavta,vahavta-full,vahavta-full-l5,ashkenazi,Ari,file,audio/m/ashkenazi/line/vahavta-full-l5.mp3,4.859,0
+V'ahavta,vahavta-full,vahavta-full-l1,israeli,Noa,file,audio/f/israeli/line/vahavta-full-l1.mp3,5.721,0
+V'ahavta,vahavta-full,vahavta-full-l2,israeli,Noa,file,audio/f/israeli/line/vahavta-full-l2.mp3,7.032,0
+V'ahavta,vahavta-full,vahavta-full-l3,israeli,Noa,file,audio/f/israeli/line/vahavta-full-l3.mp3,10.58,0
+V'ahavta,vahavta-full,vahavta-full-l4,israeli,Noa,file,audio/f/israeli/line/vahavta-full-l4.mp3,6.949,0
+V'ahavta,vahavta-full,vahavta-full-l5,israeli,Noa,file,audio/f/israeli/line/vahavta-full-l5.mp3,2.9,0
+V'ahavta,vahavta-full,vahavta-full-l1,sephardi,Noa,file,audio/f/sephardi/line/vahavta-full-l1.mp3,15.647,0
+V'ahavta,vahavta-full,vahavta-full-l2,sephardi,Noa,file,audio/f/sephardi/line/vahavta-full-l2.mp3,12.748,0
+V'ahavta,vahavta-full,vahavta-full-l3,sephardi,Noa,file,audio/f/sephardi/line/vahavta-full-l3.mp3,21.133,0
+V'ahavta,vahavta-full,vahavta-full-l4,sephardi,Noa,file,audio/f/sephardi/line/vahavta-full-l4.mp3,9.927,0
+V'ahavta,vahavta-full,vahavta-full-l5,sephardi,Noa,file,audio/f/sephardi/line/vahavta-full-l5.mp3,9.352,0
+V'ahavta,vahavta-full,vahavta-full-l1,ashkenazi,Noa,file,audio/f/ashkenazi/line/vahavta-full-l1.mp3,8.725,0
+V'ahavta,vahavta-full,vahavta-full-l2,ashkenazi,Noa,file,audio/f/ashkenazi/line/vahavta-full-l2.mp3,7.105,0
+V'ahavta,vahavta-full,vahavta-full-l3,ashkenazi,Noa,file,audio/f/ashkenazi/line/vahavta-full-l3.mp3,10.971,0
+V'ahavta,vahavta-full,vahavta-full-l4,ashkenazi,Noa,file,audio/f/ashkenazi/line/vahavta-full-l4.mp3,6.426,0
+V'ahavta,vahavta-full,vahavta-full-l5,ashkenazi,Noa,file,audio/f/ashkenazi/line/vahavta-full-l5.mp3,5.329,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l1,israeli,Ari,file,audio/m/israeli/line/shema-vahavta-l1.mp3,5.094,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l2,israeli,Ari,file,audio/m/israeli/line/shema-vahavta-l2.mp3,6.531,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l3,israeli,Ari,file,audio/m/israeli/line/shema-vahavta-l3.mp3,6.744,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l4,israeli,Ari,file,audio/m/israeli/line/shema-vahavta-l4.mp3,9.822,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l5,israeli,Ari,file,audio/m/israeli/line/shema-vahavta-l5.mp3,6.322,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l6,israeli,Ari,file,audio/m/israeli/line/shema-vahavta-l6.mp3,3.213,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l1,sephardi,Ari,file,audio/m/sephardi/line/shema-vahavta-l1.mp3,7.732,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l2,sephardi,Ari,file,audio/m/sephardi/line/shema-vahavta-l2.mp3,14.524,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l3,sephardi,Ari,file,audio/m/sephardi/line/shema-vahavta-l3.mp3,12.46,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l4,sephardi,Ari,file,audio/m/sephardi/line/shema-vahavta-l4.mp3,19.304,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l5,sephardi,Ari,file,audio/m/sephardi/line/shema-vahavta-l5.mp3,9.874,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l6,sephardi,Ari,file,audio/m/sephardi/line/shema-vahavta-l6.mp3,8.594,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l1,ashkenazi,Ari,file,audio/m/ashkenazi/line/shema-vahavta-l1.mp3,4.545,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l2,ashkenazi,Ari,file,audio/m/ashkenazi/line/shema-vahavta-l2.mp3,7.732,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l3,ashkenazi,Ari,file,audio/m/ashkenazi/line/shema-vahavta-l3.mp3,6.348,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l4,ashkenazi,Ari,file,audio/m/ashkenazi/line/shema-vahavta-l4.mp3,9.9,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l5,ashkenazi,Ari,file,audio/m/ashkenazi/line/shema-vahavta-l5.mp3,5.721,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l6,ashkenazi,Ari,file,audio/m/ashkenazi/line/shema-vahavta-l6.mp3,4.859,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l1,israeli,Noa,file,audio/f/israeli/line/shema-vahavta-l1.mp3,5.642,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l2,israeli,Noa,file,audio/f/israeli/line/shema-vahavta-l2.mp3,7.967,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l3,israeli,Noa,file,audio/f/israeli/line/shema-vahavta-l3.mp3,7.032,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l4,israeli,Noa,file,audio/f/israeli/line/shema-vahavta-l4.mp3,9.927,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l5,israeli,Noa,file,audio/f/israeli/line/shema-vahavta-l5.mp3,6.949,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l6,israeli,Noa,file,audio/f/israeli/line/shema-vahavta-l6.mp3,3.056,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l1,sephardi,Noa,file,audio/f/sephardi/line/shema-vahavta-l1.mp3,8.255,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l2,sephardi,Noa,file,audio/f/sephardi/line/shema-vahavta-l2.mp3,15.647,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l3,sephardi,Noa,file,audio/f/sephardi/line/shema-vahavta-l3.mp3,12.748,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l4,sephardi,Noa,file,audio/f/sephardi/line/shema-vahavta-l4.mp3,21.133,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l5,sephardi,Noa,file,audio/f/sephardi/line/shema-vahavta-l5.mp3,9.927,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l6,sephardi,Noa,file,audio/f/sephardi/line/shema-vahavta-l6.mp3,9.352,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l1,ashkenazi,Noa,file,audio/f/ashkenazi/line/shema-vahavta-l1.mp3,5.224,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l2,ashkenazi,Noa,file,audio/f/ashkenazi/line/shema-vahavta-l2.mp3,8.725,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l3,ashkenazi,Noa,file,audio/f/ashkenazi/line/shema-vahavta-l3.mp3,7.105,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l4,ashkenazi,Noa,file,audio/f/ashkenazi/line/shema-vahavta-l4.mp3,10.971,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l5,ashkenazi,Noa,file,audio/f/ashkenazi/line/shema-vahavta-l5.mp3,6.426,0
+Shema and V'ahavta (Deut 6:4-9),shema-vahavta,shema-vahavta-l6,ashkenazi,Noa,file,audio/f/ashkenazi/line/shema-vahavta-l6.mp3,5.329,0
+Baruch shem (said after Shema line),shema-2,shema-2,israeli,Ari,file,audio/m/israeli/line/shema-2.mp3,3.5,0
+Baruch shem (said after Shema line),shema-2,shema-2,sephardi,Ari,file,audio/m/sephardi/line/shema-2.mp3,6.452,0
+Baruch shem (said after Shema line),shema-2,shema-2,ashkenazi,Ari,file,audio/m/ashkenazi/line/shema-2.mp3,4.206,0
+Baruch shem (said after Shema line),shema-2,shema-2,israeli,Noa,file,audio/f/israeli/line/shema-2.mp3,3.344,0
+Baruch shem (said after Shema line),shema-2,shema-2,sephardi,Noa,file,audio/f/sephardi/line/shema-2.mp3,6.975,0
+Baruch shem (said after Shema line),shema-2,shema-2,ashkenazi,Noa,file,audio/f/ashkenazi/line/shema-2.mp3,4.65,0
+Blessing formula (Baruch atah Adonai Eloheinu Melech ha'olam),bless-formula-1,bless-formula-1,israeli,Ari,file,audio/m/israeli/line/bless-formula-1.mp3,4.545,0
+Blessing formula (Baruch atah Adonai Eloheinu Melech ha'olam),bless-formula-1,bless-formula-1,sephardi,Ari,file,audio/m/sephardi/line/bless-formula-1.mp3,7.34,0
+Blessing formula (Baruch atah Adonai Eloheinu Melech ha'olam),bless-formula-1,bless-formula-1,ashkenazi,Ari,file,audio/m/ashkenazi/line/bless-formula-1.mp3,4.362,0
+Blessing formula (Baruch atah Adonai Eloheinu Melech ha'olam),bless-formula-1,bless-formula-1,israeli,Noa,file,audio/f/israeli/line/bless-formula-1.mp3,3.579,0
+Blessing formula (Baruch atah Adonai Eloheinu Melech ha'olam),bless-formula-1,bless-formula-1,sephardi,Noa,file,audio/f/sephardi/line/bless-formula-1.mp3,7.967,0
+Blessing formula (Baruch atah Adonai Eloheinu Melech ha'olam),bless-formula-1,bless-formula-1,ashkenazi,Noa,file,audio/f/ashkenazi/line/bless-formula-1.mp3,4.859,0
+Mah Tovu (first verse),mah-tovu-1,mah-tovu-1,israeli,Ari,file,audio/m/israeli/line/mah-tovu-1.mp3,3.291,0
+Mah Tovu (first verse),mah-tovu-1,mah-tovu-1,sephardi,Ari,file,audio/m/sephardi/line/mah-tovu-1.mp3,8.516,0
+Mah Tovu (first verse),mah-tovu-1,mah-tovu-1,ashkenazi,Ari,file,audio/m/ashkenazi/line/mah-tovu-1.mp3,5.251,0
+Mah Tovu (first verse),mah-tovu-1,mah-tovu-1,israeli,Noa,file,audio/f/israeli/line/mah-tovu-1.mp3,5.12,0
+Mah Tovu (first verse),mah-tovu-1,mah-tovu-1,sephardi,Noa,file,audio/f/sephardi/line/mah-tovu-1.mp3,9.273,0
+Mah Tovu (first verse),mah-tovu-1,mah-tovu-1,ashkenazi,Noa,file,audio/f/ashkenazi/line/mah-tovu-1.mp3,6.008,0
+Mi Chamocha,mi-chamocha-1,mi-chamocha-1,israeli,Ari,file,audio/m/israeli/line/mi-chamocha-1.mp3,8.829,0
+Mi Chamocha,mi-chamocha-1,mi-chamocha-1,sephardi,Ari,file,audio/m/sephardi/line/mi-chamocha-1.mp3,12.356,0
+Mi Chamocha,mi-chamocha-1,mi-chamocha-1,ashkenazi,Ari,file,audio/m/ashkenazi/line/mi-chamocha-1.mp3,6.74,0
+Mi Chamocha,mi-chamocha-1,mi-chamocha-1,israeli,Noa,file,audio/f/israeli/line/mi-chamocha-1.mp3,9.874,0
+Mi Chamocha,mi-chamocha-1,mi-chamocha-1,sephardi,Noa,file,audio/f/sephardi/line/mi-chamocha-1.mp3,12.356,0
+Mi Chamocha,mi-chamocha-1,mi-chamocha-1,ashkenazi,Noa,file,audio/f/ashkenazi/line/mi-chamocha-1.mp3,7.445,0
+El na refa na lah (Moses' prayer for healing),num-12-13,num-12-13,israeli,Ari,file,audio/m/israeli/line/num-12-13.mp3,3.056,0
+El na refa na lah (Moses' prayer for healing),num-12-13,num-12-13,sephardi,Ari,file,audio/m/sephardi/line/num-12-13.mp3,2.586,0
+El na refa na lah (Moses' prayer for healing),num-12-13,num-12-13,ashkenazi,Ari,file,audio/m/ashkenazi/line/num-12-13.mp3,1.907,0
+El na refa na lah (Moses' prayer for healing),num-12-13,num-12-13,israeli,Noa,file,audio/f/israeli/line/num-12-13.mp3,3.448,0
+El na refa na lah (Moses' prayer for healing),num-12-13,num-12-13,sephardi,Noa,file,audio/f/sephardi/line/num-12-13.mp3,2.403,0
+El na refa na lah (Moses' prayer for healing),num-12-13,num-12-13,ashkenazi,Noa,file,audio/f/ashkenazi/line/num-12-13.mp3,2.09,0
+Kiddush (Shabbat verses),kiddush-gen-2-1-3,kiddush-gen-2-1-3-l1,israeli,Ari,file,audio/m/israeli/line/kiddush-gen-2-1-3-l1.mp3,3.265,0
+Kiddush (Shabbat verses),kiddush-gen-2-1-3,kiddush-gen-2-1-3-l2,israeli,Ari,file,audio/m/israeli/line/kiddush-gen-2-1-3-l2.mp3,10.606,0
+Kiddush (Shabbat verses),kiddush-gen-2-1-3,kiddush-gen-2-1-3-l3,israeli,Ari,file,audio/m/israeli/line/kiddush-gen-2-1-3-l3.mp3,9.848,0
+Kiddush (Shabbat verses),kiddush-gen-2-1-3,kiddush-gen-2-1-3-l1,sephardi,Ari,file,audio/m/sephardi/line/kiddush-gen-2-1-3-l1.mp3,7.941,0
+Kiddush (Shabbat verses),kiddush-gen-2-1-3,kiddush-gen-2-1-3-l2,sephardi,Ari,file,audio/m/sephardi/line/kiddush-gen-2-1-3-l2.mp3,16.405,0
+Kiddush (Shabbat verses),kiddush-gen-2-1-3,kiddush-gen-2-1-3-l3,sephardi,Ari,file,audio/m/sephardi/line/kiddush-gen-2-1-3-l3.mp3,15.595,0
+Kiddush (Shabbat verses),kiddush-gen-2-1-3,kiddush-gen-2-1-3-l1,ashkenazi,Ari,file,audio/m/ashkenazi/line/kiddush-gen-2-1-3-l1.mp3,5.381,0
+Kiddush (Shabbat verses),kiddush-gen-2-1-3,kiddush-gen-2-1-3-l2,ashkenazi,Ari,file,audio/m/ashkenazi/line/kiddush-gen-2-1-3-l2.mp3,8.882,0
+Kiddush (Shabbat verses),kiddush-gen-2-1-3,kiddush-gen-2-1-3-l3,ashkenazi,Ari,file,audio/m/ashkenazi/line/kiddush-gen-2-1-3-l3.mp3,9.012,0
+Kiddush (Shabbat verses),kiddush-gen-2-1-3,kiddush-gen-2-1-3-l1,israeli,Noa,file,audio/f/israeli/line/kiddush-gen-2-1-3-l1.mp3,4.049,0
+Kiddush (Shabbat verses),kiddush-gen-2-1-3,kiddush-gen-2-1-3-l2,israeli,Noa,file,audio/f/israeli/line/kiddush-gen-2-1-3-l2.mp3,12.069,0
+Kiddush (Shabbat verses),kiddush-gen-2-1-3,kiddush-gen-2-1-3-l3,israeli,Noa,file,audio/f/israeli/line/kiddush-gen-2-1-3-l3.mp3,12.278,0
+Kiddush (Shabbat verses),kiddush-gen-2-1-3,kiddush-gen-2-1-3-l1,sephardi,Noa,file,audio/f/sephardi/line/kiddush-gen-2-1-3-l1.mp3,8.62,0
+Kiddush (Shabbat verses),kiddush-gen-2-1-3,kiddush-gen-2-1-3-l2,sephardi,Noa,file,audio/f/sephardi/line/kiddush-gen-2-1-3-l2.mp3,16.901,0
+Kiddush (Shabbat verses),kiddush-gen-2-1-3,kiddush-gen-2-1-3-l3,sephardi,Noa,file,audio/f/sephardi/line/kiddush-gen-2-1-3-l3.mp3,16.405,0
+Kiddush (Shabbat verses),kiddush-gen-2-1-3,kiddush-gen-2-1-3-l1,ashkenazi,Noa,file,audio/f/ashkenazi/line/kiddush-gen-2-1-3-l1.mp3,6.06,0
+Kiddush (Shabbat verses),kiddush-gen-2-1-3,kiddush-gen-2-1-3-l2,ashkenazi,Noa,file,audio/f/ashkenazi/line/kiddush-gen-2-1-3-l2.mp3,9.979,0
+Kiddush (Shabbat verses),kiddush-gen-2-1-3,kiddush-gen-2-1-3-l3,ashkenazi,Noa,file,audio/f/ashkenazi/line/kiddush-gen-2-1-3-l3.mp3,9.979,0
+Blessing over wine,kiddush-wine-1,kiddush-wine-1,israeli,Ari,file,audio/m/israeli/line/kiddush-wine-1.mp3,6.269,0
+Blessing over wine,kiddush-wine-1,kiddush-wine-1,sephardi,Ari,file,audio/m/sephardi/line/kiddush-wine-1.mp3,10.318,0
+Blessing over wine,kiddush-wine-1,kiddush-wine-1,ashkenazi,Ari,file,audio/m/ashkenazi/line/kiddush-wine-1.mp3,5.956,0
+Blessing over wine,kiddush-wine-1,kiddush-wine-1,israeli,Noa,file,audio/f/israeli/line/kiddush-wine-1.mp3,7.21,0
+Blessing over wine,kiddush-wine-1,kiddush-wine-1,sephardi,Noa,file,audio/f/sephardi/line/kiddush-wine-1.mp3,11.207,0
+Blessing over wine,kiddush-wine-1,kiddush-wine-1,ashkenazi,Noa,file,audio/f/ashkenazi/line/kiddush-wine-1.mp3,6.74,0
+HaMotzi (blessing over bread),hamotzi,hamotzi,israeli,Ari,file,audio/m/israeli/line/hamotzi.mp3,8.15,0
+HaMotzi (blessing over bread),hamotzi,hamotzi,sephardi,Ari,file,audio/m/sephardi/line/hamotzi.mp3,11.572,0
+HaMotzi (blessing over bread),hamotzi,hamotzi,ashkenazi,Ari,file,audio/m/ashkenazi/line/hamotzi.mp3,6.922,0
+HaMotzi (blessing over bread),hamotzi,hamotzi,israeli,Noa,file,audio/f/israeli/line/hamotzi.mp3,4.258,0
+HaMotzi (blessing over bread),hamotzi,hamotzi,sephardi,Noa,file,audio/f/sephardi/line/hamotzi.mp3,12.356,0
+HaMotzi (blessing over bread),hamotzi,hamotzi,ashkenazi,Noa,file,audio/f/ashkenazi/line/hamotzi.mp3,7.915,0
+Shabbat candle blessing,candle-shabbat,candle-shabbat,israeli,Ari,file,audio/m/israeli/line/candle-shabbat.mp3,10.371,0
+Shabbat candle blessing,candle-shabbat,candle-shabbat,sephardi,Ari,file,audio/m/sephardi/line/candle-shabbat.mp3,17.476,0
+Shabbat candle blessing,candle-shabbat,candle-shabbat,ashkenazi,Ari,file,audio/m/ashkenazi/line/candle-shabbat.mp3,9.43,0
+Shabbat candle blessing,candle-shabbat,candle-shabbat,israeli,Noa,file,audio/f/israeli/line/candle-shabbat.mp3,11.938,0
+Shabbat candle blessing,candle-shabbat,candle-shabbat,sephardi,Noa,file,audio/f/sephardi/line/candle-shabbat.mp3,18.834,0
+Shabbat candle blessing,candle-shabbat,candle-shabbat,ashkenazi,Noa,file,audio/f/ashkenazi/line/candle-shabbat.mp3,10.71,0
+Torah blessing (before reading/study),torah-bless-1,torah-bless-1,israeli,Ari,file,audio/m/israeli/line/torah-bless-1.mp3,14.55,0
+Torah blessing (before reading/study),torah-bless-1,torah-bless-1,sephardi,Ari,file,audio/m/sephardi/line/torah-bless-1.mp3,20.532,0
+Torah blessing (before reading/study),torah-bless-1,torah-bless-1,ashkenazi,Ari,file,audio/m/ashkenazi/line/torah-bless-1.mp3,11.024,0
+Torah blessing (before reading/study),torah-bless-1,torah-bless-1,israeli,Noa,file,audio/f/israeli/line/torah-bless-1.mp3,16.64,0
+Torah blessing (before reading/study),torah-bless-1,torah-bless-1,sephardi,Noa,file,audio/f/sephardi/line/torah-bless-1.mp3,21.943,0
+Torah blessing (before reading/study),torah-bless-1,torah-bless-1,ashkenazi,Noa,file,audio/f/ashkenazi/line/torah-bless-1.mp3,12.33,0
+Barchu (call to the Torah blessing),torah-barchu,torah-barchu-l1,israeli,Ari,file,audio/m/israeli/line/torah-barchu-l1.mp3,2.377,0
+Barchu (call to the Torah blessing),torah-barchu,torah-barchu-l2,israeli,Ari,file,audio/m/israeli/line/torah-barchu-l2.mp3,2.9,0
+Barchu (call to the Torah blessing),torah-barchu,torah-barchu-l1,sephardi,Ari,file,audio/m/sephardi/line/torah-barchu-l1.mp3,5.12,0
+Barchu (call to the Torah blessing),torah-barchu,torah-barchu-l2,sephardi,Ari,file,audio/m/sephardi/line/torah-barchu-l2.mp3,6.766,0
+Barchu (call to the Torah blessing),torah-barchu,torah-barchu-l1,ashkenazi,Ari,file,audio/m/ashkenazi/line/torah-barchu-l1.mp3,2.926,0
+Barchu (call to the Torah blessing),torah-barchu,torah-barchu-l2,ashkenazi,Ari,file,audio/m/ashkenazi/line/torah-barchu-l2.mp3,4.284,0
+Barchu (call to the Torah blessing),torah-barchu,torah-barchu-l1,israeli,Noa,file,audio/f/israeli/line/torah-barchu-l1.mp3,2.247,0
+Barchu (call to the Torah blessing),torah-barchu,torah-barchu-l2,israeli,Noa,file,audio/f/israeli/line/torah-barchu-l2.mp3,2.612,0
+Barchu (call to the Torah blessing),torah-barchu,torah-barchu-l1,sephardi,Noa,file,audio/f/sephardi/line/torah-barchu-l1.mp3,5.433,0
+Barchu (call to the Torah blessing),torah-barchu,torah-barchu-l2,sephardi,Noa,file,audio/f/sephardi/line/torah-barchu-l2.mp3,7.314,0
+Barchu (call to the Torah blessing),torah-barchu,torah-barchu-l1,ashkenazi,Noa,file,audio/f/ashkenazi/line/torah-barchu-l1.mp3,3.265,0
+Barchu (call to the Torah blessing),torah-barchu,torah-barchu-l2,ashkenazi,Noa,file,audio/f/ashkenazi/line/torah-barchu-l2.mp3,4.859,0
+Torah blessing (after reading),torah-bless-2,torah-bless-2,israeli,Ari,file,audio/m/israeli/line/torah-bless-2.mp3,16.013,0
+Torah blessing (after reading),torah-bless-2,torah-bless-2,sephardi,Ari,file,audio/m/sephardi/line/torah-bless-2.mp3,21.133,0
+Torah blessing (after reading),torah-bless-2,torah-bless-2,ashkenazi,Ari,file,audio/m/ashkenazi/line/torah-bless-2.mp3,11.389,0
+Torah blessing (after reading),torah-bless-2,torah-bless-2,israeli,Noa,file,audio/f/israeli/line/torah-bless-2.mp3,18.286,0
+Torah blessing (after reading),torah-bless-2,torah-bless-2,sephardi,Noa,file,audio/f/sephardi/line/torah-bless-2.mp3,21.838,0
+Torah blessing (after reading),torah-bless-2,torah-bless-2,ashkenazi,Noa,file,audio/f/ashkenazi/line/torah-bless-2.mp3,12.931,0
+Amidah preface: open my lips,amidah-lips,amidah-lips,israeli,Ari,file,audio/m/israeli/line/amidah-lips.mp3,4.153,0
+Amidah preface: open my lips,amidah-lips,amidah-lips,sephardi,Ari,file,audio/m/sephardi/line/amidah-lips.mp3,8.307,0
+Amidah preface: open my lips,amidah-lips,amidah-lips,ashkenazi,Ari,file,audio/m/ashkenazi/line/amidah-lips.mp3,5.068,0
+Amidah preface: open my lips,amidah-lips,amidah-lips,israeli,Noa,file,audio/f/israeli/line/amidah-lips.mp3,3.579,0
+Amidah preface: open my lips,amidah-lips,amidah-lips,sephardi,Noa,file,audio/f/sephardi/line/amidah-lips.mp3,8.229,0
+Amidah preface: open my lips,amidah-lips,amidah-lips,ashkenazi,Noa,file,audio/f/ashkenazi/line/amidah-lips.mp3,5.721,0
+Amidah opening (Avot),avot-1,avot-1,israeli,Ari,file,audio/m/israeli/line/avot-1.mp3,27.167,0
+Amidah opening (Avot),avot-1,avot-closing,israeli,Ari,file,audio/m/israeli/line/avot-closing.mp3,7.367,3.25
+Amidah opening (Avot),avot-1,avot-1,sephardi,Ari,file,audio/m/sephardi/line/avot-1.mp3,42.762,0
+Amidah opening (Avot),avot-1,avot-closing,sephardi,Ari,file,audio/m/sephardi/line/avot-closing.mp3,10.789,5.16
+Amidah opening (Avot),avot-1,avot-1,ashkenazi,Ari,file,audio/m/ashkenazi/line/avot-1.mp3,22.361,0
+Amidah opening (Avot),avot-1,avot-closing,ashkenazi,Ari,file,audio/m/ashkenazi/line/avot-closing.mp3,6.374,2.76
+Amidah opening (Avot),avot-1,avot-1,israeli,Noa,file,audio/f/israeli/line/avot-1.mp3,31.164,0
+Amidah opening (Avot),avot-1,avot-closing,israeli,Noa,file,audio/f/israeli/line/avot-closing.mp3,8.438,3.75
+Amidah opening (Avot),avot-1,avot-1,sephardi,Noa,file,audio/f/sephardi/line/avot-1.mp3,44.095,0
+Amidah opening (Avot),avot-1,avot-closing,sephardi,Noa,file,audio/f/sephardi/line/avot-closing.mp3,11.755,5.74
+Amidah opening (Avot),avot-1,avot-1,ashkenazi,Noa,file,audio/f/ashkenazi/line/avot-1.mp3,25.469,0
+Amidah opening (Avot),avot-1,avot-closing,ashkenazi,Noa,file,audio/f/ashkenazi/line/avot-closing.mp3,7.131,3.18
+"Aleinu, first paragraph",aleinu-1,aleinu-1,israeli,Ari,file,audio/m/israeli/line/aleinu-1.mp3,56.398,0
+"Aleinu, first paragraph",aleinu-1,aleinu-1,sephardi,Ari,file,audio/m/sephardi/line/aleinu-1.mp3,97.176,0
+"Aleinu, first paragraph",aleinu-1,aleinu-1,ashkenazi,Ari,file,audio/m/ashkenazi/line/aleinu-1.mp3,46.994,0
+"Aleinu, first paragraph",aleinu-1,aleinu-1,israeli,Noa,file,audio/f/israeli/line/aleinu-1.mp3,71.236,0
+"Aleinu, first paragraph",aleinu-1,aleinu-1,sephardi,Noa,file,audio/f/sephardi/line/aleinu-1.mp3,101.303,0
+"Aleinu, first paragraph",aleinu-1,aleinu-1,ashkenazi,Noa,file,audio/f/ashkenazi/line/aleinu-1.mp3,52.532,0
+Modeh Ani (on waking),modeh-ani-1,modeh-ani-1,israeli,Ari,file,audio/m/israeli/line/modeh-ani-1.mp3,5.773,0
+Modeh Ani (on waking),modeh-ani-1,modeh-ani-1,sephardi,Ari,file,audio/m/sephardi/line/modeh-ani-1.mp3,15.047,0
+Modeh Ani (on waking),modeh-ani-1,modeh-ani-1,ashkenazi,Ari,file,audio/m/ashkenazi/line/modeh-ani-1.mp3,7.549,0
+Modeh Ani (on waking),modeh-ani-1,modeh-ani-1,israeli,Noa,file,audio/f/israeli/line/modeh-ani-1.mp3,10.841,0
+Modeh Ani (on waking),modeh-ani-1,modeh-ani-1,sephardi,Noa,file,audio/f/sephardi/line/modeh-ani-1.mp3,15.491,0
+Modeh Ani (on waking),modeh-ani-1,modeh-ani-1,ashkenazi,Noa,file,audio/f/ashkenazi/line/modeh-ani-1.mp3,8.516,0
+Adon Olam,adon-olam-1,adon-olam-1-l1,israeli,Ari,file,audio/m/israeli/line/adon-olam-1-l1.mp3,6.113,0
+Adon Olam,adon-olam-1,adon-olam-1-l2,israeli,Ari,file,audio/m/israeli/line/adon-olam-1-l2.mp3,4.049,0
+Adon Olam,adon-olam-1,adon-olam-1-l3,israeli,Ari,file,audio/m/israeli/line/adon-olam-1-l3.mp3,2.952,0
+Adon Olam,adon-olam-1,adon-olam-1-l4,israeli,Ari,file,audio/m/israeli/line/adon-olam-1-l4.mp3,5.042,0
+Adon Olam,adon-olam-1,adon-olam-1-l5,israeli,Ari,file,audio/m/israeli/line/adon-olam-1-l5.mp3,4.728,0
+Adon Olam,adon-olam-1,adon-olam-1-l6,israeli,Ari,file,audio/m/israeli/line/adon-olam-1-l6.mp3,4.754,0
+Adon Olam,adon-olam-1,adon-olam-1-l7,israeli,Ari,file,audio/m/israeli/line/adon-olam-1-l7.mp3,5.277,0
+Adon Olam,adon-olam-1,adon-olam-1-l8,israeli,Ari,file,audio/m/israeli/line/adon-olam-1-l8.mp3,3.318,0
+Adon Olam,adon-olam-1,adon-olam-1-l9,israeli,Ari,file,audio/m/israeli/line/adon-olam-1-l9.mp3,3.448,0
+Adon Olam,adon-olam-1,adon-olam-1-l10,israeli,Ari,file,audio/m/israeli/line/adon-olam-1-l10.mp3,3.814,0
+Adon Olam,adon-olam-1,adon-olam-1-l1,sephardi,Ari,file,audio/m/sephardi/line/adon-olam-1-l1.mp3,7.419,0
+Adon Olam,adon-olam-1,adon-olam-1-l2,sephardi,Ari,file,audio/m/sephardi/line/adon-olam-1-l2.mp3,7.706,0
+Adon Olam,adon-olam-1,adon-olam-1-l3,sephardi,Ari,file,audio/m/sephardi/line/adon-olam-1-l3.mp3,7.158,0
+Adon Olam,adon-olam-1,adon-olam-1-l4,sephardi,Ari,file,audio/m/sephardi/line/adon-olam-1-l4.mp3,7.027,0
+Adon Olam,adon-olam-1,adon-olam-1-l5,sephardi,Ari,file,audio/m/sephardi/line/adon-olam-1-l5.mp3,7.184,0
+Adon Olam,adon-olam-1,adon-olam-1-l6,sephardi,Ari,file,audio/m/sephardi/line/adon-olam-1-l6.mp3,7.053,0
+Adon Olam,adon-olam-1,adon-olam-1-l7,sephardi,Ari,file,audio/m/sephardi/line/adon-olam-1-l7.mp3,8.751,0
+Adon Olam,adon-olam-1,adon-olam-1-l8,sephardi,Ari,file,audio/m/sephardi/line/adon-olam-1-l8.mp3,7.262,0
+Adon Olam,adon-olam-1,adon-olam-1-l9,sephardi,Ari,file,audio/m/sephardi/line/adon-olam-1-l9.mp3,7.314,0
+Adon Olam,adon-olam-1,adon-olam-1-l10,sephardi,Ari,file,audio/m/sephardi/line/adon-olam-1-l10.mp3,7.288,0
+Adon Olam,adon-olam-1,adon-olam-1-l1,ashkenazi,Ari,file,audio/m/ashkenazi/line/adon-olam-1-l1.mp3,4.989,0
+Adon Olam,adon-olam-1,adon-olam-1-l2,ashkenazi,Ari,file,audio/m/ashkenazi/line/adon-olam-1-l2.mp3,5.851,0
+Adon Olam,adon-olam-1,adon-olam-1-l3,ashkenazi,Ari,file,audio/m/ashkenazi/line/adon-olam-1-l3.mp3,4.362,0
+Adon Olam,adon-olam-1,adon-olam-1-l4,ashkenazi,Ari,file,audio/m/ashkenazi/line/adon-olam-1-l4.mp3,4.232,0
+Adon Olam,adon-olam-1,adon-olam-1-l5,ashkenazi,Ari,file,audio/m/ashkenazi/line/adon-olam-1-l5.mp3,4.728,0
+Adon Olam,adon-olam-1,adon-olam-1-l6,ashkenazi,Ari,file,audio/m/ashkenazi/line/adon-olam-1-l6.mp3,5.59,0
+Adon Olam,adon-olam-1,adon-olam-1-l7,ashkenazi,Ari,file,audio/m/ashkenazi/line/adon-olam-1-l7.mp3,4.676,0
+Adon Olam,adon-olam-1,adon-olam-1-l8,ashkenazi,Ari,file,audio/m/ashkenazi/line/adon-olam-1-l8.mp3,4.415,0
+Adon Olam,adon-olam-1,adon-olam-1-l9,ashkenazi,Ari,file,audio/m/ashkenazi/line/adon-olam-1-l9.mp3,4.284,0
+Adon Olam,adon-olam-1,adon-olam-1-l10,ashkenazi,Ari,file,audio/m/ashkenazi/line/adon-olam-1-l10.mp3,4.284,0
+Adon Olam,adon-olam-1,adon-olam-1-l1,israeli,Noa,file,audio/f/israeli/line/adon-olam-1-l1.mp3,3.422,0
+Adon Olam,adon-olam-1,adon-olam-1-l2,israeli,Noa,file,audio/f/israeli/line/adon-olam-1-l2.mp3,4.389,0
+Adon Olam,adon-olam-1,adon-olam-1-l3,israeli,Noa,file,audio/f/israeli/line/adon-olam-1-l3.mp3,2.769,0
+Adon Olam,adon-olam-1,adon-olam-1-l4,israeli,Noa,file,audio/f/israeli/line/adon-olam-1-l4.mp3,5.773,0
+Adon Olam,adon-olam-1,adon-olam-1-l5,israeli,Noa,file,audio/f/israeli/line/adon-olam-1-l5.mp3,5.381,0
+Adon Olam,adon-olam-1,adon-olam-1-l6,israeli,Noa,file,audio/f/israeli/line/adon-olam-1-l6.mp3,3.944,0
+Adon Olam,adon-olam-1,adon-olam-1-l7,israeli,Noa,file,audio/f/israeli/line/adon-olam-1-l7.mp3,6.06,0
+Adon Olam,adon-olam-1,adon-olam-1-l8,israeli,Noa,file,audio/f/israeli/line/adon-olam-1-l8.mp3,2.978,0
+Adon Olam,adon-olam-1,adon-olam-1-l9,israeli,Noa,file,audio/f/israeli/line/adon-olam-1-l9.mp3,3.736,0
+Adon Olam,adon-olam-1,adon-olam-1-l10,israeli,Noa,file,audio/f/israeli/line/adon-olam-1-l10.mp3,3.814,0
+Adon Olam,adon-olam-1,adon-olam-1-l1,sephardi,Noa,file,audio/f/sephardi/line/adon-olam-1-l1.mp3,7.706,0
+Adon Olam,adon-olam-1,adon-olam-1-l2,sephardi,Noa,file,audio/f/sephardi/line/adon-olam-1-l2.mp3,8.124,0
+Adon Olam,adon-olam-1,adon-olam-1-l3,sephardi,Noa,file,audio/f/sephardi/line/adon-olam-1-l3.mp3,7.471,0
+Adon Olam,adon-olam-1,adon-olam-1-l4,sephardi,Noa,file,audio/f/sephardi/line/adon-olam-1-l4.mp3,7.314,0
+Adon Olam,adon-olam-1,adon-olam-1-l5,sephardi,Noa,file,audio/f/sephardi/line/adon-olam-1-l5.mp3,7.393,0
+Adon Olam,adon-olam-1,adon-olam-1-l6,sephardi,Noa,file,audio/f/sephardi/line/adon-olam-1-l6.mp3,7.654,0
+Adon Olam,adon-olam-1,adon-olam-1-l7,sephardi,Noa,file,audio/f/sephardi/line/adon-olam-1-l7.mp3,9.326,0
+Adon Olam,adon-olam-1,adon-olam-1-l8,sephardi,Noa,file,audio/f/sephardi/line/adon-olam-1-l8.mp3,7.367,0
+Adon Olam,adon-olam-1,adon-olam-1-l9,sephardi,Noa,file,audio/f/sephardi/line/adon-olam-1-l9.mp3,7.784,0
+Adon Olam,adon-olam-1,adon-olam-1-l10,sephardi,Noa,file,audio/f/sephardi/line/adon-olam-1-l10.mp3,7.654,0
+Adon Olam,adon-olam-1,adon-olam-1-l1,ashkenazi,Noa,file,audio/f/ashkenazi/line/adon-olam-1-l1.mp3,5.799,0
+Adon Olam,adon-olam-1,adon-olam-1-l2,ashkenazi,Noa,file,audio/f/ashkenazi/line/adon-olam-1-l2.mp3,6.766,0
+Adon Olam,adon-olam-1,adon-olam-1-l3,ashkenazi,Noa,file,audio/f/ashkenazi/line/adon-olam-1-l3.mp3,4.911,0
+Adon Olam,adon-olam-1,adon-olam-1-l4,ashkenazi,Noa,file,audio/f/ashkenazi/line/adon-olam-1-l4.mp3,4.702,0
+Adon Olam,adon-olam-1,adon-olam-1-l5,ashkenazi,Noa,file,audio/f/ashkenazi/line/adon-olam-1-l5.mp3,5.277,0
+Adon Olam,adon-olam-1,adon-olam-1-l6,ashkenazi,Noa,file,audio/f/ashkenazi/line/adon-olam-1-l6.mp3,6.374,0
+Adon Olam,adon-olam-1,adon-olam-1-l7,ashkenazi,Noa,file,audio/f/ashkenazi/line/adon-olam-1-l7.mp3,5.146,0
+Adon Olam,adon-olam-1,adon-olam-1-l8,ashkenazi,Noa,file,audio/f/ashkenazi/line/adon-olam-1-l8.mp3,4.937,0
+Adon Olam,adon-olam-1,adon-olam-1-l9,ashkenazi,Noa,file,audio/f/ashkenazi/line/adon-olam-1-l9.mp3,4.676,0
+Adon Olam,adon-olam-1,adon-olam-1-l10,ashkenazi,Noa,file,audio/f/ashkenazi/line/adon-olam-1-l10.mp3,4.676,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l1,israeli,Ari,file,audio/m/israeli/line/kaddish-1-l1.mp3,4.284,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l2,israeli,Ari,file,audio/m/israeli/line/kaddish-1-l2.mp3,13.819,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l3,israeli,Ari,file,audio/m/israeli/line/kaddish-1-l3.mp3,4.023,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l4,israeli,Ari,file,audio/m/israeli/line/kaddish-1-l4.mp3,11.102,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l5,israeli,Ari,file,audio/m/israeli/line/kaddish-1-l5.mp3,5.642,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l6,israeli,Ari,file,audio/m/israeli/line/kaddish-1-l6.mp3,7.445,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l7,israeli,Ari,file,audio/m/israeli/line/kaddish-1-l7.mp3,5.642,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l1,sephardi,Ari,file,audio/m/sephardi/line/kaddish-1-l1.mp3,7.967,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l2,sephardi,Ari,file,audio/m/sephardi/line/kaddish-1-l2.mp3,22.674,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l3,sephardi,Ari,file,audio/m/sephardi/line/kaddish-1-l3.mp3,9.927,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l4,sephardi,Ari,file,audio/m/sephardi/line/kaddish-1-l4.mp3,23.406,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l5,sephardi,Ari,file,audio/m/sephardi/line/kaddish-1-l5.mp3,15.882,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l6,sephardi,Ari,file,audio/m/sephardi/line/kaddish-1-l6.mp3,12.487,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l7,sephardi,Ari,file,audio/m/sephardi/line/kaddish-1-l7.mp3,11.938,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l1,ashkenazi,Ari,file,audio/m/ashkenazi/line/kaddish-1-l1.mp3,3.971,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l2,ashkenazi,Ari,file,audio/m/ashkenazi/line/kaddish-1-l2.mp3,11.729,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l3,ashkenazi,Ari,file,audio/m/ashkenazi/line/kaddish-1-l3.mp3,4.911,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l4,ashkenazi,Ari,file,audio/m/ashkenazi/line/kaddish-1-l4.mp3,9.456,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l5,ashkenazi,Ari,file,audio/m/ashkenazi/line/kaddish-1-l5.mp3,8.281,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l6,ashkenazi,Ari,file,audio/m/ashkenazi/line/kaddish-1-l6.mp3,6.766,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l7,ashkenazi,Ari,file,audio/m/ashkenazi/line/kaddish-1-l7.mp3,7.314,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l1,israeli,Noa,file,audio/f/israeli/line/kaddish-1-l1.mp3,4.807,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l2,israeli,Noa,file,audio/f/israeli/line/kaddish-1-l2.mp3,15.02,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l3,israeli,Noa,file,audio/f/israeli/line/kaddish-1-l3.mp3,6.4,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l4,israeli,Noa,file,audio/f/israeli/line/kaddish-1-l4.mp3,11.259,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l5,israeli,Noa,file,audio/f/israeli/line/kaddish-1-l5.mp3,5.616,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l6,israeli,Noa,file,audio/f/israeli/line/kaddish-1-l6.mp3,8.699,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l7,israeli,Noa,file,audio/f/israeli/line/kaddish-1-l7.mp3,5.642,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l1,sephardi,Noa,file,audio/f/sephardi/line/kaddish-1-l1.mp3,8.15,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l2,sephardi,Noa,file,audio/f/sephardi/line/kaddish-1-l2.mp3,24.189,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l3,sephardi,Noa,file,audio/f/sephardi/line/kaddish-1-l3.mp3,10.371,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l4,sephardi,Noa,file,audio/f/sephardi/line/kaddish-1-l4.mp3,24.163,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l5,sephardi,Noa,file,audio/f/sephardi/line/kaddish-1-l5.mp3,16.953,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l6,sephardi,Noa,file,audio/f/sephardi/line/kaddish-1-l6.mp3,13.244,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l7,sephardi,Noa,file,audio/f/sephardi/line/kaddish-1-l7.mp3,12.617,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l1,ashkenazi,Noa,file,audio/f/ashkenazi/line/kaddish-1-l1.mp3,4.336,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l2,ashkenazi,Noa,file,audio/f/ashkenazi/line/kaddish-1-l2.mp3,13.479,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l3,ashkenazi,Noa,file,audio/f/ashkenazi/line/kaddish-1-l3.mp3,5.616,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l4,ashkenazi,Noa,file,audio/f/ashkenazi/line/kaddish-1-l4.mp3,10.58,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l5,ashkenazi,Noa,file,audio/f/ashkenazi/line/kaddish-1-l5.mp3,9.352,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l6,ashkenazi,Noa,file,audio/f/ashkenazi/line/kaddish-1-l6.mp3,7.811,0
+Mourner's Kaddish,kaddish-1,kaddish-1-l7,ashkenazi,Noa,file,audio/f/ashkenazi/line/kaddish-1-l7.mp3,8.359,0
+Birkat Hamazon opener (HaZan et haolam),birkat-hamazon-1,birkat-hamazon-1,israeli,Ari,file,audio/m/israeli/line/birkat-hamazon-1.mp3,15.125,0
+Birkat Hamazon opener (HaZan et haolam),birkat-hamazon-1,birkat-hamazon-1,sephardi,Ari,file,audio/m/sephardi/line/birkat-hamazon-1.mp3,22.204,0
+Birkat Hamazon opener (HaZan et haolam),birkat-hamazon-1,birkat-hamazon-1,ashkenazi,Ari,file,audio/m/ashkenazi/line/birkat-hamazon-1.mp3,12.33,0
+Birkat Hamazon opener (HaZan et haolam),birkat-hamazon-1,birkat-hamazon-1,israeli,Noa,file,audio/f/israeli/line/birkat-hamazon-1.mp3,19.278,0
+Birkat Hamazon opener (HaZan et haolam),birkat-hamazon-1,birkat-hamazon-1,sephardi,Noa,file,audio/f/sephardi/line/birkat-hamazon-1.mp3,23.275,0
+Birkat Hamazon opener (HaZan et haolam),birkat-hamazon-1,birkat-hamazon-1,ashkenazi,Noa,file,audio/f/ashkenazi/line/birkat-hamazon-1.mp3,13.74,0
+Ein Kamocha (opening line of the Torah-ark prayer),ein-kamocha,ein-kamocha,israeli,Ari,file,audio/m/israeli/line/ein-kamocha.mp3,4.728,0
+Ein Kamocha (opening line of the Torah-ark prayer),ein-kamocha,ein-kamocha,sephardi,Ari,file,audio/m/sephardi/line/ein-kamocha.mp3,8.542,0
+Ein Kamocha (opening line of the Torah-ark prayer),ein-kamocha,ein-kamocha,ashkenazi,Ari,file,audio/m/ashkenazi/line/ein-kamocha.mp3,4.807,0
+Ein Kamocha (opening line of the Torah-ark prayer),ein-kamocha,ein-kamocha,israeli,Noa,file,audio/f/israeli/line/ein-kamocha.mp3,3.866,0
+Ein Kamocha (opening line of the Torah-ark prayer),ein-kamocha,ein-kamocha,sephardi,Noa,file,audio/f/sephardi/line/ein-kamocha.mp3,8.725,0
+Ein Kamocha (opening line of the Torah-ark prayer),ein-kamocha,ein-kamocha,ashkenazi,Noa,file,audio/f/ashkenazi/line/ein-kamocha.mp3,5.303,0
+Malchutcha (second line of Ein Kamocha),malchutcha,malchutcha,israeli,Ari,file,audio/m/israeli/line/malchutcha.mp3,6.008,0
+Malchutcha (second line of Ein Kamocha),malchutcha,malchutcha,sephardi,Ari,file,audio/m/sephardi/line/malchutcha.mp3,9.404,0
+Malchutcha (second line of Ein Kamocha),malchutcha,malchutcha,ashkenazi,Ari,file,audio/m/ashkenazi/line/malchutcha.mp3,6.269,0
+Malchutcha (second line of Ein Kamocha),malchutcha,malchutcha,israeli,Noa,file,audio/f/israeli/line/malchutcha.mp3,6.113,0
+Malchutcha (second line of Ein Kamocha),malchutcha,malchutcha,sephardi,Noa,file,audio/f/sephardi/line/malchutcha.mp3,10.057,0
+Malchutcha (second line of Ein Kamocha),malchutcha,malchutcha,ashkenazi,Noa,file,audio/f/ashkenazi/line/malchutcha.mp3,7.053,0
+Adonai oz l'amo yiten (closing line of Ein Kamocha),adonai-oz,adonai-oz,israeli,Ari,file,audio/m/israeli/line/adonai-oz.mp3,6.557,0
+Adonai oz l'amo yiten (closing line of Ein Kamocha),adonai-oz,adonai-oz,sephardi,Ari,file,audio/m/sephardi/line/adonai-oz.mp3,9.378,0
+Adonai oz l'amo yiten (closing line of Ein Kamocha),adonai-oz,adonai-oz,ashkenazi,Ari,file,audio/m/ashkenazi/line/adonai-oz.mp3,5.329,0
+Adonai oz l'amo yiten (closing line of Ein Kamocha),adonai-oz,adonai-oz,israeli,Noa,file,audio/f/israeli/line/adonai-oz.mp3,7.367,0
+Adonai oz l'amo yiten (closing line of Ein Kamocha),adonai-oz,adonai-oz,sephardi,Noa,file,audio/f/sephardi/line/adonai-oz.mp3,9.979,0
+Adonai oz l'amo yiten (closing line of Ein Kamocha),adonai-oz,adonai-oz,ashkenazi,Noa,file,audio/f/ashkenazi/line/adonai-oz.mp3,6.008,0
+Gadlu l'Adonai iti (leader invites the congregation to magnify),gadlu,gadlu,israeli,Ari,file,audio/m/israeli/line/gadlu.mp3,4.336,0
+Gadlu l'Adonai iti (leader invites the congregation to magnify),gadlu,gadlu,sephardi,Ari,file,audio/m/sephardi/line/gadlu.mp3,8.255,0
+Gadlu l'Adonai iti (leader invites the congregation to magnify),gadlu,gadlu,ashkenazi,Ari,file,audio/m/ashkenazi/line/gadlu.mp3,4.676,0
+Gadlu l'Adonai iti (leader invites the congregation to magnify),gadlu,gadlu,israeli,Noa,file,audio/f/israeli/line/gadlu.mp3,5.068,0
+Gadlu l'Adonai iti (leader invites the congregation to magnify),gadlu,gadlu,sephardi,Noa,file,audio/f/sephardi/line/gadlu.mp3,8.359,0
+Gadlu l'Adonai iti (leader invites the congregation to magnify),gadlu,gadlu,ashkenazi,Noa,file,audio/f/ashkenazi/line/gadlu.mp3,5.251,0
+Yehalelu (said as the Torah is returned to the ark),yehalelu,yehalelu-l1,israeli,Ari,file,audio/m/israeli/line/yehalelu-l1.mp3,6.74,0
+Yehalelu (said as the Torah is returned to the ark),yehalelu,yehalelu-l2,israeli,Ari,file,audio/m/israeli/line/yehalelu-l2.mp3,7.105,0
+Yehalelu (said as the Torah is returned to the ark),yehalelu,yehalelu-l1,sephardi,Ari,file,audio/m/sephardi/line/yehalelu-l1.mp3,11.363,0
+Yehalelu (said as the Torah is returned to the ark),yehalelu,yehalelu-l2,sephardi,Ari,file,audio/m/sephardi/line/yehalelu-l2.mp3,12.748,0
+Yehalelu (said as the Torah is returned to the ark),yehalelu,yehalelu-l1,ashkenazi,Ari,file,audio/m/ashkenazi/line/yehalelu-l1.mp3,6.191,0
+Yehalelu (said as the Torah is returned to the ark),yehalelu,yehalelu-l2,ashkenazi,Ari,file,audio/m/ashkenazi/line/yehalelu-l2.mp3,7.68,0
+Yehalelu (said as the Torah is returned to the ark),yehalelu,yehalelu-l1,israeli,Noa,file,audio/f/israeli/line/yehalelu-l1.mp3,8.438,0
+Yehalelu (said as the Torah is returned to the ark),yehalelu,yehalelu-l2,israeli,Noa,file,audio/f/israeli/line/yehalelu-l2.mp3,8.359,0
+Yehalelu (said as the Torah is returned to the ark),yehalelu,yehalelu-l1,sephardi,Noa,file,audio/f/sephardi/line/yehalelu-l1.mp3,11.729,0
+Yehalelu (said as the Torah is returned to the ark),yehalelu,yehalelu-l2,sephardi,Noa,file,audio/f/sephardi/line/yehalelu-l2.mp3,12.722,0
+Yehalelu (said as the Torah is returned to the ark),yehalelu,yehalelu-l1,ashkenazi,Noa,file,audio/f/ashkenazi/line/yehalelu-l1.mp3,7.001,0
+Yehalelu (said as the Torah is returned to the ark),yehalelu,yehalelu-l2,ashkenazi,Noa,file,audio/f/ashkenazi/line/yehalelu-l2.mp3,8.856,0
+Hashivenu (sung as the Torah is returned; 'Chadesh yameinu kekedem'),hashivenu,hashivenu,israeli,Ari,file,audio/m/israeli/line/hashivenu.mp3,5.486,0
+Hashivenu (sung as the Torah is returned; 'Chadesh yameinu kekedem'),hashivenu,hashivenu,sephardi,Ari,file,audio/m/sephardi/line/hashivenu.mp3,10.371,0
+Hashivenu (sung as the Torah is returned; 'Chadesh yameinu kekedem'),hashivenu,hashivenu,ashkenazi,Ari,file,audio/m/ashkenazi/line/hashivenu.mp3,6.06,0
+Hashivenu (sung as the Torah is returned; 'Chadesh yameinu kekedem'),hashivenu,hashivenu,israeli,Noa,file,audio/f/israeli/line/hashivenu.mp3,6.818,0
+Hashivenu (sung as the Torah is returned; 'Chadesh yameinu kekedem'),hashivenu,hashivenu,sephardi,Noa,file,audio/f/sephardi/line/hashivenu.mp3,11.05,0
+Hashivenu (sung as the Torah is returned; 'Chadesh yameinu kekedem'),hashivenu,hashivenu,ashkenazi,Noa,file,audio/f/ashkenazi/line/hashivenu.mp3,6.949,0
+"Kadosh, kadosh, kadosh (Kedushah)",kedushah-kadosh,kedushah-kadosh,israeli,Ari,file,audio/m/israeli/line/kedushah-kadosh.mp3,8.568,0
+"Kadosh, kadosh, kadosh (Kedushah)",kedushah-kadosh,kedushah-kadosh,sephardi,Ari,file,audio/m/sephardi/line/kedushah-kadosh.mp3,13.349,0
+"Kadosh, kadosh, kadosh (Kedushah)",kedushah-kadosh,kedushah-kadosh,ashkenazi,Ari,file,audio/m/ashkenazi/line/kedushah-kadosh.mp3,8.699,0
+"Kadosh, kadosh, kadosh (Kedushah)",kedushah-kadosh,kedushah-kadosh,israeli,Noa,file,audio/f/israeli/line/kedushah-kadosh.mp3,7.576,0
+"Kadosh, kadosh, kadosh (Kedushah)",kedushah-kadosh,kedushah-kadosh,sephardi,Noa,file,audio/f/sephardi/line/kedushah-kadosh.mp3,14.707,0
+"Kadosh, kadosh, kadosh (Kedushah)",kedushah-kadosh,kedushah-kadosh,ashkenazi,Noa,file,audio/f/ashkenazi/line/kedushah-kadosh.mp3,9.796,0
+Baruch kevod Adonai mimkomo (Kedushah),kedushah-baruch,kedushah-baruch,israeli,Ari,file,audio/m/israeli/line/kedushah-baruch.mp3,2.717,0
+Baruch kevod Adonai mimkomo (Kedushah),kedushah-baruch,kedushah-baruch,sephardi,Ari,file,audio/m/sephardi/line/kedushah-baruch.mp3,5.799,0
+Baruch kevod Adonai mimkomo (Kedushah),kedushah-baruch,kedushah-baruch,ashkenazi,Ari,file,audio/m/ashkenazi/line/kedushah-baruch.mp3,3.187,0
+Baruch kevod Adonai mimkomo (Kedushah),kedushah-baruch,kedushah-baruch,israeli,Noa,file,audio/f/israeli/line/kedushah-baruch.mp3,3.37,0
+Baruch kevod Adonai mimkomo (Kedushah),kedushah-baruch,kedushah-baruch,sephardi,Noa,file,audio/f/sephardi/line/kedushah-baruch.mp3,6.087,0
+Baruch kevod Adonai mimkomo (Kedushah),kedushah-baruch,kedushah-baruch,ashkenazi,Noa,file,audio/f/ashkenazi/line/kedushah-baruch.mp3,3.5,0
+Yimloch Adonai l'olam (Kedushah),kedushah-yimloch,kedushah-yimloch,israeli,Ari,file,audio/m/israeli/line/kedushah-yimloch.mp3,6.949,0
+Yimloch Adonai l'olam (Kedushah),kedushah-yimloch,kedushah-yimloch,sephardi,Ari,file,audio/m/sephardi/line/kedushah-yimloch.mp3,10.162,0
+Yimloch Adonai l'olam (Kedushah),kedushah-yimloch,kedushah-yimloch,ashkenazi,Ari,file,audio/m/ashkenazi/line/kedushah-yimloch.mp3,5.956,0
+Yimloch Adonai l'olam (Kedushah),kedushah-yimloch,kedushah-yimloch,israeli,Noa,file,audio/f/israeli/line/kedushah-yimloch.mp3,6.922,0
+Yimloch Adonai l'olam (Kedushah),kedushah-yimloch,kedushah-yimloch,sephardi,Noa,file,audio/f/sephardi/line/kedushah-yimloch.mp3,10.397,0
+Yimloch Adonai l'olam (Kedushah),kedushah-yimloch,kedushah-yimloch,ashkenazi,Noa,file,audio/f/ashkenazi/line/kedushah-yimloch.mp3,6.896,0
+V'shamru (Shabbat-day Kiddush; also in the Shabbat Amidah),kiddush-veshamru,kiddush-veshamru-l1,israeli,Ari,file,audio/m/israeli/line/kiddush-veshamru-l1.mp3,7.053,0
+V'shamru (Shabbat-day Kiddush; also in the Shabbat Amidah),kiddush-veshamru,kiddush-veshamru-l2,israeli,Ari,file,audio/m/israeli/line/kiddush-veshamru-l2.mp3,14.132,0
+V'shamru (Shabbat-day Kiddush; also in the Shabbat Amidah),kiddush-veshamru,kiddush-veshamru-l1,sephardi,Ari,file,audio/m/sephardi/line/kiddush-veshamru-l1.mp3,12.016,0
+V'shamru (Shabbat-day Kiddush; also in the Shabbat Amidah),kiddush-veshamru,kiddush-veshamru-l2,sephardi,Ari,file,audio/m/sephardi/line/kiddush-veshamru-l2.mp3,20.924,0
+V'shamru (Shabbat-day Kiddush; also in the Shabbat Amidah),kiddush-veshamru,kiddush-veshamru-l1,ashkenazi,Ari,file,audio/m/ashkenazi/line/kiddush-veshamru-l1.mp3,7.941,0
+V'shamru (Shabbat-day Kiddush; also in the Shabbat Amidah),kiddush-veshamru,kiddush-veshamru-l2,ashkenazi,Ari,file,audio/m/ashkenazi/line/kiddush-veshamru-l2.mp3,11.938,0
+V'shamru (Shabbat-day Kiddush; also in the Shabbat Amidah),kiddush-veshamru,kiddush-veshamru-l1,israeli,Noa,file,audio/f/israeli/line/kiddush-veshamru-l1.mp3,7.811,0
+V'shamru (Shabbat-day Kiddush; also in the Shabbat Amidah),kiddush-veshamru,kiddush-veshamru-l2,israeli,Noa,file,audio/f/israeli/line/kiddush-veshamru-l2.mp3,14.106,0
+V'shamru (Shabbat-day Kiddush; also in the Shabbat Amidah),kiddush-veshamru,kiddush-veshamru-l1,sephardi,Noa,file,audio/f/sephardi/line/kiddush-veshamru-l1.mp3,12.8,0
+V'shamru (Shabbat-day Kiddush; also in the Shabbat Amidah),kiddush-veshamru,kiddush-veshamru-l2,sephardi,Noa,file,audio/f/sephardi/line/kiddush-veshamru-l2.mp3,21.264,0
+V'shamru (Shabbat-day Kiddush; also in the Shabbat Amidah),kiddush-veshamru,kiddush-veshamru-l1,ashkenazi,Noa,file,audio/f/ashkenazi/line/kiddush-veshamru-l1.mp3,8.934,0
+V'shamru (Shabbat-day Kiddush; also in the Shabbat Amidah),kiddush-veshamru,kiddush-veshamru-l2,ashkenazi,Noa,file,audio/f/ashkenazi/line/kiddush-veshamru-l2.mp3,13.505,0
+"Zachor et yom hashabbat (Shabbat-day Kiddush, second passage)",kiddush-zachor,kiddush-zachor-l1,israeli,Ari,file,audio/m/israeli/line/kiddush-zachor-l1.mp3,3.291,0
+"Zachor et yom hashabbat (Shabbat-day Kiddush, second passage)",kiddush-zachor,kiddush-zachor-l2,israeli,Ari,file,audio/m/israeli/line/kiddush-zachor-l2.mp3,4.206,0
+"Zachor et yom hashabbat (Shabbat-day Kiddush, second passage)",kiddush-zachor,kiddush-zachor-l3,israeli,Ari,file,audio/m/israeli/line/kiddush-zachor-l3.mp3,12.408,0
+"Zachor et yom hashabbat (Shabbat-day Kiddush, second passage)",kiddush-zachor,kiddush-zachor-l4,israeli,Ari,file,audio/m/israeli/line/kiddush-zachor-l4.mp3,14.158,0
+"Zachor et yom hashabbat (Shabbat-day Kiddush, second passage)",kiddush-zachor,kiddush-zachor-l1,sephardi,Ari,file,audio/m/sephardi/line/kiddush-zachor-l1.mp3,5.303,0
+"Zachor et yom hashabbat (Shabbat-day Kiddush, second passage)",kiddush-zachor,kiddush-zachor-l2,sephardi,Ari,file,audio/m/sephardi/line/kiddush-zachor-l2.mp3,7.837,0
+"Zachor et yom hashabbat (Shabbat-day Kiddush, second passage)",kiddush-zachor,kiddush-zachor-l3,sephardi,Ari,file,audio/m/sephardi/line/kiddush-zachor-l3.mp3,26.201,0
+"Zachor et yom hashabbat (Shabbat-day Kiddush, second passage)",kiddush-zachor,kiddush-zachor-l4,sephardi,Ari,file,audio/m/sephardi/line/kiddush-zachor-l4.mp3,23.275,0
+"Zachor et yom hashabbat (Shabbat-day Kiddush, second passage)",kiddush-zachor,kiddush-zachor-l1,ashkenazi,Ari,file,audio/m/ashkenazi/line/kiddush-zachor-l1.mp3,3.944,0
+"Zachor et yom hashabbat (Shabbat-day Kiddush, second passage)",kiddush-zachor,kiddush-zachor-l2,ashkenazi,Ari,file,audio/m/ashkenazi/line/kiddush-zachor-l2.mp3,4.676,0
+"Zachor et yom hashabbat (Shabbat-day Kiddush, second passage)",kiddush-zachor,kiddush-zachor-l3,ashkenazi,Ari,file,audio/m/ashkenazi/line/kiddush-zachor-l3.mp3,13.558,0
+"Zachor et yom hashabbat (Shabbat-day Kiddush, second passage)",kiddush-zachor,kiddush-zachor-l4,ashkenazi,Ari,file,audio/m/ashkenazi/line/kiddush-zachor-l4.mp3,13.662,0
+"Zachor et yom hashabbat (Shabbat-day Kiddush, second passage)",kiddush-zachor,kiddush-zachor-l1,israeli,Noa,file,audio/f/israeli/line/kiddush-zachor-l1.mp3,3.657,0
+"Zachor et yom hashabbat (Shabbat-day Kiddush, second passage)",kiddush-zachor,kiddush-zachor-l2,israeli,Noa,file,audio/f/israeli/line/kiddush-zachor-l2.mp3,4.78,0
+"Zachor et yom hashabbat (Shabbat-day Kiddush, second passage)",kiddush-zachor,kiddush-zachor-l3,israeli,Noa,file,audio/f/israeli/line/kiddush-zachor-l3.mp3,14.106,0
+"Zachor et yom hashabbat (Shabbat-day Kiddush, second passage)",kiddush-zachor,kiddush-zachor-l4,israeli,Noa,file,audio/f/israeli/line/kiddush-zachor-l4.mp3,16.118,0
+"Zachor et yom hashabbat (Shabbat-day Kiddush, second passage)",kiddush-zachor,kiddush-zachor-l1,sephardi,Noa,file,audio/f/sephardi/line/kiddush-zachor-l1.mp3,5.564,0
+"Zachor et yom hashabbat (Shabbat-day Kiddush, second passage)",kiddush-zachor,kiddush-zachor-l2,sephardi,Noa,file,audio/f/sephardi/line/kiddush-zachor-l2.mp3,8.699,0
+"Zachor et yom hashabbat (Shabbat-day Kiddush, second passage)",kiddush-zachor,kiddush-zachor-l3,sephardi,Noa,file,audio/f/sephardi/line/kiddush-zachor-l3.mp3,27.115,0
+"Zachor et yom hashabbat (Shabbat-day Kiddush, second passage)",kiddush-zachor,kiddush-zachor-l4,sephardi,Noa,file,audio/f/sephardi/line/kiddush-zachor-l4.mp3,24.163,0
+"Zachor et yom hashabbat (Shabbat-day Kiddush, second passage)",kiddush-zachor,kiddush-zachor-l1,ashkenazi,Noa,file,audio/f/ashkenazi/line/kiddush-zachor-l1.mp3,4.362,0
+"Zachor et yom hashabbat (Shabbat-day Kiddush, second passage)",kiddush-zachor,kiddush-zachor-l2,ashkenazi,Noa,file,audio/f/ashkenazi/line/kiddush-zachor-l2.mp3,5.251,0
+"Zachor et yom hashabbat (Shabbat-day Kiddush, second passage)",kiddush-zachor,kiddush-zachor-l3,ashkenazi,Noa,file,audio/f/ashkenazi/line/kiddush-zachor-l3.mp3,14.994,0
+"Zachor et yom hashabbat (Shabbat-day Kiddush, second passage)",kiddush-zachor,kiddush-zachor-l4,ashkenazi,Noa,file,audio/f/ashkenazi/line/kiddush-zachor-l4.mp3,15.256,0
+Ashrei yoshvei veitecha (first line of Ashrei),ashrei-84-5,ashrei-84-5,israeli,Ari,file,audio/m/israeli/line/ashrei-84-5.mp3,4.911,0
+Ashrei yoshvei veitecha (first line of Ashrei),ashrei-84-5,ashrei-84-5,sephardi,Ari,file,audio/m/sephardi/line/ashrei-84-5.mp3,7.576,0
+Ashrei yoshvei veitecha (first line of Ashrei),ashrei-84-5,ashrei-84-5,ashkenazi,Ari,file,audio/m/ashkenazi/line/ashrei-84-5.mp3,4.754,0
+Ashrei yoshvei veitecha (first line of Ashrei),ashrei-84-5,ashrei-84-5,israeli,Noa,file,audio/f/israeli/line/ashrei-84-5.mp3,5.616,0
+Ashrei yoshvei veitecha (first line of Ashrei),ashrei-84-5,ashrei-84-5,sephardi,Noa,file,audio/f/sephardi/line/ashrei-84-5.mp3,7.628,0
+Ashrei yoshvei veitecha (first line of Ashrei),ashrei-84-5,ashrei-84-5,ashkenazi,Noa,file,audio/f/ashkenazi/line/ashrei-84-5.mp3,5.407,0
+Ashrei ha-am she-kacha lo (second line of Ashrei),ashrei-144-15,ashrei-144-15,israeli,Ari,file,audio/m/israeli/line/ashrei-144-15.mp3,6.296,0
+Ashrei ha-am she-kacha lo (second line of Ashrei),ashrei-144-15,ashrei-144-15,sephardi,Ari,file,audio/m/sephardi/line/ashrei-144-15.mp3,8.15,0
+Ashrei ha-am she-kacha lo (second line of Ashrei),ashrei-144-15,ashrei-144-15,ashkenazi,Ari,file,audio/m/ashkenazi/line/ashrei-144-15.mp3,4.937,0
+Ashrei ha-am she-kacha lo (second line of Ashrei),ashrei-144-15,ashrei-144-15,israeli,Noa,file,audio/f/israeli/line/ashrei-144-15.mp3,7.184,0
+Ashrei ha-am she-kacha lo (second line of Ashrei),ashrei-144-15,ashrei-144-15,sephardi,Noa,file,audio/f/sephardi/line/ashrei-144-15.mp3,8.568,0
+Ashrei ha-am she-kacha lo (second line of Ashrei),ashrei-144-15,ashrei-144-15,ashkenazi,Noa,file,audio/f/ashkenazi/line/ashrei-144-15.mp3,5.616,0
+"Tehilah l'David (Psalm 145, opening verses of Ashrei)",ashrei-145-1-3,ashrei-145-1-3-l1,israeli,Ari,file,audio/m/israeli/line/ashrei-145-1-3-l1.mp3,5.407,0
+"Tehilah l'David (Psalm 145, opening verses of Ashrei)",ashrei-145-1-3,ashrei-145-1-3-l2,israeli,Ari,file,audio/m/israeli/line/ashrei-145-1-3-l2.mp3,4.833,0
+"Tehilah l'David (Psalm 145, opening verses of Ashrei)",ashrei-145-1-3,ashrei-145-1-3-l3,israeli,Ari,file,audio/m/israeli/line/ashrei-145-1-3-l3.mp3,4.415,0
+"Tehilah l'David (Psalm 145, opening verses of Ashrei)",ashrei-145-1-3,ashrei-145-1-3-l1,sephardi,Ari,file,audio/m/sephardi/line/ashrei-145-1-3-l1.mp3,12.931,0
+"Tehilah l'David (Psalm 145, opening verses of Ashrei)",ashrei-145-1-3,ashrei-145-1-3-l2,sephardi,Ari,file,audio/m/sephardi/line/ashrei-145-1-3-l2.mp3,9.3,0
+"Tehilah l'David (Psalm 145, opening verses of Ashrei)",ashrei-145-1-3,ashrei-145-1-3-l3,sephardi,Ari,file,audio/m/sephardi/line/ashrei-145-1-3-l3.mp3,8.803,0
+"Tehilah l'David (Psalm 145, opening verses of Ashrei)",ashrei-145-1-3,ashrei-145-1-3-l1,ashkenazi,Ari,file,audio/m/ashkenazi/line/ashrei-145-1-3-l1.mp3,7.027,0
+"Tehilah l'David (Psalm 145, opening verses of Ashrei)",ashrei-145-1-3,ashrei-145-1-3-l2,ashkenazi,Ari,file,audio/m/ashkenazi/line/ashrei-145-1-3-l2.mp3,5.642,0
+"Tehilah l'David (Psalm 145, opening verses of Ashrei)",ashrei-145-1-3,ashrei-145-1-3-l3,ashkenazi,Ari,file,audio/m/ashkenazi/line/ashrei-145-1-3-l3.mp3,4.676,0
+"Tehilah l'David (Psalm 145, opening verses of Ashrei)",ashrei-145-1-3,ashrei-145-1-3-l1,israeli,Noa,file,audio/f/israeli/line/ashrei-145-1-3-l1.mp3,8.673,0
+"Tehilah l'David (Psalm 145, opening verses of Ashrei)",ashrei-145-1-3,ashrei-145-1-3-l2,israeli,Noa,file,audio/f/israeli/line/ashrei-145-1-3-l2.mp3,6.165,0
+"Tehilah l'David (Psalm 145, opening verses of Ashrei)",ashrei-145-1-3,ashrei-145-1-3-l3,israeli,Noa,file,audio/f/israeli/line/ashrei-145-1-3-l3.mp3,4.284,0
+"Tehilah l'David (Psalm 145, opening verses of Ashrei)",ashrei-145-1-3,ashrei-145-1-3-l1,sephardi,Noa,file,audio/f/sephardi/line/ashrei-145-1-3-l1.mp3,13.218,0
+"Tehilah l'David (Psalm 145, opening verses of Ashrei)",ashrei-145-1-3,ashrei-145-1-3-l2,sephardi,Noa,file,audio/f/sephardi/line/ashrei-145-1-3-l2.mp3,9.9,0
+"Tehilah l'David (Psalm 145, opening verses of Ashrei)",ashrei-145-1-3,ashrei-145-1-3-l3,sephardi,Noa,file,audio/f/sephardi/line/ashrei-145-1-3-l3.mp3,9.404,0
+"Tehilah l'David (Psalm 145, opening verses of Ashrei)",ashrei-145-1-3,ashrei-145-1-3-l1,ashkenazi,Noa,file,audio/f/ashkenazi/line/ashrei-145-1-3-l1.mp3,7.941,0
+"Tehilah l'David (Psalm 145, opening verses of Ashrei)",ashrei-145-1-3,ashrei-145-1-3-l2,ashkenazi,Noa,file,audio/f/ashkenazi/line/ashrei-145-1-3-l2.mp3,6.374,0
+"Tehilah l'David (Psalm 145, opening verses of Ashrei)",ashrei-145-1-3,ashrei-145-1-3-l3,ashkenazi,Noa,file,audio/f/ashkenazi/line/ashrei-145-1-3-l3.mp3,5.277,0
+Poteach et yadecha (the verse said with concentration in Ashrei),ashrei-145-16,ashrei-145-16,israeli,Ari,file,audio/m/israeli/line/ashrei-145-16.mp3,3.265,0
+Poteach et yadecha (the verse said with concentration in Ashrei),ashrei-145-16,ashrei-145-16,sephardi,Ari,file,audio/m/sephardi/line/ashrei-145-16.mp3,7.34,0
+Poteach et yadecha (the verse said with concentration in Ashrei),ashrei-145-16,ashrei-145-16,ashkenazi,Ari,file,audio/m/ashkenazi/line/ashrei-145-16.mp3,5.721,0
+Poteach et yadecha (the verse said with concentration in Ashrei),ashrei-145-16,ashrei-145-16,israeli,Noa,file,audio/f/israeli/line/ashrei-145-16.mp3,5.46,0
+Poteach et yadecha (the verse said with concentration in Ashrei),ashrei-145-16,ashrei-145-16,sephardi,Noa,file,audio/f/sephardi/line/ashrei-145-16.mp3,8.02,0
+Poteach et yadecha (the verse said with concentration in Ashrei),ashrei-145-16,ashrei-145-16,ashkenazi,Noa,file,audio/f/ashkenazi/line/ashrei-145-16.mp3,6.531,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l1,israeli,Ari,file,audio/m/israeli/line/shir-hamaalot-l1.mp3,6.087,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l2,israeli,Ari,file,audio/m/israeli/line/shir-hamaalot-l2.mp3,9.326,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l3,israeli,Ari,file,audio/m/israeli/line/shir-hamaalot-l3.mp3,3.422,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l4,israeli,Ari,file,audio/m/israeli/line/shir-hamaalot-l4.mp3,4.31,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l5,israeli,Ari,file,audio/m/israeli/line/shir-hamaalot-l5.mp3,3.265,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l6,israeli,Ari,file,audio/m/israeli/line/shir-hamaalot-l6.mp3,7.367,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l1,sephardi,Ari,file,audio/m/sephardi/line/shir-hamaalot-l1.mp3,10.371,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l2,sephardi,Ari,file,audio/m/sephardi/line/shir-hamaalot-l2.mp3,14.184,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l3,sephardi,Ari,file,audio/m/sephardi/line/shir-hamaalot-l3.mp3,7.654,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l4,sephardi,Ari,file,audio/m/sephardi/line/shir-hamaalot-l4.mp3,8.229,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l5,sephardi,Ari,file,audio/m/sephardi/line/shir-hamaalot-l5.mp3,6.531,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l6,sephardi,Ari,file,audio/m/sephardi/line/shir-hamaalot-l6.mp3,12.121,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l1,ashkenazi,Ari,file,audio/m/ashkenazi/line/shir-hamaalot-l1.mp3,5.904,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l2,ashkenazi,Ari,file,audio/m/ashkenazi/line/shir-hamaalot-l2.mp3,8.072,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l3,ashkenazi,Ari,file,audio/m/ashkenazi/line/shir-hamaalot-l3.mp3,4.519,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l4,ashkenazi,Ari,file,audio/m/ashkenazi/line/shir-hamaalot-l4.mp3,4.963,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l5,ashkenazi,Ari,file,audio/m/ashkenazi/line/shir-hamaalot-l5.mp3,4.284,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l6,ashkenazi,Ari,file,audio/m/ashkenazi/line/shir-hamaalot-l6.mp3,7.21,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l1,israeli,Noa,file,audio/f/israeli/line/shir-hamaalot-l1.mp3,6.922,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l2,israeli,Noa,file,audio/f/israeli/line/shir-hamaalot-l2.mp3,11.207,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l3,israeli,Noa,file,audio/f/israeli/line/shir-hamaalot-l3.mp3,3.239,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l4,israeli,Noa,file,audio/f/israeli/line/shir-hamaalot-l4.mp3,4.807,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l5,israeli,Noa,file,audio/f/israeli/line/shir-hamaalot-l5.mp3,3.657,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l6,israeli,Noa,file,audio/f/israeli/line/shir-hamaalot-l6.mp3,8.307,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l1,sephardi,Noa,file,audio/f/sephardi/line/shir-hamaalot-l1.mp3,10.971,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l2,sephardi,Noa,file,audio/f/sephardi/line/shir-hamaalot-l2.mp3,14.733,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l3,sephardi,Noa,file,audio/f/sephardi/line/shir-hamaalot-l3.mp3,8.072,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l4,sephardi,Noa,file,audio/f/sephardi/line/shir-hamaalot-l4.mp3,8.829,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l5,sephardi,Noa,file,audio/f/sephardi/line/shir-hamaalot-l5.mp3,6.74,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l6,sephardi,Noa,file,audio/f/sephardi/line/shir-hamaalot-l6.mp3,11.964,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l1,ashkenazi,Noa,file,audio/f/ashkenazi/line/shir-hamaalot-l1.mp3,6.687,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l2,ashkenazi,Noa,file,audio/f/ashkenazi/line/shir-hamaalot-l2.mp3,9.038,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l3,ashkenazi,Noa,file,audio/f/ashkenazi/line/shir-hamaalot-l3.mp3,5.094,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l4,ashkenazi,Noa,file,audio/f/ashkenazi/line/shir-hamaalot-l4.mp3,5.564,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l5,ashkenazi,Noa,file,audio/f/ashkenazi/line/shir-hamaalot-l5.mp3,4.937,0
+Shir hamaalot (sung before Birkat Hamazon on Shabbat and festivals),shir-hamaalot,shir-hamaalot-l6,ashkenazi,Noa,file,audio/f/ashkenazi/line/shir-hamaalot-l6.mp3,8.072,0
+Vayehi binsoa ha-aron (opening the ark),vayehi-binsoa,vayehi-binsoa,israeli,Ari,file,audio/m/israeli/line/vayehi-binsoa.mp3,21.734,0
+Vayehi binsoa ha-aron (opening the ark),vayehi-binsoa,vayehi-binsoa,sephardi,Ari,file,audio/m/sephardi/line/vayehi-binsoa.mp3,33.463,0
+Vayehi binsoa ha-aron (opening the ark),vayehi-binsoa,vayehi-binsoa,ashkenazi,Ari,file,audio/m/ashkenazi/line/vayehi-binsoa.mp3,17.136,0
+Vayehi binsoa ha-aron (opening the ark),vayehi-binsoa,vayehi-binsoa,israeli,Noa,file,audio/f/israeli/line/vayehi-binsoa.mp3,24.059,0
+Vayehi binsoa ha-aron (opening the ark),vayehi-binsoa,vayehi-binsoa,sephardi,Noa,file,audio/f/sephardi/line/vayehi-binsoa.mp3,34.168,0
+Vayehi binsoa ha-aron (opening the ark),vayehi-binsoa,vayehi-binsoa,ashkenazi,Noa,file,audio/f/ashkenazi/line/vayehi-binsoa.mp3,19.357,0
+Lecha Adonai hagedulah (carrying the Torah around),lecha-hashem,lecha-hashem,israeli,Ari,file,audio/m/israeli/line/lecha-hashem.mp3,27.429,0
+Lecha Adonai hagedulah (carrying the Torah around),lecha-hashem,lecha-hashem,sephardi,Ari,file,audio/m/sephardi/line/lecha-hashem.mp3,49.476,0
+Lecha Adonai hagedulah (carrying the Torah around),lecha-hashem,lecha-hashem,ashkenazi,Ari,file,audio/m/ashkenazi/line/lecha-hashem.mp3,25.443,0
+Lecha Adonai hagedulah (carrying the Torah around),lecha-hashem,lecha-hashem,israeli,Noa,file,audio/f/israeli/line/lecha-hashem.mp3,34.064,0
+Lecha Adonai hagedulah (carrying the Torah around),lecha-hashem,lecha-hashem,sephardi,Noa,file,audio/f/sephardi/line/lecha-hashem.mp3,50.207,0
+Lecha Adonai hagedulah (carrying the Torah around),lecha-hashem,lecha-hashem,ashkenazi,Noa,file,audio/f/ashkenazi/line/lecha-hashem.mp3,28.186,0
+V'zot haTorah (said when the Torah is lifted),vezot-hatorah,vezot-hatorah,israeli,Ari,file,audio/m/israeli/line/vezot-hatorah.mp3,6.74,0
+V'zot haTorah (said when the Torah is lifted),vezot-hatorah,vezot-hatorah,sephardi,Ari,file,audio/m/sephardi/line/vezot-hatorah.mp3,11.337,0
+V'zot haTorah (said when the Torah is lifted),vezot-hatorah,vezot-hatorah,ashkenazi,Ari,file,audio/m/ashkenazi/line/vezot-hatorah.mp3,6.74,0
+V'zot haTorah (said when the Torah is lifted),vezot-hatorah,vezot-hatorah,israeli,Noa,file,audio/f/israeli/line/vezot-hatorah.mp3,10.24,0
+V'zot haTorah (said when the Torah is lifted),vezot-hatorah,vezot-hatorah,sephardi,Noa,file,audio/f/sephardi/line/vezot-hatorah.mp3,11.494,0
+V'zot haTorah (said when the Torah is lifted),vezot-hatorah,vezot-hatorah,ashkenazi,Noa,file,audio/f/ashkenazi/line/vezot-hatorah.mp3,7.654,0
+Etz chaim hi (sung as the Torah is returned to the ark),etz-chaim,etz-chaim,israeli,Ari,file,audio/m/israeli/line/etz-chaim.mp3,20.14,0
+Etz chaim hi (sung as the Torah is returned to the ark),etz-chaim,etz-chaim,sephardi,Ari,file,audio/m/sephardi/line/etz-chaim.mp3,30.668,0
+Etz chaim hi (sung as the Torah is returned to the ark),etz-chaim,etz-chaim,ashkenazi,Ari,file,audio/m/ashkenazi/line/etz-chaim.mp3,14.838,0
+Etz chaim hi (sung as the Torah is returned to the ark),etz-chaim,etz-chaim,israeli,Noa,file,audio/f/israeli/line/etz-chaim.mp3,25.078,0
+Etz chaim hi (sung as the Torah is returned to the ark),etz-chaim,etz-chaim,sephardi,Noa,file,audio/f/sephardi/line/etz-chaim.mp3,30.746,0
+Etz chaim hi (sung as the Torah is returned to the ark),etz-chaim,etz-chaim,ashkenazi,Noa,file,audio/f/ashkenazi/line/etz-chaim.mp3,16.457,0
+Berich shmei (Aramaic prayer when the ark is opened),brich-shmei,brich-shmei,israeli,Ari,file,audio/m/israeli/line/brich-shmei.mp3,97.463,0
+Berich shmei (Aramaic prayer when the ark is opened),brich-shmei,brich-shmei,sephardi,Ari,file,audio/m/sephardi/line/brich-shmei.mp3,142.602,0
+Berich shmei (Aramaic prayer when the ark is opened),brich-shmei,brich-shmei,ashkenazi,Ari,file,audio/m/ashkenazi/line/brich-shmei.mp3,69.094,0
+Berich shmei (Aramaic prayer when the ark is opened),brich-shmei,brich-shmei,israeli,Noa,file,audio/f/israeli/line/brich-shmei.mp3,107.128,0
+Berich shmei (Aramaic prayer when the ark is opened),brich-shmei,brich-shmei,sephardi,Noa,file,audio/f/sephardi/line/brich-shmei.mp3,148.82,0
+Berich shmei (Aramaic prayer when the ark is opened),brich-shmei,brich-shmei,ashkenazi,Noa,file,audio/f/ashkenazi/line/brich-shmei.mp3,78.211,0
+Birkat Hagomel (after recovery or safe travel) and the congregation's response,hagomel,hagomel-l1,israeli,Ari,file,audio/m/israeli/line/hagomel-l1.mp3,9.848,0
+Birkat Hagomel (after recovery or safe travel) and the congregation's response,hagomel,hagomel-l2,israeli,Ari,file,audio/m/israeli/line/hagomel-l2.mp3,3.944,0
+Birkat Hagomel (after recovery or safe travel) and the congregation's response,hagomel,hagomel-l1,sephardi,Ari,file,audio/m/sephardi/line/hagomel-l1.mp3,14.393,0
+Birkat Hagomel (after recovery or safe travel) and the congregation's response,hagomel,hagomel-l2,sephardi,Ari,file,audio/m/sephardi/line/hagomel-l2.mp3,7.21,0
+Birkat Hagomel (after recovery or safe travel) and the congregation's response,hagomel,hagomel-l1,ashkenazi,Ari,file,audio/m/ashkenazi/line/hagomel-l1.mp3,7.941,0
+Birkat Hagomel (after recovery or safe travel) and the congregation's response,hagomel,hagomel-l2,ashkenazi,Ari,file,audio/m/ashkenazi/line/hagomel-l2.mp3,4.545,0
+Birkat Hagomel (after recovery or safe travel) and the congregation's response,hagomel,hagomel-l1,israeli,Noa,file,audio/f/israeli/line/hagomel-l1.mp3,11.128,0
+Birkat Hagomel (after recovery or safe travel) and the congregation's response,hagomel,hagomel-l2,israeli,Noa,file,audio/f/israeli/line/hagomel-l2.mp3,6.269,0
+Birkat Hagomel (after recovery or safe travel) and the congregation's response,hagomel,hagomel-l1,sephardi,Noa,file,audio/f/sephardi/line/hagomel-l1.mp3,15.099,0
+Birkat Hagomel (after recovery or safe travel) and the congregation's response,hagomel,hagomel-l2,sephardi,Noa,file,audio/f/sephardi/line/hagomel-l2.mp3,7.628,0
+Birkat Hagomel (after recovery or safe travel) and the congregation's response,hagomel,hagomel-l1,ashkenazi,Noa,file,audio/f/ashkenazi/line/hagomel-l1.mp3,9.064,0
+Birkat Hagomel (after recovery or safe travel) and the congregation's response,hagomel,hagomel-l2,ashkenazi,Noa,file,audio/f/ashkenazi/line/hagomel-l2.mp3,4.937,0
+"Amidah first blessing, closing (Magen Avraham)",avot-closing,avot-closing,israeli,Ari,file,audio/m/israeli/line/avot-closing.mp3,7.367,0
+"Amidah first blessing, closing (Magen Avraham)",avot-closing,avot-closing,sephardi,Ari,file,audio/m/sephardi/line/avot-closing.mp3,10.789,0
+"Amidah first blessing, closing (Magen Avraham)",avot-closing,avot-closing,ashkenazi,Ari,file,audio/m/ashkenazi/line/avot-closing.mp3,6.374,0
+"Amidah first blessing, closing (Magen Avraham)",avot-closing,avot-closing,israeli,Noa,file,audio/f/israeli/line/avot-closing.mp3,8.438,0
+"Amidah first blessing, closing (Magen Avraham)",avot-closing,avot-closing,sephardi,Noa,file,audio/f/sephardi/line/avot-closing.mp3,11.755,0
+"Amidah first blessing, closing (Magen Avraham)",avot-closing,avot-closing,ashkenazi,Noa,file,audio/f/ashkenazi/line/avot-closing.mp3,7.131,0
+Yihyu leratzon imrei fi (verse that closes the Amidah),amidah-yihyu,amidah-yihyu,israeli,Ari,file,audio/m/israeli/line/amidah-yihyu.mp3,8.15,0
+Yihyu leratzon imrei fi (verse that closes the Amidah),amidah-yihyu,amidah-yihyu,sephardi,Ari,file,audio/m/sephardi/line/amidah-yihyu.mp3,12.617,0
+Yihyu leratzon imrei fi (verse that closes the Amidah),amidah-yihyu,amidah-yihyu,ashkenazi,Ari,file,audio/m/ashkenazi/line/amidah-yihyu.mp3,7.523,0
+Yihyu leratzon imrei fi (verse that closes the Amidah),amidah-yihyu,amidah-yihyu,israeli,Noa,file,audio/f/israeli/line/amidah-yihyu.mp3,5.12,0
+Yihyu leratzon imrei fi (verse that closes the Amidah),amidah-yihyu,amidah-yihyu,sephardi,Noa,file,audio/f/sephardi/line/amidah-yihyu.mp3,13.375,0
+Yihyu leratzon imrei fi (verse that closes the Amidah),amidah-yihyu,amidah-yihyu,ashkenazi,Noa,file,audio/f/ashkenazi/line/amidah-yihyu.mp3,8.464,0
+Elohai netzor (private prayer ending the Amidah),amidah-elohai-netzor,amidah-elohai-netzor,israeli,Ari,file,audio/m/israeli/line/amidah-elohai-netzor.mp3,47.569,0
+Elohai netzor (private prayer ending the Amidah),amidah-elohai-netzor,amidah-elohai-netzor,sephardi,Ari,file,audio/m/sephardi/line/amidah-elohai-netzor.mp3,77.767,0
+Elohai netzor (private prayer ending the Amidah),amidah-elohai-netzor,amidah-elohai-netzor,ashkenazi,Ari,file,audio/m/ashkenazi/line/amidah-elohai-netzor.mp3,37.747,0
+Elohai netzor (private prayer ending the Amidah),amidah-elohai-netzor,amidah-elohai-netzor,israeli,Noa,file,audio/f/israeli/line/amidah-elohai-netzor.mp3,51.461,0
+Elohai netzor (private prayer ending the Amidah),amidah-elohai-netzor,amidah-elohai-netzor,sephardi,Noa,file,audio/f/sephardi/line/amidah-elohai-netzor.mp3,80.013,0
+Elohai netzor (private prayer ending the Amidah),amidah-elohai-netzor,amidah-elohai-netzor,ashkenazi,Noa,file,audio/f/ashkenazi/line/amidah-elohai-netzor.mp3,42.658,0
+Oseh shalom (end of the Amidah and of Kaddish),oseh-shalom,oseh-shalom,israeli,Ari,file,audio/m/israeli/line/oseh-shalom.mp3,6.139,0
+Oseh shalom (end of the Amidah and of Kaddish),oseh-shalom,oseh-shalom,sephardi,Ari,file,audio/m/sephardi/line/oseh-shalom.mp3,11.938,0
+Oseh shalom (end of the Amidah and of Kaddish),oseh-shalom,oseh-shalom,ashkenazi,Ari,file,audio/m/ashkenazi/line/oseh-shalom.mp3,7.314,0
+Oseh shalom (end of the Amidah and of Kaddish),oseh-shalom,oseh-shalom,israeli,Noa,file,audio/f/israeli/line/oseh-shalom.mp3,6.296,0
+Oseh shalom (end of the Amidah and of Kaddish),oseh-shalom,oseh-shalom,sephardi,Noa,file,audio/f/sephardi/line/oseh-shalom.mp3,12.617,0
+Oseh shalom (end of the Amidah and of Kaddish),oseh-shalom,oseh-shalom,ashkenazi,Noa,file,audio/f/ashkenazi/line/oseh-shalom.mp3,8.359,0
+Sim shalom (peace blessing of the morning Amidah),sim-shalom,sim-shalom-l1,israeli,Ari,file,audio/m/israeli/line/sim-shalom-l1.mp3,34.664,0
+Sim shalom (peace blessing of the morning Amidah),sim-shalom,sim-shalom-l2,israeli,Ari,file,audio/m/israeli/line/sim-shalom-l2.mp3,4.258,0
+Sim shalom (peace blessing of the morning Amidah),sim-shalom,sim-shalom-l1,sephardi,Ari,file,audio/m/sephardi/line/sim-shalom-l1.mp3,54.1,0
+Sim shalom (peace blessing of the morning Amidah),sim-shalom,sim-shalom-l2,sephardi,Ari,file,audio/m/sephardi/line/sim-shalom-l2.mp3,8.856,0
+Sim shalom (peace blessing of the morning Amidah),sim-shalom,sim-shalom-l1,ashkenazi,Ari,file,audio/m/ashkenazi/line/sim-shalom-l1.mp3,27.925,0
+Sim shalom (peace blessing of the morning Amidah),sim-shalom,sim-shalom-l2,ashkenazi,Ari,file,audio/m/ashkenazi/line/sim-shalom-l2.mp3,4.989,0
+Sim shalom (peace blessing of the morning Amidah),sim-shalom,sim-shalom-l1,israeli,Noa,file,audio/f/israeli/line/sim-shalom-l1.mp3,38.452,0
+Sim shalom (peace blessing of the morning Amidah),sim-shalom,sim-shalom-l2,israeli,Noa,file,audio/f/israeli/line/sim-shalom-l2.mp3,6.661,0
+Sim shalom (peace blessing of the morning Amidah),sim-shalom,sim-shalom-l1,sephardi,Noa,file,audio/f/sephardi/line/sim-shalom-l1.mp3,56.947,0
+Sim shalom (peace blessing of the morning Amidah),sim-shalom,sim-shalom-l2,sephardi,Noa,file,audio/f/sephardi/line/sim-shalom-l2.mp3,9.587,0
+Sim shalom (peace blessing of the morning Amidah),sim-shalom,sim-shalom-l1,ashkenazi,Noa,file,audio/f/ashkenazi/line/sim-shalom-l1.mp3,30.877,0
+Sim shalom (peace blessing of the morning Amidah),sim-shalom,sim-shalom-l2,ashkenazi,Noa,file,audio/f/ashkenazi/line/sim-shalom-l2.mp3,5.564,0
+Kiddush for Shabbat evening (the sanctification blessing),kiddush-shabbat-eve,kiddush-shabbat-eve,israeli,Ari,file,audio/m/israeli/line/kiddush-shabbat-eve.mp3,37.799,0
+Kiddush for Shabbat evening (the sanctification blessing),kiddush-shabbat-eve,kiddush-shabbat-eve,sephardi,Ari,file,audio/m/sephardi/line/kiddush-shabbat-eve.mp3,58.018,0
+Kiddush for Shabbat evening (the sanctification blessing),kiddush-shabbat-eve,kiddush-shabbat-eve,ashkenazi,Ari,file,audio/m/ashkenazi/line/kiddush-shabbat-eve.mp3,32.679,0
+Kiddush for Shabbat evening (the sanctification blessing),kiddush-shabbat-eve,kiddush-shabbat-eve,israeli,Noa,file,audio/f/israeli/line/kiddush-shabbat-eve.mp3,42.397,0
+Kiddush for Shabbat evening (the sanctification blessing),kiddush-shabbat-eve,kiddush-shabbat-eve,sephardi,Noa,file,audio/f/sephardi/line/kiddush-shabbat-eve.mp3,61.414,0
+Kiddush for Shabbat evening (the sanctification blessing),kiddush-shabbat-eve,kiddush-shabbat-eve,ashkenazi,Noa,file,audio/f/ashkenazi/line/kiddush-shabbat-eve.mp3,36.493,0
+Lecha Dodi (refrain and first verse),lecha-dodi-1,lecha-dodi-1-l1,israeli,Ari,file,audio/m/israeli/line/lecha-dodi-1-l1.mp3,5.198,0
+Lecha Dodi (refrain and first verse),lecha-dodi-1,lecha-dodi-1-l2,israeli,Ari,file,audio/m/israeli/line/lecha-dodi-1-l2.mp3,8.333,0
+Lecha Dodi (refrain and first verse),lecha-dodi-1,lecha-dodi-1-l1,sephardi,Ari,file,audio/m/sephardi/line/lecha-dodi-1-l1.mp3,7.34,0
+Lecha Dodi (refrain and first verse),lecha-dodi-1,lecha-dodi-1-l2,sephardi,Ari,file,audio/m/sephardi/line/lecha-dodi-1-l2.mp3,18.155,0
+Lecha Dodi (refrain and first verse),lecha-dodi-1,lecha-dodi-1-l1,ashkenazi,Ari,file,audio/m/ashkenazi/line/lecha-dodi-1-l1.mp3,4.676,0
+Lecha Dodi (refrain and first verse),lecha-dodi-1,lecha-dodi-1-l2,ashkenazi,Ari,file,audio/m/ashkenazi/line/lecha-dodi-1-l2.mp3,9.482,0
+Lecha Dodi (refrain and first verse),lecha-dodi-1,lecha-dodi-1-l1,israeli,Noa,file,audio/f/israeli/line/lecha-dodi-1-l1.mp3,3.37,0
+Lecha Dodi (refrain and first verse),lecha-dodi-1,lecha-dodi-1-l2,israeli,Noa,file,audio/f/israeli/line/lecha-dodi-1-l2.mp3,9.143,0
+Lecha Dodi (refrain and first verse),lecha-dodi-1,lecha-dodi-1-l1,sephardi,Noa,file,audio/f/sephardi/line/lecha-dodi-1-l1.mp3,7.549,0
+Lecha Dodi (refrain and first verse),lecha-dodi-1,lecha-dodi-1-l2,sephardi,Noa,file,audio/f/sephardi/line/lecha-dodi-1-l2.mp3,19.278,0
+Lecha Dodi (refrain and first verse),lecha-dodi-1,lecha-dodi-1-l1,ashkenazi,Noa,file,audio/f/ashkenazi/line/lecha-dodi-1-l1.mp3,5.146,0
+Lecha Dodi (refrain and first verse),lecha-dodi-1,lecha-dodi-1-l2,ashkenazi,Noa,file,audio/f/ashkenazi/line/lecha-dodi-1-l2.mp3,10.527,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l1,israeli,Ari,file,audio/m/israeli/line/yigdal-l1.mp3,6.4,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l2,israeli,Ari,file,audio/m/israeli/line/yigdal-l2.mp3,6.426,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l3,israeli,Ari,file,audio/m/israeli/line/yigdal-l3.mp3,6.269,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l4,israeli,Ari,file,audio/m/israeli/line/yigdal-l4.mp3,6.139,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l5,israeli,Ari,file,audio/m/israeli/line/yigdal-l5.mp3,5.251,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l6,israeli,Ari,file,audio/m/israeli/line/yigdal-l6.mp3,4.362,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l7,israeli,Ari,file,audio/m/israeli/line/yigdal-l7.mp3,6.087,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l8,israeli,Ari,file,audio/m/israeli/line/yigdal-l8.mp3,4.075,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l9,israeli,Ari,file,audio/m/israeli/line/yigdal-l9.mp3,5.486,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l10,israeli,Ari,file,audio/m/israeli/line/yigdal-l10.mp3,5.46,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l11,israeli,Ari,file,audio/m/israeli/line/yigdal-l11.mp3,5.747,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l12,israeli,Ari,file,audio/m/israeli/line/yigdal-l12.mp3,6.322,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l13,israeli,Ari,file,audio/m/israeli/line/yigdal-l13.mp3,6.557,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l1,sephardi,Ari,file,audio/m/sephardi/line/yigdal-l1.mp3,10.188,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l2,sephardi,Ari,file,audio/m/sephardi/line/yigdal-l2.mp3,9.744,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l3,sephardi,Ari,file,audio/m/sephardi/line/yigdal-l3.mp3,8.647,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l4,sephardi,Ari,file,audio/m/sephardi/line/yigdal-l4.mp3,9.352,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l5,sephardi,Ari,file,audio/m/sephardi/line/yigdal-l5.mp3,9.169,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l6,sephardi,Ari,file,audio/m/sephardi/line/yigdal-l6.mp3,9.326,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l7,sephardi,Ari,file,audio/m/sephardi/line/yigdal-l7.mp3,9.169,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l8,sephardi,Ari,file,audio/m/sephardi/line/yigdal-l8.mp3,8.516,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l9,sephardi,Ari,file,audio/m/sephardi/line/yigdal-l9.mp3,8.803,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l10,sephardi,Ari,file,audio/m/sephardi/line/yigdal-l10.mp3,9.273,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l11,sephardi,Ari,file,audio/m/sephardi/line/yigdal-l11.mp3,9.326,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l12,sephardi,Ari,file,audio/m/sephardi/line/yigdal-l12.mp3,9.9,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l13,sephardi,Ari,file,audio/m/sephardi/line/yigdal-l13.mp3,8.803,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l1,ashkenazi,Ari,file,audio/m/ashkenazi/line/yigdal-l1.mp3,6.139,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l2,ashkenazi,Ari,file,audio/m/ashkenazi/line/yigdal-l2.mp3,5.068,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l3,ashkenazi,Ari,file,audio/m/ashkenazi/line/yigdal-l3.mp3,5.146,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l4,ashkenazi,Ari,file,audio/m/ashkenazi/line/yigdal-l4.mp3,5.747,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l5,ashkenazi,Ari,file,audio/m/ashkenazi/line/yigdal-l5.mp3,5.564,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l6,ashkenazi,Ari,file,audio/m/ashkenazi/line/yigdal-l6.mp3,5.355,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l7,ashkenazi,Ari,file,audio/m/ashkenazi/line/yigdal-l7.mp3,5.198,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l8,ashkenazi,Ari,file,audio/m/ashkenazi/line/yigdal-l8.mp3,5.851,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l9,ashkenazi,Ari,file,audio/m/ashkenazi/line/yigdal-l9.mp3,5.251,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l10,ashkenazi,Ari,file,audio/m/ashkenazi/line/yigdal-l10.mp3,5.46,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l11,ashkenazi,Ari,file,audio/m/ashkenazi/line/yigdal-l11.mp3,5.068,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l12,ashkenazi,Ari,file,audio/m/ashkenazi/line/yigdal-l12.mp3,6.296,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l13,ashkenazi,Ari,file,audio/m/ashkenazi/line/yigdal-l13.mp3,5.564,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l1,israeli,Noa,file,audio/f/israeli/line/yigdal-l1.mp3,4.545,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l2,israeli,Noa,file,audio/f/israeli/line/yigdal-l2.mp3,7.288,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l3,israeli,Noa,file,audio/f/israeli/line/yigdal-l3.mp3,3.892,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l4,israeli,Noa,file,audio/f/israeli/line/yigdal-l4.mp3,6.949,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l5,israeli,Noa,file,audio/f/israeli/line/yigdal-l5.mp3,6.557,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l6,israeli,Noa,file,audio/f/israeli/line/yigdal-l6.mp3,4.31,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l7,israeli,Noa,file,audio/f/israeli/line/yigdal-l7.mp3,6.818,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l8,israeli,Noa,file,audio/f/israeli/line/yigdal-l8.mp3,3.892,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l9,israeli,Noa,file,audio/f/israeli/line/yigdal-l9.mp3,3.579,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l10,israeli,Noa,file,audio/f/israeli/line/yigdal-l10.mp3,3.814,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l11,israeli,Noa,file,audio/f/israeli/line/yigdal-l11.mp3,7.314,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l12,israeli,Noa,file,audio/f/israeli/line/yigdal-l12.mp3,7.131,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l13,israeli,Noa,file,audio/f/israeli/line/yigdal-l13.mp3,7.68,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l1,sephardi,Noa,file,audio/f/sephardi/line/yigdal-l1.mp3,10.632,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l2,sephardi,Noa,file,audio/f/sephardi/line/yigdal-l2.mp3,10.214,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l3,sephardi,Noa,file,audio/f/sephardi/line/yigdal-l3.mp3,9.091,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l4,sephardi,Noa,file,audio/f/sephardi/line/yigdal-l4.mp3,10.109,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l5,sephardi,Noa,file,audio/f/sephardi/line/yigdal-l5.mp3,9.482,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l6,sephardi,Noa,file,audio/f/sephardi/line/yigdal-l6.mp3,9.456,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l7,sephardi,Noa,file,audio/f/sephardi/line/yigdal-l7.mp3,9.352,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l8,sephardi,Noa,file,audio/f/sephardi/line/yigdal-l8.mp3,8.673,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l9,sephardi,Noa,file,audio/f/sephardi/line/yigdal-l9.mp3,9.012,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l10,sephardi,Noa,file,audio/f/sephardi/line/yigdal-l10.mp3,10.318,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l11,sephardi,Noa,file,audio/f/sephardi/line/yigdal-l11.mp3,10.136,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l12,sephardi,Noa,file,audio/f/sephardi/line/yigdal-l12.mp3,10.606,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l13,sephardi,Noa,file,audio/f/sephardi/line/yigdal-l13.mp3,9.587,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l1,ashkenazi,Noa,file,audio/f/ashkenazi/line/yigdal-l1.mp3,6.975,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l2,ashkenazi,Noa,file,audio/f/ashkenazi/line/yigdal-l2.mp3,5.747,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l3,ashkenazi,Noa,file,audio/f/ashkenazi/line/yigdal-l3.mp3,5.851,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l4,ashkenazi,Noa,file,audio/f/ashkenazi/line/yigdal-l4.mp3,6.478,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l5,ashkenazi,Noa,file,audio/f/ashkenazi/line/yigdal-l5.mp3,6.348,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l6,ashkenazi,Noa,file,audio/f/ashkenazi/line/yigdal-l6.mp3,6.06,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l7,ashkenazi,Noa,file,audio/f/ashkenazi/line/yigdal-l7.mp3,5.851,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l8,ashkenazi,Noa,file,audio/f/ashkenazi/line/yigdal-l8.mp3,6.74,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l9,ashkenazi,Noa,file,audio/f/ashkenazi/line/yigdal-l9.mp3,6.139,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l10,ashkenazi,Noa,file,audio/f/ashkenazi/line/yigdal-l10.mp3,6.139,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l11,ashkenazi,Noa,file,audio/f/ashkenazi/line/yigdal-l11.mp3,5.695,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l12,ashkenazi,Noa,file,audio/f/ashkenazi/line/yigdal-l12.mp3,7.184,0
+Yigdal (hymn of the Thirteen Principles),yigdal,yigdal-l13,ashkenazi,Noa,file,audio/f/ashkenazi/line/yigdal-l13.mp3,6.4,0
+"Zimun: ""Rabotai nevarech"" and the response",zimun-opening,zimun-opening-l1,israeli,Ari,file,audio/m/israeli/line/zimun-opening-l1.mp3,2.142,0
+"Zimun: ""Rabotai nevarech"" and the response",zimun-opening,zimun-opening-l2,israeli,Ari,file,audio/m/israeli/line/zimun-opening-l2.mp3,4.702,0
+"Zimun: ""Rabotai nevarech"" and the response",zimun-opening,zimun-opening-l1,sephardi,Ari,file,audio/m/sephardi/line/zimun-opening-l1.mp3,3.448,0
+"Zimun: ""Rabotai nevarech"" and the response",zimun-opening,zimun-opening-l2,sephardi,Ari,file,audio/m/sephardi/line/zimun-opening-l2.mp3,7.549,0
+"Zimun: ""Rabotai nevarech"" and the response",zimun-opening,zimun-opening-l1,ashkenazi,Ari,file,audio/m/ashkenazi/line/zimun-opening-l1.mp3,2.168,0
+"Zimun: ""Rabotai nevarech"" and the response",zimun-opening,zimun-opening-l2,ashkenazi,Ari,file,audio/m/ashkenazi/line/zimun-opening-l2.mp3,4.493,0
+"Zimun: ""Rabotai nevarech"" and the response",zimun-opening,zimun-opening-l1,israeli,Noa,file,audio/f/israeli/line/zimun-opening-l1.mp3,2.299,0
+"Zimun: ""Rabotai nevarech"" and the response",zimun-opening,zimun-opening-l2,israeli,Noa,file,audio/f/israeli/line/zimun-opening-l2.mp3,5.381,0
+"Zimun: ""Rabotai nevarech"" and the response",zimun-opening,zimun-opening-l1,sephardi,Noa,file,audio/f/sephardi/line/zimun-opening-l1.mp3,3.291,0
+"Zimun: ""Rabotai nevarech"" and the response",zimun-opening,zimun-opening-l2,sephardi,Noa,file,audio/f/sephardi/line/zimun-opening-l2.mp3,8.072,0
+"Zimun: ""Rabotai nevarech"" and the response",zimun-opening,zimun-opening-l1,ashkenazi,Noa,file,audio/f/ashkenazi/line/zimun-opening-l1.mp3,2.482,0
+"Zimun: ""Rabotai nevarech"" and the response",zimun-opening,zimun-opening-l2,ashkenazi,Noa,file,audio/f/ashkenazi/line/zimun-opening-l2.mp3,5.016,0
+Haftarah blessings before the reading,haftarah-before,haftarah-before,israeli,Ari,file,audio/m/israeli/line/haftarah-before.mp3,18.599,0
+Haftarah blessings before the reading,haftarah-before,haftarah-before,sephardi,Ari,file,audio/m/sephardi/line/haftarah-before.mp3,35.605,0
+Haftarah blessings before the reading,haftarah-before,haftarah-before,ashkenazi,Ari,file,audio/m/ashkenazi/line/haftarah-before.mp3,18.129,0
+Haftarah blessings before the reading,haftarah-before,haftarah-before,israeli,Noa,file,audio/f/israeli/line/haftarah-before.mp3,20.062,0
+Haftarah blessings before the reading,haftarah-before,haftarah-before,sephardi,Noa,file,audio/f/sephardi/line/haftarah-before.mp3,37.616,0
+Haftarah blessings before the reading,haftarah-before,haftarah-before,ashkenazi,Noa,file,audio/f/ashkenazi/line/haftarah-before.mp3,20.193,0
+Haftarah blessings after the reading (Shabbat),haftarah-after,haftarah-after-l1,israeli,Ari,file,audio/m/israeli/line/haftarah-after-l1.mp3,30.877,0
+Haftarah blessings after the reading (Shabbat),haftarah-after,haftarah-after-l2,israeli,Ari,file,audio/m/israeli/line/haftarah-after-l2.mp3,9.509,0
+Haftarah blessings after the reading (Shabbat),haftarah-after,haftarah-after-l3,israeli,Ari,file,audio/m/israeli/line/haftarah-after-l3.mp3,23.249,0
+Haftarah blessings after the reading (Shabbat),haftarah-after,haftarah-after-l4,israeli,Ari,file,audio/m/israeli/line/haftarah-after-l4.mp3,25.861,0
+Haftarah blessings after the reading (Shabbat),haftarah-after,haftarah-after-l1,sephardi,Ari,file,audio/m/sephardi/line/haftarah-after-l1.mp3,56.633,0
+Haftarah blessings after the reading (Shabbat),haftarah-after,haftarah-after-l2,sephardi,Ari,file,audio/m/sephardi/line/haftarah-after-l2.mp3,21.734,0
+Haftarah blessings after the reading (Shabbat),haftarah-after,haftarah-after-l3,sephardi,Ari,file,audio/m/sephardi/line/haftarah-after-l3.mp3,41.091,0
+Haftarah blessings after the reading (Shabbat),haftarah-after,haftarah-after-l4,sephardi,Ari,file,audio/m/sephardi/line/haftarah-after-l4.mp3,47.987,0
+Haftarah blessings after the reading (Shabbat),haftarah-after,haftarah-after-l1,ashkenazi,Ari,file,audio/m/ashkenazi/line/haftarah-after-l1.mp3,28.656,0
+Haftarah blessings after the reading (Shabbat),haftarah-after,haftarah-after-l2,ashkenazi,Ari,file,audio/m/ashkenazi/line/haftarah-after-l2.mp3,11.207,0
+Haftarah blessings after the reading (Shabbat),haftarah-after,haftarah-after-l3,ashkenazi,Ari,file,audio/m/ashkenazi/line/haftarah-after-l3.mp3,22.204,0
+Haftarah blessings after the reading (Shabbat),haftarah-after,haftarah-after-l4,ashkenazi,Ari,file,audio/m/ashkenazi/line/haftarah-after-l4.mp3,23.798,0
+Haftarah blessings after the reading (Shabbat),haftarah-after,haftarah-after-l1,israeli,Noa,file,audio/f/israeli/line/haftarah-after-l1.mp3,31.843,0
+Haftarah blessings after the reading (Shabbat),haftarah-after,haftarah-after-l2,israeli,Noa,file,audio/f/israeli/line/haftarah-after-l2.mp3,11.442,0
+Haftarah blessings after the reading (Shabbat),haftarah-after,haftarah-after-l3,israeli,Noa,file,audio/f/israeli/line/haftarah-after-l3.mp3,23.197,0
+Haftarah blessings after the reading (Shabbat),haftarah-after,haftarah-after-l4,israeli,Noa,file,audio/f/israeli/line/haftarah-after-l4.mp3,25.391,0
+Haftarah blessings after the reading (Shabbat),haftarah-after,haftarah-after-l1,sephardi,Noa,file,audio/f/sephardi/line/haftarah-after-l1.mp3,59.429,0
+Haftarah blessings after the reading (Shabbat),haftarah-after,haftarah-after-l2,sephardi,Noa,file,audio/f/sephardi/line/haftarah-after-l2.mp3,22.909,0
+Haftarah blessings after the reading (Shabbat),haftarah-after,haftarah-after-l3,sephardi,Noa,file,audio/f/sephardi/line/haftarah-after-l3.mp3,41.874,0
+Haftarah blessings after the reading (Shabbat),haftarah-after,haftarah-after-l4,sephardi,Noa,file,audio/f/sephardi/line/haftarah-after-l4.mp3,49.189,0
+Haftarah blessings after the reading (Shabbat),haftarah-after,haftarah-after-l1,ashkenazi,Noa,file,audio/f/ashkenazi/line/haftarah-after-l1.mp3,32.026,0
+Haftarah blessings after the reading (Shabbat),haftarah-after,haftarah-after-l2,ashkenazi,Noa,file,audio/f/ashkenazi/line/haftarah-after-l2.mp3,12.826,0
+Haftarah blessings after the reading (Shabbat),haftarah-after,haftarah-after-l3,ashkenazi,Noa,file,audio/f/ashkenazi/line/haftarah-after-l3.mp3,25.6,0
+Haftarah blessings after the reading (Shabbat),haftarah-after,haftarah-after-l4,ashkenazi,Noa,file,audio/f/ashkenazi/line/haftarah-after-l4.mp3,26.358,0
+Mi sheberach avoteinu (opening words only),mi-sheberach-opening,mi-sheberach-opening,israeli,Ari,file,audio/m/israeli/line/mi-sheberach-opening.mp3,4.859,0
+Mi sheberach avoteinu (opening words only),mi-sheberach-opening,mi-sheberach-opening,sephardi,Ari,file,audio/m/sephardi/line/mi-sheberach-opening.mp3,8.307,0
+Mi sheberach avoteinu (opening words only),mi-sheberach-opening,mi-sheberach-opening,ashkenazi,Ari,file,audio/m/ashkenazi/line/mi-sheberach-opening.mp3,5.251,0
+Mi sheberach avoteinu (opening words only),mi-sheberach-opening,mi-sheberach-opening,israeli,Noa,file,audio/f/israeli/line/mi-sheberach-opening.mp3,5.46,0
+Mi sheberach avoteinu (opening words only),mi-sheberach-opening,mi-sheberach-opening,sephardi,Noa,file,audio/f/sephardi/line/mi-sheberach-opening.mp3,8.542,0
+Mi sheberach avoteinu (opening words only),mi-sheberach-opening,mi-sheberach-opening,ashkenazi,Noa,file,audio/f/ashkenazi/line/mi-sheberach-opening.mp3,6.008,0
+Hinei El yeshuati (opening of Havdalah),havdalah-opening,havdalah-opening,israeli,Ari,file,audio/m/israeli/line/havdalah-opening.mp3,50.808,0
+Hinei El yeshuati (opening of Havdalah),havdalah-opening,havdalah-opening,sephardi,Ari,file,audio/m/sephardi/line/havdalah-opening.mp3,68.78,0
+Hinei El yeshuati (opening of Havdalah),havdalah-opening,havdalah-opening,ashkenazi,Ari,file,audio/m/ashkenazi/line/havdalah-opening.mp3,35.553,0
+Hinei El yeshuati (opening of Havdalah),havdalah-opening,havdalah-opening,israeli,Noa,file,audio/f/israeli/line/havdalah-opening.mp3,56.869,0
+Hinei El yeshuati (opening of Havdalah),havdalah-opening,havdalah-opening,sephardi,Noa,file,audio/f/sephardi/line/havdalah-opening.mp3,71.68,0
+Hinei El yeshuati (opening of Havdalah),havdalah-opening,havdalah-opening,ashkenazi,Noa,file,audio/f/ashkenazi/line/havdalah-opening.mp3,40.15,0
+Havdalah: blessing over spices (besamim),havdalah-spices,havdalah-spices,israeli,Ari,file,audio/m/israeli/line/havdalah-spices.mp3,7.288,0
+Havdalah: blessing over spices (besamim),havdalah-spices,havdalah-spices,sephardi,Ari,file,audio/m/sephardi/line/havdalah-spices.mp3,10.109,0
+Havdalah: blessing over spices (besamim),havdalah-spices,havdalah-spices,ashkenazi,Ari,file,audio/m/ashkenazi/line/havdalah-spices.mp3,5.747,0
+Havdalah: blessing over spices (besamim),havdalah-spices,havdalah-spices,israeli,Noa,file,audio/f/israeli/line/havdalah-spices.mp3,7.549,0
+Havdalah: blessing over spices (besamim),havdalah-spices,havdalah-spices,sephardi,Noa,file,audio/f/sephardi/line/havdalah-spices.mp3,11.024,0
+Havdalah: blessing over spices (besamim),havdalah-spices,havdalah-spices,ashkenazi,Noa,file,audio/f/ashkenazi/line/havdalah-spices.mp3,6.452,0
+Havdalah: blessing over the flame,havdalah-flame,havdalah-flame,israeli,Ari,file,audio/m/israeli/line/havdalah-flame.mp3,6.557,0
+Havdalah: blessing over the flame,havdalah-flame,havdalah-flame,sephardi,Ari,file,audio/m/sephardi/line/havdalah-flame.mp3,10.005,0
+Havdalah: blessing over the flame,havdalah-flame,havdalah-flame,ashkenazi,Ari,file,audio/m/ashkenazi/line/havdalah-flame.mp3,5.851,0
+Havdalah: blessing over the flame,havdalah-flame,havdalah-flame,israeli,Noa,file,audio/f/israeli/line/havdalah-flame.mp3,7.497,0
+Havdalah: blessing over the flame,havdalah-flame,havdalah-flame,sephardi,Noa,file,audio/f/sephardi/line/havdalah-flame.mp3,10.867,0
+Havdalah: blessing over the flame,havdalah-flame,havdalah-flame,ashkenazi,Noa,file,audio/f/ashkenazi/line/havdalah-flame.mp3,6.635,0
+Havdalah: Hamavdil bein kodesh lechol,havdalah-hamavdil,havdalah-hamavdil,israeli,Ari,file,audio/m/israeli/line/havdalah-hamavdil.mp3,23.092,0
+Havdalah: Hamavdil bein kodesh lechol,havdalah-hamavdil,havdalah-hamavdil,sephardi,Ari,file,audio/m/sephardi/line/havdalah-hamavdil.mp3,29.675,0
+Havdalah: Hamavdil bein kodesh lechol,havdalah-hamavdil,havdalah-hamavdil,ashkenazi,Ari,file,audio/m/ashkenazi/line/havdalah-hamavdil.mp3,17.319,0
+Havdalah: Hamavdil bein kodesh lechol,havdalah-hamavdil,havdalah-hamavdil,israeli,Noa,file,audio/f/israeli/line/havdalah-hamavdil.mp3,23.667,0
+Havdalah: Hamavdil bein kodesh lechol,havdalah-hamavdil,havdalah-hamavdil,sephardi,Noa,file,audio/f/sephardi/line/havdalah-hamavdil.mp3,31.138,0
+Havdalah: Hamavdil bein kodesh lechol,havdalah-hamavdil,havdalah-hamavdil,ashkenazi,Noa,file,audio/f/ashkenazi/line/havdalah-hamavdil.mp3,19.513,0
+Hanukkah: blessing to light the candles,hanukkah-candle,hanukkah-candle,israeli,Ari,file,audio/m/israeli/line/hanukkah-candle.mp3,9.796,0
+Hanukkah: blessing to light the candles,hanukkah-candle,hanukkah-candle,sephardi,Ari,file,audio/m/sephardi/line/hanukkah-candle.mp3,17.476,0
+Hanukkah: blessing to light the candles,hanukkah-candle,hanukkah-candle,ashkenazi,Ari,file,audio/m/ashkenazi/line/hanukkah-candle.mp3,9.064,0
+Hanukkah: blessing to light the candles,hanukkah-candle,hanukkah-candle,israeli,Noa,file,audio/f/israeli/line/hanukkah-candle.mp3,11.18,0
+Hanukkah: blessing to light the candles,hanukkah-candle,hanukkah-candle,sephardi,Noa,file,audio/f/sephardi/line/hanukkah-candle.mp3,18.913,0
+Hanukkah: blessing to light the candles,hanukkah-candle,hanukkah-candle,ashkenazi,Noa,file,audio/f/ashkenazi/line/hanukkah-candle.mp3,10.266,0
+Hanukkah: sheasah nissim (who performed miracles),hanukkah-nissim,hanukkah-nissim,israeli,Ari,file,audio/m/israeli/line/hanukkah-nissim.mp3,9.561,0
+Hanukkah: sheasah nissim (who performed miracles),hanukkah-nissim,hanukkah-nissim,sephardi,Ari,file,audio/m/sephardi/line/hanukkah-nissim.mp3,16.039,0
+Hanukkah: sheasah nissim (who performed miracles),hanukkah-nissim,hanukkah-nissim,ashkenazi,Ari,file,audio/m/ashkenazi/line/hanukkah-nissim.mp3,8.359,0
+Hanukkah: sheasah nissim (who performed miracles),hanukkah-nissim,hanukkah-nissim,israeli,Noa,file,audio/f/israeli/line/hanukkah-nissim.mp3,10.867,0
+Hanukkah: sheasah nissim (who performed miracles),hanukkah-nissim,hanukkah-nissim,sephardi,Noa,file,audio/f/sephardi/line/hanukkah-nissim.mp3,17.136,0
+Hanukkah: sheasah nissim (who performed miracles),hanukkah-nissim,hanukkah-nissim,ashkenazi,Noa,file,audio/f/ashkenazi/line/hanukkah-nissim.mp3,9.535,0
+Shehecheyanu (first-time and festival blessing),shehecheyanu,shehecheyanu,israeli,Ari,file,audio/m/israeli/line/shehecheyanu.mp3,8.411,0
+Shehecheyanu (first-time and festival blessing),shehecheyanu,shehecheyanu,sephardi,Ari,file,audio/m/sephardi/line/shehecheyanu.mp3,16.588,0
+Shehecheyanu (first-time and festival blessing),shehecheyanu,shehecheyanu,ashkenazi,Ari,file,audio/m/ashkenazi/line/shehecheyanu.mp3,7.758,0
+Shehecheyanu (first-time and festival blessing),shehecheyanu,shehecheyanu,israeli,Noa,file,audio/f/israeli/line/shehecheyanu.mp3,9.613,0
+Shehecheyanu (first-time and festival blessing),shehecheyanu,shehecheyanu,sephardi,Noa,file,audio/f/sephardi/line/shehecheyanu.mp3,17.946,0
+Shehecheyanu (first-time and festival blessing),shehecheyanu,shehecheyanu,ashkenazi,Noa,file,audio/f/ashkenazi/line/shehecheyanu.mp3,8.882,0
+Hanerot halalu (said while lighting Hanukkah candles),hanerot-halalu,hanerot-halalu,israeli,Ari,file,audio/m/israeli/line/hanerot-halalu.mp3,27.072,0
+Hanerot halalu (said while lighting Hanukkah candles),hanerot-halalu,hanerot-halalu,sephardi,Ari,file,audio/m/sephardi/line/hanerot-halalu.mp3,48.353,0
+Hanerot halalu (said while lighting Hanukkah candles),hanerot-halalu,hanerot-halalu,ashkenazi,Ari,file,audio/m/ashkenazi/line/hanerot-halalu.mp3,30.302,0
+Hanerot halalu (said while lighting Hanukkah candles),hanerot-halalu,hanerot-halalu,israeli,Noa,file,audio/f/israeli/line/hanerot-halalu.mp3,27.6,0
+Hanerot halalu (said while lighting Hanukkah candles),hanerot-halalu,hanerot-halalu,sephardi,Noa,file,audio/f/sephardi/line/hanerot-halalu.mp3,50.26,0
+Hanerot halalu (said while lighting Hanukkah candles),hanerot-halalu,hanerot-halalu,ashkenazi,Noa,file,audio/f/ashkenazi/line/hanerot-halalu.mp3,34.168,0
+Maoz Tzur (first verse),maoz-tzur-1,maoz-tzur-1,israeli,Ari,file,audio/m/israeli/line/maoz-tzur-1.mp3,19.592,0
+Maoz Tzur (first verse),maoz-tzur-1,maoz-tzur-1,sephardi,Ari,file,audio/m/sephardi/line/maoz-tzur-1.mp3,26.201,0
+Maoz Tzur (first verse),maoz-tzur-1,maoz-tzur-1,ashkenazi,Ari,file,audio/m/ashkenazi/line/maoz-tzur-1.mp3,16.274,0
+Maoz Tzur (first verse),maoz-tzur-1,maoz-tzur-1,israeli,Noa,file,audio/f/israeli/line/maoz-tzur-1.mp3,21.159,0
+Maoz Tzur (first verse),maoz-tzur-1,maoz-tzur-1,sephardi,Noa,file,audio/f/sephardi/line/maoz-tzur-1.mp3,27.533,0
+Maoz Tzur (first verse),maoz-tzur-1,maoz-tzur-1,ashkenazi,Noa,file,audio/f/ashkenazi/line/maoz-tzur-1.mp3,18.051,0
+Hallel: opening verse (Psalm 113:1),hallel-113-1,hallel-113-1,israeli,Ari,file,audio/m/israeli/line/hallel-113-1.mp3,3.5,0
+Hallel: opening verse (Psalm 113:1),hallel-113-1,hallel-113-1,sephardi,Ari,file,audio/m/sephardi/line/hallel-113-1.mp3,3.5,0
+Hallel: opening verse (Psalm 113:1),hallel-113-1,hallel-113-1,ashkenazi,Ari,file,audio/m/ashkenazi/line/hallel-113-1.mp3,3.683,0
+Hallel: opening verse (Psalm 113:1),hallel-113-1,hallel-113-1,israeli,Noa,file,audio/f/israeli/line/hallel-113-1.mp3,3.579,0
+Hallel: opening verse (Psalm 113:1),hallel-113-1,hallel-113-1,sephardi,Noa,file,audio/f/sephardi/line/hallel-113-1.mp3,3.579,0
+Hallel: opening verse (Psalm 113:1),hallel-113-1,hallel-113-1,ashkenazi,Noa,file,audio/f/ashkenazi/line/hallel-113-1.mp3,3.814,0
+"Hallel: 'Not to us, LORD' (Psalm 115:1)",hallel-115-1,hallel-115-1,israeli,Ari,file,audio/m/israeli/line/hallel-115-1.mp3,5.851,0
+"Hallel: 'Not to us, LORD' (Psalm 115:1)",hallel-115-1,hallel-115-1,sephardi,Ari,file,audio/m/sephardi/line/hallel-115-1.mp3,5.851,0
+"Hallel: 'Not to us, LORD' (Psalm 115:1)",hallel-115-1,hallel-115-1,ashkenazi,Ari,file,audio/m/ashkenazi/line/hallel-115-1.mp3,4.754,0
+"Hallel: 'Not to us, LORD' (Psalm 115:1)",hallel-115-1,hallel-115-1,israeli,Noa,file,audio/f/israeli/line/hallel-115-1.mp3,4.885,0
+"Hallel: 'Not to us, LORD' (Psalm 115:1)",hallel-115-1,hallel-115-1,sephardi,Noa,file,audio/f/sephardi/line/hallel-115-1.mp3,4.885,0
+"Hallel: 'Not to us, LORD' (Psalm 115:1)",hallel-115-1,hallel-115-1,ashkenazi,Noa,file,audio/f/ashkenazi/line/hallel-115-1.mp3,4.859,0
+Hallel: 'I will lift the cup of salvation' (Psalm 116:13),hallel-116-13,hallel-116-13,israeli,Ari,file,audio/m/israeli/line/hallel-116-13.mp3,4.023,0
+Hallel: 'I will lift the cup of salvation' (Psalm 116:13),hallel-116-13,hallel-116-13,sephardi,Ari,file,audio/m/sephardi/line/hallel-116-13.mp3,4.023,0
+Hallel: 'I will lift the cup of salvation' (Psalm 116:13),hallel-116-13,hallel-116-13,ashkenazi,Ari,file,audio/m/ashkenazi/line/hallel-116-13.mp3,2.691,0
+Hallel: 'I will lift the cup of salvation' (Psalm 116:13),hallel-116-13,hallel-116-13,israeli,Noa,file,audio/f/israeli/line/hallel-116-13.mp3,2.743,0
+Hallel: 'I will lift the cup of salvation' (Psalm 116:13),hallel-116-13,hallel-116-13,sephardi,Noa,file,audio/f/sephardi/line/hallel-116-13.mp3,2.743,0
+Hallel: 'I will lift the cup of salvation' (Psalm 116:13),hallel-116-13,hallel-116-13,ashkenazi,Noa,file,audio/f/israeli/line/hallel-116-13.mp3,2.743,0
+Hallel: Psalm 117 (whole psalm),hallel-117,hallel-117-l1,israeli,Ari,none,,,
+Hallel: Psalm 117 (whole psalm),hallel-117,hallel-117-l2,israeli,Ari,none,,,
+Hallel: Psalm 117 (whole psalm),hallel-117,hallel-117-l1,sephardi,Ari,none,,,
+Hallel: Psalm 117 (whole psalm),hallel-117,hallel-117-l2,sephardi,Ari,none,,,
+Hallel: Psalm 117 (whole psalm),hallel-117,hallel-117-l1,ashkenazi,Ari,none,,,
+Hallel: Psalm 117 (whole psalm),hallel-117,hallel-117-l2,ashkenazi,Ari,none,,,
+Hallel: Psalm 117 (whole psalm),hallel-117,hallel-117-l1,israeli,Noa,none,,,
+Hallel: Psalm 117 (whole psalm),hallel-117,hallel-117-l2,israeli,Noa,none,,,
+Hallel: Psalm 117 (whole psalm),hallel-117,hallel-117-l1,sephardi,Noa,none,,,
+Hallel: Psalm 117 (whole psalm),hallel-117,hallel-117-l2,sephardi,Noa,none,,,
+Hallel: Psalm 117 (whole psalm),hallel-117,hallel-117-l1,ashkenazi,Noa,none,,,
+Hallel: Psalm 117 (whole psalm),hallel-117,hallel-117-l2,ashkenazi,Noa,none,,,
+Hallel: 'Hodu' and the responsive opening of Psalm 118,hallel-118-1-4,hallel-118-1-4-l1,israeli,Ari,file,audio/m/israeli/line/hallel-118-1-4-l1.mp3,3.082,0
+Hallel: 'Hodu' and the responsive opening of Psalm 118,hallel-118-1-4,hallel-118-1-4-l2,israeli,Ari,file,audio/m/israeli/line/hallel-118-1-4-l2.mp3,2.429,0
+Hallel: 'Hodu' and the responsive opening of Psalm 118,hallel-118-1-4,hallel-118-1-4-l3,israeli,Ari,file,audio/m/israeli/line/hallel-118-1-4-l3.mp3,2.9,0
+Hallel: 'Hodu' and the responsive opening of Psalm 118,hallel-118-1-4,hallel-118-1-4-l4,israeli,Ari,file,audio/m/israeli/line/hallel-118-1-4-l4.mp3,2.926,0
+Hallel: 'Hodu' and the responsive opening of Psalm 118,hallel-118-1-4,hallel-118-1-4-l1,sephardi,Ari,file,audio/m/sephardi/line/hallel-118-1-4-l1.mp3,3.187,0
+Hallel: 'Hodu' and the responsive opening of Psalm 118,hallel-118-1-4,hallel-118-1-4-l2,sephardi,Ari,file,audio/m/sephardi/line/hallel-118-1-4-l2.mp3,2.429,0
+Hallel: 'Hodu' and the responsive opening of Psalm 118,hallel-118-1-4,hallel-118-1-4-l3,sephardi,Ari,file,audio/m/sephardi/line/hallel-118-1-4-l3.mp3,3.082,0
+Hallel: 'Hodu' and the responsive opening of Psalm 118,hallel-118-1-4,hallel-118-1-4-l4,sephardi,Ari,file,audio/m/sephardi/line/hallel-118-1-4-l4.mp3,2.926,0
+Hallel: 'Hodu' and the responsive opening of Psalm 118,hallel-118-1-4,hallel-118-1-4-l1,ashkenazi,Ari,file,audio/m/ashkenazi/line/hallel-118-1-4-l1.mp3,3.135,0
+Hallel: 'Hodu' and the responsive opening of Psalm 118,hallel-118-1-4,hallel-118-1-4-l2,ashkenazi,Ari,file,audio/m/ashkenazi/line/hallel-118-1-4-l2.mp3,2.456,0
+Hallel: 'Hodu' and the responsive opening of Psalm 118,hallel-118-1-4,hallel-118-1-4-l3,ashkenazi,Ari,file,audio/m/ashkenazi/line/hallel-118-1-4-l3.mp3,2.978,0
+Hallel: 'Hodu' and the responsive opening of Psalm 118,hallel-118-1-4,hallel-118-1-4-l4,ashkenazi,Ari,file,audio/m/ashkenazi/line/hallel-118-1-4-l4.mp3,2.952,0
+Hallel: 'Hodu' and the responsive opening of Psalm 118,hallel-118-1-4,hallel-118-1-4-l1,israeli,Noa,file,audio/f/israeli/line/hallel-118-1-4-l1.mp3,2.847,0
+Hallel: 'Hodu' and the responsive opening of Psalm 118,hallel-118-1-4,hallel-118-1-4-l2,israeli,Noa,file,audio/f/israeli/line/hallel-118-1-4-l2.mp3,2.403,0
+Hallel: 'Hodu' and the responsive opening of Psalm 118,hallel-118-1-4,hallel-118-1-4-l3,israeli,Noa,file,audio/f/israeli/line/hallel-118-1-4-l3.mp3,3.265,0
+Hallel: 'Hodu' and the responsive opening of Psalm 118,hallel-118-1-4,hallel-118-1-4-l4,israeli,Noa,file,audio/f/israeli/line/hallel-118-1-4-l4.mp3,2.847,0
+Hallel: 'Hodu' and the responsive opening of Psalm 118,hallel-118-1-4,hallel-118-1-4-l1,sephardi,Noa,file,audio/f/sephardi/line/hallel-118-1-4-l1.mp3,3.213,0
+Hallel: 'Hodu' and the responsive opening of Psalm 118,hallel-118-1-4,hallel-118-1-4-l2,sephardi,Noa,file,audio/f/sephardi/line/hallel-118-1-4-l2.mp3,2.403,0
+Hallel: 'Hodu' and the responsive opening of Psalm 118,hallel-118-1-4,hallel-118-1-4-l3,sephardi,Noa,file,audio/f/sephardi/line/hallel-118-1-4-l3.mp3,3.265,0
+Hallel: 'Hodu' and the responsive opening of Psalm 118,hallel-118-1-4,hallel-118-1-4-l4,sephardi,Noa,file,audio/f/sephardi/line/hallel-118-1-4-l4.mp3,2.847,0
+Hallel: 'Hodu' and the responsive opening of Psalm 118,hallel-118-1-4,hallel-118-1-4-l1,ashkenazi,Noa,file,audio/f/ashkenazi/line/hallel-118-1-4-l1.mp3,3.135,0
+Hallel: 'Hodu' and the responsive opening of Psalm 118,hallel-118-1-4,hallel-118-1-4-l2,ashkenazi,Noa,file,audio/f/ashkenazi/line/hallel-118-1-4-l2.mp3,2.717,0
+Hallel: 'Hodu' and the responsive opening of Psalm 118,hallel-118-1-4,hallel-118-1-4-l3,ashkenazi,Noa,file,audio/f/ashkenazi/line/hallel-118-1-4-l3.mp3,3.082,0
+Hallel: 'Hodu' and the responsive opening of Psalm 118,hallel-118-1-4,hallel-118-1-4-l4,ashkenazi,Noa,file,audio/f/ashkenazi/line/hallel-118-1-4-l4.mp3,3.03,0
+Hallel: 'From the narrow place I called' (Psalm 118:5),hallel-118-5,hallel-118-5,israeli,Ari,file,audio/m/israeli/line/hallel-118-5.mp3,3.5,0
+Hallel: 'From the narrow place I called' (Psalm 118:5),hallel-118-5,hallel-118-5,sephardi,Ari,file,audio/m/sephardi/line/hallel-118-5.mp3,3.291,0
+Hallel: 'From the narrow place I called' (Psalm 118:5),hallel-118-5,hallel-118-5,ashkenazi,Ari,file,audio/m/ashkenazi/line/hallel-118-5.mp3,3.291,0
+Hallel: 'From the narrow place I called' (Psalm 118:5),hallel-118-5,hallel-118-5,israeli,Noa,file,audio/f/israeli/line/hallel-118-5.mp3,3.422,0
+Hallel: 'From the narrow place I called' (Psalm 118:5),hallel-118-5,hallel-118-5,sephardi,Noa,file,audio/f/sephardi/line/hallel-118-5.mp3,3.474,0
+Hallel: 'From the narrow place I called' (Psalm 118:5),hallel-118-5,hallel-118-5,ashkenazi,Noa,file,audio/f/ashkenazi/line/hallel-118-5.mp3,3.396,0
+Hallel: 'The LORD is with me; I will not fear' (Psalm 118:6),hallel-118-6,hallel-118-6,israeli,Ari,file,audio/m/israeli/line/hallel-118-6.mp3,2.9,0
+Hallel: 'The LORD is with me; I will not fear' (Psalm 118:6),hallel-118-6,hallel-118-6,sephardi,Ari,file,audio/m/sephardi/line/hallel-118-6.mp3,2.9,0
+Hallel: 'The LORD is with me; I will not fear' (Psalm 118:6),hallel-118-6,hallel-118-6,ashkenazi,Ari,file,audio/m/ashkenazi/line/hallel-118-6.mp3,3.109,0
+Hallel: 'The LORD is with me; I will not fear' (Psalm 118:6),hallel-118-6,hallel-118-6,israeli,Noa,file,audio/f/israeli/line/hallel-118-6.mp3,2.612,0
+Hallel: 'The LORD is with me; I will not fear' (Psalm 118:6),hallel-118-6,hallel-118-6,sephardi,Noa,file,audio/f/sephardi/line/hallel-118-6.mp3,3.109,0
+Hallel: 'The LORD is with me; I will not fear' (Psalm 118:6),hallel-118-6,hallel-118-6,ashkenazi,Noa,file,audio/f/ashkenazi/line/hallel-118-6.mp3,2.612,0
+Hallel: 'This is the day the LORD made' (Psalm 118:24),hallel-118-24,hallel-118-24,israeli,Ari,file,audio/m/israeli/line/hallel-118-24.mp3,3.422,0
+Hallel: 'This is the day the LORD made' (Psalm 118:24),hallel-118-24,hallel-118-24,sephardi,Ari,file,audio/m/sephardi/line/hallel-118-24.mp3,3.422,0
+Hallel: 'This is the day the LORD made' (Psalm 118:24),hallel-118-24,hallel-118-24,ashkenazi,Ari,file,audio/m/ashkenazi/line/hallel-118-24.mp3,3.082,0
+Hallel: 'This is the day the LORD made' (Psalm 118:24),hallel-118-24,hallel-118-24,israeli,Noa,file,audio/f/israeli/line/hallel-118-24.mp3,3.082,0
+Hallel: 'This is the day the LORD made' (Psalm 118:24),hallel-118-24,hallel-118-24,sephardi,Noa,file,audio/f/sephardi/line/hallel-118-24.mp3,3.082,0
+Hallel: 'This is the day the LORD made' (Psalm 118:24),hallel-118-24,hallel-118-24,ashkenazi,Noa,file,audio/f/ashkenazi/line/hallel-118-24.mp3,3.213,0
+Hallel: 'Anna Adonai hoshia na' (Psalm 118:25),hallel-118-25,hallel-118-25,israeli,Ari,file,audio/m/israeli/line/hallel-118-25.mp3,3.213,0
+Hallel: 'Anna Adonai hoshia na' (Psalm 118:25),hallel-118-25,hallel-118-25,sephardi,Ari,file,audio/m/sephardi/line/hallel-118-25.mp3,3.213,0
+Hallel: 'Anna Adonai hoshia na' (Psalm 118:25),hallel-118-25,hallel-118-25,ashkenazi,Ari,file,audio/m/ashkenazi/line/hallel-118-25.mp3,3.291,0
+Hallel: 'Anna Adonai hoshia na' (Psalm 118:25),hallel-118-25,hallel-118-25,israeli,Noa,file,audio/f/israeli/line/hallel-118-25.mp3,3.291,0
+Hallel: 'Anna Adonai hoshia na' (Psalm 118:25),hallel-118-25,hallel-118-25,sephardi,Noa,file,audio/f/sephardi/line/hallel-118-25.mp3,3.291,0
+Hallel: 'Anna Adonai hoshia na' (Psalm 118:25),hallel-118-25,hallel-118-25,ashkenazi,Noa,file,audio/f/ashkenazi/line/hallel-118-25.mp3,3.396,0
+Hallel: 'You are my God' (Psalm 118:28),hallel-118-28,hallel-118-28,israeli,Ari,file,audio/m/israeli/line/hallel-118-28.mp3,2.795,0
+Hallel: 'You are my God' (Psalm 118:28),hallel-118-28,hallel-118-28,sephardi,Ari,file,audio/m/sephardi/line/hallel-118-28.mp3,2.795,0
+Hallel: 'You are my God' (Psalm 118:28),hallel-118-28,hallel-118-28,ashkenazi,Ari,file,audio/m/ashkenazi/line/hallel-118-28.mp3,2.691,0
+Hallel: 'You are my God' (Psalm 118:28),hallel-118-28,hallel-118-28,israeli,Noa,file,audio/f/israeli/line/hallel-118-28.mp3,2.9,0
+Hallel: 'You are my God' (Psalm 118:28),hallel-118-28,hallel-118-28,sephardi,Noa,file,audio/f/sephardi/line/hallel-118-28.mp3,2.9,0
+Hallel: 'You are my God' (Psalm 118:28),hallel-118-28,hallel-118-28,ashkenazi,Noa,file,audio/f/israeli/line/hallel-118-28.mp3,2.9,0
+Festival daytime Kiddush: the two Leviticus verses,kiddush-festival-day-verses,kiddush-festival-day-verses-l1,israeli,Ari,file,audio/m/israeli/line/kiddush-festival-day-verses-l1.mp3,4.754,0
+Festival daytime Kiddush: the two Leviticus verses,kiddush-festival-day-verses,kiddush-festival-day-verses-l2,israeli,Ari,file,audio/m/israeli/line/kiddush-festival-day-verses-l2.mp3,3.918,0
+Festival daytime Kiddush: the two Leviticus verses,kiddush-festival-day-verses,kiddush-festival-day-verses-l1,sephardi,Ari,file,audio/m/sephardi/line/kiddush-festival-day-verses-l1.mp3,4.754,0
+Festival daytime Kiddush: the two Leviticus verses,kiddush-festival-day-verses,kiddush-festival-day-verses-l2,sephardi,Ari,file,audio/m/sephardi/line/kiddush-festival-day-verses-l2.mp3,3.918,0
+Festival daytime Kiddush: the two Leviticus verses,kiddush-festival-day-verses,kiddush-festival-day-verses-l1,ashkenazi,Ari,file,audio/m/ashkenazi/line/kiddush-festival-day-verses-l1.mp3,5.068,0
+Festival daytime Kiddush: the two Leviticus verses,kiddush-festival-day-verses,kiddush-festival-day-verses-l2,ashkenazi,Ari,file,audio/m/ashkenazi/line/kiddush-festival-day-verses-l2.mp3,3.579,0
+Festival daytime Kiddush: the two Leviticus verses,kiddush-festival-day-verses,kiddush-festival-day-verses-l1,israeli,Noa,file,audio/f/israeli/line/kiddush-festival-day-verses-l1.mp3,4.571,0
+Festival daytime Kiddush: the two Leviticus verses,kiddush-festival-day-verses,kiddush-festival-day-verses-l2,israeli,Noa,file,audio/f/israeli/line/kiddush-festival-day-verses-l2.mp3,3.448,0
+Festival daytime Kiddush: the two Leviticus verses,kiddush-festival-day-verses,kiddush-festival-day-verses-l1,sephardi,Noa,file,audio/f/sephardi/line/kiddush-festival-day-verses-l1.mp3,4.571,0
+Festival daytime Kiddush: the two Leviticus verses,kiddush-festival-day-verses,kiddush-festival-day-verses-l2,sephardi,Noa,file,audio/f/sephardi/line/kiddush-festival-day-verses-l2.mp3,3.448,0
+Festival daytime Kiddush: the two Leviticus verses,kiddush-festival-day-verses,kiddush-festival-day-verses-l1,ashkenazi,Noa,file,audio/f/ashkenazi/line/kiddush-festival-day-verses-l1.mp3,4.571,0
+Festival daytime Kiddush: the two Leviticus verses,kiddush-festival-day-verses,kiddush-festival-day-verses-l2,ashkenazi,Noa,file,audio/f/ashkenazi/line/kiddush-festival-day-verses-l2.mp3,4.18,0
+Festival evening Kiddush: opening (weekday form),kiddush-festival-eve-open,kiddush-festival-eve-open,israeli,Ari,file,audio/m/israeli/line/kiddush-festival-eve-open.mp3,12.121,0
+Festival evening Kiddush: opening (weekday form),kiddush-festival-eve-open,kiddush-festival-eve-open,sephardi,Ari,file,audio/m/sephardi/line/kiddush-festival-eve-open.mp3,12.121,0
+Festival evening Kiddush: opening (weekday form),kiddush-festival-eve-open,kiddush-festival-eve-open,ashkenazi,Ari,file,audio/m/israeli/line/kiddush-festival-eve-open.mp3,12.121,0
+Festival evening Kiddush: opening (weekday form),kiddush-festival-eve-open,kiddush-festival-eve-open,israeli,Noa,file,audio/f/israeli/line/kiddush-festival-eve-open.mp3,12.225,0
+Festival evening Kiddush: opening (weekday form),kiddush-festival-eve-open,kiddush-festival-eve-open,sephardi,Noa,file,audio/f/sephardi/line/kiddush-festival-eve-open.mp3,12.225,0
+Festival evening Kiddush: opening (weekday form),kiddush-festival-eve-open,kiddush-festival-eve-open,ashkenazi,Noa,file,audio/f/israeli/line/kiddush-festival-eve-open.mp3,12.225,0
+Festival Kiddush insert: Pesach,kiddush-festival-pesach,kiddush-festival-pesach,israeli,Ari,file,audio/m/israeli/line/kiddush-festival-pesach.mp3,2.769,0
+Festival Kiddush insert: Pesach,kiddush-festival-pesach,kiddush-festival-pesach,sephardi,Ari,file,audio/m/sephardi/line/kiddush-festival-pesach.mp3,2.769,0
+Festival Kiddush insert: Pesach,kiddush-festival-pesach,kiddush-festival-pesach,ashkenazi,Ari,file,audio/m/ashkenazi/line/kiddush-festival-pesach.mp3,2.586,0
+Festival Kiddush insert: Pesach,kiddush-festival-pesach,kiddush-festival-pesach,israeli,Noa,file,audio/f/israeli/line/kiddush-festival-pesach.mp3,2.586,0
+Festival Kiddush insert: Pesach,kiddush-festival-pesach,kiddush-festival-pesach,sephardi,Noa,file,audio/f/sephardi/line/kiddush-festival-pesach.mp3,2.586,0
+Festival Kiddush insert: Pesach,kiddush-festival-pesach,kiddush-festival-pesach,ashkenazi,Noa,file,audio/f/ashkenazi/line/kiddush-festival-pesach.mp3,2.717,0
+Festival Kiddush insert: Shavuot,kiddush-festival-shavuot,kiddush-festival-shavuot,israeli,Ari,file,audio/m/israeli/line/kiddush-festival-shavuot.mp3,3.605,0
+Festival Kiddush insert: Shavuot,kiddush-festival-shavuot,kiddush-festival-shavuot,sephardi,Ari,file,audio/m/sephardi/line/kiddush-festival-shavuot.mp3,3.605,0
+Festival Kiddush insert: Shavuot,kiddush-festival-shavuot,kiddush-festival-shavuot,ashkenazi,Ari,file,audio/m/ashkenazi/line/kiddush-festival-shavuot.mp3,2.952,0
+Festival Kiddush insert: Shavuot,kiddush-festival-shavuot,kiddush-festival-shavuot,israeli,Noa,file,audio/f/israeli/line/kiddush-festival-shavuot.mp3,3.135,0
+Festival Kiddush insert: Shavuot,kiddush-festival-shavuot,kiddush-festival-shavuot,sephardi,Noa,file,audio/f/sephardi/line/kiddush-festival-shavuot.mp3,3.135,0
+Festival Kiddush insert: Shavuot,kiddush-festival-shavuot,kiddush-festival-shavuot,ashkenazi,Noa,file,audio/f/ashkenazi/line/kiddush-festival-shavuot.mp3,3.082,0
+Festival Kiddush insert: Sukkot,kiddush-festival-sukkot,kiddush-festival-sukkot,israeli,Ari,file,audio/m/israeli/line/kiddush-festival-sukkot.mp3,2.769,0
+Festival Kiddush insert: Sukkot,kiddush-festival-sukkot,kiddush-festival-sukkot,sephardi,Ari,file,audio/m/sephardi/line/kiddush-festival-sukkot.mp3,2.769,0
+Festival Kiddush insert: Sukkot,kiddush-festival-sukkot,kiddush-festival-sukkot,ashkenazi,Ari,file,audio/m/ashkenazi/line/kiddush-festival-sukkot.mp3,2.664,0
+Festival Kiddush insert: Sukkot,kiddush-festival-sukkot,kiddush-festival-sukkot,israeli,Noa,file,audio/f/israeli/line/kiddush-festival-sukkot.mp3,2.769,0
+Festival Kiddush insert: Sukkot,kiddush-festival-sukkot,kiddush-festival-sukkot,sephardi,Noa,file,audio/f/sephardi/line/kiddush-festival-sukkot.mp3,2.769,0
+Festival Kiddush insert: Sukkot,kiddush-festival-sukkot,kiddush-festival-sukkot,ashkenazi,Noa,file,audio/f/ashkenazi/line/kiddush-festival-sukkot.mp3,2.795,0
+Festival Kiddush insert: Shemini Atzeret,kiddush-festival-shemini,kiddush-festival-shemini,israeli,Ari,file,audio/m/israeli/line/kiddush-festival-shemini.mp3,3.03,0
+Festival Kiddush insert: Shemini Atzeret,kiddush-festival-shemini,kiddush-festival-shemini,sephardi,Ari,file,audio/m/sephardi/line/kiddush-festival-shemini.mp3,3.03,0
+Festival Kiddush insert: Shemini Atzeret,kiddush-festival-shemini,kiddush-festival-shemini,ashkenazi,Ari,file,audio/m/ashkenazi/line/kiddush-festival-shemini.mp3,3.004,0
+Festival Kiddush insert: Shemini Atzeret,kiddush-festival-shemini,kiddush-festival-shemini,israeli,Noa,file,audio/f/israeli/line/kiddush-festival-shemini.mp3,3.265,0
+Festival Kiddush insert: Shemini Atzeret,kiddush-festival-shemini,kiddush-festival-shemini,sephardi,Noa,file,audio/f/sephardi/line/kiddush-festival-shemini.mp3,3.265,0
+Festival Kiddush insert: Shemini Atzeret,kiddush-festival-shemini,kiddush-festival-shemini,ashkenazi,Noa,file,audio/f/ashkenazi/line/kiddush-festival-shemini.mp3,3.161,0
+Festival evening Kiddush: close (weekday form),kiddush-festival-eve-close,kiddush-festival-eve-close,israeli,Ari,file,audio/m/israeli/line/kiddush-festival-eve-close.mp3,11.154,0
+Festival evening Kiddush: close (weekday form),kiddush-festival-eve-close,kiddush-festival-eve-close,sephardi,Ari,file,audio/m/sephardi/line/kiddush-festival-eve-close.mp3,11.154,0
+Festival evening Kiddush: close (weekday form),kiddush-festival-eve-close,kiddush-festival-eve-close,ashkenazi,Ari,file,audio/m/israeli/line/kiddush-festival-eve-close.mp3,11.154,0
+Festival evening Kiddush: close (weekday form),kiddush-festival-eve-close,kiddush-festival-eve-close,israeli,Noa,file,audio/f/israeli/line/kiddush-festival-eve-close.mp3,11.886,0
+Festival evening Kiddush: close (weekday form),kiddush-festival-eve-close,kiddush-festival-eve-close,sephardi,Noa,file,audio/f/sephardi/line/kiddush-festival-eve-close.mp3,11.886,0
+Festival evening Kiddush: close (weekday form),kiddush-festival-eve-close,kiddush-festival-eve-close,ashkenazi,Noa,file,audio/f/israeli/line/kiddush-festival-eve-close.mp3,11.886,0
+Leshev basukkah (blessing to dwell in the sukkah),leshev-basukkah,leshev-basukkah,israeli,Ari,file,audio/m/israeli/line/leshev-basukkah.mp3,6.034,0
+Leshev basukkah (blessing to dwell in the sukkah),leshev-basukkah,leshev-basukkah,sephardi,Ari,file,audio/m/sephardi/line/leshev-basukkah.mp3,6.034,0
+Leshev basukkah (blessing to dwell in the sukkah),leshev-basukkah,leshev-basukkah,ashkenazi,Ari,file,audio/m/israeli/line/leshev-basukkah.mp3,6.034,0
+Leshev basukkah (blessing to dwell in the sukkah),leshev-basukkah,leshev-basukkah,israeli,Noa,file,audio/f/israeli/line/leshev-basukkah.mp3,6.139,0
+Leshev basukkah (blessing to dwell in the sukkah),leshev-basukkah,leshev-basukkah,sephardi,Noa,file,audio/f/sephardi/line/leshev-basukkah.mp3,6.139,0
+Leshev basukkah (blessing to dwell in the sukkah),leshev-basukkah,leshev-basukkah,ashkenazi,Noa,file,audio/f/israeli/line/leshev-basukkah.mp3,6.139,0

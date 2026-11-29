@@ -13,6 +13,7 @@
 import { G4_ROUTES } from './g4-routes.js'; // lane 4 (g4)
 import { PLATFORM_ROUTES } from './platform-routes.js'; // lane platform
 import { TOGETHER_ROUTES } from './together-routes.js'; // together lane (R1 to R10)
+import { COLLECTION_ROUTES } from './collection-routes.js';
 import { GB_ROUTES } from './gb-routes.js';
 import { WRITING_ROUTES } from './writing-routes.js'; // writing lane: journal, typed answers, rewriting
 import { COURSE_ROUTES } from './course-routes.js'; // course lane: course map, checkpoints, mixed review, rules
@@ -273,6 +274,7 @@ export const ROUTES = [
   ...TRIP_ROUTES, // Israel trip lane (12 Nov): Israel Trip
   { name: 'trope-aliyah', pattern: '/trope/aliyah', module: '../trope/practice.view.js', title: 'Trope Practice by Aliyah', owner: 'lane6', group: 'learn', quick: 'nav.route.trope-aliyah', query: { sec: 'aliyah' } },
   ...TOGETHER_ROUTES, // together lane (12 Nov): Profiles, Study Hall, Challenge A Friend, Buddy Pairing, Gift A Lesson, My Ratings
+  ...COLLECTION_ROUTES,
   ...PLATFORM_ROUTES, // lane platform (12 Nov): What's New, My Data, Mastery Map, Cram, My Week, Keyboard Shortcuts
   ...GB_ROUTES, // lane games-books
   ...WRITING_ROUTES, // writing lane (12 Nov): Writing

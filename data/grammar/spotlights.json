@@ -9,7 +9,7 @@
    "summary": "Hebrew has one word for \"the\", a small prefix glued to the front of a noun.",
    "drill": [
     {
-     "prompt": "Which form means \"the earth\"?",
+     "prompt": "Which form means \"the ground\"?",
      "options": [
       "הַגָּדוֹל",
       "הָאֲדָמָה",
@@ -17,7 +17,7 @@
       "הַמֶּלֶךְ"
      ],
      "answer": 1,
-     "explain": "the earth = ha- + no dagesh: the first letter cannot take one; base word אֲדָמָה"
+     "explain": "the ground = ha- + no dagesh: the first letter cannot take one; base word אֲדָמָה"
     },
     {
      "prompt": "Which form means \"the strait\"?",
@@ -70,7 +70,7 @@
      "explain": "le- (to / for) + רֹאשׁ (head)"
     },
     {
-     "prompt": "Which word means \"in loving kindness\"?",
+     "prompt": "Which word means \"in kindness\"?",
      "options": [
       "שֶׁנָּתַן",
       "לְרֹאשׁ",
@@ -78,7 +78,7 @@
       "מִטּוּב"
      ],
      "answer": 2,
-     "explain": "be- (in / with) + חֶסֶד (loving kindness)"
+     "explain": "be- (in / with) + חֶסֶד (kindness)"
     }
    ]
   },
@@ -165,37 +165,37 @@
    "summary": "Many Hebrew words are built on a skeleton of usually three consonants that carries a core meaning.",
    "drill": [
     {
-     "prompt": "Which word is listed under the same family letters א־נ־שׁ as אָנוּשׁ (\"mortal\")?",
+     "prompt": "Which word is listed under the same family letters א־נ־שׁ as אֱנוֹשׁ (\"man\")?",
      "options": [
-      "פָּנָה",
+      "בְּסֵדֶר",
+      "אָהוּב",
       "נָשִׁים",
+      "הִתְיַשֵּׁב"
+     ],
+     "answer": 2,
+     "explain": "אֱנוֹשׁ and נָשִׁים are both listed under the letters א־נ־שׁ in the word list. A Hebrew reader has not yet confirmed them as one root."
+    },
+    {
+     "prompt": "Which word is listed under the same family letters פ־נ־ה as הִתְפַּנָּה (\"to make oneself free\")?",
+     "options": [
+      "יַשְׁבָן",
+      "אָהַב",
+      "כִּוֵּן",
+      "פָּנִים"
+     ],
+     "answer": 3,
+     "explain": "הִתְפַּנָּה and פָּנִים are both listed under the letters פ־נ־ה in the word list. A Hebrew reader has not yet confirmed them as one root."
+    },
+    {
+     "prompt": "Which word is listed under the same family letters מ־צ־א as מָצָא (\"to find\")?",
+     "options": [
+      "בְּסֵדֶר",
+      "הִתְיַשֵּׁב",
       "מָצוּי",
-      "אָהַב"
+      "הֲלִיכָה"
      ],
-     "answer": 1,
-     "explain": "אָנוּשׁ and נָשִׁים are both listed under the letters א־נ־שׁ in the word list. A Hebrew reader has not yet confirmed them as one root."
-    },
-    {
-     "prompt": "Which word is listed under the same family letters פ־נ־ה as פָּנִים (\"face\")?",
-     "options": [
-      "מַסָּה",
-      "פָּנָה",
-      "יָשַׁב",
-      "דֵּעָה"
-     ],
-     "answer": 1,
-     "explain": "פָּנִים and פָּנָה are both listed under the letters פ־נ־ה in the word list. A Hebrew reader has not yet confirmed them as one root."
-    },
-    {
-     "prompt": "Which word is listed under the same family letters מ־צ־א as מָצוּי (\"regular\")?",
-     "options": [
-      "מָצָא",
-      "חָשַׁב",
-      "כִּוּוּן",
-      "יָשַׁב"
-     ],
-     "answer": 0,
-     "explain": "מָצוּי and מָצָא are both listed under the letters מ־צ־א in the word list. A Hebrew reader has not yet confirmed them as one root."
+     "answer": 2,
+     "explain": "מָצָא and מָצוּי are both listed under the letters מ־צ־א in the word list. A Hebrew reader has not yet confirmed them as one root."
     }
    ]
   },
@@ -385,8 +385,8 @@
     },
     {
      "he": "הַתּוֹרָה",
-     "meaning": "the instruction",
-     "note": "the instruction = ha- + doubled first letter (dagesh); base word תּוֹרָה",
+     "meaning": "the torah",
+     "note": "the torah = ha- + doubled first letter (dagesh); base word תּוֹרָה",
      "label": "corpus-attested"
     }
    ]
@@ -469,8 +469,8 @@
     },
     {
      "he": "הָאֲדָמָה",
-     "meaning": "the earth",
-     "note": "the earth = ha- + no dagesh: the first letter cannot take one; base word אֲדָמָה",
+     "meaning": "the ground",
+     "note": "the ground = ha- + no dagesh: the first letter cannot take one; base word אֲדָמָה",
      "label": "corpus-attested"
     }
    ]
@@ -502,8 +502,8 @@
    "examples": [
     {
      "he": "בְּחֶסֶד",
-     "meaning": "in loving kindness",
-     "note": "be- (in / with) + חֶסֶד (loving kindness)",
+     "meaning": "in kindness",
+     "note": "be- (in / with) + חֶסֶד (kindness)",
      "label": "corpus-attested"
     },
     {
@@ -582,8 +582,8 @@
     },
     {
      "he": "הָאֲדָמָה",
-     "meaning": "the earth",
-     "note": "the earth = ha- + no dagesh: the first letter cannot take one; base word אֲדָמָה",
+     "meaning": "the ground",
+     "note": "the ground = ha- + no dagesh: the first letter cannot take one; base word אֲדָמָה",
      "label": "corpus-attested"
     }
    ]
@@ -632,8 +632,8 @@
     },
     {
      "he": "הַתּוֹרָה",
-     "meaning": "the instruction",
-     "note": "the instruction = ha- + doubled first letter (dagesh); base word תּוֹרָה",
+     "meaning": "the torah",
+     "note": "the torah = ha- + doubled first letter (dagesh); base word תּוֹרָה",
      "label": "corpus-attested"
     }
    ]
@@ -717,8 +717,8 @@
     },
     {
      "he": "הָאֲדָמָה",
-     "meaning": "the earth",
-     "note": "the earth = ha- + no dagesh: the first letter cannot take one; base word אֲדָמָה",
+     "meaning": "the ground",
+     "note": "the ground = ha- + no dagesh: the first letter cannot take one; base word אֲדָמָה",
      "label": "corpus-attested"
     }
    ]
@@ -875,8 +875,8 @@
    "examples": [
     {
      "he": "בְּחֶסֶד",
-     "meaning": "in loving kindness",
-     "note": "be- (in / with) + חֶסֶד (loving kindness)",
+     "meaning": "in kindness",
+     "note": "be- (in / with) + חֶסֶד (kindness)",
      "label": "corpus-attested"
     },
     {

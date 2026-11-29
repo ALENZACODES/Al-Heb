@@ -12,7 +12,7 @@
    "id": "h050cbd4d",
    "he": "גָּאַל",
    "translit": "ga'al",
-   "en": "to redeem",
+   "en": "to redeem, to rescue",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -21,7 +21,7 @@
    "id": "h81fd04d9",
    "he": "חַג",
    "translit": "chag",
-   "en": "holiday",
+   "en": "holiday, festival",
    "kind": "word",
    "audioId": "i-30-w2",
    "source": "data/vocab/words.json"
@@ -30,7 +30,7 @@
    "id": "hbde2b0cf",
    "he": "אָסַר",
    "translit": "asar",
-   "en": "to bind, tie, join",
+   "en": "to forbid; to imprison, to tie",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -48,7 +48,7 @@
    "id": "h0b68ab3e",
    "he": "פֶּשַׁע",
    "translit": "pesha",
-   "en": "felony, transgression",
+   "en": "crime",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -57,7 +57,7 @@
    "id": "hb8d9fbf8",
    "he": "הִתְפַּלֵּל",
    "translit": "hitpalel",
-   "en": "to pray, to daven",
+   "en": "to pray",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -66,7 +66,7 @@
    "id": "ha17e21d4",
    "he": "מְדִינָה",
    "translit": "medinah",
-   "en": "state (sovereign polity)",
+   "en": "state, country",
    "kind": "word",
    "audioId": "ha17e21d4",
    "source": "data/vocab/words.json"
@@ -75,7 +75,7 @@
    "id": "hc33a87c8",
    "he": "הִתְחַתֵּן",
    "translit": "hitchaten",
-   "en": "to marry, to get married, to wed",
+   "en": "to get married",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -84,7 +84,7 @@
    "id": "hc96c1062",
    "he": "פָּדָה",
    "translit": "padah",
-   "en": "to redeem, ransom",
+   "en": "to redeem, to ransom",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -93,7 +93,7 @@
    "id": "h4299f50f",
    "he": "יְשׁוּעָה",
    "translit": "yeshu'ah",
-   "en": "salvation, help, rescue",
+   "en": "salvation, rescue",
    "kind": "word",
    "audioId": "i-06-w2",
    "source": "data/vocab/words.json"
@@ -102,7 +102,7 @@
    "id": "h536ff18e",
    "he": "נִחַם",
    "translit": "nicham",
-   "en": "to regret",
+   "en": "to regret; to be comforted",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -111,7 +111,7 @@
    "id": "h3f14c01d",
    "he": "גֵּרֵשׁ",
    "translit": "geresh",
-   "en": "to expel, to drive out, to exile",
+   "en": "to expel, to drive out; to divorce",
    "kind": "word",
    "audioId": "h3f14c01d",
    "source": "data/vocab/words.json"

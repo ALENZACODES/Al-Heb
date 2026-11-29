@@ -12,7 +12,7 @@
    "id": "ha1f4dcc0",
    "he": "חָכַם",
    "translit": "chakham",
-   "en": "to be wise, become wise, learn",
+   "en": "to be wise, to grow wise",
    "kind": "word",
    "audioId": "ha1f4dcc0",
    "source": "data/vocab/words.json"
@@ -30,7 +30,7 @@
    "id": "h80a03385",
    "he": "חָקַר",
    "translit": "chakar",
-   "en": "to investigate, to research, to study",
+   "en": "to investigate, to research",
    "kind": "word",
    "audioId": "h80a03385",
    "source": "data/vocab/words.json"
@@ -48,7 +48,7 @@
    "id": "h721657a4",
    "he": "אֹמֶר",
    "translit": "omer",
-   "en": "utterance, word, speech",
+   "en": "speech, saying",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -57,7 +57,7 @@
    "id": "hf3d6a0bb",
    "he": "תְּשׁוּבָה",
    "translit": "teshuvah",
-   "en": "answer, response",
+   "en": "answer, reply; repentance",
    "kind": "word",
    "audioId": "i-28-w6",
    "source": "data/vocab/words.json"
@@ -66,7 +66,7 @@
    "id": "h33f66dda",
    "he": "בְּדִיקָה",
    "translit": "bedikah",
-   "en": "an examination, check-up, test, trial",
+   "en": "check, test, examination",
    "kind": "word",
    "audioId": "i-20-w8",
    "source": "data/vocab/words.json"
@@ -75,7 +75,7 @@
    "id": "h1610dda2",
    "he": "הוֹרָה",
    "translit": "horah",
-   "en": "to instruct, teach",
+   "en": "to instruct, to teach, to order",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -84,7 +84,7 @@
    "id": "h4eb01fb1",
    "he": "בָּחַן",
    "translit": "bachan",
-   "en": "to test",
+   "en": "to examine, to test",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -93,7 +93,7 @@
    "id": "hfd00ec7c",
    "he": "דֵּרֵג",
    "translit": "dereg",
-   "en": "to grade, to rate (something)",
+   "en": "to rank, to rate",
    "kind": "word",
    "audioId": "hfd00ec7c",
    "source": "data/vocab/words.json"
@@ -111,7 +111,7 @@
    "id": "h01ca134b",
    "he": "הִתְכּוֹנֵן",
    "translit": "hitkonen",
-   "en": "to prepare oneself (e.g. for an exam)",
+   "en": "to prepare, to get ready",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"

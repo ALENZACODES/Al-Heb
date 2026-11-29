@@ -383,7 +383,7 @@
    "id": "il01-w5",
    "source": "data/curriculum/lessons.json#il01.words[4]",
    "he": "כֵּן",
-   "en": "yes",
+   "en": "yes; so, thus",
    "translit": null,
    "review": "needs-native-review: lesson word, not native-checked",
    "listen": {
@@ -1428,7 +1428,7 @@
      "id": "il01-w5",
      "source": "data/curriculum/lessons.json#il01.words[4]",
      "he": "כֵּן",
-     "en": "yes",
+     "en": "yes; so, thus",
      "translit": null,
      "review": "needs-native-review: lesson word, not native-checked",
      "listen": {

@@ -78,18 +78,18 @@ test('held rows stay: fact is עֻבְדָּה, עֲבֻדָּה is not retarget
   assert.equal(byW.get('hd5bcfcb8').frequencyRank, 853);
   assert.equal(byV.get('v4e8c95be').rank, 876);
   assert.equal(byV.get('v4e8c95be').sourceRank, 853);
-  assert.equal(byV.get('v4e8c95be').gloss, 'to wither, wilt, dry out');
-  assert.equal(byV.get('vcdfed580').gloss, 'villain, vile person, miscreant, scoundrel');
-  assert.equal(byV.get('v2894ffc1').gloss, 'harp');
+  assert.equal(byV.get('v4e8c95be').gloss, 'to wither, to fade');
+  assert.equal(byV.get('vcdfed580').gloss, 'scoundrel, villain');
+  assert.equal(byV.get('v2894ffc1').gloss, 'harp, lyre; wineskin');
   for (const id of ['vdf2737fe', 'vba010668', 'v66f62b1a']) {
     assert.equal(byV.get(id).pointed, null, id);
     assert.equal(byV.get(id).needsPointing, true, id);
   }
   assert.equal(byV.get('vba010668').gloss, 'black');
   assert.equal(byV.get('vdf2737fe').gloss, 'Friday');
-  assert.equal(byV.get('v0200bfe7').gloss, 'shovel');
+  assert.equal(byV.get('v0200bfe7').gloss, 'shovel, spade');
   assert.equal(byV.get('vd5de0470').pointed, 'פִּחֵד');
-  assert.equal(byV.get('vd5de0470').gloss, 'to fear, to be afraid or scared');
+  assert.equal(byV.get('vd5de0470').gloss, 'to be afraid, to fear');
 });
 
 test('prior March, garlic, cucumber, sandek, blue, and the 370 earlier corrections remain', () => {

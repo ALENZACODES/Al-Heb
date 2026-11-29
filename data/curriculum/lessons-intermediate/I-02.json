@@ -164,7 +164,7 @@
   },
   {
    "he": "מָגֵן",
-   "en": "shield",
+   "en": "shield, protector",
    "translit": null,
    "pronunciation": {
     "israeli": "magen",
@@ -178,7 +178,7 @@
   },
   {
    "he": "קָדוֹשׁ",
-   "en": "holy",
+   "en": "holy, sacred",
    "translit": null,
    "pronunciation": {
     "israeli": "kadosh",
@@ -412,7 +412,7 @@
    "id": "I-02-e17",
    "type": "recall",
    "he": "מָגֵן",
-   "en": "shield"
+   "en": "shield, protector"
   }
  ],
  "note": "Modim and the middle blessings of the Amidah are corpus gaps (g-modim, g-shabbat-amidah-middle). The Kedushah verses here are the three congregational responses only."

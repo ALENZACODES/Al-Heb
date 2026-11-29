@@ -22,7 +22,7 @@
    "id": "i-17-w1",
    "source": "data/curriculum/lessons.json#I-17.words[0]",
    "he": "דִּירָה",
-   "en": "apartment",
+   "en": "flat, apartment",
    "translit": "dirah",
    "review": "needs-native-review: lesson word, not native-checked",
    "listen": {
@@ -58,7 +58,7 @@
    "id": "i-17-w4",
    "source": "data/curriculum/lessons.json#I-17.words[3]",
    "he": "קוֹמָה",
-   "en": "story, floor",
+   "en": "floor, storey; height",
    "translit": "komah",
    "review": "needs-native-review: lesson word, not native-checked",
    "listen": {
@@ -341,7 +341,7 @@
      "id": "i-17-w1",
      "source": "data/curriculum/lessons.json#I-17.words[0]",
      "he": "דִּירָה",
-     "en": "apartment",
+     "en": "flat, apartment",
      "translit": "dirah",
      "review": "needs-native-review: lesson word, not native-checked",
      "listen": {
@@ -377,7 +377,7 @@
      "id": "i-17-w4",
      "source": "data/curriculum/lessons.json#I-17.words[3]",
      "he": "קוֹמָה",
-     "en": "story, floor",
+     "en": "floor, storey; height",
      "translit": "komah",
      "review": "needs-native-review: lesson word, not native-checked",
      "listen": {

@@ -12,7 +12,7 @@
    "id": "he2254785",
    "he": "הִרְשָׁה",
    "translit": "hirshah",
-   "en": "to allow",
+   "en": "to allow, to permit",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -21,7 +21,7 @@
    "id": "h8dd9c07b",
    "he": "הִתְאִים",
    "translit": "hit'im",
-   "en": "to adapt, to fit, to adjust",
+   "en": "to fit, to suit, to match",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -39,7 +39,7 @@
    "id": "h773c8e0b",
    "he": "מִמֵּשׁ",
    "translit": "mimesh",
-   "en": "to implement, to realize",
+   "en": "to carry out, to make real",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -48,7 +48,7 @@
    "id": "hb929e764",
    "he": "אִשֵּׁר",
    "translit": "isher",
-   "en": "to approve, allow",
+   "en": "to confirm, to approve",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -57,7 +57,7 @@
    "id": "h9f615037",
    "he": "כָּלָה",
    "translit": "kalah",
-   "en": "to be finished, to be over, to be done, to be completed",
+   "en": "to come to an end, to be used up",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -66,7 +66,7 @@
    "id": "hb3ab3d3a",
    "he": "בִּיֵּם",
    "translit": "biyem",
-   "en": "to stage, to produce",
+   "en": "to direct (a play or film)",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -75,7 +75,7 @@
    "id": "hfe2811e5",
    "he": "תִּכְנֵן",
    "translit": "tikhnen",
-   "en": "to plan, to intend",
+   "en": "to plan",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -84,7 +84,7 @@
    "id": "hb70ca08b",
    "he": "אִתֵּר",
    "translit": "iter",
-   "en": "to localize",
+   "en": "to locate, to find",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -111,7 +111,7 @@
    "id": "h0fab4286",
    "he": "בָּרָא",
    "translit": "bara",
-   "en": "to create (when act of a deity)",
+   "en": "to create",
    "kind": "word",
    "audioId": "h0fab4286",
    "source": "data/vocab/words.json"

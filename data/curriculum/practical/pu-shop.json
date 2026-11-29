@@ -173,7 +173,7 @@
    "id": "shop-12",
    "source": "data/corpus/phrasebook.json",
    "he": "מְזֻמָּן",
-   "en": "cash",
+   "en": "invited guest",
    "translit": "mezuman",
    "review": "native-speaker-needed: pointing and register",
    "listen": {
@@ -233,7 +233,7 @@
    "id": "shop-17",
    "source": "data/corpus/phrasebook.json",
    "he": "סָגוּר",
-   "en": "closed",
+   "en": "closed, shut",
    "translit": "sagur",
    "review": "native-speaker-needed: pointing and register",
    "listen": {
@@ -1392,7 +1392,7 @@
      "id": "shop-12",
      "source": "data/corpus/phrasebook.json",
      "he": "מְזֻמָּן",
-     "en": "cash",
+     "en": "invited guest",
      "translit": "mezuman",
      "review": "native-speaker-needed: pointing and register",
      "listen": {
@@ -1510,7 +1510,7 @@
      "id": "shop-17",
      "source": "data/corpus/phrasebook.json",
      "he": "סָגוּר",
-     "en": "closed",
+     "en": "closed, shut",
      "translit": "sagur",
      "review": "native-speaker-needed: pointing and register",
      "listen": {

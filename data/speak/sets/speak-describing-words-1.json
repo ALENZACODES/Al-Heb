@@ -12,7 +12,7 @@
    "id": "h8e3e6f50",
    "he": "לֹא",
    "translit": "lo",
-   "en": "not",
+   "en": "no; not",
    "kind": "word",
    "audioId": "r07-w4",
    "source": "data/vocab/words.json"
@@ -21,7 +21,7 @@
    "id": "hf63de22c",
    "he": "כֵּן",
    "translit": "ken",
-   "en": "yes",
+   "en": "yes; so, thus",
    "kind": "word",
    "audioId": "il01-w5",
    "source": "data/vocab/words.json"
@@ -30,7 +30,7 @@
    "id": "ha18100a8",
    "he": "יֵשׁ",
    "translit": "yesh",
-   "en": "there is or are",
+   "en": "there is, there are",
    "kind": "word",
    "audioId": "il08-w5",
    "source": "data/vocab/words.json"
@@ -39,7 +39,7 @@
    "id": "h64c48ca3",
    "he": "כָּאן",
    "translit": "kan",
-   "en": "here, at this place",
+   "en": "here",
    "kind": "word",
    "audioId": "h64c48ca3",
    "source": "data/vocab/words.json"
@@ -48,7 +48,7 @@
    "id": "h9d36c656",
    "he": "אַל",
    "translit": "al",
-   "en": "not, do not",
+   "en": "do not (before a verb)",
    "kind": "word",
    "audioId": "h9d36c656",
    "source": "data/vocab/words.json"
@@ -57,7 +57,7 @@
    "id": "h352b83f7",
    "he": "כֹּה",
    "translit": "koh",
-   "en": "thus, in this way",
+   "en": "so, thus; here",
    "kind": "word",
    "audioId": "h352b83f7",
    "source": "data/vocab/words.json"
@@ -66,7 +66,7 @@
    "id": "hd0a91fd4",
    "he": "מַמָּשׁ",
    "translit": "mamash",
-   "en": "really, very, truly",
+   "en": "really, truly",
    "kind": "word",
    "audioId": "fillers-07",
    "source": "data/vocab/words.json"
@@ -75,7 +75,7 @@
    "id": "h1be64280",
    "he": "נָא",
    "translit": "na",
-   "en": "please, if you please",
+   "en": "please",
    "kind": "word",
    "audioId": "num-12-13-w2",
    "source": "data/vocab/words.json"
@@ -84,7 +84,7 @@
    "id": "h31e27ee8",
    "he": "רַב",
    "translit": "rav",
-   "en": "many, much",
+   "en": "many, much; great",
    "kind": "word",
    "audioId": "h31e27ee8",
    "source": "data/vocab/words.json"
@@ -111,7 +111,7 @@
    "id": "h40e5a2de",
    "he": "אַיֵּה",
    "translit": "ayeh",
-   "en": "where",
+   "en": "where? (Biblical)",
    "kind": "word",
    "audioId": "h40e5a2de",
    "source": "data/vocab/words.json"

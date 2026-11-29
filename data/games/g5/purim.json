@@ -65,7 +65,7 @@
   },
   {
    "he": "מַלְכָּה",
-   "en": "queen (female monarch)",
+   "en": "queen",
    "tr": "malkah",
    "src": {
     "kind": "vocab",
@@ -85,7 +85,7 @@
   },
   {
    "he": "גּוֹרָל",
-   "en": "a lot",
+   "en": "fate, destiny; lot (drawn)",
    "tr": "goral",
    "src": {
     "kind": "vocab",
@@ -95,7 +95,7 @@
   },
   {
    "he": "פּוּר",
-   "en": "lot, fate",
+   "en": "lot (drawn); Purim",
    "tr": "pur",
    "src": {
     "kind": "vocab",
@@ -105,7 +105,7 @@
   },
   {
    "he": "מַתָּנָה",
-   "en": "gift",
+   "en": "gift, present",
    "tr": "matanah",
    "src": {
     "kind": "vocab",
@@ -115,7 +115,7 @@
   },
   {
    "he": "סְעוּדָה",
-   "en": "banquet, feast",
+   "en": "meal, feast",
    "tr": "se'udah",
    "src": {
     "kind": "vocab",
@@ -125,7 +125,7 @@
   },
   {
    "he": "שִׂמְחָה",
-   "en": "joy, happiness, glee",
+   "en": "joy, happiness; a celebration",
    "tr": "simchah",
    "src": {
     "kind": "vocab",
@@ -137,7 +137,7 @@
  "lookalikes": [
   {
    "he": "הָמוֹן",
-   "en": "a crowd, a mass (of people)",
+   "en": "crowd; lots of",
    "tr": "hamon",
    "src": {
     "kind": "words",
@@ -187,7 +187,7 @@
   },
   {
    "he": "עוּגִיָּה",
-   "en": "cookie",
+   "en": "cookie, biscuit",
    "tr": "ugiyah",
    "src": {
     "kind": "words",
@@ -247,7 +247,7 @@
   },
   {
    "he": "תּוּת",
-   "en": "strawberry",
+   "en": "strawberry; mulberry",
    "tr": "tut",
    "src": {
     "kind": "words",
@@ -277,7 +277,7 @@
   },
   {
    "he": "חַלָּה",
-   "en": "challah",
+   "en": "challah (Shabbat bread)",
    "tr": "chalah",
    "src": {
     "kind": "words",
@@ -287,7 +287,7 @@
   },
   {
    "he": "אֱגוֹז",
-   "en": "walnut",
+   "en": "nut, walnut",
    "tr": "egoz",
    "src": {
     "kind": "words",

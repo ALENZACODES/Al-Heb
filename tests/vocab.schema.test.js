@@ -41,8 +41,8 @@ test('pointing: never invented, flagged when absent, consistent with the lemma',
     } else {
       assert.equal(e.needsPointing, false);
       assert.match(e.pointed, NIQ);
-      assert.equal(e.pointedSource, 'wiktionary');
-      // Wiktionary points without matres lectionis (ktiv haser), so compare consonant skeletons ignoring vav/yod
+      assert.equal(e.pointedSource, 'reference');
+      // The reference points without matres lectionis (ktiv haser), so compare consonant skeletons ignoring vav/yod
       const sk = (x) => x.normalize('NFC').replace(/[\u05D5\u05D9]/g, '').replace(/\s+/g, ' ');
       assert.equal(sk(strip(e.pointed)), sk(e.lemma), `lemma/pointed mismatch at rank ${e.rank}`);
     }

@@ -12,7 +12,7 @@
    "id": "h1414a3a2",
    "he": "עֶבֶד",
    "translit": "eved",
-   "en": "a slave, a serf",
+   "en": "slave, servant",
    "kind": "word",
    "audioId": "h1414a3a2",
    "source": "data/vocab/words.json"
@@ -30,7 +30,7 @@
    "id": "ha39cf3c9",
    "he": "עוֹלָם",
    "translit": "olam",
-   "en": "world",
+   "en": "world; eternity",
    "kind": "word",
    "audioId": "r19-w3",
    "source": "data/vocab/words.json"
@@ -48,7 +48,7 @@
    "id": "h8f6944f1",
    "he": "רֶגַע",
    "translit": "rega",
-   "en": "a moment",
+   "en": "moment",
    "kind": "word",
    "audioId": "i-16-w13",
    "source": "data/vocab/words.json"
@@ -57,7 +57,7 @@
    "id": "h36fae7b2",
    "he": "אֶדֶן",
    "translit": "eden",
-   "en": "base, pedestal, socket",
+   "en": "base, socket (as in the Tabernacle)",
    "kind": "word",
    "audioId": "h36fae7b2",
    "source": "data/vocab/words.json"
@@ -75,7 +75,7 @@
    "id": "h2d1e4a74",
    "he": "סוֹף",
    "translit": "sof",
-   "en": "an end, a finish",
+   "en": "end",
    "kind": "word",
    "audioId": "yigdal-w17",
    "source": "data/vocab/words.json"
@@ -93,7 +93,7 @@
    "id": "h2b39dcf2",
    "he": "בַּד",
    "translit": "bad",
-   "en": "fabric, cloth, linen",
+   "en": "cloth, fabric; pole, branch",
    "kind": "word",
    "audioId": "h2b39dcf2",
    "source": "data/vocab/words.json"
@@ -102,7 +102,7 @@
    "id": "hc7113076",
    "he": "דַּבָּר",
    "translit": "dabar",
-   "en": "leader",
+   "en": "spokesperson, leader",
    "kind": "word",
    "audioId": "hc7113076",
    "source": "data/vocab/words.json"
@@ -111,7 +111,7 @@
    "id": "hb4ccc0e9",
    "he": "עֵדָה",
    "translit": "edah",
-   "en": "a group (as in ethnic group)",
+   "en": "community, congregation",
    "kind": "word",
    "audioId": "hb4ccc0e9",
    "source": "data/vocab/words.json"

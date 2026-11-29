@@ -32,8 +32,7 @@ Read directly on 2026-11-04:
 
 | id | Source | Used for | Licence | Commercial sale | Share-alike effect | Credit required | Status |
 |---|---|---|---|---|---|---|---|
-| `wiktionary` | Wiktionary contributors | lemmas, glosses, pointed headwords, POS, forms in `data/vocab/*` (6,033 of 6,303 word records) | CC BY-SA 4.0 and GFDL (dual) | Yes-with-conditions | Yes. Adapted material must be shared under CC BY-SA 4.0 or a BY-SA-compatible licence: the vocabulary data set as distributed | Yes: attribution, licence link, indicate changes | verified-primary |
-| `kaikki-wiktextract` | kaikki.org Hebrew extract | the dump the vocab build read | same as Wiktionary (CC BY-SA, GFDL) | Yes-with-conditions | Same as Wiktionary | Yes (credit Wiktionary; mention Wiktextract/kaikki) | verified-primary |
+| `aleph-meanings` | Aleph (John Khan) | the English meaning of every word in `data/vocab/*`, rewritten on 29 Nov 2026 | project-owned, all rights reserved | n/a | No | n/a | project-owned |
 | `frequencywords-opensubtitles` | FrequencyWords 2018 he (Hermit Dave), derived from OpenSubtitles2018 | rank order | CC BY-SA 4.0 (content), MIT (code) | Yes-with-conditions as far as the README goes | Yes: rank order is a derivative; same data set as above | Yes | partly-verified (README read; the underlying subtitle corpus rights not checked) |
 | `tatoeba` | Tatoeba sentences | example sentences on 5,272 records | CC BY 2.0 FR | Yes-with-conditions (attribution only is named) | No share-alike of its own; open question whether it can sit inside a CC BY-SA data set (see section 4) | Yes, per sentence: author named with the sentence | partly-verified |
 | `uxlc` | Unicode/XML Leningrad Codex 2.6, Tanach.us | Hebrew of all Tanakh verses; 434 vocab examples; cantillation data | "copied without restriction" | Yes | No | Not required; citation appreciated; do not call it WLC | verified-primary |
@@ -66,11 +65,9 @@ Read directly on 2026-11-04:
 
 ## 3. Per-source notes
 
-### wiktionary
-Wiktionary says its original text is dual-licensed CC BY-SA 4.0 and GFDL. The CC BY-SA 4.0 legal code, as read today, has no non-commercial term. The word "original texts" in the Wiktionary statement leaves room for individual entries to contain third-party material; I did not check entries. Existing app credit text is in `src/vocab/vocab.view.js` and `data/vocab/attribution.json`.
+### aleph-meanings
+On 29 Nov 2026 every English meaning in the dictionary was rewritten for Aleph, in its own words. Wiktionary text is no longer used anywhere in the app. The Hebrew headwords, their vowel points and part-of-speech labels remain; a lawyer should confirm whether those facts need any credit.
 
-### kaikki-wiktextract
-kaikki.org states its data is under the same licences as Wiktionary. That is a statement by the host, consistent with the Wiktionary page.
 
 ### frequencywords-opensubtitles
 The README names CC BY-SA 4.0 for content. What I could not check: the rights of whoever holds the underlying subtitle text in OpenSubtitles2018. A frequency count is derived data and may carry little of that, but that is a legal opinion I cannot give; it is on the lawyer list.

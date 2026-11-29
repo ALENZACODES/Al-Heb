@@ -12,7 +12,7 @@
    "id": "ha9aefc4e",
    "he": "גֶּנֶרָל",
    "translit": "general",
-   "en": "a general",
+   "en": "general (army rank)",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -21,7 +21,7 @@
    "id": "h4f2727e0",
    "he": "הֵסֵב",
    "translit": "hesev",
-   "en": "to cause a change in course or direction",
+   "en": "to cause; to sit (someone) down; to turn",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -30,7 +30,7 @@
    "id": "h52de344e",
    "he": "תְּמוּרָה",
    "translit": "temurah",
-   "en": "compensation, reward",
+   "en": "exchange, something in return",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -39,7 +39,7 @@
    "id": "h437735c2",
    "he": "מְסִבָּה",
    "translit": "mesibah",
-   "en": "a party",
+   "en": "party",
    "kind": "word",
    "audioId": "h437735c2",
    "source": "data/vocab/words.json"
@@ -57,7 +57,7 @@
    "id": "hb3b4c47b",
    "he": "לְאֻמִּי",
    "translit": "le'umi",
-   "en": "National",
+   "en": "national",
    "kind": "word",
    "audioId": "hb3b4c47b",
    "source": "data/vocab/words.json"
@@ -66,7 +66,7 @@
    "id": "hc73a45bc",
    "he": "הִרְוִיחַ",
    "translit": "hirviach",
-   "en": "to earn, to profit",
+   "en": "to earn; to profit",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -75,7 +75,7 @@
    "id": "h1766781e",
    "he": "גִּיֵּס",
    "translit": "giyes",
-   "en": "to recruit, to draft, to conscript",
+   "en": "to recruit, to draft; to raise (funds)",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -84,7 +84,7 @@
    "id": "hc73b1b96",
    "he": "דַּל",
    "translit": "dal",
-   "en": "weak, poor",
+   "en": "poor, meagre",
    "kind": "word",
    "audioId": "hc73b1b96",
    "source": "data/vocab/words.json"
@@ -93,7 +93,7 @@
    "id": "h3c804750",
    "he": "גְּדוּד",
    "translit": "gedud",
-   "en": "a troop, a band, a unit",
+   "en": "battalion",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -102,7 +102,7 @@
    "id": "hfd92c60d",
    "he": "גָּבָה",
    "translit": "gavah",
-   "en": "to collect (a debt)",
+   "en": "to collect (money, a debt)",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"

@@ -36,12 +36,16 @@ export function pickTopics(D, n, rnd = Math.random, close = false) {
   const pair = shuffle(CLOSE.filter((p) => p.every((x) => D.topics[x])), rnd)[0] || [];
   return [...pair, ...shuffle(D.ids.filter((x) => !pair.includes(x)), rnd)].slice(0, n);
 }
-/** A shuffled deck of n words drawn evenly from the topics. */
+/** Letters in a word, points ignored: the measure of how hard a word is to read for a beginner. */
+const letterCount = (w) => (String(w?.he || '').match(/[\u05D0-\u05EA]/g) || []).length;
+/** Shortest first, keeping the shuffled order among words of the same length. */
+const shortFirst = (list) => list.map((w, i) => [w, i]).sort((a, b) => letterCount(a[0]) - letterCount(b[0]) || a[1] - b[1]).map(([w]) => w);
+/** A deck of n words drawn evenly from the topics: each topic gives its shortest words first, and the round runs from short words to longer ones. */
 export function deck(D, ids, n, rnd = Math.random) {
-  const piles = ids.map((id) => shuffle(D.items(id), rnd));
+  const piles = ids.map((id) => shortFirst(shuffle(D.items(id), rnd)));
   const out = [];
   for (let i = 0; out.length < n && i < 99; i++) for (const p of piles) if (p[i] && out.length < n) out.push(p[i]);
-  return shuffle(out, rnd);
+  return shortFirst(shuffle(out, rnd));
 }
 /** Odd one out: size-1 words from one topic and one word from another (a close topic when close is set). */
 export function oddSet(D, size, rnd = Math.random, close = false) {

@@ -93,7 +93,7 @@ export const NAV_EN = {
   ...Object.fromEntries(ROUTES.filter((r) => r.name.startsWith('g3-')).map((r) => ['nav.route.' + r.name, r.title])), // lane g3
   ...Object.fromEntries(G4_ROUTES.map(([id, title]) => ['nav.route.g4-' + id, title])), // lane 4 (g4)
   ...GB_LABELS,
-  'nav.route.wordfinder': 'Hebrew Word Finder: Level 1',
+  'nav.route.wordfinder': 'Hebrew Word Finder: Level 2',
   'nav.route.tugowar': 'Antonym Tug-of-War',
   'nav.route.vowelcatcher': 'Vowel Catcher',
   'nav.route.pinball': 'Hebrew Pinball',

@@ -12,7 +12,7 @@
    "id": "hcdfd36ba",
    "he": "לַהַב",
    "translit": "lahav",
-   "en": "blade",
+   "en": "blade, flame",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -21,7 +21,7 @@
    "id": "h8ddcb25f",
    "he": "אִכָּר",
    "translit": "ikar",
-   "en": "farmer, husbandman",
+   "en": "farmer, peasant",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -30,7 +30,7 @@
    "id": "h8f0deb0a",
    "he": "יוֹן",
    "translit": "yon",
-   "en": "ion",
+   "en": "pigeon; Greece (Biblical)",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -48,7 +48,7 @@
    "id": "hfcd86a18",
    "he": "הַב",
    "translit": "hav",
-   "en": "woof",
+   "en": "woof (a bark)",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -57,7 +57,7 @@
    "id": "h0d0ce04b",
    "he": "אוֹן",
    "translit": "on",
-   "en": "sexual potency",
+   "en": "vigour; power",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -66,7 +66,7 @@
    "id": "haa6c9a82",
    "he": "הוֹנָאָה",
    "translit": "hona'ah",
-   "en": "Fraud, deception",
+   "en": "fraud, deception",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -75,7 +75,7 @@
    "id": "h49b4e517",
    "he": "יָרִיב",
    "translit": "yariv",
-   "en": "opponent, rival, antagonist",
+   "en": "rival, opponent",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -84,7 +84,7 @@
    "id": "h4b859c7f",
    "he": "שְׁלִישִׁיָּה",
    "translit": "shelishiyah",
-   "en": "triplet, trio",
+   "en": "trio; triplets",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -93,7 +93,7 @@
    "id": "hcdd0c393",
    "he": "אַשְׁלָיָה",
    "translit": "ashlayah",
-   "en": "an illusion",
+   "en": "illusion",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -102,7 +102,7 @@
    "id": "hd289e0fe",
    "he": "אִימֵיְל",
    "translit": "imeyl",
-   "en": "e-mail",
+   "en": "email",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -111,7 +111,7 @@
    "id": "h570b2cac",
    "he": "שָׁלִישׁ",
    "translit": "shalish",
-   "en": "a lieutenant",
+   "en": "adjutant; officer (Biblical)",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"

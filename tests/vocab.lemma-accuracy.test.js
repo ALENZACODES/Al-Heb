@@ -48,7 +48,7 @@ test('אַרְסֵנָל (hcaa91987): pointing, gender and plural are kept and c
   assert.equal(w.gender, 'm');
   assert.equal(w.forms.plural, 'אַרְסֵנָלִים');
   assert.equal(w.source.lemmaReview.issue, 'verified');
-  assert.match(w.source.lemmaReview.note, /Wiktionary/);
+  assert.match(w.source.lemmaReview.note, /online dictionary/);
   assert.match(w.source.lemmaReview.note, /Morfix/);
 });
 
@@ -78,6 +78,6 @@ test('פּוֹרְנוֹ (hc030e659): gender is kept and cited as masculine', ()
   const w = byId.get('hc030e659');
   assert.equal(w.gender, 'm');
   assert.equal(w.source.lemmaReview.issue, 'verified');
-  assert.match(w.source.lemmaReview.note, /Wiktionary/);
+  assert.match(w.source.lemmaReview.note, /online dictionary/);
   assert.equal(packWord('general-things-9', 'hc030e659').gender, 'm');
 });

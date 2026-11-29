@@ -142,7 +142,7 @@
    "id": "i-40-w11",
    "source": "data/curriculum/lessons.json#I-40.words[10]",
    "he": "רָחוֹק",
-   "en": "far",
+   "en": "far away",
    "translit": "rachok",
    "review": "needs-native-review: lesson word, not native-checked",
    "listen": {
@@ -535,7 +535,7 @@
      "id": "i-40-w11",
      "source": "data/curriculum/lessons.json#I-40.words[10]",
      "he": "רָחוֹק",
-     "en": "far",
+     "en": "far away",
      "translit": "rachok",
      "review": "needs-native-review: lesson word, not native-checked",
      "listen": {

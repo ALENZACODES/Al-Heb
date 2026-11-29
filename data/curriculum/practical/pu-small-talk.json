@@ -479,7 +479,7 @@
    "id": "i-36-w5",
    "source": "data/curriculum/lessons.json#I-36.words[4]",
    "he": "לָקוֹחַ",
-   "en": "client",
+   "en": "customer, client",
    "translit": "lakoach",
    "review": "needs-native-review: lesson word, not native-checked",
    "listen": {
@@ -2009,7 +2009,7 @@
      "id": "i-36-w5",
      "source": "data/curriculum/lessons.json#I-36.words[4]",
      "he": "לָקוֹחַ",
-     "en": "client",
+     "en": "customer, client",
      "translit": "lakoach",
      "review": "needs-native-review: lesson word, not native-checked",
      "listen": {

@@ -12,7 +12,7 @@
    "id": "hdcd31646",
    "he": "אוּלַי",
    "translit": "ulai",
-   "en": "maybe",
+   "en": "maybe, perhaps",
    "kind": "word",
    "audioId": "il20-w4",
    "source": "data/vocab/words.json"
@@ -21,7 +21,7 @@
    "id": "h04c271fe",
    "he": "גַּם",
    "translit": "gam",
-   "en": "also, too, additionally",
+   "en": "also, too",
    "kind": "word",
    "audioId": "h04c271fe",
    "source": "data/vocab/words.json"
@@ -30,7 +30,7 @@
    "id": "h29e4f547",
    "he": "דַּי",
    "translit": "dai",
-   "en": "enough, sufficient, adequate",
+   "en": "enough",
    "kind": "word",
    "audioId": "politeness-19",
    "source": "data/vocab/words.json"
@@ -39,7 +39,7 @@
    "id": "h81024165",
    "he": "מְאוֹד",
    "translit": "me'od",
-   "en": "very, quite",
+   "en": "very",
    "kind": "word",
    "audioId": "h81024165",
    "source": "data/vocab/words.json"
@@ -48,7 +48,7 @@
    "id": "hf4ddbbd1",
    "he": "נָבוֹן",
    "translit": "navon",
-   "en": "intelligent, smart",
+   "en": "wise, clever",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -57,7 +57,7 @@
    "id": "h4b54285f",
    "he": "אִי",
    "translit": "i",
-   "en": "not",
+   "en": "not, un-",
    "kind": "word",
    "audioId": "hf5a50e5d",
    "source": "data/vocab/words.json"
@@ -66,7 +66,7 @@
    "id": "h5966880b",
    "he": "אָנוֹנִימִי",
    "translit": "anonimi",
-   "en": "Anonymous",
+   "en": "anonymous",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -75,7 +75,7 @@
    "id": "hb0dd4a48",
    "he": "רָאשִׁי",
    "translit": "rashi",
-   "en": "main, principal",
+   "en": "main, chief",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -84,7 +84,7 @@
    "id": "h87b6d6e6",
    "he": "נָבוֹךְ",
    "translit": "navokh",
-   "en": "embarrassed",
+   "en": "confused, embarrassed",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -111,7 +111,7 @@
    "id": "hc4c07eab",
    "he": "מֵת",
    "translit": "met",
-   "en": "Dead, having died",
+   "en": "dead",
    "kind": "word",
    "audioId": "h24f17330",
    "source": "data/vocab/words.json"

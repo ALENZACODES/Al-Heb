@@ -82,7 +82,7 @@
    "id": "i-45-w6",
    "source": "data/curriculum/lessons.json#I-45.words[5]",
    "he": "קוֹמָה",
-   "en": "story, floor",
+   "en": "floor, storey; height",
    "translit": "komah",
    "review": "needs-native-review: lesson word, not native-checked",
    "listen": {
@@ -417,7 +417,7 @@
      "id": "i-45-w6",
      "source": "data/curriculum/lessons.json#I-45.words[5]",
      "he": "קוֹמָה",
-     "en": "story, floor",
+     "en": "floor, storey; height",
      "translit": "komah",
      "review": "needs-native-review: lesson word, not native-checked",
      "listen": {

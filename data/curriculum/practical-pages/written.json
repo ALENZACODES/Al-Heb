@@ -2706,7 +2706,7 @@
      "id": "politeness-08",
      "source": "data/corpus/phrasebook.json",
      "he": "כֵּן",
-     "en": "yes",
+     "en": "yes; so, thus",
      "translit": "ken",
      "review": "native-speaker-needed: pointing and register",
      "listen": {
@@ -2748,7 +2748,7 @@
      "id": "politeness-10",
      "source": "data/corpus/phrasebook.json",
      "he": "אוּלַי",
-     "en": "maybe",
+     "en": "maybe, perhaps",
      "translit": "ulai",
      "review": "native-speaker-needed: pointing and register",
      "listen": {
@@ -2946,7 +2946,7 @@
      "answer": "politeness-08",
      "he": "כֵּן",
      "translit": "ken",
-     "en": "yes",
+     "en": "yes; so, thus",
      "audio": {
       "clipId": "politeness-08",
       "status": "tts",
@@ -2962,7 +2962,7 @@
      "answer": "politeness-10",
      "he": "אוּלַי",
      "translit": "ulai",
-     "en": "maybe",
+     "en": "maybe, perhaps",
      "audio": {
       "clipId": "politeness-10",
       "status": "tts",
@@ -7687,7 +7687,7 @@
      {
       "itemId": "il05-w4",
       "he": "שֶׁקֶל",
-      "en": "shekel"
+      "en": "shekel (Israeli money)"
      }
     ]
    },
@@ -11077,7 +11077,7 @@
      "id": "cafe-11",
      "source": "data/corpus/phrasebook.json",
      "he": "בִּירָה",
-     "en": "beer",
+     "en": "beer; capital city",
      "translit": "bira",
      "review": "native-speaker-needed: pointing and register",
      "listen": {
@@ -13044,7 +13044,7 @@
      {
       "itemId": "i-13-w7",
       "he": "סֻכָּר",
-      "en": "sugar"
+      "en": "sugar (rare form)"
      }
     ]
    },
@@ -13075,7 +13075,7 @@
      "id": "i-13-w7",
      "source": "data/curriculum/lessons.json#I-13.words[6]",
      "he": "סֻכָּר",
-     "en": "sugar",
+     "en": "sugar (rare form)",
      "translit": "sukar",
      "translitSource": "spoken style written for this page; native check",
      "review": "native-speaker-needed: lesson word",
@@ -13226,7 +13226,7 @@
      "answer": "i-13-w7",
      "he": "סֻכָּר",
      "translit": "sukar",
-     "en": "sugar",
+     "en": "sugar (rare form)",
      "audio": {
       "clipId": "i-13-w7",
       "status": "tts",
@@ -15634,7 +15634,7 @@
      "id": "shop-12",
      "source": "data/corpus/phrasebook.json",
      "he": "מְזֻמָּן",
-     "en": "cash",
+     "en": "invited guest",
      "translit": "mezuman",
      "review": "native-speaker-needed: pointing and register",
      "listen": {
@@ -15938,7 +15938,7 @@
      "id": "shop-17",
      "source": "data/corpus/phrasebook.json",
      "he": "סָגוּר",
-     "en": "closed",
+     "en": "closed, shut",
      "translit": "sagur",
      "review": "native-speaker-needed: pointing and register",
      "listen": {
@@ -16725,7 +16725,7 @@
      {
       "itemId": "i-12-w14",
       "he": "מְזֻמָּן",
-      "en": "cash"
+      "en": "invited guest"
      }
     ]
    },
@@ -16801,7 +16801,7 @@
      "id": "i-12-w14",
      "source": "data/curriculum/lessons.json#I-12.words[13]",
      "he": "מְזֻמָּן",
-     "en": "cash",
+     "en": "invited guest",
      "translit": "mezuman",
      "translitSource": "spoken style written for this page; native check",
      "review": "native-speaker-needed: lesson word",
@@ -25341,7 +25341,7 @@
      "id": "i-42-w9",
      "source": "data/curriculum/lessons.json#I-42.words[8]",
      "he": "אִמָּא",
-     "en": "mother",
+     "en": "mum, mom",
      "translit": "ima",
      "translitSource": "spoken style written for this page; native check",
      "review": "native-speaker-needed: lesson word",
@@ -25363,7 +25363,7 @@
      "id": "i-42-w10",
      "source": "data/curriculum/lessons.json#I-42.words[9]",
      "he": "אַבָּא",
-     "en": "father",
+     "en": "dad, father",
      "translit": "aba",
      "translitSource": "spoken style written for this page; native check",
      "review": "native-speaker-needed: lesson word",
@@ -25848,7 +25848,7 @@
      {
       "itemId": "i-42-w12",
       "he": "חָמוּד",
-      "en": "cute, sweet, charming"
+      "en": "cute, sweet"
      }
     ]
    },
@@ -25923,7 +25923,7 @@
      "id": "i-42-w12",
      "source": "data/curriculum/lessons.json#I-42.words[11]",
      "he": "חָמוּד",
-     "en": "cute, sweet, charming",
+     "en": "cute, sweet",
      "translit": "chamud",
      "translitSource": "spoken style written for this page; native check",
      "review": "native-speaker-needed: lesson word",
@@ -26074,7 +26074,7 @@
      "answer": "i-42-w12",
      "he": "חָמוּד",
      "translit": "chamud",
-     "en": "cute, sweet, charming",
+     "en": "cute, sweet",
      "audio": {
       "clipId": "i-42-w12",
       "status": "tts",
@@ -26530,7 +26530,7 @@
      "id": "i-44-w7",
      "source": "data/curriculum/lessons.json#I-44.words[6]",
      "he": "קִיר",
-     "en": "wall",
+     "en": "wall (of a room)",
      "translit": "kir",
      "translitSource": "spoken style written for this page; native check",
      "review": "native-speaker-needed: lesson word",
@@ -27162,7 +27162,7 @@
      {
       "itemId": "i-44-w11",
       "he": "עֶזְרָה",
-      "en": "help"
+      "en": "court (of the Temple)"
      }
     ]
    },
@@ -27171,7 +27171,7 @@
      "id": "i-44-w11",
      "source": "data/curriculum/lessons.json#I-44.words[10]",
      "he": "עֶזְרָה",
-     "en": "help",
+     "en": "court (of the Temple)",
      "translit": "ezra",
      "translitSource": "spoken style written for this page; native check",
      "review": "native-speaker-needed: lesson word",
@@ -27270,7 +27270,7 @@
      "answer": "i-44-w11",
      "he": "עֶזְרָה",
      "translit": "ezra",
-     "en": "help",
+     "en": "court (of the Temple)",
      "audio": {
       "clipId": "i-44-w11",
       "status": "tts",
@@ -28639,7 +28639,7 @@
      "id": "i-24-w13",
      "source": "data/curriculum/lessons.json#I-24.words[12]",
      "he": "סְתָו",
-     "en": "autumn",
+     "en": "autumn, fall",
      "translit": "stav",
      "translitSource": "spoken style written for this page; native check",
      "review": "native-speaker-needed: lesson word",
@@ -31209,7 +31209,7 @@
      {
       "itemId": "i-16-w6",
       "he": "סִיסְמָה",
-      "en": "password"
+      "en": "slogan; password"
      },
      {
       "itemId": "i-16-w5",
@@ -31224,7 +31224,7 @@
      "id": "i-16-w6",
      "source": "data/curriculum/lessons.json#I-16.words[5]",
      "he": "סִיסְמָה",
-     "en": "password",
+     "en": "slogan; password",
      "translit": "sisma",
      "translitSource": "spoken style written for this page; native check",
      "review": "native-speaker-needed: lesson word",
@@ -31262,7 +31262,7 @@
      "answer": "i-16-w6",
      "he": "סִיסְמָה",
      "translit": "sisma",
-     "en": "password",
+     "en": "slogan; password",
      "audio": {
       "clipId": "i-16-w6",
       "status": "tts",
@@ -31373,7 +31373,7 @@
      {
       "itemId": "i-17-w1",
       "he": "דִּירָה",
-      "en": "apartment"
+      "en": "flat, apartment"
      }
     ]
    },
@@ -31383,7 +31383,7 @@
      "id": "i-17-w1",
      "source": "data/curriculum/lessons.json#I-17.words[0]",
      "he": "דִּירָה",
-     "en": "apartment",
+     "en": "flat, apartment",
      "translit": "dirah",
      "translitSource": "spoken style written for this page; native check",
      "review": "native-speaker-needed: lesson word",
@@ -31563,7 +31563,7 @@
      "answer": "i-17-w1",
      "he": "דִּירָה",
      "translit": "dirah",
-     "en": "apartment",
+     "en": "flat, apartment",
      "audio": {
       "clipId": "i-17-w1",
       "status": "tts",
@@ -32133,7 +32133,7 @@
      {
       "itemId": "i-17-w1",
       "he": "דִּירָה",
-      "en": "apartment"
+      "en": "flat, apartment"
      },
      {
       "itemId": "i-17-w7",
@@ -32297,7 +32297,7 @@
      {
       "itemId": "il20-w4",
       "he": "אוּלַי",
-      "en": "maybe"
+      "en": "maybe, perhaps"
      },
      {
       "itemId": "il20-w3",
@@ -32312,7 +32312,7 @@
      "id": "il20-w4",
      "source": "data/curriculum/lessons.json#il20.words[3]",
      "he": "אוּלַי",
-     "en": "maybe",
+     "en": "maybe, perhaps",
      "translit": "ulai",
      "translitSource": "spoken style written for this page; native check",
      "review": "native-speaker-needed: lesson word",
@@ -32422,7 +32422,7 @@
      "answer": "il20-w4",
      "he": "אוּלַי",
      "translit": "ulai",
-     "en": "maybe",
+     "en": "maybe, perhaps",
      "audio": {
       "clipId": "il20-w4",
       "status": "tts",
@@ -34103,7 +34103,7 @@
      "id": "i-39-w6",
      "source": "data/curriculum/lessons.json#I-39.words[5]",
      "he": "מָנוֹעַ",
-     "en": "engine",
+     "en": "engine, motor",
      "translit": "mano'a",
      "translitSource": "spoken style written for this page; native check",
      "review": "native-speaker-needed: lesson word",
@@ -35156,7 +35156,7 @@
      {
       "itemId": "i-40-w11",
       "he": "רָחוֹק",
-      "en": "far"
+      "en": "far away"
      },
      {
       "itemId": "i-40-w6",
@@ -35259,7 +35259,7 @@
      "id": "i-40-w11",
      "source": "data/curriculum/lessons.json#I-40.words[10]",
      "he": "רָחוֹק",
-     "en": "far",
+     "en": "far away",
      "translit": "rachok",
      "translitSource": "spoken style written for this page; native check",
      "review": "native-speaker-needed: lesson word",
@@ -35351,7 +35351,7 @@
      "answer": "i-40-w11",
      "he": "רָחוֹק",
      "translit": "rachok",
-     "en": "far",
+     "en": "far away",
      "audio": {
       "clipId": "i-40-w11",
       "status": "tts",
@@ -37598,7 +37598,7 @@
      "id": "i-36-w5",
      "source": "data/curriculum/lessons.json#I-36.words[4]",
      "he": "לָקוֹחַ",
-     "en": "client",
+     "en": "customer, client",
      "translit": "lakoach",
      "translitSource": "spoken style written for this page; native check",
      "review": "native-speaker-needed: lesson word",
@@ -39404,7 +39404,7 @@
      {
       "itemId": "i-20-w2",
       "he": "רוֹפֵא",
-      "en": "medical doctor, physician"
+      "en": "doctor, physician"
      },
      {
       "itemId": "i-20-w8",
@@ -39441,7 +39441,7 @@
      "id": "i-20-w2",
      "source": "data/curriculum/lessons.json#I-20.words[1]",
      "he": "רוֹפֵא",
-     "en": "medical doctor, physician",
+     "en": "doctor, physician",
      "translit": "rofe",
      "translitSource": "spoken style written for this page; native check",
      "review": "native-speaker-needed: lesson word",
@@ -39635,7 +39635,7 @@
      "answer": "i-20-w2",
      "he": "רוֹפֵא",
      "translit": "rofe",
-     "en": "medical doctor, physician",
+     "en": "doctor, physician",
      "audio": {
       "clipId": "i-20-w2",
       "status": "tts",
@@ -40163,7 +40163,7 @@
      {
       "itemId": "i-14-w12",
       "he": "אַחֲרֵי",
-      "en": "after"
+      "en": "after; behind"
      },
      {
       "itemId": "i-14-w13",
@@ -40178,7 +40178,7 @@
      "id": "i-14-w12",
      "source": "data/curriculum/lessons.json#I-14.words[11]",
      "he": "אַחֲרֵי",
-     "en": "after",
+     "en": "after; behind",
      "translit": "acharei",
      "translitSource": "spoken style written for this page; native check",
      "review": "native-speaker-needed: lesson word",
@@ -40394,7 +40394,7 @@
      "answer": "i-14-w12",
      "he": "אַחֲרֵי",
      "translit": "acharei",
-     "en": "after",
+     "en": "after; behind",
      "audio": {
       "clipId": "i-14-w12",
       "status": "tts",
@@ -41563,7 +41563,7 @@
      "id": "i-14-w12",
      "source": "data/curriculum/lessons.json#I-14.words[11]",
      "he": "אַחֲרֵי",
-     "en": "after",
+     "en": "after; behind",
      "translit": "acharei",
      "translitSource": "spoken style written for this page; native check",
      "review": "native-speaker-needed: lesson word",
@@ -41994,7 +41994,7 @@
      {
       "itemId": "i-20-w2",
       "he": "רוֹפֵא",
-      "en": "medical doctor, physician"
+      "en": "doctor, physician"
      }
     ]
    },
@@ -42026,7 +42026,7 @@
      "id": "i-20-w2",
      "source": "data/curriculum/lessons.json#I-20.words[1]",
      "he": "רוֹפֵא",
-     "en": "medical doctor, physician",
+     "en": "doctor, physician",
      "translit": "rofe",
      "translitSource": "spoken style written for this page; native check",
      "review": "native-speaker-needed: lesson word",
@@ -42131,7 +42131,7 @@
      "answer": "i-20-w2",
      "he": "רוֹפֵא",
      "translit": "rofe",
-     "en": "medical doctor, physician",
+     "en": "doctor, physician",
      "audio": {
       "clipId": "i-20-w2",
       "status": "tts",
@@ -43426,7 +43426,7 @@
      "id": "i-21-w14",
      "source": "data/curriculum/lessons.json#I-21.words[13]",
      "he": "סָגוּר",
-     "en": "closed",
+     "en": "closed, shut",
      "translit": "sagur",
      "translitSource": "spoken style written for this page; native check",
      "review": "native-speaker-needed: lesson word",
@@ -43534,7 +43534,7 @@
      "answer": "i-21-w14",
      "he": "סָגוּר",
      "translit": "sagur",
-     "en": "closed",
+     "en": "closed, shut",
      "audio": {
       "clipId": "i-21-w14",
       "status": "tts",
@@ -45581,7 +45581,7 @@
      "id": "i-46-w9",
      "source": "data/curriculum/lessons.json#I-46.words[8]",
      "he": "רוֹפֵא",
-     "en": "medical doctor, physician",
+     "en": "doctor, physician",
      "translit": "rofe",
      "translitSource": "spoken style written for this page; native check",
      "review": "native-speaker-needed: lesson word",
@@ -46589,7 +46589,7 @@
      "id": "il18-w6",
      "source": "data/curriculum/lessons.json#il18.words[5]",
      "he": "עֶזְרָה",
-     "en": "help",
+     "en": "court (of the Temple)",
      "translit": "ezrah",
      "translitSource": "spoken style written for this page; native check",
      "review": "native-speaker-needed: lesson word",
@@ -46627,7 +46627,7 @@
      "answer": "il18-w6",
      "he": "עֶזְרָה",
      "translit": "ezrah",
-     "en": "help",
+     "en": "court (of the Temple)",
      "audio": {
       "clipId": "il18-w6",
       "status": "tts",
@@ -47802,7 +47802,7 @@
      "id": "i-49-w4",
      "source": "data/curriculum/lessons.json#I-49.words[3]",
      "he": "סִיסְמָה",
-     "en": "password",
+     "en": "slogan; password",
      "translit": "sisma",
      "translitSource": "spoken style written for this page; native check",
      "review": "native-speaker-needed: lesson word",
@@ -47954,7 +47954,7 @@
      "answer": "i-49-w4",
      "he": "סִיסְמָה",
      "translit": "sisma",
-     "en": "password",
+     "en": "slogan; password",
      "audio": {
       "clipId": "i-49-w4",
       "status": "tts",
@@ -49665,7 +49665,7 @@
      {
       "itemId": "i-47-w5",
       "he": "שָׁלוֹם",
-      "en": "peace"
+      "en": "peace; hello, goodbye"
      }
     ]
    },
@@ -49763,7 +49763,7 @@
      "id": "i-47-w5",
      "source": "data/curriculum/lessons.json#I-47.words[4]",
      "he": "שָׁלוֹם",
-     "en": "peace",
+     "en": "peace; hello, goodbye",
      "translit": "shalom",
      "translitSource": "spoken style written for this page; native check",
      "review": "native-speaker-needed: lesson word",
@@ -49906,7 +49906,7 @@
      "answer": "i-47-w5",
      "he": "שָׁלוֹם",
      "translit": "shalom",
-     "en": "peace",
+     "en": "peace; hello, goodbye",
      "audio": {
       "clipId": "i-47-w5",
       "status": "tts",
@@ -52600,7 +52600,7 @@
      "id": "i-50-w12",
      "source": "data/curriculum/lessons.json#I-50.words[11]",
      "he": "סְלִיחָה",
-     "en": "forgiveness, pardon",
+     "en": "forgiveness; excuse me, sorry",
      "translit": "selichah",
      "translitSource": "spoken style written for this page; native check",
      "review": "native-speaker-needed: lesson word",

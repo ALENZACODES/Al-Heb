@@ -12,7 +12,7 @@
    "id": "h0b6d88f4",
    "he": "זָרַע",
    "translit": "zara",
-   "en": "to seed, to sow",
+   "en": "to sow, to plant seeds",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -30,7 +30,7 @@
    "id": "h3e5d0f9c",
    "he": "תְּקוּפָה",
    "translit": "tekufah",
-   "en": "an era, age, epoch, period",
+   "en": "period, era, season",
    "kind": "word",
    "audioId": "h3e5d0f9c",
    "source": "data/vocab/words.json"
@@ -39,7 +39,7 @@
    "id": "ha9b360ab",
    "he": "קֹר",
    "translit": "kor",
-   "en": "cold, coldness",
+   "en": "cold, chill",
    "kind": "word",
    "audioId": "tug-heat_cold_noun-2",
    "source": "data/vocab/words.json"
@@ -48,7 +48,7 @@
    "id": "h2a49fab3",
    "he": "נָטַע",
    "translit": "nata",
-   "en": "to plant, implant (also figurative)",
+   "en": "to plant (a tree)",
    "kind": "word",
    "audioId": "torah-bless-2-w14",
    "source": "data/vocab/words.json"
@@ -57,7 +57,7 @@
    "id": "h817ec28c",
    "he": "צִפּוֹר",
    "translit": "tzipor",
-   "en": "a bird of any kind",
+   "en": "bird",
    "kind": "word",
    "audioId": "anchor-tsadi",
    "source": "data/vocab/words.json"
@@ -66,7 +66,7 @@
    "id": "h8246132a",
    "he": "הִדְלִיק",
    "translit": "hidlik",
-   "en": "to light, light up, ignite (a fire, lamp, or the like)",
+   "en": "to light, to switch on",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -75,7 +75,7 @@
    "id": "h8532e471",
    "he": "קֶשֶׁת",
    "translit": "keshet",
-   "en": "rainbow",
+   "en": "bow (weapon); rainbow; arch",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -84,7 +84,7 @@
    "id": "h94e18733",
    "he": "נָקַר",
    "translit": "nakar",
-   "en": "to bore, pierce through",
+   "en": "to peck; to gouge",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -93,7 +93,7 @@
    "id": "h0db32713",
    "he": "קֵן",
    "translit": "ken",
-   "en": "nest (bird-built structure)",
+   "en": "nest",
    "kind": "word",
    "audioId": "soundgap-kaf-qof-0-b",
    "source": "data/vocab/words.json"
@@ -111,7 +111,7 @@
    "id": "hb5d32923",
    "he": "קַרְקַע",
    "translit": "karka",
-   "en": "earth, soil",
+   "en": "ground, soil; land",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"

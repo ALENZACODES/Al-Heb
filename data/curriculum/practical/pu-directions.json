@@ -281,7 +281,7 @@
    "id": "il11-w5",
    "source": "data/curriculum/lessons.json#il11.words[4]",
    "he": "רָחוֹק",
-   "en": "far",
+   "en": "far away",
    "translit": null,
    "review": "needs-native-review: lesson word, not native-checked",
    "listen": {
@@ -1257,7 +1257,7 @@
      "id": "il11-w5",
      "source": "data/curriculum/lessons.json#il11.words[4]",
      "he": "רָחוֹק",
-     "en": "far",
+     "en": "far away",
      "translit": null,
      "review": "needs-native-review: lesson word, not native-checked",
      "listen": {

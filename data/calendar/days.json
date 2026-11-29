@@ -138,7 +138,7 @@
     "Greeting: G'mar chatimah tovah, may you be sealed for good."
    ],
    "words": [
-    { "he": "צוֹם", "tr": "tzom", "en": "fast" },
+    { "he": "צוֹם", "tr": "tzom", "en": "fast (from food)" },
     { "he": "סְלִיחָה", "tr": "slichah", "en": "forgiveness; sorry" },
     { "he": "כָּל נִדְרֵי", "tr": "Kol Nidrei", "en": "'all vows', the evening prayer that opens the day" },
     { "he": "נְעִילָה", "tr": "Ne'ilah", "en": "closing; the final service" },
@@ -270,7 +270,7 @@
     "Planting trees, or giving towards planting."
    ],
    "words": [
-    { "he": "עֵץ", "tr": "etz", "en": "tree" },
+    { "he": "עֵץ", "tr": "etz", "en": "tree; wood" },
     { "he": "פְּרִי", "tr": "pri", "en": "fruit" },
     { "he": "נְטִיעָה", "tr": "neti'ah", "en": "planting" },
     { "he": "שִׁבְעַת הַמִּינִים", "tr": "shiv'at haminim", "en": "the seven species" },
@@ -452,11 +452,11 @@
     "The three weeks before are a period of lessening joy; the Shabbat after is Shabbat Nachamu, of comfort."
    ],
    "words": [
-    { "he": "צוֹם", "tr": "tzom", "en": "fast" },
+    { "he": "צוֹם", "tr": "tzom", "en": "fast (from food)" },
     { "he": "אֵיכָה", "tr": "Eichah", "en": "'How...', the Book of Lamentations" },
     { "he": "קִינָה", "tr": "kinah", "en": "lament, dirge" },
     { "he": "בֵּית הַמִּקְדָּשׁ", "tr": "Beit HaMikdash", "en": "the Temple in Jerusalem" },
-    { "he": "חֻרְבָּן", "tr": "churban", "en": "destruction" }
+    { "he": "חֻרְבָּן", "tr": "churban", "en": "ruin, destruction" }
    ],
    "readings": ["Eichah (Lamentations) and kinot in the evening", "Torah: Deuteronomy 4:25-40; Haftarah Jeremiah 8:13-9:23", "Afternoon: Exodus 32:11-14 and 34:1-10; Haftarah Isaiah 55:6-56:8"],
    "texts": [],

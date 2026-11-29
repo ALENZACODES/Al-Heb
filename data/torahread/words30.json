@@ -8,7 +8,7 @@
  },
  "source": "Unicode/XML Leningrad Codex (UXLC) UXLC 2.6 (file dated 19 Oct 2026) (all five books carry the same version string)",
  "license": "Public Domain / copy without restriction (tanach.us/License.html)",
- "glossNote": "English glosses are original, short and literal (data/torahread/gloss-input.json); not taken from data/vocab, whose Wiktionary-derived glosses are CC BY-SA. vocabId is only a cross-reference to a data/vocab entry whose pointed headword equals the pointed form here.",
+ "glossNote": "English glosses are original, short and literal (data/torahread/gloss-input.json); written separately from data/vocab. vocabId is only a cross-reference to a data/vocab entry whose pointed headword equals the pointed form here.",
  "proofread": false,
  "words": [
   {
@@ -88,7 +88,7 @@
     {
      "he": "עֹל",
      "count": 2,
-     "gloss": "a yoke"
+     "gloss": "yoke"
     }
    ],
    "vocabId": "h7d05bcca"
@@ -276,7 +276,7 @@
     {
      "he": "בֵּן",
      "count": 34,
-     "gloss": "son"
+     "gloss": "son; boy"
     },
     {
      "he": "בִּן",
@@ -371,7 +371,7 @@
     {
      "he": "עֵד",
      "count": 12,
-     "gloss": "a witness"
+     "gloss": "witness"
     }
    ],
    "vocabId": "h46f7979e"

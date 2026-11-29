@@ -31,7 +31,7 @@
   },
   {
    "he": "שָׁלוֹם",
-   "gloss": "peace"
+   "gloss": "peace; hello, goodbye"
   },
   {
    "he": "אָמֵן",
@@ -51,15 +51,15 @@
   },
   {
    "he": "הִוָּה",
-   "gloss": "to constitute"
+   "gloss": "to be, to make up (something)"
   },
   {
    "he": "לֹא",
-   "gloss": "not"
+   "gloss": "no; not"
   },
   {
    "he": "אֵת",
-   "gloss": "(marks a definite direct object; not translated)"
+   "gloss": "(marks the direct object; no English word); with"
   },
   {
    "he": "כָּל",
@@ -67,7 +67,7 @@
   },
   {
    "he": "עָבַד",
-   "gloss": "to work, labor"
+   "gloss": "to work"
   },
   {
    "he": "חַיִּים",
@@ -75,7 +75,7 @@
   },
   {
    "he": "בֵּן",
-   "gloss": "son"
+   "gloss": "son; boy"
   },
   {
    "he": "יָם",
@@ -83,19 +83,19 @@
   },
   {
    "he": "הָלַךְ",
-   "gloss": "to walk, go, especially on foot"
+   "gloss": "to walk, to go"
   },
   {
    "he": "עֶצֶם",
-   "gloss": "bone"
+   "gloss": "bone; object, essence"
   },
   {
    "he": "הָיָה",
-   "gloss": "to be"
+   "gloss": "to be; was"
   },
   {
    "he": "יָד",
-   "gloss": "arm"
+   "gloss": "hand; arm"
   },
   {
    "he": "עַכְשָׁו",
@@ -103,23 +103,23 @@
   },
   {
    "he": "יָדַע",
-   "gloss": "to know (a fact)"
+   "gloss": "to know"
   },
   {
    "he": "אָמַר",
-   "gloss": "to say, tell"
+   "gloss": "to say"
   },
   {
    "he": "כֵּן",
-   "gloss": "yes"
+   "gloss": "yes; so, thus"
   },
   {
    "he": "אֶרֶץ",
-   "gloss": "country, land"
+   "gloss": "land, country; earth"
   },
   {
    "he": "עוֹלָם",
-   "gloss": "world"
+   "gloss": "world; eternity"
   },
   {
    "he": "אָכַל",
@@ -127,11 +127,11 @@
   },
   {
    "he": "עָשָׂה",
-   "gloss": "to do (to perform an action, to accomplish a thing)"
+   "gloss": "to do, to make"
   },
   {
    "he": "לְ־",
-   "gloss": "to"
+   "gloss": "to, for"
   },
   {
    "he": "שִׁלֵּם",
@@ -139,15 +139,15 @@
   },
   {
    "he": "יֶלֶד",
-   "gloss": "child, a kid, a boy"
+   "gloss": "child, boy"
   },
   {
    "he": "יָכֹל",
-   "gloss": "can, to be able to"
+   "gloss": "to be able to, can"
   },
   {
    "he": "יֵשׁ",
-   "gloss": "there is or are"
+   "gloss": "there is, there are"
   },
   {
    "he": "יוֹם",
@@ -155,11 +155,11 @@
   },
   {
    "he": "חָבֵר",
-   "gloss": "a (male) friend"
+   "gloss": "friend; member"
   },
   {
    "he": "רֶגַע",
-   "gloss": "a moment"
+   "gloss": "moment"
   },
   {
    "he": "חָשַׁב",
@@ -167,7 +167,7 @@
   },
   {
    "he": "אִי",
-   "gloss": "an island"
+   "gloss": "island"
   },
   {
    "he": "בָּא",
@@ -175,19 +175,19 @@
   },
   {
    "he": "דָּבָר",
-   "gloss": "thing"
+   "gloss": "thing; word, matter"
   },
   {
    "he": "זָהָב",
-   "gloss": "gold (metal)"
+   "gloss": "gold"
   },
   {
    "he": "רָאָה",
-   "gloss": "to see, to have vision"
+   "gloss": "to see"
   },
   {
    "he": "זֶה",
-   "gloss": "this, this one"
+   "gloss": "this, this one (masculine)"
   },
   {
    "he": "שָׁנָה",
@@ -199,7 +199,7 @@
   },
   {
    "he": "אֶדֶן",
-   "gloss": "base, pedestal, socket"
+   "gloss": "base, socket (as in the Tabernacle)"
   },
   {
    "he": "רָצָה",

@@ -10,7 +10,7 @@ import { BOOKS, BOOK_PICTURED_PAGES, FIRST_WORDS, GAMES_ALL, fmt, dictionaryTitl
 
 export const TILES = [
   ['firstday', '#/firstday', 'Your First 10 Minutes', 'עֲשָׂרָה', 'Build your first word, letter by letter'],
-  ['wordfinder', '#/wordfinder', 'Hebrew Word Finder · Level 1', 'מִלָּה', 'Hear, see and find your first real words. No Hebrew experience needed'],
+  ['wordfinder', '#/wordfinder', 'Hebrew Word Finder · Level 2', 'מִלָּה', 'Hear, see and find your first real words. No Hebrew experience needed'],
   ['letters', '#/letters', 'Letters', 'אָלֶף־בֵּית', 'All 27 letters — sounded, traced, remembered'],
   ['books', '#/books', 'Little Books', 'סְפָרִים', `${BOOKS} little books, ${fmt(BOOK_PICTURED_PAGES)} pictured pages`],
   ['games', '#/games', 'All the Games', 'מִשְׂחָקִים', 'Every game in one place — letters, words, roots and rhymes'],
@@ -35,11 +35,11 @@ export const TILES = [
 // distinct, carefully chosen crops; no new requests, icon sprites or labels
 // baked into images. The links and all words remain accessible DOM content.
 const PORTALS = [
-  ['wordfinder', '#/wordfinder', 'Start with words', `Hear, find, understand — ${FIRST_WORDS} gentle first words`, 'clay'],
+  ['letters', '#/letters', 'Start with the letters', 'Meet the 27 letters one at a time: shape, name and sound', 'scroll'],
+  ['wordfinder', '#/wordfinder', 'Then your first words', `Two and three letters first — ${FIRST_WORDS} gentle words in all`, 'clay'],
   ['books', '#/books', 'Open a little book', 'Read an illustrated story at your own pace', 'wood'],
   ['games', '#/games', 'Enter the games', 'Explore games across Levels 1–9', 'harvest'],
   ['read', '#/read', 'Read the prayers', 'Hebrew first, English beneath; go line by line', 'sky'],
-  ['calendar', '#/calendar', 'See the Hebrew calendar', 'Shabbat times, festivals and the weekly portion', 'scroll'],
 ];
 
 // The two things only Aleph does were reachable only through the Preview list in the More menu (27 Nov 2026 review). They
@@ -95,7 +95,7 @@ export function showcaseNode(ctx) {
       h('a', { class: 'btn show-btn', href: '#/firstday' }, 'Start your first 10 minutes'),
       ' ',
       h('a', { class: 'btn secondary show-btn2', href: '#/books' }, 'Read a story book'),
-      has('shabbat') ? h('a', { class: 'btn secondary show-btn3', href: '#/shabbat' }, 'Shabbat: find the Sh\'ma and follow the service') : null)), // lane 5: Shabbat Companion
+      has('shabbat') ? h('a', { class: 'btn secondary show-btn3', href: '#/shabbat' }, 'Shabbat: find the Shema and follow the service') : null)), // lane 5: Shabbat Companion
     mascotBox);
   return h('section', { class: 'showcase', 'aria-label': 'Explore Aleph' },
     h('div', { class: 'show-hero' },

@@ -858,7 +858,7 @@
 {
 "id": "ve6e3dde5",
 "he": "יוּנִי",
-"en": "June"
+"en": "Greek"
 },
 {
 "id": "v47de871d",
@@ -1185,7 +1185,7 @@
 {
 "id": "ve6e3dde5",
 "he": "יוּנִי",
-"en": "June"
+"en": "Greek"
 },
 {
 "id": "v47de871d",
@@ -1252,7 +1252,7 @@
 {
 "id": "vcee15f1b",
 "he": "זָקֵן",
-"en": "old person",
+"en": "old man, elder",
 "tr": "zaken",
 "w": "h5fa9ade9",
 "g": "m"
@@ -1649,7 +1649,7 @@
 {
 "id": "v0e2927e4",
 "he": "חָתָן",
-"en": "bridegroom"
+"en": "groom"
 }
 ],
 [
@@ -1735,12 +1735,12 @@
 {
 "id": "vbeb6b7ea",
 "he": "אַבָּא",
-"en": "father"
+"en": "dad"
 },
 {
 "id": "v3f086e90",
 "he": "צָבָא",
-"en": "military"
+"en": "army"
 },
 {
 "id": "v1a36c399",
@@ -1762,12 +1762,12 @@
 {
 "id": "vbeb6b7ea",
 "he": "אַבָּא",
-"en": "father"
+"en": "dad"
 },
 {
 "id": "v97ce71c7",
 "he": "אִמָּא",
-"en": "mother"
+"en": "mum, mom"
 },
 {
 "id": "vb6f8a704",
@@ -1843,7 +1843,7 @@
 {
 "id": "vad4c6df5",
 "he": "סַבָּא",
-"en": "grandfather"
+"en": "grandpa"
 },
 {
 "id": "v37698187",
@@ -1954,7 +1954,7 @@
 {
 "id": "vfbd7215e",
 "he": "חֶסֶד",
-"en": "loving kindness"
+"en": "kindness, loving-kindness"
 }
 ],
 [
@@ -2096,7 +2096,7 @@
 {
 "id": "v1caf23b5",
 "he": "אֹמֶר",
-"en": "utterance"
+"en": "speech, saying"
 },
 {
 "id": "va8cfe372",
@@ -2150,7 +2150,7 @@
 {
 "id": "vd82fc871",
 "he": "קֹדֶשׁ",
-"en": "sanctity"
+"en": "holiness"
 },
 {
 "id": "v6c1717d8",
@@ -2561,7 +2561,7 @@
 {
 "id": "vd82fc871",
 "he": "קֹדֶשׁ",
-"en": "sanctity"
+"en": "holiness"
 },
 {
 "id": "vacf23607",
@@ -2581,7 +2581,7 @@
 {
 "id": "vc94384be",
 "he": "שֶׁקֶל",
-"en": "shekel"
+"en": "shekel (Israeli money)"
 },
 {
 "id": "vccef5708",
@@ -2769,7 +2769,7 @@
 {
 "id": "v1b646894",
 "he": "קׇרְבָּן",
-"en": "ritual sacrifice"
+"en": "sacrifice, offering"
 },
 {
 "id": "vf2aa182e",
@@ -2803,7 +2803,7 @@
 {
 "id": "v97ce71c7",
 "he": "אִמָּא",
-"en": "mother"
+"en": "mum, mom"
 },
 {
 "id": "v7412cb0f",
@@ -2818,7 +2818,7 @@
 {
 "id": "v1caf23b5",
 "he": "אֹמֶר",
-"en": "utterance"
+"en": "speech, saying"
 },
 {
 "id": "vd6ce87d6",
@@ -2853,7 +2853,7 @@
 {
 "id": "v2057584e",
 "he": "מְיֻחָד",
-"en": "unique"
+"en": "special"
 }
 ]
 },
@@ -2917,7 +2917,7 @@
 {
 "id": "v1e169a6e",
 "he": "מַסּוֹק",
-"en": "helicopter"
+"en": "olive harvest"
 },
 {
 "id": "v4390f6e7",
@@ -2976,7 +2976,7 @@
 {
 "id": "v50f40ec4",
 "he": "סָדִין",
-"en": "bedsheet"
+"en": "sheet (for a bed)"
 },
 {
 "id": "vc5f21fb9",
@@ -2991,7 +2991,7 @@
 {
 "id": "ve6e3dde5",
 "he": "יוּנִי",
-"en": "June"
+"en": "Greek"
 },
 {
 "id": "vad40c578",
@@ -3060,7 +3060,7 @@
 {
 "id": "ve6e3dde5",
 "he": "יוּנִי",
-"en": "June"
+"en": "Greek"
 },
 {
 "id": "v7062bf6d",
@@ -3164,7 +3164,7 @@
 {
 "id": "vd18b0187",
 "he": "מְצֻיָּן",
-"en": "exceptional"
+"en": "excellent"
 }
 ]
 },
@@ -3440,7 +3440,7 @@
 {
 "id": "v6368da73",
 "he": "תָּמִים",
-"en": "honest"
+"en": "innocent, naive"
 }
 ]
 },
@@ -3642,7 +3642,7 @@
 {
 "id": "v1caf23b5",
 "he": "אֹמֶר",
-"en": "utterance"
+"en": "speech, saying"
 },
 {
 "id": "v9e04887c",
@@ -3785,7 +3785,7 @@
 {
 "id": "v3f225c03",
 "he": "שׁוֹטֵר",
-"en": "policeman"
+"en": "police officer"
 },
 {
 "id": "v0dc265de",
@@ -3893,12 +3893,12 @@
 {
 "id": "vbeb6b7ea",
 "he": "אַבָּא",
-"en": "father"
+"en": "dad"
 },
 {
 "id": "vad4c6df5",
 "he": "סַבָּא",
-"en": "grandfather"
+"en": "grandpa"
 },
 {
 "id": "v1aac119c",
@@ -3918,7 +3918,7 @@
 {
 "id": "v7d1ad689",
 "he": "סָבְתָא",
-"en": "grandmother"
+"en": "grandma"
 },
 {
 "id": "v7c281440",
@@ -4007,7 +4007,7 @@
 {
 "id": "v6368da73",
 "he": "תָּמִים",
-"en": "honest"
+"en": "innocent, naive"
 },
 {
 "id": "v7062bf6d",
@@ -4091,7 +4091,7 @@
 {
 "id": "v46a76df7",
 "he": "חָתוּל",
-"en": "cat"
+"en": "(rare word, of uncertain meaning)"
 },
 {
 "id": "vbf41d95c",

@@ -130,7 +130,7 @@ export const ROUTES = [
   ...G4_ROUTES.map(([id, title]) => ({ name: 'g4-' + id, pattern: '/g4-' + id, module: `../games/g4-${id}.view.js`, title, tier: 'preview', owner: 'games' })), // lane 4 (g4): Everyday Israel games
   // g5 (lane 5) games
   ...'simanim:Sweet Year Table|harvest:Seven Species|grogger:Grogger|fireworks:Independence Fireworks|table:Shabbat Table|greet:Holiday Greetings|shofar:Shofar Echo|kippur:Quiet Words|gifts:Mishloach Manot|plate:Seder Plate|questions:The Four Questions|omer:Count to Shavuot|sukkah:Sukkah Builder|species:Four Species|steps:Seder Steps|stars:Sundown to Stars|bless:Blessing Match|mend:Siddur Mend|readings:Holiday Readings|scroll:Roll the Scroll'.split('|').map((x) => { const [n, title] = x.split(':'); return { name: 'g5-' + n, pattern: '/g5-' + n, module: `../games/g5-${n}.view.js`, title, tier: 'preview', owner: 'games' }; }),
-  { name: 'wordfinder', pattern: '/wordfinder', module: '../games/wordfinder.view.js', title: 'Hebrew Word Finder: Level 1', tier: 'v0', owner: 'games' },
+  { name: 'wordfinder', pattern: '/wordfinder', module: '../games/wordfinder.view.js', title: 'Hebrew Word Finder: Level 2', tier: 'v0', owner: 'games' },
   { name: 'tugowar', pattern: '/tugowar', module: '../games/tugowar.view.js', title: 'Antonym Tug-of-War', tier: 'preview', owner: 'games' },
   { name: 'vowelcatcher', pattern: '/vowelcatcher', module: '../games/vowelcatcher.view.js', title: 'Vowel Catcher', tier: 'preview', owner: 'games' },
   { name: 'pinball', pattern: '/pinball', module: '../games/pinball.view.js', title: 'Hebrew Pinball', tier: 'preview', owner: 'games' },

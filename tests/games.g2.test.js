@@ -418,3 +418,12 @@ for (const g of G2_GAMES) {
     }
   });
 }
+
+test('a topic deck starts with the shortest words and grows longer through the round', () => {
+  const n = (w) => (w.he.match(/[א-ת]/g) || []).length;
+  for (let s = 0; s < 10; s++) {
+    const rnd = seededRandom(s);
+    const dk = deck(D, pickTopics(D, 3, rnd), 12, rnd);
+    for (let i = 1; i < dk.length; i++) assert.ok(n(dk[i - 1]) <= n(dk[i]), `deck ${s}: word ${i} is shorter than the one before`);
+  }
+});

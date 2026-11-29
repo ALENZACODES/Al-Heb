@@ -12,7 +12,7 @@
    "id": "hde989655",
    "he": "סָתַר",
    "translit": "satar",
-   "en": "to contradict",
+   "en": "to contradict; to hide",
    "kind": "word",
    "audioId": "hde989655",
    "source": "data/vocab/words.json"
@@ -39,7 +39,7 @@
    "id": "h4ad9dacd",
    "he": "חִבֵּר",
    "translit": "chiber",
-   "en": "to connect, attach, join (two things, or one thing to another)",
+   "en": "to connect, to join; to compose",
    "kind": "word",
    "audioId": "h4ad9dacd",
    "source": "data/vocab/words.json"
@@ -48,7 +48,7 @@
    "id": "hf2beda21",
    "he": "סַף",
    "translit": "saf",
-   "en": "threshold, verge",
+   "en": "threshold, doorstep",
    "kind": "word",
    "audioId": "hf2beda21",
    "source": "data/vocab/words.json"
@@ -66,7 +66,7 @@
    "id": "hc4654a6b",
    "he": "שִׁעוּר",
    "translit": "shi'ur",
-   "en": "measure, amount",
+   "en": "lesson, class; measure, rate",
    "kind": "word",
    "audioId": "i-37-w6",
    "source": "data/vocab/words.json"
@@ -75,7 +75,7 @@
    "id": "h59dac508",
    "he": "סְבִיבָה",
    "translit": "sevivah",
-   "en": "Surroundings, environs, area, vicinity",
+   "en": "area, surroundings; environment",
    "kind": "word",
    "audioId": "h59dac508",
    "source": "data/vocab/words.json"
@@ -84,7 +84,7 @@
    "id": "hd1c3a40b",
    "he": "מַסְלוּל",
    "translit": "maslul",
-   "en": "path",
+   "en": "route, track, path",
    "kind": "word",
    "audioId": "i-40-w2",
    "source": "data/vocab/words.json"
@@ -93,7 +93,7 @@
    "id": "hc5937bb8",
    "he": "מַעֲרֶכֶת",
    "translit": "ma'arekhet",
-   "en": "set",
+   "en": "system; set; act (of a play)",
    "kind": "word",
    "audioId": "hc5937bb8",
    "source": "data/vocab/words.json"
@@ -102,7 +102,7 @@
    "id": "ha9d0156d",
    "he": "עִגֵּל",
    "translit": "igel",
-   "en": "to round, make circular, make a circle",
+   "en": "to round; to round off",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -111,7 +111,7 @@
    "id": "h970ac8ad",
    "he": "תְּגוּבָה",
    "translit": "teguvah",
-   "en": "response, reaction, reply",
+   "en": "reaction, response; comment",
    "kind": "word",
    "audioId": "h970ac8ad",
    "source": "data/vocab/words.json"

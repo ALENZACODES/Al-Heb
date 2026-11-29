@@ -12,7 +12,7 @@
    "id": "hd4a691d3",
    "he": "דָּבָר",
    "translit": "davar",
-   "en": "thing",
+   "en": "thing; word, matter",
    "kind": "word",
    "audioId": "soundgap-vav-bet-1-a",
    "source": "data/vocab/words.json"
@@ -21,7 +21,7 @@
    "id": "h7439bf9d",
    "he": "מְכָל",
    "translit": "mekhol",
-   "en": "container, bin",
+   "en": "container, tank",
    "kind": "word",
    "audioId": "h7439bf9d",
    "source": "data/vocab/words.json"
@@ -48,7 +48,7 @@
    "id": "h4caf86ab",
    "he": "דִּמְיֵן",
    "translit": "dimyen",
-   "en": "to imagine, envision, picture",
+   "en": "to imagine",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -57,7 +57,7 @@
    "id": "h293be884",
    "he": "חוֹמָה",
    "translit": "chomah",
-   "en": "a wall, a structure built for defense around a city, castle, etc",
+   "en": "wall (of a city)",
    "kind": "word",
    "audioId": "h293be884",
    "source": "data/vocab/words.json"
@@ -66,7 +66,7 @@
    "id": "h9d27e0b4",
    "he": "חֶבֶל",
    "translit": "chevel",
-   "en": "rope",
+   "en": "rope, cord; region, district",
    "kind": "word",
    "audioId": "soundgap-chet-khaf-he-2-b",
    "source": "data/vocab/words.json"
@@ -75,7 +75,7 @@
    "id": "hfac8b79e",
    "he": "שֻׁלְחָן",
    "translit": "shulchan",
-   "en": "table (piece of furniture), desk",
+   "en": "table",
    "kind": "word",
    "audioId": "hfac8b79e",
    "source": "data/vocab/words.json"
@@ -93,7 +93,7 @@
    "id": "h33829f74",
    "he": "שַׁי",
    "translit": "shai",
-   "en": "gift (present)",
+   "en": "gift, present",
    "kind": "word",
    "audioId": "h33829f74",
    "source": "data/vocab/words.json"
@@ -102,7 +102,7 @@
    "id": "ha6e16125",
    "he": "סַכִּין",
    "translit": "sakin",
-   "en": "knife, blade",
+   "en": "knife",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"

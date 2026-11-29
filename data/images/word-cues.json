@@ -5,7 +5,7 @@
  "cues": {
   "h9d6352ee": {
    "asset": "VOC_body_02",
-   "gloss": "eye",
+   "gloss": "eye; spring (of water)",
    "he": "עַיִן",
    "pos": "noun",
    "source": "words.json",
@@ -14,7 +14,7 @@
   },
   "v8d4641ea": {
    "asset": "VOC_body_02",
-   "gloss": "eye",
+   "gloss": "eye; spring (of water)",
    "he": "עַיִן",
    "pos": "noun",
    "source": "vocab5k",
@@ -41,7 +41,7 @@
   },
   "h1a3574d3": {
    "asset": "VOC_body_04",
-   "gloss": "arm",
+   "gloss": "hand; arm",
    "he": "יָד",
    "pos": "noun",
    "source": "words.json",
@@ -113,7 +113,7 @@
   },
   "h9c8ddecf": {
    "asset": "VOC_home_01",
-   "gloss": "house",
+   "gloss": "house, home",
    "he": "בַּיִת",
    "pos": "noun",
    "source": "words.json",
@@ -131,7 +131,7 @@
   },
   "h80c0273d": {
    "asset": "VOC_home_02",
-   "gloss": "door (portal of entry)",
+   "gloss": "door",
    "he": "דֶּלֶת",
    "pos": "noun",
    "source": "words.json",
@@ -140,7 +140,7 @@
   },
   "v0b29e752": {
    "asset": "VOC_home_02",
-   "gloss": "door (portal of entry)",
+   "gloss": "door",
    "he": "דֶּלֶת",
    "pos": "noun",
    "source": "vocab5k",
@@ -158,7 +158,7 @@
   },
   "hfac8b79e": {
    "asset": "VOC_home_04",
-   "gloss": "table (piece of furniture), desk",
+   "gloss": "table",
    "he": "שֻׁלְחָן",
    "pos": "noun",
    "source": "words.json",
@@ -176,7 +176,7 @@
   },
   "h11b6d758": {
    "asset": "VOC_home_05",
-   "gloss": "a bed",
+   "gloss": "bed",
    "he": "מִטָּה",
    "pos": "noun",
    "source": "words.json",
@@ -194,7 +194,7 @@
   },
   "h495d2c04": {
    "asset": "VOC_home_06",
-   "gloss": "a window",
+   "gloss": "window",
    "he": "חַלּוֹן",
    "pos": "noun",
    "source": "words.json",
@@ -248,7 +248,7 @@
   },
   "h2e6632ab": {
    "asset": "VOC_cafe_04",
-   "gloss": "Chickpeas, garbanzo beans",
+   "gloss": "hummus",
    "he": "חוּמוּס",
    "pos": "noun",
    "source": "words.json",
@@ -293,7 +293,7 @@
   },
   "hf1b8cedf": {
    "asset": "VOC_market_03",
-   "gloss": "the grains of various plants that grow in bunches",
+   "gloss": "grape",
    "he": "עֵנָב",
    "pos": "noun",
    "source": "words.json",
@@ -311,7 +311,7 @@
   },
   "h95d4df2c": {
    "asset": "VOC_market_07",
-   "gloss": "challah",
+   "gloss": "challah (Shabbat bread)",
    "he": "חַלָּה",
    "pos": "noun",
    "source": "words.json",
@@ -320,7 +320,7 @@
   },
   "v685efde9": {
    "asset": "VOC_market_07",
-   "gloss": "challah",
+   "gloss": "challah (Shabbat bread)",
    "he": "חַלָּה",
    "pos": "noun",
    "source": "vocab5k",
@@ -365,7 +365,7 @@
   },
   "h16b7af50": {
    "asset": "VOC_synagogue_02",
-   "gloss": "instruction, teaching",
+   "gloss": "Torah; teaching",
    "he": "תּוֹרָה",
    "pos": "noun",
    "source": "words.json",
@@ -383,7 +383,7 @@
   },
   "h6fc590a9": {
    "asset": "VOC_transport_01",
-   "gloss": "plane (an airplane)",
+   "gloss": "aeroplane",
    "he": "מָטוֹס",
    "pos": "noun",
    "source": "words.json",
@@ -392,7 +392,7 @@
   },
   "vda91462c": {
    "asset": "VOC_transport_01",
-   "gloss": "plane (an airplane)",
+   "gloss": "aeroplane",
    "he": "מָטוֹס",
    "pos": "noun",
    "source": "vocab5k",
@@ -401,7 +401,7 @@
   },
   "h91b785a8": {
    "asset": "VOC_transport_02",
-   "gloss": "a briefcase, a suitcase",
+   "gloss": "suitcase",
    "he": "מִזְוָדָה",
    "pos": "noun",
    "source": "words.json",
@@ -419,7 +419,7 @@
   },
   "hc90eb03f": {
    "asset": "VOC_transport_06",
-   "gloss": "bicycle, bike",
+   "gloss": "bicycle",
    "he": "אוֹפַנַּיִם",
    "pos": "noun",
    "source": "words.json",
@@ -428,7 +428,7 @@
   },
   "vc5ca03d5": {
    "asset": "VOC_transport_06",
-   "gloss": "bicycle, bike",
+   "gloss": "bicycle",
    "he": "אוֹפַנַּיִם",
    "pos": "noun",
    "source": "vocab5k",
@@ -437,7 +437,7 @@
   },
   "h51ef0cf9": {
    "asset": "VOC_transport_09",
-   "gloss": "satchel, backpack, pouch",
+   "gloss": "backpack",
    "he": "תַּרְמִיל",
    "pos": "noun",
    "source": "words.json",
@@ -446,7 +446,7 @@
   },
   "v25aee76e": {
    "asset": "VOC_transport_09",
-   "gloss": "satchel, backpack, pouch",
+   "gloss": "backpack",
    "he": "תַּרְמִיל",
    "pos": "noun",
    "source": "vocab5k",
@@ -473,7 +473,7 @@
   },
   "h85c6747d": {
    "asset": "VOC_directions_03",
-   "gloss": "taxi, cab, taxicab",
+   "gloss": "taxi",
    "he": "מוֹנִית",
    "pos": "noun",
    "source": "words.json",
@@ -482,7 +482,7 @@
   },
   "v4875a5b2": {
    "asset": "VOC_directions_03",
-   "gloss": "taxi, cab, taxicab",
+   "gloss": "taxi",
    "he": "מוֹנִית",
    "pos": "noun",
    "source": "vocab5k",
@@ -491,7 +491,7 @@
   },
   "h96dd5fec": {
    "asset": "VOC_directions_05",
-   "gloss": "installation of traffic lights",
+   "gloss": "traffic light",
    "he": "רִמְזוּר",
    "pos": "noun",
    "source": "words.json",
@@ -500,7 +500,7 @@
   },
   "h378062a7": {
    "asset": "VOC_market_06",
-   "gloss": "bag, satchel",
+   "gloss": "bag; file, case",
    "he": "תִּיק",
    "pos": "noun",
    "source": "words.json",
@@ -509,7 +509,7 @@
   },
   "v56c6aba0": {
    "asset": "VOC_market_06",
-   "gloss": "bag, satchel",
+   "gloss": "bag; file, case",
    "he": "תִּיק",
    "pos": "noun",
    "source": "vocab5k",
@@ -536,7 +536,7 @@
   },
   "hc427aff6": {
    "asset": "VOC_colours_10",
-   "gloss": "Moon",
+   "gloss": "moon",
    "he": "יָרֵחַ",
    "pos": "noun",
    "source": "words.json",
@@ -590,7 +590,7 @@
   },
   "ha39cf3c9": {
    "asset": "GAME_prefix_world",
-   "gloss": "world",
+   "gloss": "world; eternity",
    "he": "עוֹלָם",
    "pos": "noun",
    "source": "words.json",
@@ -599,7 +599,7 @@
   },
   "h2d90f840": {
    "asset": "GAME_prefix_earth",
-   "gloss": "earth, soil, land",
+   "gloss": "ground, soil; land",
    "he": "אֲדָמָה",
    "pos": "noun",
    "source": "words.json",
@@ -608,7 +608,7 @@
   },
   "h4700de9c": {
    "asset": "GAME_prefix_light",
-   "gloss": "light, visible light",
+   "gloss": "light",
    "he": "אוֹר",
    "pos": "noun",
    "source": "words.json",
@@ -635,7 +635,7 @@
   },
   "v216ac014": {
    "asset": "GAME_prefix_world",
-   "gloss": "world",
+   "gloss": "world; eternity",
    "he": "עוֹלָם",
    "pos": "noun",
    "source": "vocab5k",
@@ -644,7 +644,7 @@
   },
   "vd4782306": {
    "asset": "GAME_prefix_earth",
-   "gloss": "earth, soil, land",
+   "gloss": "ground, soil; land",
    "he": "אֲדָמָה",
    "pos": "noun",
    "source": "vocab5k",
@@ -653,7 +653,7 @@
   },
   "vc91fc0e3": {
    "asset": "GAME_prefix_light",
-   "gloss": "light, visible light",
+   "gloss": "light",
    "he": "אוֹר",
    "pos": "noun",
    "source": "vocab5k",

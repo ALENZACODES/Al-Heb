@@ -506,3 +506,68 @@ html:has(body.ob-player) { scroll-padding-block-end: 12rem; }
 .lab-game.has-cover { flex-direction: column; align-items: stretch; }
 .lab-game.has-cover > .lab-art.studio-cover { inline-size: 100%; block-size: auto; aspect-ratio: 16 / 9; object-fit: contain; background: #f4ecdc; border-radius: 12px; margin: 0 0 .3rem; }
 .lab-game.has-cover > .alef-coin { margin: 0 0 .3rem; }
+
+/* Aleph theme: one palette for the whole site, at the end of the last sheet so it settles colour clashes left by the older sheets.
+   Brand: deep green, warm gold and cream (tokens.css). Two themes share it:
+     dark (the default): green surfaces, cream text, gold for actions and accents.
+     light: cream surfaces, green text, gold only for fills and borders (gold text on cream is too faint to read).
+   Every pair below meets WCAG AA for its text size (checked with tools/a11y/contrast.mjs values and a page sweep, 29 Nov 2026). */
+
+:root {
+  --t-bg: #0e1f12;          /* page */
+  --t-surface: #16301c;     /* cards and panels */
+  --t-surface-2: #1c4023;   /* raised: inputs, inner boxes */
+  --t-line: rgba(217, 164, 65, .55);
+  --t-text: #f6f1e7;        /* 12.7:1 on surface */
+  --t-muted: #d8e2c4;       /* 10.6:1 on surface */
+  --t-accent: #e8c97a;      /* gold text: 8.9:1 on surface */
+  --t-fill: #d9a441;        /* gold fill with green text */
+  --t-on-fill: #122a17;     /* 6.8:1 on gold */
+}
+:root[data-theme="light"] {
+  --t-bg: #f6f1e7;
+  --t-surface: #fffaf0;
+  --t-surface-2: #f3ead6;
+  --t-line: rgba(184, 134, 43, .7);
+  --t-text: #122a17;        /* 14.7:1 on surface */
+  --t-muted: #3d5443;       /* 7.9:1 on surface */
+  --t-accent: #7a5410;      /* deep gold for text: 6.5:1 on surface */
+  --t-fill: #d9a441;
+  --t-on-fill: #122a17;
+}
+
+/* Home: the boxes that were cream islands on a green page now belong to the page. */
+:root:not([data-theme="light"]):not([data-theme^="contrast"]) :is(.show-portals, .show-all-destinations, .show-stats, .home-builder) {
+  background: var(--t-surface); color: var(--t-text); border-color: var(--t-line);
+}
+:root:not([data-theme="light"]):not([data-theme^="contrast"]) :is(.show-portals-intro, .show-all-destinations summary, .show-stats) { color: var(--t-muted); }
+.show-section-title { color: var(--t-accent); }
+:root:not([data-theme="light"]):not([data-theme^="contrast"]) .home-builder :is(h2, label, p, legend, summary, .builder-options label) { color: var(--t-text); }
+:root:not([data-theme="light"]):not([data-theme^="contrast"]) .home-builder .builder-target { background: var(--t-surface-2); color: var(--t-text); }
+:root:not([data-theme="light"]):not([data-theme^="contrast"]) .home-builder :is(select, input:not([type="checkbox"]):not([type="radio"])) { background: var(--t-surface-2); color: var(--t-text); border: 1px solid var(--t-line); }
+:root:not([data-theme="light"]):not([data-theme^="contrast"]) .home-builder .builder-key { color: var(--t-text); border-color: var(--t-line); }
+:root[data-theme="light"] .home-builder .btn.secondary { color: var(--t-accent); }
+
+/* Secondary buttons and plain links that sit on cream in the light theme: deep gold, never pale gold. */
+:root[data-theme="light"] :is(.btn.secondary, .show-btn2, .show-btn3) { color: var(--t-accent); }
+
+/* Locked and disabled controls stay readable: dimmed, never faded to nothing. */
+.arc-level[disabled] { opacity: 1; }
+.arc-level[disabled] .arc-level-name, .arc-level[disabled] .arc-level-n { color: var(--t-muted); opacity: 1; }
+.arc-level-name { opacity: 1; }
+.btn[disabled], button.btn:disabled {
+  background: transparent; color: var(--t-muted); border: 2px dashed var(--t-line); box-shadow: none; opacity: 1;
+}
+.fd-foot .fd-cta[disabled], .ob-cta[disabled] { background: var(--t-surface-2); color: var(--t-muted); border-color: var(--t-line); }
+
+/* Small pieces the page sweep flagged. */
+.alef-add-btns a { color: var(--t-text); opacity: 1; }
+.rmw-noprint button { color: var(--t-text); opacity: 1; }
+:root[data-theme="light"] .hk-tr { color: var(--t-muted); }
+
+/* The update banner: one clear message bar in both themes. */
+#alef-update-banner { background: var(--t-surface) !important; color: var(--t-text) !important; border-block-start: 2px solid var(--t-fill) !important; }
+
+/* Game tiles: a long word wraps inside its tile (then shrinks to fit, src/shell/fit-text.js) instead of spilling out. */
+:is(.arc-board, .game-board) :is(button, .arc-cell, .arc-card, .arc-tile, .arc-bin, .game-choice, .game-tile, .game-card) { overflow-wrap: break-word; min-width: 0; max-width: 100%; }
+:is(.arc-board, .game-board) .arc-choice { white-space: normal; line-height: 1.15; }

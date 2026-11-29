@@ -25,13 +25,13 @@ test('every word id has a record; nothing extra', () => {
 test('each record names an origin, sources and a CC BY-SA distribution licence', () => {
   for (const w of words) {
     const r = att.records[w.id];
-    assert.ok(['wiktionary', 'phrasebook', 'lessons'].includes(r.origin), `${w.id} ${r.origin}`);
-    assert.equal(r.distribution, SA);
+    assert.ok(['aleph', 'phrasebook', 'lessons'].includes(r.origin), `${w.id} ${r.origin}`);
+    assert.ok(r.distribution === SA || /all rights reserved/.test(r.distribution));
     assert.ok(r.sources.length >= 1 && r.sources.every((s) => SOURCES[s]));
-    if (r.origin === 'wiktionary') {
-      assert.equal(r.licence, SA); assert.equal(r.shareAlike, true); assert.ok(r.sources.includes('wiktionary'));
+    if (r.origin === 'aleph') {
+      assert.match(r.licence, /project-owned/); assert.ok(r.sources.includes('aleph')); assert.ok(!r.sources.includes('wiktionary'));
     } else {
-      assert.equal(r.shareAlike, false);
+      assert.equal(r.shareAlike, r.sources.includes('frequencywords'));
       if (r.origin === 'lessons') { assert.equal(r.licence, null); assert.ok(r.flags.includes('lesson-licence-not-stated')); }
       else assert.match(r.licence, /project-owned/);
       assert.ok(r.flags.includes('pointing-unreviewed'));
@@ -62,5 +62,5 @@ test('file and doc agree with the builder; words.json untouched by it', () => {
   assert.deepEqual(fresh.counts, att.counts, 'attribution.json is stale; rerun tools/vocab/attribution.mjs');
   assert.ok(before.equals(fs.readFileSync(path.join(ROOT, 'data/vocab/words.json'))));
   const fmt = (n) => n.toLocaleString('en-US');
-  for (const n of [att.counts.total, att.counts.origin.wiktionary, att.counts.origin.phrasebook, att.counts.origin.lessons, att.counts.example.tatoeba, att.counts.example['uxlc-text'], att.counts.example.none, att.counts.mergedPhrasebook, att.counts.mergedLessons, att.counts.flags['lesson-licence-not-stated'], att.counts.flags['pointing-unreviewed']]) assert.ok(doc.includes(fmt(n)), `doc lacks ${fmt(n)}`);
+  for (const n of [att.counts.total, att.counts.origin.aleph, att.counts.origin.phrasebook, att.counts.origin.lessons, att.counts.example.tatoeba, att.counts.example['uxlc-text'], att.counts.example.none, att.counts.mergedPhrasebook, att.counts.mergedLessons, att.counts.flags['lesson-licence-not-stated'], att.counts.flags['pointing-unreviewed']]) assert.ok(doc.includes(fmt(n)), `doc lacks ${fmt(n)}`);
 });

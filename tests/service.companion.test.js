@@ -134,14 +134,14 @@ test('verification: a first-time user reaches the Sh\'ma from Home in two taps (
   // tap 1: the link is in the first-screen hero, not behind More
   const link = home.querySelector('.show-hero a[href="#/shabbat"]');
   assert.ok(link, 'Home hero links to the Shabbat Companion');
-  assert.match(link.textContent, /Sh'ma/);
+  assert.match(link.textContent, /Shema/);
   const r = matchRoute(link.attrs.href);
   const view = await import(new URL('../src/shell/' + r.route.module, import.meta.url).href);
   const { root, ctx } = mk();
   await view.mount(root, ctx);
-  // tap 2: "The Sh'ma" is on the first screen of the page
+  // tap 2: "The Shema" is on the first screen of the page
   const jump = root.querySelector('[data-jump="shema-1"]');
-  assert.ok(jump); assert.equal(jump.textContent, 'The Sh\'ma');
+  assert.ok(jump); assert.equal(jump.textContent, 'The Shema');
   await jump.click();
   assert.match(root.querySelector('#sh-card-h').textContent, /The Shema/);
   const he = root.queryAll('.sh-he').map((n) => n.textContent).join(' ');

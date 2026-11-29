@@ -124,7 +124,7 @@
    "id": "i-24-w9",
    "source": "data/curriculum/lessons.json#I-24.words[8]",
    "he": "לַח",
-   "en": "humid",
+   "en": "damp, moist",
    "translit": "lach",
    "review": "needs-native-review: lesson word, not native-checked",
    "listen": {
@@ -172,7 +172,7 @@
    "id": "i-24-w13",
    "source": "data/curriculum/lessons.json#I-24.words[12]",
    "he": "סְתָו",
-   "en": "autumn",
+   "en": "autumn, fall",
    "translit": "setav",
    "review": "needs-native-review: lesson word, not native-checked",
    "listen": {
@@ -522,7 +522,7 @@
      "id": "i-24-w9",
      "source": "data/curriculum/lessons.json#I-24.words[8]",
      "he": "לַח",
-     "en": "humid",
+     "en": "damp, moist",
      "translit": "lach",
      "review": "needs-native-review: lesson word, not native-checked",
      "listen": {
@@ -628,7 +628,7 @@
      "id": "i-24-w13",
      "source": "data/curriculum/lessons.json#I-24.words[12]",
      "he": "סְתָו",
-     "en": "autumn",
+     "en": "autumn, fall",
      "translit": "setav",
      "review": "needs-native-review: lesson word, not native-checked",
      "listen": {

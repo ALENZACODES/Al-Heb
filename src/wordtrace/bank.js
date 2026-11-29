@@ -166,7 +166,7 @@ export function buildBank(src) {
     // one entry per pointed form; skip a second pointing of the same consonants to avoid ambiguous niqqud scoring
     if (plainTaken.has(lv + plainOf(v.he)) || [...byHe.values()].some(x => x.plain === plainOf(v.he))) continue;
     plainTaken.add(lv + plainOf(v.he));
-    add(mk(v.he, String(v.en || '').split(';')[0].trim(), { level: lv, src: 'vocab', lesson: v.unlockLesson || undefined, rank: v.frequencyRank || undefined, pointing: v.flags && v.flags.needsReview ? 'wiktionary-needs-review' : 'wiktionary' }));
+    add(mk(v.he, String(v.en || '').split(';')[0].trim(), { level: lv, src: 'vocab', lesson: v.unlockLesson || undefined, rank: v.frequencyRank || undefined, pointing: v.flags && v.flags.needsReview ? 'dictionary-needs-review' : 'dictionary' }));
     counts[lv]++;
   }
   const order = { two: 0, three: 1, prayer: 2 };

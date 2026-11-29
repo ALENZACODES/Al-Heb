@@ -8,13 +8,10 @@ export const STORE_KEY='games.rentalagent.v1';
 export function buildRentalFields(lesson) {
   const terms = ['apartment','room','floor','balcony','parking','mazgan'];
   return terms.map(term => {
+    // Match one sense of the meaning ("flat, apartment" has the sense "apartment"), so a reworded gloss still finds its word.
+    const senses=w=>String(w.en).toLowerCase().split(/[;,]/).map(x=>x.replace(/\(.*?\)/g,'').trim());
     const word=(lesson?.words || []).find(w=>w.he && w.en && (
-      term==='room'? /^room$/i.test(w.en) :
-      term==='floor'? /^story, floor$/i.test(w.en) :
-      term==='apartment'? /^apartment$/i.test(w.en) :
-      term==='balcony'? /^balcony$/i.test(w.en) :
-      term==='parking'? /^parking$/i.test(w.en) :
-      /^mazgan|air conditioner/i.test(w.en)));
+      term==='mazgan'? /^mazgan|air conditioner/i.test(w.en) : senses(w).includes(term)));
     return word ? { id:term,he:word.he,en:word.en,wordId:word.source?.id || null } : null;
   }).filter(Boolean);
 }

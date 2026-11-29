@@ -1,11 +1,8 @@
 # Builder vocabulary
 
 The builder selects entries from `data/games/firstwords.json` and
-`data/firstday/buildable-words.json`. Their source data derives from
-Wiktionary/Kaikki (CC BY-SA 4.0) and FrequencyWords; see
-`data/vocab/attribution.json` and `docs/vocab/LICENSES.md` for the original
-attribution and source notices. Preserve those notices when redistributing
-the derived vocabulary. The added dog, cat, and flower entries are editorial
+`data/firstday/buildable-words.json`. Their meanings were written for Aleph by John Khan; the frequency order comes
+from FrequencyWords (CC BY-SA 4.0). See `data/vocab/attribution.json`. The added dog, cat, and flower entries are editorial
 learning examples.
 
 Israeli phonetics are inherited from the vocabulary. Sephardi and Ashkenazi

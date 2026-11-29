@@ -77,7 +77,7 @@
    "contrast": "bet-vet",
    "type": "sound",
    "he": "בֵּן",
-   "en": "son",
+   "en": "son; boy",
    "translit": "ben",
    "answer": "b",
    "slot": 0,
@@ -98,7 +98,7 @@
    "contrast": "bet-vet",
    "type": "sound",
    "he": "בַּיִת",
-   "en": "house",
+   "en": "house, home",
    "translit": "bayit",
    "answer": "b",
    "slot": 0,
@@ -140,7 +140,7 @@
    "contrast": "bet-vet",
    "type": "sound",
    "he": "דִּבֵּר",
-   "en": "to speak (say words)",
+   "en": "to speak, to talk",
    "translit": "diber",
    "answer": "b",
    "slot": 1,
@@ -165,7 +165,7 @@
    "contrast": "bet-vet",
    "type": "sound",
    "he": "קִבֵּל",
-   "en": "to receive, to get",
+   "en": "to receive, to get; to accept",
    "translit": "kibel",
    "answer": "b",
    "slot": 1,
@@ -190,7 +190,7 @@
    "contrast": "bet-vet",
    "type": "sound",
    "he": "בָּרַר",
-   "en": "to select, to pick, to sort",
+   "en": "to choose, to pick out",
    "translit": "barar",
    "answer": "b",
    "slot": 0,
@@ -211,7 +211,7 @@
    "contrast": "bet-vet",
    "type": "sound",
    "he": "אַבָּא",
-   "en": "father",
+   "en": "dad, father",
    "translit": "aba",
    "answer": "b",
    "slot": 1,
@@ -236,7 +236,7 @@
    "contrast": "bet-vet",
    "type": "sound",
    "he": "בֵּין",
-   "en": "between, among, amid",
+   "en": "between, among",
    "translit": "bein",
    "answer": "b",
    "slot": 0,
@@ -282,7 +282,7 @@
    "contrast": "bet-vet",
    "type": "sound",
    "he": "בִּקֵּשׁ",
-   "en": "to ask for, request",
+   "en": "to ask for, to request",
    "translit": "bikesh",
    "answer": "b",
    "slot": 0,
@@ -303,7 +303,7 @@
    "contrast": "bet-vet",
    "type": "sound",
    "he": "בָּטַח",
-   "en": "to rely on, to have faith in, to depend on",
+   "en": "to trust",
    "translit": "batach",
    "answer": "b",
    "slot": 0,
@@ -324,7 +324,7 @@
    "contrast": "bet-vet",
    "type": "sound",
    "he": "בֵּרֵךְ",
-   "en": "to bless",
+   "en": "to bless; to greet",
    "translit": "berekh",
    "answer": "b",
    "slot": 0,
@@ -345,7 +345,7 @@
    "contrast": "bet-vet",
    "type": "sound",
    "he": "טוֹב",
-   "en": "good, fair, fine",
+   "en": "good",
    "translit": "tov",
    "answer": "v",
    "slot": 2,
@@ -387,7 +387,7 @@
    "contrast": "bet-vet",
    "type": "sound",
    "he": "דָּבָר",
-   "en": "thing",
+   "en": "thing; word, matter",
    "translit": "davar",
    "answer": "v",
    "slot": 1,
@@ -433,7 +433,7 @@
    "contrast": "bet-vet",
    "type": "sound",
    "he": "אָהַב",
-   "en": "to love",
+   "en": "to love; to like",
    "translit": "ahav",
    "answer": "v",
    "slot": 2,
@@ -454,7 +454,7 @@
    "contrast": "bet-vet",
    "type": "sound",
    "he": "עָבַד",
-   "en": "to work, labor",
+   "en": "to work",
    "translit": "avad",
    "answer": "v",
    "slot": 1,
@@ -479,7 +479,7 @@
    "contrast": "bet-vet",
    "type": "sound",
    "he": "חָבֵר",
-   "en": "a (male) friend",
+   "en": "friend; member",
    "translit": "chaver",
    "answer": "v",
    "slot": 1,
@@ -529,7 +529,7 @@
    "contrast": "bet-vet",
    "type": "sound",
    "he": "עֶבֶד",
-   "en": "a slave, a serf",
+   "en": "slave, servant",
    "translit": "eved",
    "answer": "v",
    "slot": 1,
@@ -554,7 +554,7 @@
    "contrast": "bet-vet",
    "type": "sound",
    "he": "יָשַׁב",
-   "en": "to sit; to live (somewhere)",
+   "en": "to sit; to live (in a place)",
    "translit": "yashav",
    "answer": "v",
    "slot": 2,
@@ -575,7 +575,7 @@
    "contrast": "bet-vet",
    "type": "sound",
    "he": "זָבַח",
-   "en": "to slaughter, to kill",
+   "en": "to offer a sacrifice",
    "translit": "zavach",
    "answer": "v",
    "slot": 1,
@@ -600,7 +600,7 @@
    "contrast": "bet-vet",
    "type": "sound",
    "he": "חֻשַּׁב",
-   "en": "to be calculated",
+   "en": "to be calculated; to be considered",
    "translit": "chushav",
    "answer": "v",
    "slot": 2,
@@ -621,7 +621,7 @@
    "contrast": "het-khaf",
    "type": "pair",
    "he": "סָכַר",
-   "en": "to dam, to block, to close",
+   "en": "to dam",
    "translit": "sakhar",
    "answer": "khaf",
    "slot": 1,
@@ -644,7 +644,7 @@
    "other": {
     "id": "het-khaf:h7e46f0f4",
     "he": "סָחַר",
-    "en": "to trade",
+    "en": "to trade, to deal",
     "translit": "sachar",
     "answer": "het"
    }
@@ -654,7 +654,7 @@
    "contrast": "het-khaf",
    "type": "pair",
    "he": "סָחַר",
-   "en": "to trade",
+   "en": "to trade, to deal",
    "translit": "sachar",
    "answer": "het",
    "slot": 1,
@@ -677,7 +677,7 @@
    "other": {
     "id": "het-khaf:he0cb7690",
     "he": "סָכַר",
-    "en": "to dam, to block, to close",
+    "en": "to dam",
     "translit": "sakhar",
     "answer": "khaf"
    }
@@ -712,7 +712,7 @@
    "contrast": "het-khaf",
    "type": "sound",
    "he": "אֶחָד",
-   "en": "one, one of",
+   "en": "one; someone",
    "translit": "echad",
    "answer": "het",
    "slot": 1,
@@ -737,7 +737,7 @@
    "contrast": "het-khaf",
    "type": "sound",
    "he": "לָקַח",
-   "en": "to take (grasp with the hands)",
+   "en": "to take",
    "translit": "lakach",
    "answer": "het",
    "slot": 2,
@@ -758,7 +758,7 @@
    "contrast": "het-khaf",
    "type": "sound",
    "he": "חָזַר",
-   "en": "to return",
+   "en": "to return, to come back",
    "translit": "chazar",
    "answer": "het",
    "slot": 0,
@@ -867,7 +867,7 @@
    "contrast": "het-khaf",
    "type": "sound",
    "he": "חַיָּב",
-   "en": "obligated, required, bound, must",
+   "en": "must, obliged; owing",
    "translit": "chayav",
    "answer": "het",
    "slot": 0,
@@ -888,7 +888,7 @@
    "contrast": "het-khaf",
    "type": "sound",
    "he": "הִתְחִיל",
-   "en": "to start, to begin",
+   "en": "to begin, to start",
    "translit": "hitchil",
    "answer": "het",
    "slot": 2,
@@ -913,7 +913,7 @@
    "contrast": "het-khaf",
    "type": "sound",
    "he": "חַי",
-   "en": "to live (to be alive, to have life)",
+   "en": "to live, to be alive",
    "translit": "chai",
    "answer": "het",
    "slot": 0,
@@ -934,7 +934,7 @@
    "contrast": "het-khaf",
    "type": "sound",
    "he": "חִכָּה",
-   "en": "to wait, wait for",
+   "en": "to wait",
    "translit": "chikah",
    "answer": "het",
    "slot": 0,
@@ -955,7 +955,7 @@
    "contrast": "het-khaf",
    "type": "sound",
    "he": "יָכֹל",
-   "en": "can, to be able to",
+   "en": "to be able to, can",
    "translit": "yakhol",
    "answer": "khaf",
    "slot": 1,
@@ -980,7 +980,7 @@
    "contrast": "het-khaf",
    "type": "sound",
    "he": "צָרִיךְ",
-   "en": "needing, in need of (something)",
+   "en": "need to, must; needed",
    "translit": "tzarikh",
    "answer": "khaf",
    "slot": 3,
@@ -1001,7 +1001,7 @@
    "contrast": "het-khaf",
    "type": "sound",
    "he": "הָלַךְ",
-   "en": "to walk, go, especially on foot",
+   "en": "to walk, to go",
    "translit": "halakh",
    "answer": "khaf",
    "slot": 2,
@@ -1047,7 +1047,7 @@
    "contrast": "het-khaf",
    "type": "sound",
    "he": "כָּךְ",
-   "en": "that",
+   "en": "so, this way",
    "translit": "kakh",
    "answer": "khaf",
    "slot": 1,
@@ -1093,7 +1093,7 @@
    "contrast": "het-khaf",
    "type": "sound",
    "he": "הֵכִיל",
-   "en": "to contain",
+   "en": "to contain, to hold",
    "translit": "hekhil",
    "answer": "khaf",
    "slot": 1,
@@ -1118,7 +1118,7 @@
    "contrast": "het-khaf",
    "type": "sound",
    "he": "נִכְנַס",
-   "en": "to enter",
+   "en": "to enter, to go in",
    "translit": "nikhnas",
    "answer": "khaf",
    "slot": 1,
@@ -1168,7 +1168,7 @@
    "contrast": "het-khaf",
    "type": "sound",
    "he": "אָנֹכִי",
-   "en": "I (first-person singular nominative pronoun)",
+   "en": "I (Biblical form)",
    "translit": "anokhi",
    "answer": "khaf",
    "slot": 2,
@@ -1193,7 +1193,7 @@
    "contrast": "het-khaf",
    "type": "sound",
    "he": "דֶּרֶךְ",
-   "en": "a road, a path, a way",
+   "en": "way, road",
    "translit": "derekh",
    "answer": "khaf",
    "slot": 2,
@@ -1214,7 +1214,7 @@
    "contrast": "het-khaf",
    "type": "sound",
    "he": "דֶּרֶךְ",
-   "en": "through, via, by way of",
+   "en": "through, by way of",
    "translit": "derekh",
    "answer": "khaf",
    "slot": 2,
@@ -1258,7 +1258,7 @@
    "other": {
     "id": "kamatz:h6e13355d",
     "he": "אֵיפָה",
-    "en": "an ephah, a former Hebrew unit of dry volume (about 23 L)",
+    "en": "ephah (a Biblical dry measure)",
     "translit": "eifah",
     "answer": "a"
    }
@@ -1268,7 +1268,7 @@
    "contrast": "kamatz",
    "type": "pair",
    "he": "אֵיפָה",
-   "en": "an ephah, a former Hebrew unit of dry volume (about 23 L)",
+   "en": "ephah (a Biblical dry measure)",
    "translit": "eifah",
    "answer": "a",
    "slot": 2,
@@ -1301,7 +1301,7 @@
    "contrast": "kamatz",
    "type": "pair",
    "he": "רָב",
-   "en": "to contend, dispute",
+   "en": "to quarrel, to argue",
    "translit": "rav",
    "answer": "a",
    "slot": 0,
@@ -1320,7 +1320,7 @@
    "other": {
     "id": "kamatz:h15263a4c",
     "he": "רֹב",
-    "en": "majority",
+    "en": "most, majority",
     "translit": "rov",
     "answer": "o"
    }
@@ -1330,7 +1330,7 @@
    "contrast": "kamatz",
    "type": "pair",
    "he": "רֹב",
-   "en": "majority",
+   "en": "most, majority",
    "translit": "rov",
    "answer": "o",
    "slot": 0,
@@ -1349,7 +1349,7 @@
    "other": {
     "id": "kamatz:h8dcac995",
     "he": "רָב",
-    "en": "to contend, dispute",
+    "en": "to quarrel, to argue",
     "translit": "rav",
     "answer": "a"
    }
@@ -1359,7 +1359,7 @@
    "contrast": "kamatz",
    "type": "pair",
    "he": "חָל",
-   "en": "to apply (of a law, method, etc.)",
+   "en": "to fall on (a date); to apply",
    "translit": "chal",
    "answer": "a",
    "slot": 0,
@@ -1378,7 +1378,7 @@
    "other": {
     "id": "kamatz:h9b85bdc8",
     "he": "חֹל",
-    "en": "something secular",
+    "en": "weekday, ordinary (not holy)",
     "translit": "chol",
     "answer": "o"
    }
@@ -1388,7 +1388,7 @@
    "contrast": "kamatz",
    "type": "pair",
    "he": "חֹל",
-   "en": "something secular",
+   "en": "weekday, ordinary (not holy)",
    "translit": "chol",
    "answer": "o",
    "slot": 0,
@@ -1407,7 +1407,7 @@
    "other": {
     "id": "kamatz:h58023e1f",
     "he": "חָל",
-    "en": "to apply (of a law, method, etc.)",
+    "en": "to fall on (a date); to apply",
     "translit": "chal",
     "answer": "a"
    }
@@ -1417,7 +1417,7 @@
    "contrast": "kamatz",
    "type": "pair",
    "he": "חֹם",
-   "en": "Heat, warmth",
+   "en": "heat, warmth; fever",
    "translit": "chom",
    "answer": "o",
    "slot": 0,
@@ -1436,7 +1436,7 @@
    "other": {
     "id": "kamatz:h352fc545",
     "he": "חָם",
-    "en": "father-in-law, in relation to the bride",
+    "en": "father-in-law (the husband's father)",
     "translit": "cham",
     "answer": "a"
    }
@@ -1446,7 +1446,7 @@
    "contrast": "kamatz",
    "type": "pair",
    "he": "חָם",
-   "en": "father-in-law, in relation to the bride",
+   "en": "father-in-law (the husband's father)",
    "translit": "cham",
    "answer": "a",
    "slot": 0,
@@ -1465,7 +1465,7 @@
    "other": {
     "id": "kamatz:he527093f",
     "he": "חֹם",
-    "en": "Heat, warmth",
+    "en": "heat, warmth; fever",
     "translit": "chom",
     "answer": "o"
    }
@@ -1475,7 +1475,7 @@
    "contrast": "kamatz",
    "type": "pair",
    "he": "פָּעַל",
-   "en": "to do",
+   "en": "to act, to work, to operate",
    "translit": "pa'al",
    "answer": "a",
    "slot": 0,
@@ -1494,7 +1494,7 @@
    "other": {
     "id": "kamatz:h88773e37",
     "he": "פֹּעַל",
-    "en": "verb",
+    "en": "verb; deed, action",
     "translit": "po'al",
     "answer": "o"
    }
@@ -1504,7 +1504,7 @@
    "contrast": "kamatz",
    "type": "pair",
    "he": "פֹּעַל",
-   "en": "verb",
+   "en": "verb; deed, action",
    "translit": "po'al",
    "answer": "o",
    "slot": 0,
@@ -1523,7 +1523,7 @@
    "other": {
     "id": "kamatz:h1fad8eb0",
     "he": "פָּעַל",
-    "en": "to do",
+    "en": "to act, to work, to operate",
     "translit": "pa'al",
     "answer": "a"
    }
@@ -1533,7 +1533,7 @@
    "contrast": "kamatz",
    "type": "pair",
    "he": "עֹז",
-   "en": "might, strength",
+   "en": "strength, might; courage",
    "translit": "oz",
    "answer": "o",
    "slot": 0,
@@ -1552,7 +1552,7 @@
    "other": {
     "id": "kamatz:hd6b91f27",
     "he": "עָז",
-    "en": "to seek protection or shelter",
+    "en": "to take refuge (Biblical)",
     "translit": "az",
     "answer": "a"
    }
@@ -1562,7 +1562,7 @@
    "contrast": "kamatz",
    "type": "pair",
    "he": "עָז",
-   "en": "to seek protection or shelter",
+   "en": "to take refuge (Biblical)",
    "translit": "az",
    "answer": "a",
    "slot": 0,
@@ -1581,7 +1581,7 @@
    "other": {
     "id": "kamatz:h39e7c9e0",
     "he": "עֹז",
-    "en": "might, strength",
+    "en": "strength, might; courage",
     "translit": "oz",
     "answer": "o"
    }
@@ -1668,7 +1668,7 @@
    "other": {
     "id": "kamatz:h686970a8",
     "he": "שֹׁנִי",
-    "en": "difference",
+    "en": "difference (rare)",
     "translit": "shoni",
     "answer": "o"
    }
@@ -1678,7 +1678,7 @@
    "contrast": "kamatz",
    "type": "pair",
    "he": "שֹׁנִי",
-   "en": "difference",
+   "en": "difference (rare)",
    "translit": "shoni",
    "answer": "o",
    "slot": 0,
@@ -1707,7 +1707,7 @@
    "contrast": "kamatz",
    "type": "pair",
    "he": "שָׁד",
-   "en": "breast",
+   "en": "demon, evil spirit",
    "translit": "shad",
    "answer": "a",
    "slot": 0,
@@ -1726,7 +1726,7 @@
    "other": {
     "id": "kamatz:h7b39b403",
     "he": "שֹׁד",
-    "en": "robbery",
+    "en": "robbery, plunder",
     "translit": "shod",
     "answer": "o"
    }
@@ -1736,7 +1736,7 @@
    "contrast": "kamatz",
    "type": "pair",
    "he": "שֹׁד",
-   "en": "robbery",
+   "en": "robbery, plunder",
    "translit": "shod",
    "answer": "o",
    "slot": 0,
@@ -1755,7 +1755,7 @@
    "other": {
     "id": "kamatz:h41425dbf",
     "he": "שָׁד",
-    "en": "breast",
+    "en": "demon, evil spirit",
     "translit": "shad",
     "answer": "a"
    }
@@ -1765,7 +1765,7 @@
    "contrast": "kamatz",
    "type": "pair",
    "he": "תָּם",
-   "en": "complete, perfect",
+   "en": "innocent; finished, whole",
    "translit": "tam",
    "answer": "a",
    "slot": 0,
@@ -1784,7 +1784,7 @@
    "other": {
     "id": "kamatz:h96935b18",
     "he": "תֹּם",
-    "en": "innocence, simplicity",
+    "en": "innocence; wholeness",
     "translit": "tom",
     "answer": "o"
    }
@@ -1794,7 +1794,7 @@
    "contrast": "kamatz",
    "type": "pair",
    "he": "תֹּם",
-   "en": "innocence, simplicity",
+   "en": "innocence; wholeness",
    "translit": "tom",
    "answer": "o",
    "slot": 0,
@@ -1813,7 +1813,7 @@
    "other": {
     "id": "kamatz:h95c53fb1",
     "he": "תָּם",
-    "en": "complete, perfect",
+    "en": "innocent; finished, whole",
     "translit": "tam",
     "answer": "a"
    }
@@ -1823,7 +1823,7 @@
    "contrast": "kamatz",
    "type": "pair",
    "he": "גָּבַהּ",
-   "en": "become high, tall",
+   "en": "to be tall, to rise high",
    "translit": "gavah",
    "answer": "a",
    "slot": 0,
@@ -1842,7 +1842,7 @@
    "other": {
     "id": "kamatz:h74a0e9eb",
     "he": "גֹּבַהּ",
-    "en": "a height, an altitude",
+    "en": "height",
     "translit": "govah",
     "answer": "o"
    }
@@ -1852,7 +1852,7 @@
    "contrast": "kamatz",
    "type": "pair",
    "he": "גֹּבַהּ",
-   "en": "a height, an altitude",
+   "en": "height",
    "translit": "govah",
    "answer": "o",
    "slot": 0,
@@ -1871,7 +1871,7 @@
    "other": {
     "id": "kamatz:h2596c71f",
     "he": "גָּבַהּ",
-    "en": "become high, tall",
+    "en": "to be tall, to rise high",
     "translit": "gavah",
     "answer": "a"
    }
@@ -1881,7 +1881,7 @@
    "contrast": "kamatz",
    "type": "pair",
    "he": "אָרַח",
-   "en": "to walk together, to accompany",
+   "en": "to travel, to journey (Biblical)",
    "translit": "arach",
    "answer": "a",
    "slot": 0,
@@ -1900,7 +1900,7 @@
    "other": {
     "id": "kamatz:heb456af4",
     "he": "אֹרַח",
-    "en": "way, path",
+    "en": "way, path (poetic)",
     "translit": "orach",
     "answer": "o"
    }
@@ -1910,7 +1910,7 @@
    "contrast": "kamatz",
    "type": "pair",
    "he": "אֹרַח",
-   "en": "way, path",
+   "en": "way, path (poetic)",
    "translit": "orach",
    "answer": "o",
    "slot": 0,
@@ -1929,7 +1929,7 @@
    "other": {
     "id": "kamatz:hc6d2a1d2",
     "he": "אָרַח",
-    "en": "to walk together, to accompany",
+    "en": "to travel, to journey (Biblical)",
     "translit": "arach",
     "answer": "a"
    }
@@ -1939,7 +1939,7 @@
    "contrast": "kamatz",
    "type": "pair",
    "he": "חָד",
-   "en": "to pose a riddle, to quiz",
+   "en": "to tell a riddle",
    "translit": "chad",
    "answer": "a",
    "slot": 0,
@@ -1958,7 +1958,7 @@
    "other": {
     "id": "kamatz:h77bae962",
     "he": "חֹד",
-    "en": "tip, apex",
+    "en": "point, tip",
     "translit": "chod",
     "answer": "o"
    }
@@ -1968,7 +1968,7 @@
    "contrast": "kamatz",
    "type": "pair",
    "he": "חֹד",
-   "en": "tip, apex",
+   "en": "point, tip",
    "translit": "chod",
    "answer": "o",
    "slot": 0,
@@ -1987,7 +1987,7 @@
    "other": {
     "id": "kamatz:h5d166db8",
     "he": "חָד",
-    "en": "to pose a riddle, to quiz",
+    "en": "to tell a riddle",
     "translit": "chad",
     "answer": "a"
    }
@@ -1997,7 +1997,7 @@
    "contrast": "kamatz",
    "type": "pair",
    "he": "נָעַם",
-   "en": "to please",
+   "en": "to be pleasant",
    "translit": "na'am",
    "answer": "a",
    "slot": 0,
@@ -2045,7 +2045,7 @@
    "other": {
     "id": "kamatz:h5b015b50",
     "he": "נָעַם",
-    "en": "to please",
+    "en": "to be pleasant",
     "translit": "na'am",
     "answer": "a"
    }
@@ -2076,7 +2076,7 @@
    "contrast": "kamatz",
    "type": "sound",
    "he": "אָמַר",
-   "en": "to say, tell",
+   "en": "to say",
    "translit": "amar",
    "answer": "a",
    "slot": 0,
@@ -2118,7 +2118,7 @@
    "contrast": "kamatz",
    "type": "sound",
    "he": "יָדַע",
-   "en": "to know (a fact)",
+   "en": "to know",
    "translit": "yada",
    "answer": "a",
    "slot": 0,
@@ -2139,7 +2139,7 @@
    "contrast": "kamatz",
    "type": "sound",
    "he": "אָז",
-   "en": "so, therefore, then, thus",
+   "en": "then, so",
    "translit": "az",
    "answer": "a",
    "slot": 0,
@@ -2160,7 +2160,7 @@
    "contrast": "kamatz",
    "type": "sound",
    "he": "כָּאן",
-   "en": "here, at this place",
+   "en": "here",
    "translit": "kan",
    "answer": "a",
    "slot": 0,
@@ -2223,7 +2223,7 @@
    "contrast": "kamatz",
    "type": "sound",
    "he": "יָא",
-   "en": "vocative particle preceding a noun, especially a slur or pejorative",
+   "en": "oh! (exclamation)",
    "translit": "ya",
    "answer": "a",
    "slot": 0,
@@ -2244,7 +2244,7 @@
    "contrast": "kamatz",
    "type": "sound",
    "he": "יָד",
-   "en": "arm",
+   "en": "hand; arm",
    "translit": "yad",
    "answer": "a",
    "slot": 0,
@@ -2265,7 +2265,7 @@
    "contrast": "kamatz",
    "type": "sound",
    "he": "אִשָּׁה",
-   "en": "woman (an adult female human)",
+   "en": "woman; wife",
    "translit": "ishah",
    "answer": "a",
    "slot": 1,
@@ -2290,7 +2290,7 @@
    "contrast": "kamatz",
    "type": "sound",
    "he": "שָׂם",
-   "en": "to put, place",
+   "en": "to put, to place",
    "translit": "sam",
    "answer": "a",
    "slot": 0,
@@ -2311,7 +2311,7 @@
    "contrast": "kamatz",
    "type": "sound",
    "he": "לֹא",
-   "en": "not",
+   "en": "no; not",
    "translit": "lo",
    "answer": "o",
    "slot": 0,
@@ -2332,7 +2332,7 @@
    "contrast": "kamatz",
    "type": "sound",
    "he": "זֹאת",
-   "en": "this (feminine)",
+   "en": "this, this one (feminine)",
    "translit": "zot",
    "answer": "o",
    "slot": 0,
@@ -2353,7 +2353,7 @@
    "contrast": "kamatz",
    "type": "sound",
    "he": "רֹאשׁ",
-   "en": "head",
+   "en": "head; top, chief",
    "translit": "rosh",
    "answer": "o",
    "slot": 0,
@@ -2374,7 +2374,7 @@
    "contrast": "kamatz",
    "type": "sound",
    "he": "כֹּה",
-   "en": "thus, in this way",
+   "en": "so, thus; here",
    "translit": "koh",
    "answer": "o",
    "slot": 0,
@@ -2395,7 +2395,7 @@
    "contrast": "kamatz",
    "type": "sound",
    "he": "פֹּה",
-   "en": "here, this place, at this place, in this place",
+   "en": "here",
    "translit": "poh",
    "answer": "o",
    "slot": 0,
@@ -2416,7 +2416,7 @@
    "contrast": "kamatz",
    "type": "sound",
    "he": "קֹדֶשׁ",
-   "en": "sanctity, holiness",
+   "en": "holiness; something holy",
    "translit": "kodesh",
    "answer": "o",
    "slot": 0,
@@ -2458,7 +2458,7 @@
    "contrast": "kamatz",
    "type": "sound",
    "he": "אֱלֹהִים",
-   "en": "a god",
+   "en": "God",
    "translit": "elohim",
    "answer": "o",
    "slot": 1,
@@ -2483,7 +2483,7 @@
    "contrast": "kamatz",
    "type": "sound",
    "he": "פַּרְעֹה",
-   "en": "pharaoh",
+   "en": "Pharaoh",
    "translit": "par'oh",
    "answer": "o",
    "slot": 2,
@@ -2529,7 +2529,7 @@
    "contrast": "kamatz",
    "type": "sound",
    "he": "צֹאן",
-   "en": "sheep, flock of sheep",
+   "en": "flock; sheep and goats",
    "translit": "tzon",
    "answer": "o",
    "slot": 0,
@@ -2550,7 +2550,7 @@
    "contrast": "kamatz",
    "type": "sound",
    "he": "כֹּחַ",
-   "en": "strength",
+   "en": "strength, power",
    "translit": "koach",
    "answer": "o",
    "slot": 0,
@@ -2571,7 +2571,7 @@
    "contrast": "shin-sin",
    "type": "pair",
    "he": "שָׂם",
-   "en": "to put, place",
+   "en": "to put, to place",
    "translit": "sam",
    "answer": "s",
    "slot": 0,
@@ -2590,7 +2590,7 @@
    "other": {
     "id": "shin-sin:h8e3fbf43",
     "he": "שָׁם",
-    "en": "to assess, appraise",
+    "en": "to put (a short form of the verb)",
     "translit": "sham",
     "answer": "sh"
    }
@@ -2600,7 +2600,7 @@
    "contrast": "shin-sin",
    "type": "pair",
    "he": "שָׁם",
-   "en": "to assess, appraise",
+   "en": "to put (a short form of the verb)",
    "translit": "sham",
    "answer": "sh",
    "slot": 0,
@@ -2619,7 +2619,7 @@
    "other": {
     "id": "shin-sin:h39d32f55",
     "he": "שָׂם",
-    "en": "to put, place",
+    "en": "to put, to place",
     "translit": "sam",
     "answer": "s"
    }
@@ -2629,7 +2629,7 @@
    "contrast": "shin-sin",
    "type": "pair",
    "he": "שָׂרָה",
-   "en": "to be or become great, prince-like",
+   "en": "to struggle, to wrestle",
    "translit": "sarah",
    "answer": "s",
    "slot": 0,
@@ -2648,7 +2648,7 @@
    "other": {
     "id": "shin-sin:h64bf2c76",
     "he": "שָׁרָה",
-    "en": "to let loose",
+    "en": "to wrestle, to struggle",
     "translit": "sharah",
     "answer": "sh"
    }
@@ -2658,7 +2658,7 @@
    "contrast": "shin-sin",
    "type": "pair",
    "he": "שָׁרָה",
-   "en": "to let loose",
+   "en": "to wrestle, to struggle",
    "translit": "sharah",
    "answer": "sh",
    "slot": 0,
@@ -2677,7 +2677,7 @@
    "other": {
     "id": "shin-sin:h84ac4111",
     "he": "שָׂרָה",
-    "en": "to be or become great, prince-like",
+    "en": "to struggle, to wrestle",
     "translit": "sarah",
     "answer": "s"
    }
@@ -2687,7 +2687,7 @@
    "contrast": "shin-sin",
    "type": "pair",
    "he": "פֶּשַׁע",
-   "en": "felony, transgression",
+   "en": "crime",
    "translit": "pesha",
    "answer": "sh",
    "slot": 1,
@@ -2710,7 +2710,7 @@
    "other": {
     "id": "shin-sin:h634f2d76",
     "he": "פֶּשַׂע",
-    "en": "pace, step",
+    "en": "step, pace",
     "translit": "pesa",
     "answer": "s"
    }
@@ -2720,7 +2720,7 @@
    "contrast": "shin-sin",
    "type": "pair",
    "he": "פֶּשַׂע",
-   "en": "pace, step",
+   "en": "step, pace",
    "translit": "pesa",
    "answer": "s",
    "slot": 1,
@@ -2743,7 +2743,7 @@
    "other": {
     "id": "shin-sin:h0b68ab3e",
     "he": "פֶּשַׁע",
-    "en": "felony, transgression",
+    "en": "crime",
     "translit": "pesha",
     "answer": "sh"
    }
@@ -2753,7 +2753,7 @@
    "contrast": "shin-sin",
    "type": "pair",
    "he": "שָׂרִיף",
-   "en": "flammable, combustible",
+   "en": "flammable, easy to burn",
    "translit": "sarif",
    "answer": "s",
    "slot": 0,
@@ -2772,7 +2772,7 @@
    "other": {
     "id": "shin-sin:hcac11e1c",
     "he": "שָׁרִיף",
-    "en": "a sharif",
+    "en": "sheriff",
     "translit": "sharif",
     "answer": "sh"
    }
@@ -2782,7 +2782,7 @@
    "contrast": "shin-sin",
    "type": "pair",
    "he": "שָׁרִיף",
-   "en": "a sharif",
+   "en": "sheriff",
    "translit": "sharif",
    "answer": "sh",
    "slot": 0,
@@ -2801,7 +2801,7 @@
    "other": {
     "id": "shin-sin:hb175a942",
     "he": "שָׂרִיף",
-    "en": "flammable, combustible",
+    "en": "flammable, easy to burn",
     "translit": "sarif",
     "answer": "s"
    }
@@ -2811,7 +2811,7 @@
    "contrast": "shin-sin",
    "type": "pair",
    "he": "פָּרַשׂ",
-   "en": "to spread",
+   "en": "to spread out",
    "translit": "paras",
    "answer": "s",
    "slot": 2,
@@ -2830,7 +2830,7 @@
    "other": {
     "id": "shin-sin:h46715ceb",
     "he": "פָּרַשׁ",
-    "en": "to retire",
+    "en": "to retire; to withdraw; to explain",
     "translit": "parash",
     "answer": "sh"
    }
@@ -2840,7 +2840,7 @@
    "contrast": "shin-sin",
    "type": "pair",
    "he": "פָּרַשׁ",
-   "en": "to retire",
+   "en": "to retire; to withdraw; to explain",
    "translit": "parash",
    "answer": "sh",
    "slot": 2,
@@ -2859,7 +2859,7 @@
    "other": {
     "id": "shin-sin:h6d523a2c",
     "he": "פָּרַשׂ",
-    "en": "to spread",
+    "en": "to spread out",
     "translit": "paras",
     "answer": "s"
    }
@@ -2869,7 +2869,7 @@
    "contrast": "shin-sin",
    "type": "pair",
    "he": "שִׁבֵּר",
-   "en": "to shatter (break violently)",
+   "en": "to break into pieces, to shatter",
    "translit": "shiber",
    "answer": "sh",
    "slot": 0,
@@ -2888,7 +2888,7 @@
    "other": {
     "id": "shin-sin:h61abc368",
     "he": "שִׂבֵּר",
-    "en": "to wait",
+    "en": "to hope, to expect (Biblical)",
     "translit": "siber",
     "answer": "s"
    }
@@ -2898,7 +2898,7 @@
    "contrast": "shin-sin",
    "type": "pair",
    "he": "שִׂבֵּר",
-   "en": "to wait",
+   "en": "to hope, to expect (Biblical)",
    "translit": "siber",
    "answer": "s",
    "slot": 0,
@@ -2917,7 +2917,7 @@
    "other": {
     "id": "shin-sin:h168cbbab",
     "he": "שִׁבֵּר",
-    "en": "to shatter (break violently)",
+    "en": "to break into pieces, to shatter",
     "translit": "shiber",
     "answer": "sh"
    }
@@ -2927,7 +2927,7 @@
    "contrast": "shin-sin",
    "type": "pair",
    "he": "שָׁגָה",
-   "en": "to err",
+   "en": "to err, to make a mistake",
    "translit": "shagah",
    "answer": "sh",
    "slot": 0,
@@ -2946,7 +2946,7 @@
    "other": {
     "id": "shin-sin:h3f10949b",
     "he": "שָׂגָה",
-    "en": "to prosper, to flourish",
+    "en": "to grow, to flourish",
     "translit": "sagah",
     "answer": "s"
    }
@@ -2956,7 +2956,7 @@
    "contrast": "shin-sin",
    "type": "pair",
    "he": "שָׂגָה",
-   "en": "to prosper, to flourish",
+   "en": "to grow, to flourish",
    "translit": "sagah",
    "answer": "s",
    "slot": 0,
@@ -2975,7 +2975,7 @@
    "other": {
     "id": "shin-sin:h4938d491",
     "he": "שָׁגָה",
-    "en": "to err",
+    "en": "to err, to make a mistake",
     "translit": "shagah",
     "answer": "sh"
    }
@@ -2985,7 +2985,7 @@
    "contrast": "shin-sin",
    "type": "pair",
    "he": "הִשְׁתַּכֵּר",
-   "en": "to become drunk",
+   "en": "to get drunk",
    "translit": "hishtaker",
    "answer": "sh",
    "slot": 1,
@@ -3008,7 +3008,7 @@
    "other": {
     "id": "shin-sin:h246d018e",
     "he": "הִשְׂתַּכֵּר",
-    "en": "to profit, make money",
+    "en": "to earn (a wage)",
     "translit": "histaker",
     "answer": "s"
    }
@@ -3018,7 +3018,7 @@
    "contrast": "shin-sin",
    "type": "pair",
    "he": "הִשְׂתַּכֵּר",
-   "en": "to profit, make money",
+   "en": "to earn (a wage)",
    "translit": "histaker",
    "answer": "s",
    "slot": 1,
@@ -3041,7 +3041,7 @@
    "other": {
     "id": "shin-sin:hac3f3a1b",
     "he": "הִשְׁתַּכֵּר",
-    "en": "to become drunk",
+    "en": "to get drunk",
     "translit": "hishtaker",
     "answer": "sh"
    }
@@ -3051,7 +3051,7 @@
    "contrast": "shin-sin",
    "type": "sound",
    "he": "אֲשֶׁר",
-   "en": "introduces a subordinate clause",
+   "en": "that, which, who (formal)",
    "translit": "asher",
    "answer": "sh",
    "slot": 1,
@@ -3097,7 +3097,7 @@
    "contrast": "shin-sin",
    "type": "sound",
    "he": "יֵשׁ",
-   "en": "there is or are",
+   "en": "there is, there are",
    "translit": "yesh",
    "answer": "sh",
    "slot": 1,
@@ -3118,7 +3118,7 @@
    "contrast": "shin-sin",
    "type": "sound",
    "he": "אִישׁ",
-   "en": "a man, adult male human being",
+   "en": "man; person",
    "translit": "ish",
    "answer": "sh",
    "slot": 2,
@@ -3160,7 +3160,7 @@
    "contrast": "shin-sin",
    "type": "sound",
    "he": "שֵׁם",
-   "en": "a name",
+   "en": "name",
    "translit": "shem",
    "answer": "sh",
    "slot": 0,
@@ -3181,7 +3181,7 @@
    "contrast": "shin-sin",
    "type": "sound",
    "he": "שָׁמַע",
-   "en": "to hear, to be able to hear",
+   "en": "to hear; to listen",
    "translit": "shama",
    "answer": "sh",
    "slot": 0,
@@ -3248,7 +3248,7 @@
    "contrast": "shin-sin",
    "type": "sound",
    "he": "נֶפֶשׁ",
-   "en": "a soul, psyche",
+   "en": "soul; a living being",
    "translit": "nefesh",
    "answer": "sh",
    "slot": 2,
@@ -3269,7 +3269,7 @@
    "contrast": "shin-sin",
    "type": "sound",
    "he": "שָׁהָה",
-   "en": "to stay, spend (time)",
+   "en": "to stay, to linger",
    "translit": "shahah",
    "answer": "sh",
    "slot": 0,
@@ -3290,7 +3290,7 @@
    "contrast": "shin-sin",
    "type": "sound",
    "he": "קָשֶׁה",
-   "en": "hard (resistant to pressure)",
+   "en": "hard, difficult",
    "translit": "kasheh",
    "answer": "sh",
    "slot": 1,
@@ -3315,7 +3315,7 @@
    "contrast": "shin-sin",
    "type": "sound",
    "he": "עָשָׂה",
-   "en": "to do (to perform an action, to accomplish a thing)",
+   "en": "to do, to make",
    "translit": "asah",
    "answer": "s",
    "slot": 1,
@@ -3340,7 +3340,7 @@
    "contrast": "shin-sin",
    "type": "sound",
    "he": "שֶׂה",
-   "en": "lamb, kid (young of Caprinae)",
+   "en": "lamb, young sheep or goat",
    "translit": "seh",
    "answer": "s",
    "slot": 0,
@@ -3361,7 +3361,7 @@
    "contrast": "shin-sin",
    "type": "sound",
    "he": "נָשָׂא",
-   "en": "to lift",
+   "en": "to carry, to lift",
    "translit": "nasa",
    "answer": "s",
    "slot": 1,
@@ -3386,7 +3386,7 @@
    "contrast": "shin-sin",
    "type": "sound",
    "he": "שִׂחֵק",
-   "en": "to play",
+   "en": "to play (a game); to act",
    "translit": "sichek",
    "answer": "s",
    "slot": 0,
@@ -3407,7 +3407,7 @@
    "contrast": "shin-sin",
    "type": "sound",
    "he": "עָשָׂר",
-   "en": "-teen",
+   "en": "ten (in the numbers eleven to nineteen)",
    "translit": "asar",
    "answer": "s",
    "slot": 1,
@@ -3432,7 +3432,7 @@
    "contrast": "shin-sin",
    "type": "sound",
    "he": "חִפֵּשׂ",
-   "en": "to look for, search for, seek",
+   "en": "to look for, to search",
    "translit": "chipes",
    "answer": "s",
    "slot": 2,
@@ -3453,7 +3453,7 @@
    "contrast": "shin-sin",
    "type": "sound",
    "he": "שָׂמַח",
-   "en": "to be happy, glad, joyous, cheerful, merry",
+   "en": "to be happy, to rejoice",
    "translit": "samach",
    "answer": "s",
    "slot": 0,
@@ -3499,7 +3499,7 @@
    "contrast": "shin-sin",
    "type": "sound",
    "he": "הִשִּׂיג",
-   "en": "to obtain, procure, come by",
+   "en": "to get, to obtain; to reach",
    "translit": "hisig",
    "answer": "s",
    "slot": 1,
@@ -3524,7 +3524,7 @@
    "contrast": "shin-sin",
    "type": "sound",
    "he": "שָׂדֶה",
-   "en": "field (wide space for crops)",
+   "en": "field",
    "translit": "sadeh",
    "answer": "s",
    "slot": 0,
@@ -3545,7 +3545,7 @@
    "contrast": "shin-sin",
    "type": "sound",
    "he": "שַׂר",
-   "en": "captain, commander",
+   "en": "minister; prince, chief",
    "translit": "sar",
    "answer": "s",
    "slot": 0,
@@ -3566,7 +3566,7 @@
    "contrast": "shin-sin",
    "type": "sound",
    "he": "שָׂבַע",
-   "en": "to be sated",
+   "en": "to be full (after eating), to be satisfied",
    "translit": "sava",
    "answer": "s",
    "slot": 0,

@@ -17,7 +17,7 @@
    "word": "שָׁלוֹם",
    "shown": "שָׁלוֹם",
    "bare": "שלום",
-   "gloss": "peace",
+   "gloss": "peace; hello, goodbye",
    "hintAvailable": false,
    "audio": {
     "kind": "word",
@@ -143,7 +143,7 @@
    "word": "כֵּן",
    "shown": "כֵּן",
    "bare": "כן",
-   "gloss": "yes",
+   "gloss": "yes; so, thus",
    "hintAvailable": false,
    "audio": {
     "kind": "word",
@@ -199,7 +199,7 @@
    "word": "בַּיִת",
    "shown": "בית",
    "bare": "בית",
-   "gloss": "house",
+   "gloss": "house, home",
    "hintAvailable": true,
    "audio": {
     "kind": "word",

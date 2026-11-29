@@ -4,7 +4,7 @@
  "words": [
   {
    "he": "צוֹם",
-   "en": "fast",
+   "en": "fast (from food)",
    "tr": "tzom",
    "src": {
     "kind": "days",
@@ -64,7 +64,7 @@
   },
   {
    "he": "רַחֲמִים",
-   "en": "mercy",
+   "en": "mercy, compassion",
    "tr": "rachamim",
    "src": {
     "kind": "vocab",
@@ -74,7 +74,7 @@
   },
   {
    "he": "טָהוֹר",
-   "en": "pure",
+   "en": "pure, ritually clean",
    "tr": "tahor",
    "src": {
     "kind": "vocab",
@@ -84,7 +84,7 @@
   },
   {
    "he": "חָתַם",
-   "en": "to sign, to affix a seal",
+   "en": "to sign; to seal",
    "tr": "chatam",
    "src": {
     "kind": "vocab",
@@ -104,7 +104,7 @@
   },
   {
    "he": "תְּפִלָּה",
-   "en": "prayer, entreaty, supplication",
+   "en": "prayer",
    "tr": "tefilah",
    "src": {
     "kind": "words",

@@ -94,7 +94,7 @@
    "id": "il18-w6",
    "source": "data/curriculum/lessons.json#il18.words[5]",
    "he": "עֶזְרָה",
-   "en": "help",
+   "en": "court (of the Temple)",
    "translit": null,
    "review": "needs-native-review: lesson word, not native-checked",
    "listen": {
@@ -226,7 +226,7 @@
    "id": "i-14-w12",
    "source": "data/curriculum/lessons.json#I-14.words[11]",
    "he": "אַחֲרֵי",
-   "en": "after",
+   "en": "after; behind",
    "translit": "acharei",
    "review": "needs-native-review: lesson word, not native-checked",
    "listen": {
@@ -849,7 +849,7 @@
      "id": "il18-w6",
      "source": "data/curriculum/lessons.json#il18.words[5]",
      "he": "עֶזְרָה",
-     "en": "help",
+     "en": "court (of the Temple)",
      "translit": null,
      "review": "needs-native-review: lesson word, not native-checked",
      "listen": {
@@ -1097,7 +1097,7 @@
      "id": "i-14-w12",
      "source": "data/curriculum/lessons.json#I-14.words[11]",
      "he": "אַחֲרֵי",
-     "en": "after",
+     "en": "after; behind",
      "translit": "acharei",
      "review": "needs-native-review: lesson word, not native-checked",
      "listen": {

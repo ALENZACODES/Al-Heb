@@ -92,7 +92,7 @@ export function retention(ctx, g = globalThis) {
   function reconcile(t = now(), skipId = '') {
     if (restDay(t, streakRaw()).rest) return []; // a rest day: nothing is counted (src/lib/restday.js)
     let owed = [];
-    try { owed = owedToday(readCounts(store).completed, load(store, t).xp.recentIds, t).filter((id) => id !== skipId); } catch { owed = []; }
+    try { owed = owedToday(readCounts(store).completed, load(store, t).xp, t).filter((id) => id !== skipId); } catch { owed = []; }
     if (!owed.length) return [];
     const before = streakRaw(), out = reconcileLessons(load(store, t), owed, t);
     if (!out.paid.length) return [];

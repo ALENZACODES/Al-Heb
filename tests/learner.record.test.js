@@ -250,3 +250,11 @@ test('Calendar: today is marked Studied exactly when the record says today count
   assert.ok(yesterday && /\bStudied\b/.test(yesterday[1]), 'yesterday, when two lessons were finished, is marked too');
   p.un();
 });
+
+test('a long review session cannot make a paid lesson payable again', () => {
+  const finished = { r03: NOW };
+  let rec = X.reconcileLessons(defaults(NOW, 'check'), ['r03'], NOW).rec;
+  for (let i = 0; i < 310; i++) rec = X.award(rec, { awardId: 'review-' + i, kind: 'review', amount: 1, now: NOW }).rec;
+  assert.ok(!rec.xp.recentIds.some((id) => id.startsWith('recon|')));
+  assert.deepEqual(L.owedToday(finished, rec.xp, NOW), []);
+});

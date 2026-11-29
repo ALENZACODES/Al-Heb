@@ -1,5 +1,6 @@
 // @ts-check
 // XP: only ever goes up. Pure functions; every award carries an id so a re-rendered end card never pays twice.
+import { lessonIdOfHash } from '../lib/learner.js';
 import { clone, CAPS, GOAL_CHOICES } from './state.js';
 import { dayKey } from './clock.js';
 import { earn, EARN } from './gems.js';
@@ -38,6 +39,20 @@ export function award(rec, { awardId, kind = 'lesson', amount, now = Date.now() 
   let paid = Math.floor(amount);
   if (kind === 'review') { paid = Math.min(paid, XP.reviewCapPerDay - r.xp.capReview); r.xp.capReview += Math.max(0, paid); }
   if (kind === 'game') { paid = Math.min(paid, XP.gameCapPerDay - r.xp.capGame); r.xp.capGame += Math.max(0, paid); }
+  // A busy review session may evict an earlier payout from the bounded event history.
+  // Retain today's paid lessons until midnight so opening another page cannot pay them twice.
+  const remember = (ids, id) => {
+    const [kind, target, ...tail] = String(id).split('|');
+    if (!tail.includes(today)) return;
+    const lesson = kind === 'recon' || kind === 'quick' ? target : kind === 'lesson' || kind === 'round' ? lessonIdOfHash(target) : '';
+    if (lesson) ids[lesson] = true;
+  };
+  if (r.xp.lessonPayments?.day !== today) {
+    const ids = {};
+    for (const old of r.xp.recentIds) remember(ids, old);
+    r.xp.lessonPayments = { day: today, ids };
+  }
+  remember(r.xp.lessonPayments.ids, awardId);
   r.xp.recentIds = [...r.xp.recentIds, awardId].slice(-CAPS.recentIds);
   if (paid <= 0) return { rec: r, paid: 0, goalCrossed: false };
   const before = r.xp.days[today] || 0;

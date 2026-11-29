@@ -45,12 +45,14 @@ export function paysLesson(awardId, id, day) {
 /**
  * Lessons first finished today (curriculum.progress) that no XP award covers yet. The lesson record is the fact; a payout that
  * was missed (the page closed on the end card, or the lesson ended before the rewards code had loaded) is owed, not lost.
- * @param {any} completed curriculum.progress.completed @param {string[]} recentIds retention.v1 xp.recentIds @returns {string[]}
+ * @param {any} completed curriculum.progress.completed @param {any} history retention.v1.xp or an older recentIds array @returns {string[]}
  */
-export function owedToday(completed, recentIds, now = Date.now()) {
-  const day = dayKey(now), ids = Array.isArray(recentIds) ? recentIds : [];
+export function owedToday(completed, history, now = Date.now()) {
+  const day = dayKey(now), xp = Array.isArray(history) ? { recentIds: history } : obj(history);
+  const ids = Array.isArray(xp.recentIds) ? xp.recentIds : [];
+  const paid = xp.lessonPayments?.day === day ? obj(xp.lessonPayments.ids) : {};
   return Object.entries(obj(completed)).filter(([, t]) => { const n = toMs(t); return Number.isFinite(n) && n > 0 && dayKey(n) === day; })
-    .map(([id]) => id).filter((id) => !ids.some((a) => paysLesson(a, id, day))).sort();
+    .map(([id]) => id).filter((id) => !paid[id] && !ids.some((a) => paysLesson(a, id, day))).sort();
 }
 
 /**
@@ -101,7 +103,7 @@ export function learnerRecord(store, now = Date.now(), opts = {}) {
       done: c.lessonsFinished, today: c.lessonsToday,
       reading: lessons ? { done: lessonsDoneIn(s.completed, lessons, 'read'), total: LESSONS.reading } : null,
       israel: lessons ? { done: lessonsDoneIn(s.completed, lessons, 'israel'), total: LESSONS.israel } : null,
-      owed: owedToday(s.completed, obj(ret.xp).recentIds, now),
+      owed: owedToday(s.completed, ret.xp, now),
     },
     reviews: { lessonDue: c.reviewsDue, wordsDue: c.wordsDue, israelDue: reviewsDue(israel, now), reviewedToday: c.cards.cards, cardGoal: s.reviewGoal?.target || opts.cardGoal || c.cards.target },
     games: opts.games ? (({ states, ledger, ...rest }) => rest)(gamesRecord(store, opts.games)) : null,

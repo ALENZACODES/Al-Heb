@@ -66,10 +66,6 @@
       "reason": "Machine path of a local research folder (user name in path); not published content."
     },
     {
-      "path": "docs/TOOLING.md",
-      "reason": "Documents the scan tool and the names it searches for."
-    },
-    {
       "path": "tests/meta.text.test.js",
       "reason": "Test of the scan tool: contains the patterns it checks."
     },
@@ -98,28 +94,16 @@
       "reason": "Link-check report: lists third-party terms-of-service URLs it checked; the URLs are facts about the links, not notes about how the app was made."
     },
     {
-      "path": "tools/curriculum/gcloud_practical_test.py",
-      "reason": "Cloud speech-test tool: writes into the shared lane hub, whose folder and file names are outside this repo and not ours to rename."
-    },
-    {
-      "path": "tools/curriculum/gcloud_tradition_styles_test.py",
-      "reason": "Cloud tradition-styles test tool: writes into the shared lane hub, whose folder and file names are outside this repo."
-    },
-    {
-      "path": "tools/curriculum/tradition_aware_listen.py",
-      "reason": "Tradition listen tool: reads and writes the shared lane hub, whose folder names are outside this repo."
-    },
-    {
-      "path": "tools/curriculum/write_practical_fails.py",
-      "reason": "Writes the fails packet into the shared lane hub; the packet addresses the lane by its hub name."
-    },
-    {
       "path": "tests/shell.display-art.test.js",
       "reason": "Negative check: asserts the display art source names no tool."
     },
     {
       "path": "assets/vendor/_nmt/*/vocab.json",
       "reason": "Translation word tables: tens of thousands of word pieces, some of which happen to spell a tool name."
+    },
+    {
+      "path": "data/packs/catalog.json",
+      "reason": "Generated from the pinned alef-tools commit (tools/alef-tools/sync.mjs); one licence line names the base model of a third-party speech pack and cannot be edited by hand."
     }
   ]
 }

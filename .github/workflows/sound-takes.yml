@@ -6,7 +6,7 @@ name: sound-takes
 # Takes and picks are pushed to the branch john/sound-takes-r<run>; nothing in the app changes until a pick is applied.
 on:
   push:
-    branches: [main, 'claude/sound-check-builder-words-2026-11-16']
+    branches: [main]
     paths: ['tools/audio/asr-check/sound-takes-queue.txt']
   workflow_dispatch:
 permissions:

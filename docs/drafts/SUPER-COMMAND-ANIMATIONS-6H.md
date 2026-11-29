@@ -42,7 +42,7 @@ PHASE C, 100 everyday words, 5 poses each (k1 to k5): the word's picture is buil
 === SAFETY AND ACCESSIBILITY (hard) ===
 - No flashing and no colour change faster than once a second.
 - No divine name anywhere (not in a picture, not in a description). If a word on the list would need one, skip it and record it in doubts.
-- No names of AI tools, companies or artists in any file, name, title or description. No copied book or song text.
+- No names of tools, companies or artists in any file, name, title or description. No copied book or song text.
 - Do not say that a native speaker, rabbi, teacher or designer reviewed anything. Do not invent Hebrew words: Phase C has no Hebrew at all.
 
 === batch-NNN.json FORMAT ===

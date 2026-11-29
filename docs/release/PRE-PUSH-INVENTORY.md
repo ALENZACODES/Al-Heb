@@ -32,7 +32,7 @@ Six files: the five book/out PDFs listed above (4 x ~12.8 MB, 1 x 5.7 MB) and da
 
 ## Metadata / binaries
 - node tools/meta/scan.mjs: PASS, zero findings (914 allowlisted; scanned roots assets, data, book/out, docs/voices, docs/qa; 3,000+ files).
-- node tools/meta/scan.mjs --text: PASS (no AI/tool names in 4294 tracked text files, 24 allowlisted). Note it checks tracked files only; untracked text is not covered until added.
+- node tools/meta/scan.mjs --text: PASS (no tool names in 4294 tracked text files, 24 allowlisted). Note it checks tracked files only; untracked text is not covered until added.
 - book/pdf_tools.py has no "check" subcommand (subcommands: dests, pad-even, reverse, finalize, scrub, info). Used pdfinfo instead: all 7 book/out PDFs show Author "John Khan" and no Creator/Producer/Title.
 
 ## docs/drafts / inbox

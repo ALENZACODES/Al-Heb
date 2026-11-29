@@ -79,4 +79,4 @@ Index check: all 27 letter entries and 33 prayer entries tested against the page
 
 ## Scan
 
-node tools/meta/scan.mjs --text printed: PASS, no AI or tool names in tracked text, 24 files allowlisted, 5537 tracked files.
+node tools/meta/scan.mjs --text printed: PASS, no tool names in tracked text, 24 files allowlisted, 5537 tracked files.

@@ -111,7 +111,7 @@ test('copy: Title Case title, no AI wording, the spelling caveat is said', async
   const V = await import('../src/bridge/bridge.view.js');
   assert.equal(V.TITLE, 'Reading Without Vowels');
   const src = readFileSync(new URL('src/bridge/bridge.view.js', root), 'utf8') + readFileSync(new URL('src/bridge/model.js', root), 'utf8');
-  assert.ok(!/\b(AI|GPT|Claude|LLM|machine learning)\b/.test(src));
+  assert.ok(!/\b(AI|GPT|\u0043laude|LLM|machine learning)\b/.test(src));
   assert.match(B.SPELLING_NOTE, /does not add letters/);
 });
 

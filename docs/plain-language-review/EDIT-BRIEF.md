@@ -1,10 +1,10 @@
 # Brief: apply the plain-language edits on Aleph
 
-**Style:** write plain, easy-to-follow English. Short sentences. Common words. One idea per sentence. Literal button labels. Do not add warmth, personality, or contractions for their own sake. Still remove AI tells and still rewrite close-paraphrase synagogue stories.
+**Style:** write plain, easy-to-follow English. Short sentences. Common words. One idea per sentence. Literal button labels. Do not add warmth, personality, or contractions for their own sake. Still remove formula tells and still rewrite close-paraphrase synagogue stories.
 
 
 
-You are editing the Aleph Hebrew-learning app so learner-facing English is plain and easy to follow: short sentences, common words, one idea per sentence, literal button labels. Remove AI tells. Rewrite close-paraphrase synagogue passages. Do not add warmth, personality, or contractions for their own sake. This brief is self-contained. The detailed findings are in `NOTES.md` in the same folder (`docs/plain-language-review/`). Large inventory CSVs were removed from the PR; do not add them back.
+You are editing the Aleph Hebrew-learning app so learner-facing English is plain and easy to follow: short sentences, common words, one idea per sentence, literal button labels. Remove formula tells. Rewrite close-paraphrase synagogue passages. Do not add warmth, personality, or contractions for their own sake. This brief is self-contained. The detailed findings are in `NOTES.md` in the same folder (`docs/plain-language-review/`). Large inventory CSVs were removed from the PR; do not add them back.
 
 Do the work. Open a pull request when the tests pass. Do not push to `main` or to anyone else's branch.
 
@@ -42,7 +42,7 @@ Do **not**:
 
 ## 3. Voice
 
-Follow [blader/humanizer](https://github.com/blader/humanizer) v3.1 (Wikipedia "Signs of AI writing"). In short:
+Follow the checklist of formulaic-writing signs in `NOTES.md`. In short:
 
 - State the point. Do not write "it's not X, it's Y" unless you are actually correcting a belief the reader holds.
 - Cut staged openers ("Here's a detail that surprises people", "The story begins with", "A new chapter opened").
@@ -131,7 +131,7 @@ Open a PR:
 - Synagogue stories no longer share distinctive phrasing with the cited pages (same facts, different sentences).
 - Library leftover tells in NOTES A9 are gone (or the heading policy is documented in the PR if titles stay Title Case).
 - ALEF does not appear in learner-facing HTML (`index.html`, `offline.html`, in-app chrome). Manifest and UI use Aleph.
-- No new stock AI words, no new "not just X but Y", no new em-dash habit, no new game title in the "The Hebrew … Laboratory" pattern.
+- No new stock words, no new "not just X but Y", no new em-dash habit, no new game title in the "The Hebrew … Laboratory" pattern.
 - Tests above pass.
 - No unrelated refactors, no generated audio or image changes.
 

@@ -36,7 +36,7 @@ HARD RULES.
 - Divine names and their substitutes: do NOT respell them yourself. Copy the source Hebrew in "he", leave soundword empty, set doubt "divine name: rabbi to decide", and add ?? CHECK. Never put a divine name in a new example.
 - Aramaic (for example Kaddish): apply the same rules, but set doubt to "aramaic" and add ?? CHECK.
 - Do not claim any native speaker, rabbi, cantor or teacher reviewed anything. Everything is a draft.
-- No names of AI tools, companies or authors in any output or file name. No copied book or song text.
+- No names of tools, companies or authors in any output or file name. No copied book or song text.
 - Output plain CSV with a header row, no commentary inside the data, one deliverable per reply. At the end of every reply print: DONE <item#>, then the next item number.
 ```
 

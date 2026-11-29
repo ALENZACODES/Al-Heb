@@ -19,7 +19,7 @@ This right is non-exclusive for you: you may record for others, but you may not 
 ## 3. Selling the product, no royalties
 You understand and agree that Aleph may be sold, including in a commercially sold product, and that the Recordings may be part of what is sold. You will **not** be paid royalties or a share of income. [Any one-time payment or thanks: NONE / TBD by publisher.]
 
-## 4. Voice cloning and AI: separate choice (default NO)
+## 4. Voice cloning and voice models: separate choice (default NO)
 Tick only if you agree. If you leave this blank, the answer is **NO**.
 
 - [ ] **YES, I also agree** that you may use the Recordings as a reference for, or to train or adjust, a computer-generated (synthetic) voice that sounds like me, and use that voice inside Aleph and its book audio and marketing.

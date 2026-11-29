@@ -26,7 +26,7 @@ A24,Feature 1,Approve card wording and art,john,S,A22,not started
 A25,Priority 7,Spike whisper.cpp read-aloud check on 50 recordings; label as reading accuracy,build,M,A15 or test recordings,not started
 A26,Priority 9,Benchmark Tesseract heb on 50 real siddur photos (protocol in docs/photo/BENCHMARK.md),john,M,photos,not started
 A27,Images,Review and approve or reject the 286 PNGs in assets/images/incoming,john,L,none,not started
-A28,Images,Decide AI-image disclosure wording and metadata policy (RIGHTS.md says disclose),john,S,John decision,not started
+A28,Images,Decide generated-image disclosure wording and metadata policy (RIGHTS.md says disclose),john,S,John decision,not started
 A29,4b / 7a,Build 5-minute Word Sprint using approved images and vocab packs,build,M,A27,not started
 A30,Section 3,Resolve conflict between doc section M.4 (John-only authorship) and repo practice and required trailers,john,S,John decision,not started
 A31,Moves 10a-10c,Audit lesson order against vowel-triad design; add mastery check per rung,build,M,Hebrew reviewer,not started

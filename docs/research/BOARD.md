@@ -47,7 +47,7 @@ Verified-by-me facts used below (checked 2026-11-04 on the sources named): ts-fs
 - Pillar: 1. Effort: M (test + pipeline exists in tools/audio). Licence: MIT; Google output-reuse terms NOT verified. v0?: audio shards are already outside the 15 routes.
 - Acceptance: 20 sample words rated by one Hebrew speaker; result recorded in docs with the date; zero clips go into the manifest as "recorded" without it.
 
-**Not recommended now (and why):** phoneme scoring (the Azure page's Hebrew entry: I could confirm Hebrew speech-to-text from the Microsoft Learn page I fetched, but that fetch did not include the pronunciation table, so the "Azure has no Hebrew pronunciation assessment" claim is NOT re-verified by me; treat the gameplan's quote as plausible, unconfirmed); cursive recognition; AI conversation partner; realtime voice.
+**Not recommended now (and why):** phoneme scoring (the Azure page's Hebrew entry: I could confirm Hebrew speech-to-text from the Microsoft Learn page I fetched, but that fetch did not include the pronunciation table, so the "Azure has no Hebrew pronunciation assessment" claim is NOT re-verified by me; treat the gameplan's quote as plausible, unconfirmed); cursive recognition; conversation partner; realtime voice.
 
 ### Verification updates to Batch 1 and gameplan disagreements (2026-11-04 ~20:35)
 Checked against primary pages this session. Agree = I could confirm; Disagree = the gameplan is wrong or stale; Unverified = I could not.

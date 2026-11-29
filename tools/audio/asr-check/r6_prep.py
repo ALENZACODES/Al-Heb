@@ -1,7 +1,7 @@
 """Round 6 after recording: cut the carrier takes, write the Kaggle queue (every take plus the clip in use now) and
 5 notebooks (phonetic checks + Hebrew wav2vec2, sharded 5 ways).
 
-  python r6_prep.py <dir holding takes/w6>      # e.g. /home/claude/work/r6x (with takes/w6/<g>/<slug>/*.mp3)
+  python r6_prep.py <dir holding takes/w6>      # e.g. ~/work/r6x (with takes/w6/<g>/<slug>/*.mp3)
 """
 import json, os, re, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

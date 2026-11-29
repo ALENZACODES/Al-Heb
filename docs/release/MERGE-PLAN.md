@@ -28,7 +28,7 @@ I verified that a range-limited rewrite works: after `filter-branch ... -- gh/ma
 
 | Commit | What | Files |
 |---|---|---|
-| `357e252` Repair main validation, refresh derived data and clean repository notes | Test and tool portability (Windows file URLs, path separators, runner exit codes), CI installs Pillow and segno and makes browser tests required, derived data refreshed (festival vocab, image index, next-1000 queue, manifests, precache), one transliteration fix, lint baseline entries, added `.gitattributes` and `docs/NOTES.md`, removed assistant-name text from tracked files (push-clean regexes now written `c[l]aude`) | 82 |
+| `357e252` Repair main validation, refresh derived data and clean repository notes | Test and tool portability (Windows file URLs, path separators, runner exit codes), CI installs Pillow and segno and makes browser tests required, derived data refreshed (festival vocab, image index, next-1000 queue, manifests, precache), one transliteration fix, lint baseline entries, added `.gitattributes` and `docs/NOTES.md`, removed tool-name text from tracked files (push-clean regexes now written `c[l]aude`) | 82 |
 | `b1d0660` Fix browser learning checks and trim home loading | New `src/curriculum/state.js` (read-only `loadState`); `actions.js` re-exports it; `home.view.js` imports `state.js` instead of `actions.js`; smoke selectors; PWA check counts only installed cache entries | 10 |
 | `14a5870` Stabilize backup test with valid streak data | `tests/settings.roundtrip.browser.test.js`: fixed clock plus a hand-written valid v2 streak record | 1 |
 | `f0be387` Keep failed review ratings visible and retryable | `rateCard` writes cards with `ctx.store.set` directly so a rejection propagates; review view keeps the card revealed and shows "Try rating this card again"; new learnflow test | 5 |
@@ -95,7 +95,7 @@ The regeneration commands for the derived files were not run and I did not verif
 | CI hardening (required browser job, Pillow/segno) | Partly; ours has a richer workflow but keeps the smoke job lenient. | `ci.yml` |
 | Windows/path portability fixes in 30+ tests and tools | No (these are the clean, non-overlapping 39 files). | file list |
 | `.gitattributes` (`text=auto`, LF for js/mjs/json/md/yml) | No. | file absent locally |
-| Assistant-name scrub in tracked text | Partly. The remote tip has 5 tracked files with such text; HEAD has 12; the working tree has 14, including new docs of ours (`docs/qa/REGRESSION-2026-11-04.md`, `docs/release/PRE-PUSH-INVENTORY.md`). | `grep -rIl` counts |
+| Tool-name scrub in tracked text | Partly. The remote tip has 5 tracked files with such text; HEAD has 12; the working tree has 14, including new docs of ours (`docs/qa/REGRESSION-2026-11-04.md`, `docs/release/PRE-PUSH-INVENTORY.md`). | `grep -rIl` counts |
 
 ## 5. Integration plan (no force, no history rewrite of origin)
 
@@ -155,7 +155,7 @@ npm test                                       # unit tier; compare against the 
 npm run test:browser                           # needs Playwright; settings round trip, learnflow, PWA
 node tools/meta/scan.mjs && node tools/meta/scan.mjs --text
 node tools/deploy/check-deploy.mjs --root dist # after node tools/deploy/build_site.mjs
-git grep -il 'c[l]aude\|an[t]hropic' | sort   # compare with the remote's 5 files; remove any assistant-name text in tracked files that the remote already scrubbed
+git grep -il 'c[l]aude\|an[t]hropic' | sort   # compare with the remote's 5 files; remove any tool-name text in tracked files that the remote already scrubbed
 git commit -m "Merge origin/main (PRs #2, #3, #4) into local work"
 ```
 A failing test caused by a count in derived data means regenerate, not edit the number by hand. If a unit test passes on remote's tip but fails on the merge, bisect between `gh/main` and the merge result before pushing.
@@ -201,7 +201,7 @@ Change it to: clone, `git fetch target main` (add the target remote first), refu
 | Circular import if the remote `state.js` is taken | module load failure of Home and progress | take OURS for `state.js` |
 | Derived data merged by text | corrupt one-line JSON, wrong counts, stale precache | regenerate; precache last |
 | Licence wording in `tests/torahread.view.test.js` (CC0 vs CC BY-SA) | a wrong licence assertion hides a real attribution error | check against the sources record before choosing |
-| Assistant-name text re-enters tracked files (14 in our tree vs 5 on remote) | prepush text scan fails, or the text is published | step 5 grep, scrub our new docs, then rerun `meta/scan.mjs --text` |
+| Tool-name text re-enters tracked files (14 in our tree vs 5 on remote) | prepush text scan fails, or the text is published | step 5 grep, scrub our new docs, then rerun `meta/scan.mjs --text` |
 | `.gitattributes` (`text=auto`, `eol=lf`) arrives with the merge | line-ending renormalisation may show spurious diffs | after the merge run `git add --renormalize . && git status --short`; expect none (no CRLF found in the sampled tracked text files) |
 | Browser tests unverified | settings round trip and PWA update tests were written against different behaviour on each side | run `npm run test:browser` in the scratch clone; do not push on unit results alone |
 | CI differences after push (required browser job, Python deps) | red CI on the first run | ensure the CI file lists the same dependency pins the tests need |

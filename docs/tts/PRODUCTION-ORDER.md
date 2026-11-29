@@ -1,4 +1,4 @@
-# Aleph voices: the exact production order (text-to-speech on your PC, plus what the drafting assistant can and cannot do)
+# Aleph voices: the exact production order (text-to-speech on your PC)
 
 Read this first. These are the facts the order is built on, each measured from the repo today:
 
@@ -8,7 +8,7 @@ Read this first. These are the facts the order is built on, each measured from t
 - The existing TTS pipeline (`tools/tts/`, `docs/tts/README.md`) is tested in mock mode only. No real Hebrew clip has been generated. Nobody has listened to any output. A real-model install attempt on 2026-11-04 ran out of disk in this cloud workspace.
 - The "sound words" method (feeding the TTS a Latin-letter respelling instead of Hebrew, so one Israeli-only model can imitate Sephardi and Ashkenazi) is being built in two lanes: the respelling engine (`tools/tts/soundtext.mjs`, `docs/tts/SOUNDWORDS.md`) and the pipeline wiring (`docs/tts/RUN-ON-YOUR-PC.md`). Check that those files exist before relying on steps 6 to 9 below. Respelled Sephardi and Ashkenazi speech is an experiment: its quality is unknown until a native listener hears it.
 
-## Part A: the order for the TTS run (all on your own GPU computer)
+## The order for the TTS run (all on your own GPU computer)
 
 Do the steps in this order. Each step has a stop-and-check. Do not skip a check to save time: the checks are what keep bad audio out of the app.
 
@@ -37,25 +37,6 @@ Do the steps in this order. Each step has a stop-and-check. Do not skip a check 
 **Step 11. Final checks before any of it ships.** Run the manifest check, the meta scan, and the audio tests (`node --test tests/audio*.test.js`). Make sure the in-app label says what each clip is (synthetic, respelled, which tradition, unreviewed or reviewed). Never mark a TTS clip as recorded or human.
 
 **Step 12. Human recordings still win.** The first 100 clips for each of Sephardi and Ashkenazi are already chosen in `docs/voices/FIRST-100.md` (100 clips each, all ids present in the manifest, checked by `node tools/audio/first100.mjs`). If you can get a human reader, record those first and let human clips replace TTS clips later. The 182 human-only Israeli clips per voice (letters, letter sounds, vowel signs, syllables) are the case where a human is the right answer.
-
-## Part B: the order for the drafting assistant (text work and review; not the voices)
-
-Be clear about what the drafting assistant is for. It writes and cross-checks text well. It is not a guaranteed Hebrew voice: if you try its audio features, treat that as one more TTS engine that has to pass the same blind listening checks in Part A, and do not assume it can produce Sephardi or Ashkenazi accents. Everything the drafting assistant produces here is a draft for a human; mark uncertain items `?? CHECK`. Paste the Ground rules from `docs/drafts/SIX-LANES.md` at the top of each chat. File names: `lane<N>-<item#>-<short-name>.<ext>`, saved in `docs/drafts/inbox/lane<N>/`.
-
-Use items 201 onward so they do not collide with items 1 to 200.
-
-1. **Item 201, independent respelling of the first 100 letter/vowel/syllable items per tradition.** Give the drafting assistant the pointed Hebrew plus the tradition rules from `data/pronunciation/`, and ask for a Latin-letter respelling with syllable breaks and a marked stress. This is the second opinion for the engine's output. Output: CSV, columns id, he, tradition, respelling, stress, doubt.
-2. **Item 202, the same for the 300 highest-priority words** (anchor words, lesson words in `deck-order.json` order) for each of the three traditions.
-3. **Item 203, the same for the prayer lines** in the tier 1 list (the Shema, Modeh Ani, the blessing formula, the Priestly Blessing). Ask it to list every place it was unsure (medial shva, stress, ayin) instead of guessing.
-4. **Item 204, a disagreement report.** Once the repo's engine output exists, give the drafting assistant both files and ask it to list every item where the two respellings differ, grouped by cause (vowel mapping, shva, stress, ayin or chet realisation, tav rafuya). A human decides each group once, which fixes whole classes of items.
-5. **Item 205, one-page rule sheet per tradition** in plain English for the listener: what each pointed vowel and each hard letter should sound like in that tradition, and the variants that are acceptable. Mark as a draft for a native reader.
-6. **Item 206, listener scorecards:** one printable 20-clip sheet per tradition with columns for clip id, heard word, correct (yes/no), vowel wrong, stress wrong, accent wrong, notes, plus a place for the listener's name and community and the date.
-7. **Item 207, a blind-test order sheet:** a random order of the 20 clips with no labels that reveal the tradition or the voice, and a separate answer key.
-8. **Item 208, a short consent and credit text for voice donors and listeners,** to take to a lawyer (not legal advice), covering what the recording is used for, whether it can be revoked, and how credit is given.
-9. **Item 209, review of the in-app audio label wording** per tradition, written for a nervous adult beginner: honest, short, no jargon.
-10. **Item 210, a checklist for re-listening** after any change to the respelling rules, so no change ships unheard.
-
-Optional the drafting assistant check on audio you already have: upload 20 generated clips and ask it to write down what it hears in Hebrew letters (a transcript). Compare the transcripts to the target. This is a rough second opinion like `verify.py`, not a replacement for a native listener, and it can make its own mistakes on short single words.
 
 ## What nobody can do from here
 

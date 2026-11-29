@@ -534,7 +534,7 @@
     ],
     [
      "src/shell/nav-model.js",
-     13565,
+     13642,
      1
     ],
     [
@@ -599,7 +599,7 @@
     ],
     [
      "src/shell/router.js",
-     51263,
+     51518,
      1
     ],
     [
@@ -765,6 +765,21 @@
      0
     ],
     [
+     "src/bridge/chip.js",
+     1339,
+     0
+    ],
+    [
+     "src/bridge/model.js",
+     12048,
+     0
+    ],
+    [
+     "src/bridge/progress.js",
+     6439,
+     0
+    ],
+    [
      "src/corpus/corpus.js",
      8064,
      1
@@ -776,7 +791,7 @@
     ],
     [
      "src/corpus/read.view.js",
-     38800,
+     38985,
      1
     ],
     [
@@ -795,8 +810,23 @@
      1
     ],
     [
+     "src/curriculum/fade.js",
+     5582,
+     1
+    ],
+    [
+     "src/curriculum/hebrew.js",
+     1331,
+     1
+    ],
+    [
      "src/curriculum/ranks.js",
      5499,
+     1
+    ],
+    [
+     "src/curriculum/spotit.js",
+     4377,
      1
     ],
     [
@@ -817,6 +847,11 @@
     [
      "src/lib/counts.js",
      25518,
+     1
+    ],
+    [
+     "src/nikkudfade/model.js",
+     8526,
      1
     ],
     [

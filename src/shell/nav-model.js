@@ -64,6 +64,7 @@ for (const r of PLATFORM_ROUTES) SECTION_ROUTES[r.section].push(r.name); // lane
 for (const [sec, names] of Object.entries(WRITING_SECTIONS)) SECTION_ROUTES[sec].push(...names); // writing lane
 for (const r of TOGETHER_ROUTES) SECTION_ROUTES[r.section].push(r.name); // together lane (12 Nov)
 SECTION_ROUTES.learn.push('readlab', 'readlab-tool'); // reading lane (12 Nov): Reading Tools
+SECTION_ROUTES.learn.push('import'); // group Q (12 Nov): Read Your Own Text
 SECTION_ROUTES.learn.push(...GB_SECTION('learn')); SECTION_ROUTES.read.push(...GB_SECTION('read'));
 
 /** Route name -> section id. */

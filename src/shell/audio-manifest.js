@@ -30,6 +30,7 @@ export function attachManifestShards(audio, fetchFn) {
   const pending = new Map();
   const loads = {
     word: () => fetchCoreManifest(fetchFn, WORD_MANIFEST_URL),
+    'dictionary-word': () => fetchCoreManifest(fetchFn, 'data/vocab/audio-dictionary.json'),
     'torah-chapter-en': () => fetchCoreManifest(fetchFn, TORAH_MANIFEST_URL),
     'torah-verse': () => fetchTorahHebrew(fetchFn),
   };

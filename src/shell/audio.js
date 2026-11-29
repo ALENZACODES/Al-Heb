@@ -268,6 +268,8 @@ export function createShellAudio({ settings, manifest, loadManifest, loadSummary
       const queued = kind === 'torah-chapter' || kind === 'torah-chapter-en' ? { rate: o?.rate } : null;
       if (queued) queuedChapters.add(queued);
       const waits = need(kind, id);
+      const hasText = typeof o?.text === 'string' && /[א-ת]/.test(o.text) && !kind.startsWith('torah-');
+      if (hasText && !id) waits.push(...need('dictionary-word', id));
       if (playsInFlight) inner.stop();
       const epoch = ++playEpoch;
       const deadline = Date.now() + STARTUP_MS;
@@ -276,6 +278,7 @@ export function createShellAudio({ settings, manifest, loadManifest, loadSummary
       emitPlay({ phase: 'start', token, kind, id, what: typeof o?.label === 'string' ? o.label : '' });
       try {
         const ready = await waitFor([settle()], 3200);
+        if (ready && hasText && id && !inner.has?.(kind, id, opts(o))) waits.push(...need('dictionary-word', id));
         const shardsReady = !ready || inner.has?.(kind, id, opts(o)) || await waitFor(waits, deadline - Date.now() - 900);
         if (queued) queuedChapters.delete(queued);
         if (epoch !== playEpoch) { phase = 'stopped'; return { source: 'none', stopped: true, reason: 'stopped' }; }

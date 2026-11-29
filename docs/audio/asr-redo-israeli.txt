@@ -1,9 +1,0 @@
-# Israeli clips whose speech-to-text did not match their Hebrew (tools/audio/asr-check/scan.py)
-audio/f/israeli/word/h29a2e2b8.mp3
-audio/f/israeli/word/hcd00a615.mp3
-audio/m/israeli/word/h29a2e2b8.mp3
-audio/f/israeli/word/hf76c8cd2.mp3
-audio/f/israeli/word/r35-w3.mp3
-audio/m/israeli/word/brich-shmei-w89.mp3
-audio/m/israeli/word/hcd00a615.mp3
-audio/f/israeli/word/ashrei-145-1-3-w11.mp3

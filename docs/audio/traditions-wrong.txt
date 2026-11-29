@@ -1,8 +1,0 @@
-# run 8, 17 Nov 2026: the 7 the Kaggle GPU three-listener check (1,048 of 1,055) still hears wrong
-audio/f/ashkenazi/syllable/yod-u.mp3
-audio/f/ashkenazi/syllable/zayin-u.mp3
-audio/f/israeli/letter/resh-sound.mp3
-audio/f/israeli/syllable/yod-u.mp3
-audio/f/sephardi/letter/resh-sound.mp3
-audio/f/sephardi/syllable/yod-u.mp3
-audio/m/sephardi/letter/mem.mp3

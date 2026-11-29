@@ -79,7 +79,7 @@ export function mount(root, ctx) {
     aim = 1;
     targets.replaceChildren(...choices.map((c, i) => h('button', { type: 'button', class: 'pinball-bumper',
       'aria-pressed': i === aim, onclick: () => { aim = i; paintAim(); } }, heSpan(c.he, 'he game-he-sm'))));
-    status.textContent = `Hit ${expected.name} · Match ${rounds + 1} of 8 · Score ${session.score}`;
+    status.textContent = `Hit ${expected.name} · ${rounds} of 8 matched · Score ${session.score}`;
   }
   function paintAim() {
     [...targets.children].forEach((e, i) => e.setAttribute('aria-pressed', String(i === aim)));

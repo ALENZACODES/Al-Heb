@@ -113,7 +113,7 @@ export function mount(root, ctx) {
     // The syllable has no clip id. Do not speak the bare letter and call it the vowel.
     showScore();
     // A new target is on its way at once, not after the sky turns over (review 4: the target was often missing from the sky).
-    if (!stars.some((st) => st.mark.id === target.id)) spawnAt = 0;
+    if (!stars.some((st) => st.mark.id === target.id)) spawn(performance.now());
     void speak(ctx, letter.glyph + target.point, { onStatus: (m) => { if (alive) speechNote.textContent = m; } });
   }
 
@@ -124,11 +124,13 @@ export function mount(root, ctx) {
     // and no mark is in the sky twice at once (review 3: one slot repeated a mark each round)
     const fresh = MARKS.filter((m) => !stars.some((st) => st.mark.id === m.id));
     const mark = wanted ? target : (fresh.length ? fresh : MARKS)[Math.floor(Math.random() * (fresh.length || MARKS.length))];
-    const star = { el: null, mark, x: 6 + Math.random() * 88, y: reducedMotion ? 30 : -8, speed: reducedMotion ? 0 : 12 + Math.random() * 6 };
+    const star = { el: null, mark, x: 6 + Math.random() * 88, y: reducedMotion ? 30 : 0, speed: reducedMotion ? 0 : 12 + Math.random() * 6 };
     if (reducedMotion) star.x = 8 + (stars.length % 5) * 18;
     const el = h('button', { type: 'button', class: 'catcher-star', 'aria-label': `Catch ${mark.name}`, onclick: () => resolveStar(star) },
       heSpan(letter.glyph + mark.point, 'he catcher-mark')); // the mark itself, large: a 60-pixel copy of its picture card hid the very thing being taught
     star.el = el;
+    el.style.insetInlineStart = `${star.x}%`;
+    el.style.top = `${star.y}%`;
     sky.append(el);
     stars.push(star); // %/s
     spawnAt = now + 1600 + Math.random() * 800;
@@ -154,7 +156,7 @@ export function mount(root, ctx) {
     if (!alive || !sky.isConnected) { alive = false; return; }
     if (paused) return;
     const dt = Math.min(0.05, (ts - last) / 1000 || 0); last = ts;
-    if (ts >= spawnAt) spawn(ts);
+    if (ts >= spawnAt && stars.length < MARKS.length) spawn(ts);
     for (const s of [...stars]) {
       s.y += s.speed * dt;
       s.el.style.insetInlineStart = `${s.x}%`;
@@ -163,7 +165,10 @@ export function mount(root, ctx) {
       if (!reducedMotion && s.y > 84 && s.y < 96 && Math.abs(s.x - basketX) < 9) {
         resolveStar(s);
         if (!alive) return;
-      } else if (s.y >= 100) { s.el.remove(); stars = stars.filter((x) => x !== s); }
+      } else if (s.y >= 100) {
+        s.el.remove(); stars = stars.filter((x) => x !== s);
+        if (s.mark === target) spawn(ts);
+      }
     }
     raf = requestAnimationFrame(step);
   }
@@ -197,7 +202,11 @@ export function mount(root, ctx) {
     placeAt(((clientX - r.left) / r.width) * 100);
   };
   const pointerMove = (e) => move(e.clientX);
-  const pointerDown = (e) => { try { sky.setPointerCapture?.(e.pointerId); } catch { /* already released */ } move(e.clientX); };
+  const pointerDown = (e) => {
+    if (e.target?.closest?.('.catcher-star')) return;
+    try { sky.setPointerCapture?.(e.pointerId); } catch { /* already released */ }
+    move(e.clientX);
+  };
   sky.addEventListener('pointermove', pointerMove);
   sky.addEventListener('pointerdown', pointerDown);
   const keys = (e) => {

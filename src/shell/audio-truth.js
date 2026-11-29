@@ -49,7 +49,7 @@ export function audioTruthDetail(a) {
   // settings play the Israeli clip of that voice when they have none of their own (owner rule, 7 November 2026).
   // tests/trust-copy.test.js fails if a clip is handed to a different voice.
   return hasAudioCounts(a) && a.recorded === 0 && spokenClips(a) > 0
-    ? `A clip plays only in the voice you selected (man or woman); it is never swapped for the other voice. The Sephardi and Ashkenazi settings play the Israeli clip of that voice, and show their own reading in English letters. The Israeli style has not been verified. Where no clip exists, nothing is spoken unless this device has a Hebrew voice, and that voice is not a recording.`
+    ? `A clip plays only in the voice you selected (man or woman); it is never swapped for the other voice. Prayer lines can use different takes. The Sephardi and Ashkenazi settings play the Israeli clip of that voice when their own take is missing, and show their own reading in English letters. The Israeli style has not been verified. Where no clip exists, nothing is spoken unless this device has a Hebrew voice, and that voice is not a recording.`
     : '';
 }
 

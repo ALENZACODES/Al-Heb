@@ -6,6 +6,7 @@
 //   - no pronunciation/transliterate.js -> transliteration falls back to a notice
 // Plain DOM, RTL Hebrew (lang="he" dir="rtl"), keyboard and screen-reader friendly.
 import { loadCorpus, loadTorahIndex, letterInventory } from './corpus.js';
+import { congregationOf, setCongregation, LABELS } from '../pronunciation/forTradition.js';
 import { versionLabel } from '../shell/names.js';
 import { silentReadingNode } from '../shell/silent-reading.js';
 import { isAudioFree } from '../shell/audiofree.js';
@@ -34,6 +35,16 @@ export function torahRefOf(ref) {
 const COMPOSITES = [
   { id: 'priestly-blessing', title: 'The Priestly Blessing (Birkat Kohanim)', ref: 'Numbers 6:24-26', parts: ['bless-priestly-1', 'bless-priestly-2', 'bless-priestly-3'] },
 ];
+
+// Each cue falls in the silence immediately before Baruch, after the four words shared with the opening.
+const AVOT_CLOSING_CUES = {
+  'audio/f/israeli/line/avot-closing.mp3': 3.75,
+  'audio/m/israeli/line/avot-closing.mp3': 3.25,
+  'audio/f/sephardi/line/avot-closing.mp3': 5.74,
+  'audio/m/sephardi/line/avot-closing.mp3': 5.16,
+  'audio/f/ashkenazi/line/avot-closing.mp3': 3.18,
+  'audio/m/ashkenazi/line/avot-closing.mp3': 2.76,
+};
 
 const CSS = `
 .crp{max-inline-size:60rem;margin-inline:auto}
@@ -115,12 +126,6 @@ export function clusters(word) {
 }
 
 
-/** Read the congregation setting from either settings shape. */
-function congregationOf(settings, override) {
-  if (override) return override;
-  return (settings && (settings.congregation ?? (typeof settings.get === 'function' ? settings.get('congregation') : undefined))) || 'sephardi';
-}
-
 export async function mount(root, ctx = /** @type {any} */ ({})) {
   const style = el('style', { id: 'crp-style' }); style.textContent = CSS;
   const wrap = el('section', { class: 'crp', 'aria-labelledby': 'view-title' });
@@ -144,7 +149,14 @@ export async function mount(root, ctx = /** @type {any} */ ({})) {
 
   const passages = [
     ...COMPOSITES.map((c) => ({ ...c, records: c.parts.map((p) => corpus.getText(p)).filter(Boolean) })),
-    ...corpus.allTexts().filter((t) => !COMPOSITES.some((c) => c.parts.includes(t.id))).map((t) => ({ id: t.id, title: t.title, ref: t.ref, records: [t] })),
+    ...corpus.allTexts().filter((t) => !COMPOSITES.some((c) => c.parts.includes(t.id))).map((t) => {
+      if (t.id !== 'avot-1') return { id: t.id, title: t.title, ref: t.ref, records: [t] };
+      const closing = corpus.getText('avot-closing');
+      // The study clip begins four words before the closing formula. Those words are already in the opening.
+      const ending = { ...closing, he: closing.he.split(/\s+/).slice(4).join(' '),
+        english: closing.english.slice(closing.english.indexOf('. ') + 2), wordOffset: 4, startAtByPath: AVOT_CLOSING_CUES };
+      return { id: t.id, title: 'Amidah first blessing (Avot)', ref: t.ref, records: [t, ending] };
+    }),
   ];
   // a part id (e.g. bless-priestly-1) opens the composite passage that contains it
   if (ctx.params?.textId && !passages.some((p) => p.id === ctx.params.textId)) {
@@ -158,6 +170,7 @@ export async function mount(root, ctx = /** @type {any} */ ({})) {
     return () => {};
   }
   const state = {
+    showOccasions: !ctx.params?.textId,
     tab: 'read',
     passageId: passages.some((p) => p.id === ctx.params?.textId) ? ctx.params.textId : passages[0].id,
     translit: true, english: true, ctlOpen: false, prayLang: 'he',
@@ -165,6 +178,7 @@ export async function mount(root, ctx = /** @type {any} */ ({})) {
     situation: corpus.situations()[0], register: 'all', gender: 'm', query: '',
   };
   let playGen = 0;   // latest single playback request
+  let activeQueue = null;
   let seq = 0;       // cancels a running 'Play all' sequence
   const unsubs = [];
   if (ctx.settings && typeof ctx.settings.subscribe === 'function') unsubs.push(ctx.settings.subscribe((_all, changed) => { if (changed.includes('congregation')) render(); }));
@@ -173,12 +187,12 @@ export async function mount(root, ctx = /** @type {any} */ ({})) {
   const status = el('p', { class: 'crp-status', role: 'status', 'aria-live': 'polite' });
   const say = (msg) => { status.textContent = msg; live.textContent = ''; setTimeout(() => { live.textContent = msg; }, 20); };
 
-  async function playItem(kind, id, text, label, keepSeq = false) {
+  async function playItem(kind, id, text, label, keepSeq = false, startAtByPath) {
     if (!keepSeq) seq++;
     const gen = ++playGen;
     if (!ctx.audio || typeof ctx.audio.play !== 'function') { say('Audio is not available in this build.'); return; }
     try {
-      let r = await ctx.audio.play(kind, id, { text });
+      let r = await ctx.audio.play(kind, id, { text, startAtByPath });
       if (gen !== playGen) return;
       // U-02 ladder for single words and lines: when the only refusal is the
       // tradition guard, offer the device voice (Israeli-style, labelled)
@@ -196,7 +210,7 @@ export async function mount(root, ctx = /** @type {any} */ ({})) {
 
   function transliterateWord(word) {
     if (!translitFn) return null;
-    const trad = congregationOf(ctx.settings, state.tradOverride);
+    const trad = state.tradOverride || congregationOf(ctx.settings);
     try { return translitFn(word, { scheme: 'siddur', tradition: trad }); } catch { return null; }
   }
 
@@ -206,20 +220,27 @@ export async function mount(root, ctx = /** @type {any} */ ({})) {
     // Landing (no text chosen, still on the opening passage): the occasion
     // doors come first, so "Read the Prayers" opens as an index, not one
     // unexplained blessing (U-08).
-    if (!ctx.params?.textId && state.passageId === passages[0].id) renderOccasions(host);
+    if (state.showOccasions) renderOccasions(host);
+    else host.append(el('button', { class: 'crp-lnk', type: 'button', onclick: () => {
+      state.showOccasions = true; render(); wrap.querySelector('#crp-occ-h')?.focus();
+    } }, 'Back to occasions'));
     const allHe = p.records.map((r) => r.he).join('\n');
     const inv = letterInventory(allHe);
-    const trad = congregationOf(ctx.settings, state.tradOverride);
+    const trad = state.tradOverride || congregationOf(ctx.settings);
 
-    const picker = el('select', { id: 'crp-pick', 'aria-label': 'Choose a text', onchange: (e) => { state.passageId = e.target.value; state.letters.clear(); render(); } },
+    const picker = el('select', { id: 'crp-pick', 'aria-label': 'Choose a text', onchange: (e) => { openPrayer(e.target.value); } },
       ...passages.map((x) => el('option', { value: x.id, selected: x.id === p.id ? '' : null }, `${x.title} (${x.ref})`)));
     const bar = el('div', { class: 'crp-bar' },
       el('label', { for: 'crp-pick' }, 'Text'), picker,
       el('label', {}, el('input', { type: 'checkbox', checked: state.translit ? '' : null, onchange: (e) => { state.translit = e.target.checked; render(); } }), 'Transliteration'),
       // Reading style right here (25 Nov 2026 critique: the prayers offered one tradition). It is the app-wide setting, so the change
       // follows the learner to every page; the settings subscription above redraws this one.
-      el('label', { for: 'crp-trad' }, 'Pronunciation style'),
-      el('select', { id: 'crp-trad', onchange: (e) => { const v = e.target.value; let ok = false; try { ok = typeof ctx.settings?.set === 'function' && (ctx.settings.set({ congregation: v }) || []).length === 0; } catch { ok = false; } if (!ok) { state.tradOverride = v; render(); } else { try { say(`Pronunciation style is now ${v[0].toUpperCase() + v.slice(1)} everywhere in Aleph. Settings shows the same choice.`); } catch { /* status line is optional */ } } } },
+      el('label', { for: 'crp-trad' }, 'Reading style'),
+      el('select', { id: 'crp-trad', onchange: (e) => {
+        const v = e.target.value;
+        if (setCongregation(ctx.settings, v)) say(`Reading style is now ${LABELS[v]} everywhere in Aleph. Settings shows the same choice.`);
+        else { state.tradOverride = v; render(); }
+      } },
         ...[['sephardi', 'Sephardi'], ['ashkenazi', 'Ashkenazi'], ['israeli', 'Israeli']].map(([v, t]) => el('option', { value: v, selected: v === trad ? '' : null }, t))),
       el('label', {}, el('input', { type: 'checkbox', checked: state.english ? '' : null, onchange: (e) => { state.english = e.target.checked; render(); } }), 'English'),
       el('button', { type: 'button', class: 'crp-play', onclick: () => playAll(p) }, 'Play all'));
@@ -246,7 +267,7 @@ export async function mount(root, ctx = /** @type {any} */ ({})) {
     // on the prayer page itself, not only in Settings).
     const STYLE = { sephardi: 'Sephardi', ashkenazi: 'Ashkenazi', israeli: 'Israeli' };
     host.append(el('p', { class: 'crp-trad-note small muted', role: 'note' }, `Transliteration: ${STYLE[trad] || trad} reading (change it under "Change text, show or hide"). `,
-      trad === 'israeli' ? 'The audio is Israeli pronunciation too.' : `The clip uses Israeli pronunciation. The text in English letters shows the ${STYLE[trad] || trad} reading.`));
+      'The reading styles use different takes in the Israeli voices of Ari and Noa. The same line can run for a different length. When a take is missing, its Israeli counterpart plays if available.'));
     host.append(ctl);
     ctl.append(bar);
 
@@ -278,7 +299,7 @@ export async function mount(root, ctx = /** @type {any} */ ({})) {
           wi += 1;
           const idx = wi;
           const btn = el('button', { type: 'button', class: 'crp-w', lang: 'he', dir: 'rtl', 'aria-label': `${clusters(w).map((c) => c.text).join('')}: play word ${idx}`,
-            onclick: (e) => playWord(e.currentTarget, rec, idx, w) });
+            onclick: (e) => playWord(e.currentTarget, rec, idx + (rec.wordOffset || 0), w) });
           const bigLn = new Set(large.filter((l) => l.wi === idx - 1).map((l) => l.ln));
           let ln = -1;
           for (const c of clusters(w)) { if (c.id) ln++; btn.append(el('span', { class: 'crp-l' + (c.id && bigLn.has(ln) ? ' crp-lg' : ''), 'data-lid': c.id || '' }, c.text)); }
@@ -287,7 +308,7 @@ export async function mount(root, ctx = /** @type {any} */ ({})) {
           if (state.english && rec.wordGlosses && rec.wordGlosses[idx - 1] && lines.length === 1) cell.append(el('span', { class: 'crp-gl' }, rec.wordGlosses[idx - 1]));
           row.append(cell);
         });
-        const lineBtn = audioButton(el, ctx, { kind: 'line', id: lines.length === 1 ? rec.id : `${rec.id}-l${li + 1}`, text: speechText(line), class: 'crp-play', label: `Play ${lines.length > 1 ? 'line ' + (li + 1) : 'line'}`, name: lines.length > 1 ? rec.ref : undefined });
+        const lineBtn = audioButton(el, ctx, { kind: 'line', id: lines.length === 1 ? rec.id : `${rec.id}-l${li + 1}`, text: speechText(line), startAtByPath: rec.startAtByPath, class: 'crp-play', label: `Play ${lines.length > 1 ? 'line ' + (li + 1) : 'line'}`, name: lines.length > 1 ? rec.ref : undefined });
         textBox.append(row, el('div', { class: 'crp-bar' }, lineBtn, lines.length === 1 ? el('a', { class: 'crp-lnk', href: `#/listen-practice?tab=line&line=${rec.id}` }, 'Slow, step, compare') : null));
         if (state.english) textBox.append(el('p', { class: 'crp-en', lang: 'en' }, enLines.length === lines.length ? enLines[li] : (li === 0 ? enLines.join('\n') : '')));
       });
@@ -314,7 +335,7 @@ export async function mount(root, ctx = /** @type {any} */ ({})) {
         el('p', {}, `English: ${r.englishSource}.`, r.status === 'verified' ? ' Text matches its cited source.' : ''),
         ...(r.notes ? [el('p', {}, r.notes)] : []));
     }
-    foot.append(el('p', {}, 'Transliteration and audio are learning aids; recorded voices are not yet available, so playback may use the browser voice.'));
+    foot.append(el('p', {}, 'Transliteration follows your reading style. When a clip is unavailable, playback can use a Hebrew voice on this device.'));
     host.append(foot);
     applyHighlights();
   }
@@ -343,17 +364,18 @@ export async function mount(root, ctx = /** @type {any} */ ({})) {
   async function playLine(rec, li, line, keepSeq = false) {
     const lines = rec.he.split('\n');
     const text = speechText(line);
-    await playItem('line', lines.length === 1 ? rec.id : `${rec.id}-l${li + 1}`, text, `${rec.ref}${lines.length > 1 ? ' line ' + (li + 1) : ''}`, keepSeq);
+    await playItem('line', lines.length === 1 ? rec.id : `${rec.id}-l${li + 1}`, text, `${rec.ref}${lines.length > 1 ? ' line ' + (li + 1) : ''}`, keepSeq, rec.startAtByPath);
   }
   /** Every line of a passage as a clip request (the same ids as the Play line buttons). */
   function lineItems(p) {
-    return p.records.flatMap((rec) => { const ls = rec.he.split('\n'); return ls.map((l, i) => ({ kind: 'line', id: ls.length === 1 ? rec.id : `${rec.id}-l${i + 1}`, he: l, text: speechText(l), label: ls.length > 1 ? `${rec.ref} line ${i + 1}` : rec.ref })); });
+    return p.records.flatMap((rec) => { const ls = rec.he.split('\n'); return ls.map((l, i) => ({ kind: 'line', id: ls.length === 1 ? rec.id : `${rec.id}-l${i + 1}`, he: l, text: speechText(l), startAtByPath: rec.startAtByPath, label: ls.length > 1 ? `${rec.ref} line ${i + 1}` : rec.ref })); });
   }
   async function playAll(p) {
     // Say what is playing now (25 Nov 2026 audit: after Play all on Maoz Tzur the status still read "Played Siddur: HaMotzi").
-    say(`Playing all lines of ${p.title}.`);
+    activeQueue?.stop();
+    say(`Preparing ${p.title}.`);
     // Play all with a progress list the learner can tap into (src/audiolab/ui.js, on demand); the plain loop below if it cannot load.
-    try { const m = await import('../audiolab/ui.js'); const qh = wrap.querySelector('#crp-queue'); if (qh) { seq++; const q = m.mountQueue(ctx, lineItems(p), { title: 'Play All Lines', noun: 'lines' }); qh.replaceChildren(q.node); q.playFrom(0); return; } } catch { /* offline before first use */ }
+    try { const m = await import('../audiolab/ui.js'); const qh = wrap.querySelector('#crp-queue'); if (qh) { seq++; const q = m.mountQueue(ctx, lineItems(p), { title: 'Play All Lines', noun: 'lines' }); activeQueue = q; qh.replaceChildren(q.node); q.playFrom(0); return; } } catch { /* offline before first use */ }
     const mine = ++seq;
     for (const rec of p.records) {
       const lines = rec.he.split('\n');
@@ -379,8 +401,8 @@ export async function mount(root, ctx = /** @type {any} */ ({})) {
       el('summary', {}, title), el('p', { class: 'crp-gl' }, note), ...kids);
     const linkRow = (items, label) => el('div', { role: 'group', 'aria-label': label }, ...items.map((pr) => prayerLink(typeof pr === 'string' ? { id: pr } : pr)));
     const box = el('section', { class: 'crp-occasions', 'aria-labelledby': 'crp-occ-h' },
-      el('h2', { id: 'crp-occ-h' }, 'Start from an occasion'),
-      el('p', { class: 'crp-gl' }, 'The prayers (the Siddur — the Jewish prayer book), grouped by when you would say them. Open a door, then tap a prayer to read it here.'));
+      el('h2', { id: 'crp-occ-h', tabindex: '-1' }, 'Start from an occasion'),
+      el('p', { class: 'crp-gl' }, 'The prayers (the Siddur — the Jewish prayer book), grouped by when you would say them. Open a door, then tap a prayer to read it here.', ' ', `The reader has ${passages.length} selections from ${corpus.textIds().length} source texts.`));
     if (fri) box.append(door('Friday evening', 'Candles, Kabbalat Shabbat and Kiddush — the start of Shabbat.', [linkRow(fri.prayers || [], 'Friday evening prayers')]));
     box.append(door('Shabbat morning', 'The full Saturday-morning service, in order, with what happens at each step and your part in it.', [
       el('p', {}, el('button', { type: 'button', class: 'crp-play', onclick: () => { state.tab = 'guide'; render(); } }, 'Open the service guide'))]));
@@ -399,7 +421,9 @@ export async function mount(root, ctx = /** @type {any} */ ({})) {
   // ---------- Torah-service guide ----------
   const passageOf = (id) => { const t = corpus.getText(id); return t ? (passages.find((p) => p.records.some((r) => r.id === t.id)) ?? null) : null; };
   function openPrayer(id) {
-    const p = passageOf(id); if (!p) return;
+    const p = passages.find((entry) => entry.id === id) || passageOf(id); if (!p) return;
+    activeQueue?.stop(); activeQueue = null; seq++;
+    state.showOccasions = false;
     state.passageId = p.id; state.letters.clear(); state.tab = 'read'; render();
     wrap.querySelector('#crp-h')?.scrollIntoView?.();
   }
@@ -500,14 +524,14 @@ export async function mount(root, ctx = /** @type {any} */ ({})) {
     // Ask the Torah sits next to the Torah reader: the place a learner is when a question comes up (#/ask, checked answers only).
     const askDoor = ctx?.hasRoute?.('ask') === false ? null : el('p', { class: 'crp-torahdoor crp-askdoor' }, el('a', { href: '#/ask', class: 'btn secondary', id: 'crp-ask' }, 'Ask the Torah'),
       ' Ask about a person, a law, a festival or a verse. Each answer quotes the verses and links to them in the reader.');
-    wrap.replaceChildren(el('h1', { id: 'view-title', tabindex: '-1' }, 'Read'), torahDoor, askDoor, el('p', {}, el('a', { href: 'assets/workbook/twenty-readings.html' }, 'Read twenty complete prayers and blessings')), silentReadingNode(el, ctx), tabs, panel, live);
+    wrap.replaceChildren(el('h1', { id: 'view-title', tabindex: '-1' }, 'Read'), torahDoor, askDoor, el('p', {}, el('a', { href: 'assets/workbook/twenty-readings.html' }, 'Open the printable selection of prayers and blessings')), silentReadingNode(el, ctx), tabs, panel, live);
     if (keepFocus) wrap.querySelector('#' + CSS_escape(keepFocus))?.focus();
   }
   const CSS_escape = (s) => (globalThis.CSS?.escape ? globalThis.CSS.escape(s) : s.replace(/[^\w-]/g, '\\$&'));
   render();
 
   return () => {
-    playGen++; seq++;
+    playGen++; seq++; activeQueue?.stop();
     clearTimeout(qT);
     for (const u of unsubs) { try { u(); } catch { /* ignore */ } }
     try { ctx.audio?.stop?.(); } catch { /* ignore */ }

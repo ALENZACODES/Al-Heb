@@ -648,7 +648,7 @@
    "traditionNeutral": true,
    "snapshotId": "avot-1",
    "nusach": "Edot HaMizrach (Shaliehsaboo edition)",
-   "notes": "Clipped at \"u-magen\". The source line ends with \"Baruch atah ... magen Avraham\" but writes the divine name there in a scrambled form (a deliberate obfuscation in the source), so the closing clause is left out rather than altered. The Ten Days of Repentance insertion (in the source) is dropped.",
+   "notes": "The opening and closing use two source texts. The ordinary weekday version omits the Ten Days of Repentance insertion.",
    "aliases": [
     "amidah-avot"
    ]
@@ -1476,7 +1476,7 @@
    "snapshotId": "avot-closing",
    "transforms": {},
    "nusach": "Sefard (Torat Emet 357); consonants identical to the Ashkenaz (Metsudah) text this record carried before 2026-11-04",
-   "notes": "Completes avot-1, which stops before this clause. Metsudah's Ten-Days-of-Repentance insertion is not included.",
+   "notes": "The reader joins this closing to the opening of Avot. Metsudah's Ten-Days-of-Repentance insertion is not included.",
    "resourced": {
     "from": "The Metsudah siddur, 1981",
     "on": "2026-11-04",

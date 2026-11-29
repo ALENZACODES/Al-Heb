@@ -143,10 +143,11 @@ export function mountQueue(ctx, items, o = {}) {
     for (let i = start; i < items.length; i++) {
       if (mine !== gen) return;
       at = i; mark(i); o.onItem?.(i);
-      status.textContent = `Playing ${i + 1} of ${items.length}.`;
+      status.textContent = `Preparing ${i + 1} of ${items.length}.`;
       const it = items[i];
       let r = null;
-      try { r = await ctx.audio.play(it.kind, it.id, { ...(it.text ? { text: it.text } : {}), label: it.label || '' }); } catch { r = null; }
+      try { r = await ctx.audio.play(it.kind, it.id, { ...(it.text ? { text: it.text } : {}), label: it.label || '', startAtByPath: it.startAtByPath,
+        onMedia: (event) => { if (mine === gen && event.type === 'playing') status.textContent = `Playing ${i + 1} of ${items.length}.`; } }); } catch { r = null; }
       if (mine !== gen) return;
       rows[i].li.setAttribute('data-done', '1');
       if (!r || r.source === 'none') { rows[i].li.setAttribute('data-none', '1'); rows[i].note.textContent = r?.held ? '(held for review)' : '(audio coming)'; }

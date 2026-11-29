@@ -121,7 +121,7 @@ export function audioButton(h, ctx, o) {
   const { kind, id, label = 'Listen', respelling } = o;
   if (isAudioFree(ctx)) return h('span', { class: 'audio-off', hidden: '' }); // "I do not use audio": no button, no "No audio yet" line
   if (isHeldNameText(o.text)) return h('span', { class: o.noneClass || 'audio-none muted', 'data-audio-state': 'held' }, NAME_NOT_PLAYED);
-  const opt = {}; if (o.voice) opt.voice = o.voice; if (o.tradition) opt.tradition = o.tradition;
+  const opt = {}; if (o.startAtByPath) opt.startAtByPath = o.startAtByPath; if (o.voice) opt.voice = o.voice; if (o.tradition) opt.tradition = o.tradition;
   if (typeof o.text === 'string' && o.text.trim()) opt.text = o.text;
   const a = audioAccess(ctx && ctx.audio, kind, id, opt);
   // No clip in the learner's own voice/tradition: offer the ladder (U-02)

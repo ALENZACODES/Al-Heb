@@ -44,7 +44,7 @@ test('the app-wide voice is changed only by Settings, the first-run questions an
 test('the app-wide reading style is changed through one function, and the prayer reader says when it changes it', () => {
   const direct = writers(/settings\??\.set\??\.?\(\s*\{\s*congregation\b/);
   only(direct, ['src/pronunciation/forTradition.js', 'src/corpus/read.view.js', 'src/shell/settings.view.js', 'src/onboarding/firstrun.view.js'], 'settings.congregation');
-  assert.match(src.get('src/corpus/read.view.js'), /Pronunciation style is now \$\{[^}]+\} everywhere in Aleph/);
+  assert.match(src.get('src/corpus/read.view.js'), /Reading style is now \$\{[^}]+\} everywhere in Aleph/);
   // every other page that offers the choice calls setCongregation (src/pronunciation/forTradition.js)
   const callers = writers(/\bsetCongregation\(/).filter((f) => f !== 'src/pronunciation/forTradition.js');
   for (const f of callers) assert.match(f, /^src\/(pronunciation|traditions|shell|onboarding|corpus)\//, `${f} changes the reading style`);

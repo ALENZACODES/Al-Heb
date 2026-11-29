@@ -202,7 +202,7 @@ test('week strip: seven days from the shared streak record; studied, Shabbat res
   assert.equal(days.length, 7);
   assert.deepEqual(days.map((d) => d.short), ['We', 'Th', 'Fr', 'Sa', 'Su', 'Mo', 'Tu']);
   assert.deepEqual(days.map((d) => d.state), ['open', 'done', 'done', 'frozen', 'done', 'done', 'today']);
-  assert.equal(days[3].spoken, 'Saturday: Shabbat, a rest day');
+  assert.equal(days[3].spoken, 'Saturday: Shabbat, from Friday sunset to Saturday night');
   assert.equal(days[0].spoken, 'Wednesday: no study');
   assert.equal(days[6].spoken, 'Today: today, not counted yet');
   assert.deepEqual(weekModel({ ...rec, doneDates: [...rec.doneDates, '2026-11-10'], last: '2026-11-10' }, now)[6].state, 'done');

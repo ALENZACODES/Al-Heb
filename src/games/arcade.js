@@ -134,7 +134,7 @@ export async function createArcade(root, ctx, spec) {
   let dataReady = false, pendingStart = false;
   const pressStart = () => {
     if (dataReady) { restart(); return; }
-    pendingStart = true; startBtn.textContent = 'Starting…'; quickBtn.textContent = 'Starting…'; status.textContent = 'Getting the letters ready…';
+    pendingStart = true; startBtn.textContent = 'Starting…'; quickBtn.textContent = 'Starting…'; status.textContent = 'Preparing your round…';
   };
   const startBtn = h('button', { type: 'button', class: 'btn arc-start', onclick: pressStart }, `Start level ${level}`);
   results.replaceChildren(startBtn);
@@ -172,6 +172,7 @@ export async function createArcade(root, ctx, spec) {
       const stars = lv ? '★'.repeat(lv.stars) + '☆'.repeat(3 - lv.stars) : '☆☆☆';
       return h('button', {
         type: 'button', class: 'arc-level' + (l === level ? ' is-current' : ''), 'aria-pressed': l === level, disabled: locked || undefined,
+        'aria-label': `Level ${l}. ${spec.levels[l - 1]?.name || ''}. ${locked ? 'Locked' : `${lv?.stars || 0} of 3 stars`}`,
         onclick: () => { if (!locked) { level = l; renderLevels(); restart(); } },
       }, h('span', { class: 'arc-level-n' }, locked ? h('span', { 'aria-hidden': 'true' }, '🔒') : `Level ${l}`), h('span', { class: 'visually-hidden' }, ', '), h('span', { class: 'arc-level-name' }, spec.levels[l - 1]?.name || ''),
         // the spoken name is the words on the button plus this hidden line (no aria-label, so the two can never disagree)
@@ -210,7 +211,7 @@ export async function createArcade(root, ctx, spec) {
     pauseBtn.textContent = paused ? 'Resume' : 'Pause';
     pauseBtn.setAttribute('aria-pressed', String(paused));
     board.classList.toggle('is-paused', paused);
-    status.textContent = paused ? 'Paused. Press Resume (or Esc) when you are ready.' : 'Playing.';
+    status.textContent = paused ? 'Game paused. Choose Resume or press Escape to keep playing.' : 'Playing.';
   }
   /** 3, 2, 1, Go: the board is visible (and the instructions readable) before anything moves or the clock runs. */
   function countdown(lead) {
@@ -359,8 +360,8 @@ export async function createArcade(root, ctx, spec) {
         ...extra,
         [...out.newBadges, ...streakNew].length ? h('p', { class: 'arc-badges' }, 'New badge' + ([...out.newBadges, ...streakNew].length > 1 ? 's' : '') + ': ', ...[...out.newBadges, ...streakNew].map((b) => h('span', { class: 'arc-badge' }, BADGES[b] || b))) : null,
         h('div', { class: 'row' },
-          h('button', { type: 'button', class: 'btn', onclick: () => restart() }, stars === 3 && level < 5 ? 'Play again' : 'One more go'),
-          stars >= 1 && level < 5 ? h('button', { type: 'button', class: 'btn', onclick: () => { level = Math.min(5, level + 1); renderLevels(); restart(); } }, `Level ${level + 1} →`) : null,
+          h('button', { type: 'button', class: 'btn', onclick: () => restart() }, 'Play this level again'),
+          stars >= 1 && level < 5 ? h('button', { type: 'button', class: 'btn', onclick: () => { level = Math.min(5, level + 1); renderLevels(); restart(); } }, `Play level ${level + 1}`) : null,
           next ? h('a', { class: 'btn secondary', href: `#/${next.id}` }, `Next: ${next.title}`) : null,
           h('a', { class: 'btn secondary', href: '#/games' }, 'All games'))));
       reactRimon(streakNew.length ? 'stretch' : stars >= 2 ? 'highfive' : stars ? 'laugh' : 'sad');

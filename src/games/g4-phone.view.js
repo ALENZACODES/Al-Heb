@@ -27,7 +27,7 @@ const spec = {
     { name: 'Three digits', kind: 'short', mode: 'type' },
     { name: 'A local number', kind: 'local', mode: 'type' },
     { name: 'A mobile, in groups', kind: 'mobile', mode: 'type', hide: 5000 },
-    { name: 'Quick and bare', kind: 'mobile', mode: 'type', hide: 3500, plain: true },
+    { name: 'Quick recall without vowel points', kind: 'mobile', mode: 'type', hide: 3500, plain: true },
     { name: 'Read it out', kind: 'mobile', mode: 'say' },
   ],
   par: (l) => ROUNDS * ({ short: 3, local: 7, mobile: 10 })[spec.levels[l - 1].kind] * 2,

@@ -38,7 +38,8 @@ export function mount(root, ctx) {
   const sheetHost = h('div', {});
   root.append(h('section', { class: 'card', 'aria-labelledby': 'view-title' },
     h('h1', { id: 'view-title', tabindex: '-1', class: 'ws-noprint' }, 'Printable Worksheet'),
-    h('p', { class: 'ws-noprint' }, 'A practice sheet made from a lesson: copy its letters and words, then match each word to its meaning. Press Print; in the print dialog you can also choose Save as PDF.'),
+    h('p', { class: 'ws-noprint' }, 'Choose a lesson, copy its Hebrew words, then match them to their meanings. The answer key prints on a separate page.'),
+    h('p', { class: 'ws-noprint' }, h('a', { href: '#/workbook' }, 'Browse ready-to-print workbooks and sheets')),
     pickHost, status, sheetHost));
   let alive = true;
   const fetchFn = ctx?.readinessFetch || globalThis.fetch;
@@ -49,7 +50,7 @@ export function mount(root, ctx) {
     const want = lessons.find((l) => l.id === ctx?.query?.lesson) || currentLesson(lessons, completed);
     const sel = h('select', { id: 'ws-lesson', onchange: (e) => draw(lessons.find((l) => l.id === e.target.value)) },
       ...lessons.map((l) => h('option', { value: l.id, selected: l === want ? '' : null }, `${l.id}: ${l.title}${completed[l.id] ? ' (done)' : ''}`)));
-    pickHost.replaceChildren(h('p', {}, h('label', { for: 'ws-lesson' }, 'Lesson '), sel), h('p', {}, h('button', { type: 'button', class: 'btn', onclick: () => { try { globalThis.print?.(); } catch { status.textContent = 'This browser cannot print from here.'; } } }, 'Print')));
+    pickHost.replaceChildren(h('p', {}, h('label', { for: 'ws-lesson' }, 'Lesson '), sel), h('p', {}, h('button', { type: 'button', class: 'btn', onclick: () => { try { globalThis.print?.(); } catch { status.textContent = 'This browser cannot print from here.'; } } }, 'Print worksheet')));
     status.textContent = '';
     function draw(lesson) {
       if (!lesson) return;
@@ -62,7 +63,7 @@ export function mount(root, ctx) {
         h('table', {}, h('caption', {}, 'Words on the left, meanings on the right'), h('tbody', {}, ...s.match.words.map((w, i) => h('tr', {}, h('td', {}, `${w.n}. `, heSpan(w.he, 'he ws-he'), '  ____'), h('td', {}, s.match.meanings[i] ? `${s.match.meanings[i].key}. ${s.match.meanings[i].en}` : '')))))),
         h('section', { class: 'ws-key' }, h('h3', {}, 'Answer Key'), h('p', {}, s.match.answers.join(', '))));
       // R10 print-and-share: the sheet teaches on a fridge or a classroom wall; the code brings the sound.
-      if (s.letters.length || s.copy.length) { try { const q = lessonQr(s.id); parts.splice(2, 0, h('section', { class: 'ws-qr' }, h('img', { src: q.src, alt: 'QR code that opens this lesson in Aleph', width: '112', height: '112' }), h('p', {}, 'Hear it: point a phone camera at this code to open the lesson in Aleph and listen to every letter and word. ', h('span', { class: 'ws-noprint muted' }, q.link)))); } catch { /* no code on this sheet: the sheet still prints */ } }
+      if (s.letters.length || s.copy.length) { try { const q = lessonQr(s.id); parts.splice(2, 0, h('section', { class: 'ws-qr' }, h('img', { src: q.src, alt: 'QR code that opens this lesson in Aleph', width: '112', height: '112' }), h('p', {}, 'Scan to open this lesson in Aleph. ', h('span', { class: 'ws-noprint muted' }, q.link)))); } catch { /* no code on this sheet: the sheet still prints */ } }
       if (!s.letters.length && !s.copy.length) parts.push(h('p', {}, 'This lesson has no letters or words to put on a sheet. Pick another lesson.'));
       sheetHost.replaceChildren(h('article', { class: 'ws-sheet' }, ...parts));
     }

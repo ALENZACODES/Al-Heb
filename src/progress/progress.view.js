@@ -132,14 +132,15 @@ export async function mount(root, ctx) {
     sections.push(h('p', { class: 'draft-flag', role: 'note' }, 'Draft: the milestones and levels here are Aleph\'s own, and no expert has reviewed them. A native Hebrew speaker has not yet checked the vowel marks.'));
 
     // 1. what can I read now: one summary over every lane (letters, lines, vocabulary, timed reads, siddur, first day)
+    const nextLinkText = { '#/learn': 'Browse lessons', '#/read': 'Read the texts', '#/vocab': 'Review vocabulary', '#/timedread': 'Time a reading', '#/service': 'Follow the service', '#/firstday': 'Practice the first words', '#/firstday/ladder': 'Read without vowel marks' };
     const HREF_ROUTE = { '#/learn': 'learn', '#/read': 'read', '#/vocab': 'vocab', '#/timedread': 'timedread', '#/service': 'service', '#/firstday': 'firstday', '#/firstday/ladder': 'firstday-ladder' };
     const nowRows = readNowSummary(s, d, c);
     sections.push(h('section', { class: 'card', 'aria-labelledby': 'pg-h-now' }, h('h2', { id: 'pg-h-now' }, 'What have I practiced?'),
-      h('p', { class: 'small muted' }, 'One view across the app. "Taught" rows come from lessons and tracing; "self-reported" rows are what you told the app about your own reading. None of it is a fluency score.'),
+      h('p', { class: 'small muted' }, 'See what you’ve practiced in lessons and tracing. Your own reading notes are marked “self-reported.” These totals track practice, not fluency.'),
       h('ul', { class: 'pg-now' }, ...nowRows.map((row) => h('li', { 'data-now': row.id },
-        h('span', {}, row.label, row.measured === 'self' ? h('span', { class: 'pg-self' }, 'self-reported') : null),
+        h('span', {}, row.label, row.measured === 'self' ? h('span', { class: 'pg-self' }, ' self-reported') : null),
         h('span', { class: 'pg-now-v' }, row.value),
-        h('span', { class: 'small muted pg-now-d' }, row.detail, has(HREF_ROUTE[row.href] ?? '') ? h('span', {}, ' ', h('a', { href: row.href }, 'Open')) : null))))));
+        h('span', { class: 'small muted pg-now-d' }, row.detail, has(HREF_ROUTE[row.href] ?? '') ? h('span', {}, ' ', h('a', { href: row.href }, nextLinkText[row.href])) : null))))));
 
     // 1b. games (25 Nov 2026 audit: Progress showed no game data at all). Same played / mastered rule and ledger as the Games
     // Library (src/games/scores.js), loaded on demand so the page does not wait for the game catalogue.
@@ -220,10 +221,10 @@ export async function mount(root, ctx) {
       if (nextLesson) lines.push(h('li', {}, 'Next lesson: ', h('a', { href: `#/learn?lesson=${nextLesson.id}` }, nextLesson.title), h('span', { class: 'small muted' }, ` (about ${nextLesson.estMinutes} min)`)));
       if (dueCount) lines.push(h('li', {}, `${plural(dueCount, 'review card is', 'review cards are')} due. `, h('a', { href: '#/learn?review=1' }, 'Review now')));
       if (wordsDueCount && has('vocab')) lines.push(h('li', {}, `${plural(wordsDueCount, 'dictionary word is', 'dictionary words are')} due. `, h('a', { href: '#/vocab' }, 'Open the Dictionary')));
-      const bookSlot = h('li', {}, 'Little books: ', h('a', { href: '#/books' }, 'pick one to read'));
+      const bookSlot = h('li', {}, 'Little books: ', h('a', { href: '#/books' }, 'choose a story'));
       lines.push(bookSlot);
       const tomorrowSec = h('section', { class: 'card', 'aria-labelledby': 'pg-h-tomorrow' }, h('h2', { id: 'pg-h-tomorrow' }, 'Tomorrow'),
-        h('p', { class: 'small muted' }, 'For your next visit, from what this device has saved so far:'),
+        h('p', { class: 'small muted' }, 'Pick up where you left off on this device.'),
         h('ul', {}, ...lines));
       sections.push(tomorrowSec);
       // A book left mid-read replaces the generic books line, once its place
@@ -253,11 +254,11 @@ export async function mount(root, ctx) {
       try { recordMilestones(store, evals, now()); } catch { /* the list still shows; the dates just are not kept this time */ }
       const rows = milestoneRows(evals, readSnapshot(store).milestonesStore);
       sections.push(h('section', { class: 'card', 'aria-labelledby': 'pg-h-ms' }, h('h2', { id: 'pg-h-ms' }, 'Milestones'),
-        h('p', { class: 'small muted' }, 'Personal markers only: no certificate, badge or level. "Started" words are cards you have reviewed at least once, a timed read is self-reported, and coverage means you have been taught the letters and signs, not that you read the lines well.'),
+        h('p', { class: 'small muted' }, 'A word counts once you’ve reviewed its card. You time your own readings. A line counts toward coverage once you’ve studied all its letters and vowel marks.'),
         h('ul', { class: 'pg-ms' }, ...rows.map((m) => h('li', { 'data-ms': m.id, 'data-done': m.achieved ? '1' : '0' },
           h('span', { class: `pg-tag ${m.achieved ? 'done' : ''}` }, m.achieved ? 'Reached' : 'Not yet'), m.label,
           m.achieved ? h('span', { class: 'small muted' }, ` (${m.dateText})`) : h('span', { class: 'small muted' }, m.need > 1 ? ` (${m.have} of ${m.need})` : ''),
-          !m.achieved && has(({ '#/vocab': 'vocab', '#/timedread': 'timedread', '#/service': 'service' })[m.href] ?? '') ? h('span', {}, ' ', h('a', { href: m.href }, 'Go')) : null)))));
+          !m.achieved && has(({ '#/vocab': 'vocab', '#/timedread': 'timedread', '#/service': 'service' })[m.href] ?? '') ? h('span', {}, ' ', h('a', { href: m.href }, nextLinkText[m.href])) : null)))));
     }
 
     // 3. paths
@@ -270,7 +271,7 @@ export async function mount(root, ctx) {
         h('ol', {}, ...p.items.map((m) => h('li', {}, h('span', { class: `pg-tag ${m.status}` }, m.status === 'done' ? 'Done' : m.status === 'next' ? 'Next' : 'Later'), m.label,
           m.status !== 'done' && m.measurable !== false && m.need > 1 ? h('span', { class: 'small muted' }, ` (${m.have} of ${m.need})`) : null,
           m.note && m.status !== 'done' ? h('span', { class: 'small muted' }, ` (${m.note})`) : null,
-          m.status === 'next' ? h('span', {}, ' ', h('a', { href: m.href }, 'Go')) : null)))));
+          m.status === 'next' ? h('span', {}, ' ', h('a', { href: m.href }, nextLinkText[m.href] || m.label)) : null)))));
     }
 
     // 4. belts and ranks (Krav Maga style: White P0 .. Black E5). Earned only by finishing lessons, in course order.

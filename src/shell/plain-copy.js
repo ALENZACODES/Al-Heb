@@ -16,14 +16,14 @@ export const PLAIN = Object.freeze({
   quickCheckMany: 'Quick check: {n} questions. Finish them to complete the lesson. Your place is saved.',
   exDraft: 'This exercise is a draft.',
   closingPerfect: 'You got every answer on the first try. Review again in a day or two to see what stuck.',
-  closingSolid: 'Good work. {n} to look at again. They are in your review.',
-  closingTough: 'That was a hard one. {n} to look at again. They are in your review. You can try the lesson again if you like.',
+  closingSolid: 'You’ll see the items you missed in your next review ({n}).',
+  closingTough: 'Your review includes the items you missed ({n}). You can also repeat the lesson for more practice.',
   notifyOpenOnly: 'Reminders only work while Aleph is open in this browser. If Aleph is closed, nothing can remind you. To get reminders anyway, add the calendar reminder file to your phone\'s calendar.',
   streakNone: 'A streak counts the days you study for 5 minutes or more.',
-  welcomeBackDue: 'Welcome back. There is nothing to catch up on. Try a few review cards and stop whenever you like. Or start with your next step below.',
+  welcomeBackDue: 'Welcome back. Start with a few review cards or pick up your next lesson.',
   skippedNote: '{n} skipped. Skipped items do not count for or against you. Do the exercise again to answer them.',
   sprintNote: 'Only words from our list are counted for a destination, not every word in the line. A miss just brings the word back later.',
-  progressNoStreak: 'No streak right now. A day counts after 5 minutes of study.',
+  progressNoStreak: 'Study for 5 minutes to start a streak.',
   progressRestNote: 'Shabbat, festival days and any rest day you take never break your streak, and nothing is counted on them. Other days count after 5 minutes of study. The card goal below is a separate, gentle target.',
 });
 

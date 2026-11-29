@@ -42,7 +42,7 @@ export function mount(root, ctx) {
   const newcomer = () => (ctx.hasRoute?.('jewish-life') ? h('p', {}, h('a', { class: 'btn secondary', id: 'home-jewish-life', href: '#/jewish-life' }, 'New to Jewish life? Start here')) : null);
   const babyRest = () => [
     newcomer(),
-    h('p', {}, h('button', { class: 'btn secondary', type: 'button', id: 'home-more', 'aria-controls': 'nav-more', onclick: openMenu }, 'More'))];
+    h('p', {}, h('button', { class: 'btn secondary', type: 'button', id: 'home-more', 'aria-controls': 'nav-more', onclick: openMenu }, 'Browse all sections'))];
   const fullRest = () => {
     return [
     newcomer(),
@@ -51,8 +51,8 @@ export function mount(root, ctx) {
     // overlapping menus). Home keeps its five destinations above and sends everything else to the More menu, which lists every page
     // by section, with the unfinished ones in their own closed group at the bottom.
     h('nav', { class: 'card', 'aria-labelledby': 'h-quick', id: 'home-all-pages' }, h('h2', { id: 'h-quick' }, t('home.quick')),
-      h('p', {}, 'Every page is in one place, by section: the More menu.'),
-      h('p', {}, h('button', { class: 'btn secondary', type: 'button', id: 'home-all', 'aria-controls': 'nav-more', onclick: openMenu }, 'All pages'))),
+      h('p', {}, 'Find games, printable workbooks, settings and more.'),
+      h('p', {}, h('button', { class: 'btn secondary', type: 'button', id: 'home-all', 'aria-controls': 'nav-more', onclick: openMenu }, 'Browse all sections'))),
     h('section', { class: 'card', 'aria-labelledby': 'h-ref' }, h('h2', { id: 'h-ref' }, t('home.reflect')),
       h('a', { class: 'btn secondary', href: '#/calendar' }, t('home.reflect.link'))),
     h('p', {}, h('a', { href: '#/how' }, t('home.how'))),

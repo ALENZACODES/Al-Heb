@@ -59,7 +59,7 @@
     ],
     [
      "data/curriculum/lessons.json",
-     482173,
+     482112,
      1
     ],
     [
@@ -254,7 +254,7 @@
     ],
     [
      "src/curriculum/learn.view.js",
-     19413,
+     19465,
      1
     ],
     [
@@ -554,7 +554,7 @@
     ],
     [
      "src/shell/plain-copy.js",
-     3463,
+     3373,
      1
     ],
     [
@@ -726,7 +726,7 @@
     ],
     [
      "data/curriculum/lessons.json",
-     482173,
+     482112,
      1
     ],
     [
@@ -881,7 +881,7 @@
     ],
     [
      "src/progress/model.js",
-     30506,
+     30515,
      1
     ],
     [
@@ -1018,7 +1018,7 @@
     ],
     [
      "data/curriculum/lessons.json",
-     482173,
+     482112,
      1
     ],
     [
@@ -1323,7 +1323,7 @@
     ],
     [
      "src/shell/plain-copy.js",
-     3463,
+     3373,
      1
     ],
     [

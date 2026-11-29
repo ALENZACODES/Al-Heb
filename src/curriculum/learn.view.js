@@ -94,13 +94,14 @@ function mountMap(root, ctx) {
       !streakVisible(ctx) ? null : el("p", { class: "alef-streak" }, st.streak.count ? `Streak: ${daysText(st.streak.count)}.${st.streak.activeToday ? " Today counts." : " Study for 5 minutes today to add a day."}` : (st.streak.best ? `Your best streak was ${daysText(st.streak.best)}. A new one starts the next time you study for 5 minutes.` : plain("streakNone"))),
       track === "read" ? beltStrip(done) : null,
       // The side doors of Learn, one tap away: on a phone these six paragraphs came before the lesson list and filled a whole screen.
-      el("details", { class: "alef-more-learn" }, el("summary", {}, "More in Learn: study plan, library, verb tables, pictures"),
-        ctx?.hasRoute?.("curriculum") ? el("p", { class: "alef-plan-link" }, el("a", { href: "#/curriculum" }, "Curriculum"), ": the whole course in one order, every lesson and every Practical page, stage by stage.") : null,
+      el("details", { class: "alef-more-learn" }, el("summary", {}, "Study plans and learning resources"),
+        ctx?.hasRoute?.("curriculum") ? el("p", { class: "alef-plan-link" }, el("a", { href: "#/curriculum" }, "Curriculum"), " — follow the lessons and everyday Hebrew activities in course order.") : null,
         track === "read" && ctx?.hasRoute?.("classtrack") ? el("p", { class: "alef-plan-link" }, el("a", { href: "#/classtrack" }, "My study plan"), ": 10 weeks, 3 months, 6 months or a year, on your own dates, with help each week.") : null,
+        ctx?.hasRoute?.("workbook") ? el("p", { class: "alef-plan-link" }, el("a", { href: "#/workbook" }, "Print a workbook or practice sheet")) : null,
         ctx?.hasRoute?.("library") ? el("p", { class: "alef-plan-link" }, el("a", { href: "#/library" }, "Library"), ": short reads on Shabbat, the holidays and prayer, each with its Hebrew words.") : null,
-        ctx?.hasRoute?.("lab") ? el("p", { class: "alef-plan-link" }, el("a", { href: "#/lab" }, "Brain Lab"), ": today’s three quick drills for your Hebrew eyes, ears and memory.") : null,
+        ctx?.hasRoute?.("lab") ? el("p", { class: "alef-plan-link" }, el("a", { href: "#/lab" }, "Brain Lab"), " — try three short drills in recognition, listening and memory.") : null,
         ctx?.hasRoute?.("roots") ? el("p", { class: "alef-plan-link" }, el("a", { href: "#/roots?mode=verbs" }, "Verb tables"), ": 24 everyday verbs with every person written out (I, you, he, she, we, they).") : null,
-        ctx?.hasRoute?.("pictures") ? el("p", { class: "alef-plan-link" }, el("a", { href: "#/pictures" }, "Picture library"), ": every picture in the app, set by set, with a search.") : null),
+        ctx?.hasRoute?.("pictures") ? el("p", { class: "alef-plan-link" }, el("a", { href: "#/pictures" }, "Picture library"), " — browse by collection or search for a picture.") : null),
       el("details", { class: "alef-more-practice" }, el("summary", {}, "More ways to practice"), el("p", { class: "row alef-extras" },
         track === "read" ? el("a", { class: "btn secondary", href: "#/learn?loanwords=1" }, "Words you can already read") : null,
         track === "read" ? el("a", { class: "btn secondary", href: "#/learn?checkpoint=1" }, "Look-alike checkpoint") : null,
@@ -140,8 +141,8 @@ function mountMap(root, ctx) {
             // the button says so — the lesson itself is completed by its
             // quick check, after looking through it.
             // Keyboard and screen readers: the same two presses on a real button (the first says what opens the lesson, the second unlocks it).
-            state === "locked" ? (() => { let armed = false; const b = el("button", { type: "button", class: "alef-btn alef-btn-secondary alef-unlock", "aria-label": `Comes later in the order: ${l.title}. Press twice to open it early.`,
-              onclick: (e) => { if (armed) { unlock(); return; } armed = true; showNote(e?.currentTarget?.closest?.("li") || e?.currentTarget?.parent); b.replaceChildren("Press again to open it early"); } }, "Later in the order"); return b; })() : null,
+            state === "locked" ? (() => { let armed = false; const b = el("button", { type: "button", class: "alef-btn alef-btn-secondary alef-unlock", "aria-label": `Preview ${l.title}, a later lesson. Select again to open it early.`,
+              onclick: (e) => { if (armed) { unlock(); return; } armed = true; showNote(e?.currentTarget?.closest?.("li") || e?.currentTarget?.parent); b.replaceChildren("Open this lesson early"); } }, "Preview later lesson"); return b; })() : null,
             state === "locked" ? el("p", { class: "alef-locked-note", hidden: "", role: "note" }, (() => { const need = l.prerequisites.filter((p) => !done.has(p)).map((p) => `“${lessons.find((x) => x.id === p)?.title || p}”`); return (need.length ? `The course order puts this after ${need.join(" and ")}.` : "The course order puts this after the lesson before it.") + " The order is a guide, not a lock: press again to open it now."; })()) : null,
             // C-01: "Test out" is a real short test (the lesson's quick check, same pass mark), not a free checkmark.
             state === "available" ? el("button", { type: "button", class: "alef-btn alef-btn-secondary alef-testout", "aria-label": `${tr(ctx, "learn.markDone", "Test out")}: take a short test to skip ${l.title}. Pass it and the lesson counts as done.`,
@@ -163,8 +164,8 @@ function mountMap(root, ctx) {
     // A learner who has been through "Your First 10 Minutes" has met the first letters: lesson 1 is then the full lesson, not a first meeting.
     let metFirst = false; try { const fp = ctx?.store?.get?.("firstday.progress"); metFirst = !!(fp && (fp.done || (Array.isArray(fp.wins) && fp.wins.length))); } catch { /* no store */ }
     const say = !next ? "You finished every lesson in this track. Amazing!"
-      : doneCount === 0 && metFirst && next.id === "r01" ? "You have met Shin and Bet. The full first lesson goes over them properly: about " + next.estMinutes + " minutes, and you can stop and come back."
-      : doneCount === 0 ? "Let's start! " + goalMinutes + " minutes counts for today. The whole first lesson takes about " + next.estMinutes + ", and you can stop and come back."
+      : doneCount === 0 && metFirst && next.id === "r01" ? "You’ve met Shin and Bet. Practice both letters in your first full lesson. Allow about " + next.estMinutes + " minutes, or do part of it today."
+      : doneCount === 0 ? "Your daily goal is " + goalMinutes + " minutes. The first lesson takes about " + next.estMinutes + " minutes. You can pause and return."
       : streak > 1 && !st.streak.activeToday ? `${streak} days in a row! One lesson keeps it going.`
       : "Ready for the next one? You're doing great.";
     // the ring is the learner's own daily goal (chosen at setup, the same number the header shows); the streak still counts a day at 5 minutes
@@ -191,7 +192,7 @@ function mountMap(root, ctx) {
       highest ? rankBadge(el, highest) : tr(ctx, "learn.belt.none", "none yet"),
       current ? [` · ${tr(ctx, "learn.belt.next", "next")}: `, rankBadge(el, current), ` (${current.lessons.filter((id) => done.has(id)).length} of ${current.lessons.length} ${tr(ctx, "learn.lessonsDone", "lessons done")})`]
         : ` · ${tr(ctx, "learn.belt.all", "every rank earned; keep practicing")}`,
-      ". ", el("span", { class: "muted" }, tr(ctx, "learn.belt.note", "Krav Maga style belts and patches, Aleph's own ranks. Each rank is a run of lessons in course order; finish them to earn it.")));
+      ". ", el("span", { class: "muted" }, tr(ctx, "learn.belt.note", "Aleph uses a belt system inspired by Krav Maga. Finish the lessons for a belt to earn it.")));
   }
   render();
   return () => { alive = false; wrap.remove(); };

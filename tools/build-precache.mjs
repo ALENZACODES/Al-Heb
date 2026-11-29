@@ -24,7 +24,6 @@ const SKIP_REST = (rel) => (rel.startsWith('assets/img/') && !rel.startsWith('as
   || /\.(mp3|wav|ogg|m4a|svg\.src|ttf|otf|txt)$/i.test(rel)  // original TTFs and licence texts are not precached; woff2 in assets/fonts/web/ is
   || rel.split('/').includes('tools')
   || (rel.startsWith('data/images/') && rel !== 'data/images/approvals.json' && rel !== 'data/images/word-cues.json' /* read live by the image resolver */) || rel === 'data/corpus/source-snapshot.json' || rel === 'data/audio/tts-prices.json'
-  || rel === 'data/alef-tools.lock.json' /* which vendored alef-tools files this build carries: read by tools/alef-tools/sync.mjs and tests, never by the app */
   || rel.startsWith('data/tts/') /* respelling files for the offline TTS factory: build-time inputs, never fetched by the app */
   || /^data\/audio\/manifest-words-[a-z]+\.json$/.test(rel)
   || rel === 'data/alef-tools.lock.json' /* the alef-tools pin: read by tools/alef-tools/sync.mjs, never by the app */

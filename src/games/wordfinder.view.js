@@ -23,6 +23,7 @@ export function mount(root, ctx) {
   const listen = isListenMode(ctx);
   const KEY = listen ? LISTEN_KEY : STORE_KEY;
   let alive = true;
+  let englishSpeech = null, englishTimer;
   let bank = [], found = { version: 1, found: [], rounds: 0 };
   let topic = TOPIC_FIRST, deck = [], index = 0, phase = 'loading';
   let wrong = new Set(), hint = false, roundChoices = [], lastClean = true;
@@ -78,25 +79,45 @@ export function mount(root, ctx) {
       h('span', { class: 'wf-track', role: 'progressbar', 'aria-label': 'Words found', 'aria-valuemin': '0', 'aria-valuemax': String(FIRST_WORDS), 'aria-valuenow': String(count) },
         h('span', { class: 'wf-track-fill', style: 'width:' + (100 * count / FIRST_WORDS).toFixed(1) + '%' })));
   }
+  function stopEnglish() {
+    clearTimeout(englishTimer);
+    if (!englishSpeech) return;
+    englishSpeech = null;
+    globalThis.speechSynthesis?.cancel();
+  }
   function englishReadAloud(word) {
+    stopEnglish();
     if (audioOff()) { sound.textContent = 'Audio is off in your Aleph settings.'; return; }
     const synth = globalThis.speechSynthesis, Ctor = globalThis.SpeechSynthesisUtterance;
-    if (!synth || !Ctor || typeof synth.speak !== 'function') {
-      sound.textContent = 'English read-aloud is not available here. The meaning is written on the card.';
-      return;
-    }
+    const unavailable = 'English read-aloud is unavailable. The meaning is written on the card.';
+    if (!synth || !Ctor) { sound.textContent = unavailable; return; }
     try {
       synth.cancel();
       const speech = new Ctor(word.en + '. ' + word.use);
+      englishSpeech = speech;
       speech.lang = 'en-CA';
       speech.rate = 0.85;
-      speech.onstart = () => { if (alive && current()?.id === word.id) sound.textContent = 'English meaning playing through your device voice.'; };
-      speech.onerror = () => { if (alive && current()?.id === word.id) sound.textContent = 'English read-aloud was unavailable. The meaning stays on the card.'; };
-      sound.textContent = 'Requesting an English device voice…';
+      const say = message => { if (alive && current()?.id === word.id) sound.textContent = message; };
+      const finish = message => {
+        if (englishSpeech !== speech) return;
+        clearTimeout(englishTimer);
+        englishSpeech = null;
+        say(message);
+      };
+      speech.onstart = () => {
+        if (englishSpeech !== speech) return;
+        clearTimeout(englishTimer);
+        say('English meaning playing through your device voice.');
+      };
+      speech.onend = () => finish('English meaning finished.');
+      speech.onerror = () => finish(unavailable);
+      say('Requesting an English device voice…');
+      englishTimer = setTimeout(() => { finish(unavailable); synth.cancel(); }, 4500);
       synth.speak(speech);
-    } catch { sound.textContent = 'English read-aloud unavailable. The meaning is written above.'; }
+    } catch { stopEnglish(); sound.textContent = unavailable; }
   }
   async function hebrewReadAloud(word) {
+    stopEnglish();
     if (audioOff()) { sound.textContent = 'Audio is off in your Aleph settings.'; return; }
     const result = await speak(ctx, word.he, { kind: 'word', id: word.id,
       onStatus: (message) => { if (alive && current()?.id === word.id) sound.textContent = message; } });
@@ -269,6 +290,7 @@ export function mount(root, ctx) {
   })();
   return () => {
     alive = false;
+    stopEnglish();
     try { leaveSfx?.(); } catch { /* optional SFX */ }
   };
 }

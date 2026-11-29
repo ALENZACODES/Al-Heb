@@ -26,7 +26,11 @@ export function installVoiceHelp(win = globalThis) {
   const original = synth.speak.bind(synth);
   synth.speak = (u) => {
     try {
-      if (!shown && isHebrew(u) && deviceVoiceState(synth, win.SpeechSynthesisUtterance) === 'no' && !dismissed(win)) { shown = true; showVoiceHelp(doc, win); }
+      if (isHebrew(u) && deviceVoiceState(synth, win.SpeechSynthesisUtterance) === 'no') {
+        if (!shown && !dismissed(win)) { shown = true; showVoiceHelp(doc, win); }
+        u.onerror?.({ error: 'language-unavailable' });
+        return;
+      }
     } catch { /* never block speech */ }
     return original(u);
   };

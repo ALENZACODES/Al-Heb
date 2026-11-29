@@ -1,47 +1,44 @@
-// Fallback audio used when src/audio/player.js is missing or fails to load.
-// Same interface as lane 4's player: {play(kind,id,opts?), playSequence([...]), has(kind,id), flags}.
-// Speaks via speechSynthesis (he-IL) and flags 'tts-fallback'. No recorded audio is involved.
-import { speechText } from './names.js';
-export function createStubAudio({ settings } = {}) {
-  /** @type {Record<string,string>|null} */
-  let texts = null;
-  async function lookup(kind, id) {
-    if (!texts) {
-      texts = {};
-      try {
-        for (const u of ['data/audio/manifest.json', 'data/audio/manifest-kind-word.json', 'data/audio/manifest-torah.json']) {
-          const r = await fetch(u);
-          if (r.ok) for (const e of await r.json()) texts[`${e.kind}:${e.id}`] ??= e.text;
-        }
-      } catch { /* manifest not available */ }
-    }
-    return texts[`${kind}:${id}`];
-  }
-  const synth = typeof speechSynthesis !== 'undefined' ? speechSynthesis : null;
+// Recovery when the player module failed to load on first paint.
+import { createHebrewSpeech, READ_INSTEAD, STARTUP_MS } from '../audio/hebrew-speech.js';
+
+export function createStubAudio({ recover } = {}) {
+  const voice = createHebrewSpeech(globalThis.speechSynthesis, globalThis.SpeechSynthesisUtterance);
+  let pending, player, generation = 0;
   const api = {
-    /** iOS: first speak() must happen inside a user gesture; app.js calls this on the first pointerdown/keydown */
-    unlock() { try { if (synth && typeof SpeechSynthesisUtterance === 'function') { const u = new SpeechSynthesisUtterance(''); u.volume = 0; synth.speak(u); } } catch { /* ignore */ } },
+    unlock() { player?.unlock?.(); },
     flags: ['tts-fallback'],
     source: 'stub',
-    available: !!synth,
-    has: () => false,
-    /** @param {string} kind @param {string} id @param {{text?:string}} [opts] */
+    get available() { return player?.available ?? voice.supported; },
+    has(...args) { return player?.has(...args) || false; },
     async play(kind, id, opts = {}) {
-      const text = opts.text ?? await lookup(kind, id) ?? (kind === 'word' || kind === 'line' ? id : undefined);
-      if (!text || !synth) return { played: false, flags: api.flags, reason: !synth ? 'no speechSynthesis' : 'no text for ' + kind + ':' + id };
-      return new Promise((resolve) => {
-        const u = new SpeechSynthesisUtterance(speechText(text));
-        u.lang = 'he-IL'; u.rate = 0.85;
-        u.onend = () => resolve({ played: true, flags: api.flags });
-        u.onerror = () => resolve({ played: false, flags: api.flags, reason: 'tts error' });
-        synth.cancel(); synth.speak(u);
-      });
+      const request = ++generation;
+      const deadline = Date.now() + STARTUP_MS;
+      if (!player && recover) {
+        pending ||= recover().then(value => { player = value; }).catch(() => {});
+        let timer;
+        await Promise.race([pending, new Promise(resolve => { timer = setTimeout(resolve, 650); })]);
+        clearTimeout(timer);
+      }
+      if (request !== generation) return { source: 'none', stopped: true, played: false };
+      if (player) return player.play(kind, id, opts);
+      const text = opts.text || (/[א-ת]/.test(id) ? id : '');
+      if (!text || opts.tradition === 'english' || !/[א-ת]/.test(text)) {
+        return { source: 'none', played: false, readingHint: 'Playback is unavailable. Read the text here.' };
+      }
+      const result = await voice.speak(text, { deadline, rate: opts.rate, onMedia: opts.onMedia });
+      const played = result.ok && !result.stopped;
+      return { source: played ? 'tts-fallback' : 'none', played, ended: played, stopped: !!result.stopped,
+        readingHint: played ? '' : READ_INSTEAD, flags: api.flags };
     },
-    /** @param {Array<[string,string]|{kind:string,id:string}>} items */
     async playSequence(items) {
-      for (const it of items) { const [k, i] = Array.isArray(it) ? it : [it.kind, it.id]; await api.play(k, i); }
+      for (const item of items) {
+        const [kind, id, opts] = Array.isArray(item) ? item : [item.kind, item.id, item];
+        const result = await api.play(kind, id, opts);
+        if (result.stopped || result.source === 'none') return result;
+      }
+      return { ended: true, played: true };
     },
-    stop() { synth?.cancel(); },
+    stop() { generation++; player?.stop(); voice.cancel(); },
   };
   return api;
 }

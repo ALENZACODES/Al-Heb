@@ -43,21 +43,22 @@ vendored as plain ES modules:
 ```
 assets/vendor/_alef-tools/loader@<version>/   shared pack loader (download, checks, cache, worker host)
 assets/vendor/_alef-tools/nikud@<version>/    marks and sounds; nikud/<unit>.json = marks made ahead of time
-assets/vendor/_alef-tools/nikud.lock.json     the alef-tools commit and every file's size and SHA-256
-src/nikud/vendor.js                           the one file that names those folders (written by the tool)
+data/alef-tools.lock.json                     the alef-tools commit and every vendored file's size and SHA-256
+src/settings/alef-tools.generated.js          package id -> folder (written by the tool)
+src/nikud/vendor.js                           the one file of this lane that names the nikud folder
 ```
 
-To move to another alef-tools commit:
+Both packages come through the shared `tools/alef-tools/sync.mjs`. To move to another alef-tools commit:
 
 ```
-node tools/alef-tools/sync-nikud.mjs --from <alef-tools checkout>
+node tools/alef-tools/sync.mjs --ref <commit> --add nikud --from <alef-tools checkout>
 node tools/build-precache.mjs
 npm test
 ```
 
-`node tools/alef-tools/sync-nikud.mjs --check` fails when a vendored file differs from the lock.
-`sync-nikud.mjs` is a stand-in for the shared `tools/alef-tools/sync.mjs` of the alef-tools loader lane; it
-writes the same folders, so that tool can take over without moving anything.
+`node tools/alef-tools/sync.mjs --check` fails when a vendored file differs from the lock. The pin is currently a commit on
+the alef-tools vowel-marks branch (alef-tools PR 6), which holds the same loader as the earlier pin plus this package; move it to
+the merged commit once that PR is in.
 
 ## Where the packs come from
 
@@ -80,6 +81,27 @@ npm run serve        # open #/talk, press Get Vowel Marks, type a Hebrew line, p
 ```
 
 `assets/vendor/_packs/` must not be committed (a test fails if it exists in the tree).
+
+## Vowel-mark fading and Word Trace
+
+Two practice pages use this work. Neither fetches anything until the learner presses a button.
+
+- **Vowel-mark fading (`#/nikkud-fade`), Whole Lines.** `src/nikkudfade/lines.js` picks 3 to 8 word lines from the `lessons` unit
+  file and fades them to the learner's stage. Only lines with source `checked` or `book` are used, so every mark shown is one the
+  lesson text already had; lines whose marks were added by the offline build are left out. The page still only removes marks. A
+  line read is not saved and does not move the stage. After a line is read the page shows its English, copied from the lesson
+  item with the same Hebrew by `tools/nikkudfade/lines.mjs` into `data/nikkudfade/lines-en.json`, and the shared Listen button.
+- **Word Trace (`#/words/trace`), Trace Your Own Word.** A typed word is looked up in the word list first. A word typed with its
+  own marks is traced as typed. A bare word outside the list is given marks by the vowel mark pack, and only when that pack is
+  already on the device (the page links to Settings otherwise; it never starts a download). Such a word carries a note that its
+  marks have not been checked by a person, is not saved to the retrace list, and is not played aloud. The Name is refused.
+
+## Checking the real packs in a browser
+
+`tools/alef-tools/pack-browser-check.mjs` is run by hand. With the built packs placed at `assets/vendor/_packs/`, it opens the
+real app in headless Chromium, downloads each pack the way Settings does, adds marks to a few lines, traces a bare word in Word
+Trace, and removes the packs. It is not in the test tiers because the packs (about 600 MiB) are not in this repo. The record of
+the 13 November 2026 run is in alef-tools at `packages/nikud/review/e2e-browser.json`.
 
 ## Credits
 

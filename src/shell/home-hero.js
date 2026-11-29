@@ -16,5 +16,5 @@ export function homeHeroNode(ctx) {
       h('p', { class: 'show-sub' }, 'Read prayers, Torah and everyday Hebrew in your tradition. For now, listen with an Israeli voice.'),
       h('p', { class: 'show-cta' },
         h('a', { class: 'btn show-btn', href: '#/firstday' }, 'Start your first 10 minutes'),
-        books ? h('a', { class: 'btn secondary show-btn2', href: '#/books' }, 'Read a story book') : null)));
+        books ? h('a', { class: 'btn secondary show-btn2', href: '#/books' }, 'Choose a storybook') : null)));
 }

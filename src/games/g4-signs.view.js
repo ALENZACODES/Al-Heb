@@ -42,14 +42,14 @@ export function street(need, size, rnd = Math.random) {
 
 const spec = {
   id: 'g4-signs', title: 'Sign Spotter', titleHe: 'רְחוֹב',
-  blurb: 'Out on the street you have a need and a row of signs. Find the one you want. Street signs in Israel are printed without vowel points, so from level 4 you read them bare, as the locals do.',
+  blurb: 'Read the street signs and choose the one that would help you. From level 4, the signs appear without vowel points.',
   howTo: ['Read what you need, then tap its sign. Number keys 1 to 9 press the signs in order.', 'Level 1 shows how each sign sounds. Levels 2 and 3 add more signs.', 'Levels 4 and 5: no vowel points, like real signs.'],
   levels: [
     { name: 'Four signs, with sounds', size: 4, tr: true },
     { name: 'Six signs', size: 6 },
     { name: 'Nine signs', size: 9 },
     { name: 'No vowels, like the street', size: 9, plain: true },
-    { name: 'Twelve bare signs, fast', size: 12, plain: true },
+    { name: 'Twelve signs without vowel points', size: 12, plain: true },
   ],
   par: () => ROUNDS * 10,
   seconds: (l) => (l === 5 ? 70 : 120),

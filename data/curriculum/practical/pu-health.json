@@ -94,7 +94,7 @@
    "id": "il18-w6",
    "source": "data/curriculum/lessons.json#il18.words[5]",
    "he": "עֶזְרָה",
-   "en": "court (of the Temple)",
+   "en": "help",
    "translit": null,
    "review": "needs-native-review: lesson word, not native-checked",
    "listen": {
@@ -849,7 +849,7 @@
      "id": "il18-w6",
      "source": "data/curriculum/lessons.json#il18.words[5]",
      "he": "עֶזְרָה",
-     "en": "court (of the Temple)",
+     "en": "help",
      "translit": null,
      "review": "needs-native-review: lesson word, not native-checked",
      "listen": {

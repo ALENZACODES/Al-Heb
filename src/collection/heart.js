@@ -29,14 +29,14 @@ export async function attach(root, route, ctx, env = {}) {
   if (!doc || root.querySelector?.('[data-collection-heart]')) return null;
   const status = doc.createElement('span'); status.setAttribute('role', 'status'); status.className = 'muted';
   const btn = doc.createElement('button'); btn.type = 'button'; btn.className = 'btn secondary'; btn.setAttribute('data-collection-heart', '');
-  const paint = (on) => { btn.textContent = on ? '♥ Saved' : '♡ Save'; btn.setAttribute('aria-pressed', String(on)); btn.setAttribute('aria-label', on ? `Saved to My Collection: ${item.title}. Press to take it off.` : `Save to My Collection: ${item.title}`); };
+  const paint = (on) => { btn.textContent = on ? '♥ Saved' : '♡ Save'; btn.setAttribute('aria-pressed', String(on)); btn.setAttribute('aria-label', on ? `Remove ${item.title} from My Collection` : `Save to My Collection: ${item.title}`); };
   paint(isFav(await read(ctx.store), item));
   btn.addEventListener('click', async () => {
     const r = toggleFav(await read(ctx.store), item, now());
     if (r.error) { status.textContent = ' ' + r.error; return; }
     const ok = await write(ctx.store, KEY, r.rec);
     paint(ok && r.fav);
-    status.textContent = ok ? (r.fav ? ' Saved to My Collection.' : ' Taken off your favorites.') : ' This could not be saved on this device.';
+    status.textContent = ok ? (r.fav ? ' Saved to My Collection.' : ' Removed from My Collection.') : ' This could not be saved on this device.';
   });
   const link = doc.createElement('a'); link.href = '#/collection'; link.textContent = 'My Collection';
   const box = doc.createElement('p'); box.className = 'collection-heart'; box.append(btn, ' ', link, status);

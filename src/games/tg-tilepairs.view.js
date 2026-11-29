@@ -14,8 +14,8 @@ const SHAPES = {
 };
 const spec = {
   id: 'tg-tilepairs', title: 'Tile Pairs', titleHe: 'זוּג',
-  blurb: 'Tiles are stacked in layers. Take two tiles that belong together to clear them: a letter and its name, a final letter and its name, a letter and its number. You can only take a tile that has nothing on top and an open side.',
-  howTo: ['Tap a free tile, then its partner. Grey tiles are blocked: something sits on them, or both sides are taken.', 'Tab moves between free tiles; Enter or Space picks one.', 'No moves left? The tiles reshuffle by themselves.'],
+  blurb: 'On level 1, pair each Hebrew letter with its name. Choose tiles with nothing on top and at least one side free. Later levels introduce final forms and letter values.',
+  howTo: ['Tap a free tile, then its partner. Grey tiles are blocked: something sits on them, or both sides are taken.', 'Use Tab to move between free tiles. Press Enter or Space to choose one.', 'No moves left? The tiles reshuffle by themselves.'],
   levels: [
     { name: 'Letters and names', pairs: 8, face: 'name', shape: 'small', set: 'first' },
     { name: 'Twelve pairs, two layers', pairs: 12, face: 'name', shape: 'mid', set: 'all' },

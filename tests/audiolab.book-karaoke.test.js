@@ -52,5 +52,5 @@ test('read along: words light up from estimated timings (labelled), and the page
   await flush(1);
   assert.match(root.textContent, /Page 3 of 3/);
   assert.equal(plays, 2, 'a page with no clip stops read along');
-  assert.match(root.textContent, /Read along stopped: this page's voice is not recorded yet/);
+  assert.match(root.textContent, /Read-along stopped here\. This page has no clip for the selected reader/);
 });

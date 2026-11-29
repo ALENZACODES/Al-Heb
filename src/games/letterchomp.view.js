@@ -7,8 +7,8 @@ export const STORE_KEY = 'games.letterchomp.v1';
 
 const spec = {
   id: 'letterchomp', title: 'Letter Chomp', titleHe: 'אוֹכֵל אוֹתִיּוֹת',
-  blurb: 'Rimon the pomegranate is loose in a maze of letters. Eat every copy of the letter shown at the top; its look-alikes are poison. Erasers roam the corridors.',
-  howTo: ['Move one square per press with the arrow keys, W A S D or the pad below, or tap the maze on the side you want to go.', 'Take your time: the erasers step only when Rimon steps.', 'Eat only the target letter. A look-alike costs points and a life.', 'When the erasers touch you, you lose a life. Three lives per round.', 'Clear every target letter to finish the level.'],
+  blurb: 'Guide Rimon through the maze to collect every copy of the target letter. Watch for similar letters and roaming erasers.',
+  howTo: ['Move one square per press with the arrow keys, W A S D or the pad below, or tap the maze on the side you want to go.', 'Take your time: the erasers step only when Rimon steps.', 'Eat only the target letter. A look-alike costs points and a life.', 'You start with three lives. If an eraser reaches Rimon, you lose one.', 'Clear every target letter to finish the level.'],
   levels: [
     { name: 'Aleph to He', size: 9, targets: 5, decoys: 3, erasers: 1, speed: 1000, eraserEvery: 3, chase: 0.45, letters: ['alef', 'bet', 'gimel', 'dalet', 'he'] },
     { name: 'Vav to Yod', size: 9, targets: 6, decoys: 4, erasers: 1, speed: 880, eraserEvery: 2, chase: 0.55, letters: ['vav', 'zayin', 'chet', 'tet', 'yod'] },

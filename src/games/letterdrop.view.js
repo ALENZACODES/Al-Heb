@@ -7,8 +7,8 @@ export const STORE_KEY = 'games.letterdrop.v1';
 
 const spec = {
   id: 'letterdrop', title: 'Letter Drop', titleHe: 'אוֹתִיּוֹת יוֹרְדוֹת',
-  blurb: 'Letters rain down the lanes. Ari calls the letter; you run Noa\'s basket under it and let the rest fall. The lanes multiply and the rain gets faster.',
-  howTo: ['Move the basket left and right (keys, pad or tap a lane).', 'Catch the letter named at the top. Catching another letter costs a life.', 'Each catch picks a new letter to find.', 'Catch enough to finish the level: 10 on level 1, more on each level after.'],
+  blurb: 'Move Noa’s basket under the letter shown at the top. Let the others fall past. Later levels add lanes and faster letters.',
+  howTo: ['Move the basket left and right (keys, pad or tap a lane).', 'Catch the letter named at the top. Catching another letter costs a life.', 'After each correct catch, look at the top for your next letter.', 'Catch enough to finish the level: 10 on level 1, more on each level after.'],
   levels: [
     { name: '3 lanes', lanes: 3, speed: 140, goal: 10, pool: 6 },
     { name: '3 lanes, faster', lanes: 3, speed: 120, goal: 12, pool: 9 },

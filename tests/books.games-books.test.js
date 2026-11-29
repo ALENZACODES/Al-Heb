@@ -97,7 +97,7 @@ test('E2/E7/E8/E10: the book page marks new words, hides English per page, and l
   await mod.mount(env.root, ctx);
   await wait(() => /words, \d+ different/.test(env.root.textContent));
   assert.match(env.root.textContent, /known words: none tracked yet/);
-  byText(env.root, /^Mark new words$/).click();
+  byText(env.root, /^Underline new words$/).click();
   await wait(() => env.root.querySelectorAll('.book-new-word').length > 0);
   assert.equal(mem.get('books.marks.v1').on, true);
   const first = env.root.querySelectorAll('.book-new-word')[0];
@@ -106,9 +106,9 @@ test('E2/E7/E8/E10: the book page marks new words, hides English per page, and l
   assert.match(env.root.querySelector('.book-word-card').textContent, /dictionary:|not in Aleph's word list yet/);
   const en = json('data/books/book6.json').pages[0].en;
   assert.ok(env.root.textContent.includes(en));
-  byText(env.root, /^Hide English$/).click();
+  byText(env.root, /^Hide English on this page$/).click();
   assert.ok(!env.root.textContent.includes(en), 'this page\'s English is hidden');
-  byText(env.root, /^Show English$/).click();
+  byText(env.root, /^Show English on this page$/).click();
   assert.ok(env.root.textContent.includes(en));
   const src1 = src('src/books/book.view.js');
   assert.match(src1, /stage\.append\(extras\.line\(p\)\)/); assert.match(src1, /stage\.append\(extras\.en\(p, page\)\)/); assert.match(src1, /extras\.finished\(\)/);

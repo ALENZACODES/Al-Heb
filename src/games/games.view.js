@@ -78,9 +78,16 @@ export const LEVEL_BY_GAME = Object.freeze({
   ...Object.fromEntries(ARCADE_GAMES.map((x) => [x.id, x.level])),
 });
 
+// Shape practice and matching come before games that ask for a quick response.
+export const STARTER_ORDER = Object.freeze([
+  'archbuilder', 'lettertwins', 'lookalikes', 'tg-tilepairs',
+  'soundsnap', 'alefbetrun', 'letterdrop', 'letterchomp',
+]);
+
 export function mount(root, ctx) {
   const original = new Map([...GAMES, ...ARCADE_GAMES.map((x) => [x.id, x.title, x.tag])].map(([id, title, hook]) => [id, { id, title, hook }]));
-  const items = [{ id: 'wordfinder', title: 'Hebrew Word Finder', hook: 'For people who do not know Hebrew yet. Hear a word, find it and learn it. There are 240 short words.' }, ...original.values()];
+  const displayOrder = new Set([...STARTER_ORDER, ...original.keys()]);
+  const items = [{ id: 'wordfinder', title: 'Hebrew Word Finder', hook: 'For people who do not know Hebrew yet. Hear a word, find it and learn it. There are 240 short words.' }, ...Array.from(displayOrder, (id) => original.get(id)).filter(Boolean)];
   const thumbs = [];
   const sections = LEVEL_DESCRIPTIONS.map((intro, i) => {
     const level = i + 1;
@@ -94,7 +101,7 @@ export function mount(root, ctx) {
           h('span', { class: 'wf-game-level' }, 'LEVEL ' + level + ' / 9'),
           h('span', { class: 'show-tile-title' }, title, ' ', heSpan('מִשְׂחָק')),
           h('span', { class: 'show-tile-hook' }, hook),
-          id === 'wordfinder' ? h('span', { class: 'wf-try-first' }, 'Start with five words →') : null);
+          id === 'wordfinder' ? h('span', { class: 'wf-try-first' }, 'Practice five words') : null);
         if (ENV_WEBP.has(id) || CARD_ONLY.has(id)) {
           a.prepend(arcadeThumb(id, a)); // Level 3–9 list: use the card picture already made for this game (including the four More-section copies)
         } else if (envId) thumbs.push({ a, id, envId }); // the game's own scene is the card picture (owner, 2026-11-10: pictures over gold icons)
@@ -109,7 +116,7 @@ export function mount(root, ctx) {
     h('p', {}, `${hubSummary(items)} New to Hebrew? Begin with Level 1 and follow the levels below at your own pace.`),
     ...sections,
     // D1: the one total, every section counted once (src/games/library.catalog.js via the counts module)
-    h('p', { class: 'wf-lab-link gb-all-games' }, h('a', { class: 'btn', href: '#/game-library' }, 'Games Library'), ` All ${GAMES_ALL.total} games on this page in one list, each counted once: filter by skill, see what you have played and mastered, today's challenge and a tournament.`),
+    h('p', { class: 'wf-lab-link gb-all-games' }, h('a', { class: 'btn', href: '#/game-library' }, 'Games Library'), ` Browse all ${GAMES_ALL.total} games by skill, revisit one you’ve played, or try today’s challenge.`),
     h('p', { class: 'wf-lab-link' }, h('a', { class: 'btn', href: '#/lab' }, 'Brain Lab'), ' Three 45-second drills a day that get harder as you improve, with a score for each skill.'),
     arcadeCard(ctx, items.length),
     hanukkahSection(),
@@ -204,7 +211,7 @@ export function g3Section() {
   const list = h('div', {}, h('p', { class: 'muted' }, 'Loading the grammar games…'));
   import('./g3-catalog.js').then(({ G3_GAMES, G3_BANDS }) => list.replaceChildren(...G3_BANDS.map(([band, title]) => h('div', {}, h('h3', {}, title),
     h('ul', { class: 'show-grid wf-game-grid' }, ...G3_GAMES.filter((g) => g.band === band).map((g) => h('li', {}, withThumb(g.id, h('a', { class: 'show-tile wf-level-tile', href: '#/' + g.id },
-      h('span', { class: 'wf-game-level' }, 'LEVEL ' + g.level + ' / 5'), h('span', { class: 'show-tile-title' }, g.title, ' ', heSpan(g.titleHe)), h('span', { class: 'show-tile-hook' }, g.tag)))))))))).catch(() => list.replaceChildren(h('p', { class: 'muted' }, 'The grammar games did not load.')));
+      h('span', { class: 'wf-game-level' }, 'LEVEL ' + g.level + ' / 5'), h('span', { class: 'show-tile-title' }, g.title, ' ', heSpan(g.titleHe)), h('span', { class: 'show-tile-hook' }, g.tag)))))))))).catch(() => list.replaceChildren(h('p', { class: 'muted' }, 'The grammar games couldn’t load. Reopen the games page when you’re online.')));
   return h('section', { class: 'card wf-g3-card', 'aria-labelledby': 'wf-g3-h' },
     h('h2', { id: 'wf-g3-h' }, 'Grammar in Action'),
     h('p', { class: 'muted' }, 'Twenty games on how Hebrew works: verb tenses and patterns, person endings, "the", agreement, numbers, questions, "not", word order and two-noun chains.'), list);
@@ -215,7 +222,7 @@ export function g4Section() {
   const list = h('ul', { class: 'show-grid wf-game-grid' });
   const sec = h('section', { class: 'wf-level-section g4-hub', 'aria-labelledby': 'wf-g4-h' },
     h('h2', { id: 'wf-g4-h' }, 'Everyday Israel ', heSpan('יִשְׂרָאֵל')),
-    h('p', { class: 'muted' }, 'Get by in Israel without seeming an outsider: greetings, signs, buses, the shuk, the café, the week and Shabbat.'), list);
+    h('p', { class: 'muted' }, 'Practice the Hebrew you’ll use to greet someone, catch a bus, order at a café or shop at the shuk.'), list);
   import('./g4-catalog.js').then(({ G4_GAMES }) => list.replaceChildren(...G4_GAMES.map((g) => h('li', {}, withThumb(g.id, h('a', { class: 'show-tile wf-level-tile', href: '#/' + g.id },
     h('span', { class: 'wf-game-level' }, 'LEVEL ' + g.level + ' / 5'), h('span', { class: 'show-tile-title' }, g.title, ' ', heSpan(g.titleHe)), h('span', { class: 'show-tile-hook' }, g.tag))))))).catch(() => {});
   return sec;

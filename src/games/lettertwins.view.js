@@ -7,11 +7,11 @@ export const STORE_KEY = 'games.lettertwins.v1';
 
 const spec = {
   id: 'lettertwins', title: 'Letter Twins', titleHe: 'תְּאוֹמִים',
-  blurb: 'Face-down cards. Turn two; if they belong together they stay open. Pairs are a letter and its name, then its final form, then its sound.',
-  howTo: ['Tap a card to turn it, then tap a second card.', 'A match stays open and scores. A miss turns both back.', 'Level 1 pairs a letter with its name, level 3 with its final form, level 5 with its sound in English.', 'Clear the board to finish; fewer flips means more stars.'],
+  blurb: 'Turn over two cards and look for a match. Start by pairing each Hebrew letter with its name.',
+  howTo: ['Choose two cards. You can also move between cards with Tab and turn them with Enter.', 'A matching pair stays face up. If the cards don’t match, remember their places and try another pair.', 'Levels 1 and 2 use names. Level 3 uses final forms, level 4 uses sounds, and level 5 mixes all three.', 'Find every pair to finish. Fewer turns earn a higher score.'],
   levels: [
     { name: 'Letter + name', pairs: 4, mode: 'name' },
-    { name: 'Letter + name, bigger', pairs: 6, mode: 'name' },
+    { name: 'Six letter and name pairs', pairs: 6, mode: 'name' },
     { name: 'Letter + final form', pairs: 5, mode: 'final' },
     { name: 'Letter + sound', pairs: 6, mode: 'sound' },
     { name: 'Mixed, 8 pairs', pairs: 8, mode: 'mixed' },
@@ -39,11 +39,12 @@ function setup(A) {
   let open = [], matched = 0, flips = 0, lock = false;
   const grid = A.h('div', { class: 'arc-choices', role: 'group', 'aria-label': 'Cards' });
   const buttons = deck.map((card, i) => {
-    const b = A.h('button', { type: 'button', class: 'arc-choice arc-card', 'aria-label': 'Face-down card', style: 'min-width:4.2rem;min-height:3.6rem' }, '?');
+    const b = A.h('button', { type: 'button', class: 'arc-choice arc-card', 'aria-label': `Card ${i + 1}, face down`, style: 'min-width:4.2rem;min-height:3.6rem' }, '?');
     b.addEventListener('click', () => {
       if (lock || open.includes(i) || b.disabled) return;
       flips++;
-      b.replaceChildren(card.he ? A.heSpan(card.text) : card.text); b.setAttribute('aria-label', card.he ? `Hebrew ${card.text}` : card.text);
+      b.setAttribute('data-face', 'up');
+      b.replaceChildren(card.he ? A.heSpan(card.text) : card.text); b.setAttribute('aria-label', `Card ${i + 1}, ${card.he ? 'Hebrew ' : ''}${card.text}`);
       open.push(i);
       if (card.he && card.text.length === 1) A.sayLetter(card.letter);
       if (open.length === 2) {
@@ -57,7 +58,7 @@ function setup(A) {
         } else {
           lock = true; A.sfx('miss'); A.miss();
           const delay = A.quiet ? 0 : 700;
-          setTimeout(() => { for (const k of open) { buttons[k].textContent = '?'; buttons[k].setAttribute('aria-label', 'Face-down card'); } open = []; lock = false; }, delay);
+          setTimeout(() => { for (const k of open) { buttons[k].removeAttribute('data-face'); buttons[k].textContent = '?'; buttons[k].setAttribute('aria-label', `Card ${k + 1}, face down`); } open = []; lock = false; }, delay);
         }
       }
     });

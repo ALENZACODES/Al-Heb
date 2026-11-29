@@ -101,19 +101,19 @@ export function mount(root, ctx = {}) {
   const modeNote = h('p', { class: 'note camera-mode', role: 'note' }, ON_DEVICE_NOTICE);
   const takeInput = h('input', { type: 'file', accept: 'image/*', capture: 'environment', 'aria-label': 'Take a photo' });
   const chooseInput = h('input', { type: 'file', accept: 'image/jpeg,image/png,image/webp', 'aria-label': 'Choose a photo' });
-  const sampleBtn = h('button', { type: 'button', class: 'btn secondary', id: 'camera-sample' }, 'Try A Sample Sign');
+  const sampleBtn = h('button', { type: 'button', class: 'btn secondary', id: 'camera-sample' }, 'Try a sample sign');
   // Live camera: a viewfinder that says what to fix and takes the photo once it is sharp and steady (src/photo/live-capture.js).
   // Same test as liveCameraAvailable() in live-capture.js, inline so that module loads only when Live Camera is pressed.
   const liveOk = ctx.liveCapture !== false && (ctx.liveCapture || (!!win?.navigator?.mediaDevices?.getUserMedia && win?.isSecureContext !== false));
-  const liveBtn = liveOk ? h('button', { type: 'button', class: 'btn', id: 'camera-live' }, 'Live Camera') : null;
+  const liveBtn = liveOk ? h('button', { type: 'button', class: 'btn', id: 'camera-live' }, 'Open live camera') : null;
   const liveSlot = h('div', { class: 'camera-live' });
   let live = null;
   const out = h('div', { class: 'camera-out' });
-  const helper = rimonSays('Point me at a sign. We will read it together.', { action: 'point', size: 96 });
+  const helper = rimonSays('Try a sample sign, or choose a photo of your own.', { action: 'point', size: 96 });
   const wrap = h('section', { class: 'card camera-tr', 'aria-labelledby': 'view-title' },
     h('h1', { id: 'view-title', tabindex: '-1' }, 'Camera Translator'),
     h('div', { class: 'alef-feature-hero' }, medal('home', 'camera', 54), helper.el),
-    h('p', {}, 'Take a photo of a Hebrew sign or menu. The English is drawn over the Hebrew, right on your photo. Tap any line to hear the Hebrew and see how to say it.'),
+    h('p', {}, 'Photograph a Hebrew sign or menu to see English over the words the reader recognizes. Select a line to see its pronunciation.'),
     modeNote, packNote,
     h('div', { class: 'row' },
       liveBtn,

@@ -9,14 +9,14 @@ export const STORE_KEY = 'games.g4-week.v1';
 const WEEKDAYS = [0, 1, 2, 3, 4];
 /** Errands: English task, a Hebrew word for the place or thing, the days it can happen, and why. */
 export const ERRANDS = Object.freeze([
-  { id: 'bank', en: 'Sign papers at the bank', key: 's.bank', days: WEEKDAYS, why: 'Banks open Sunday to Thursday.' },
-  { id: 'post', en: 'Send a parcel', key: 's.post', days: [0, 1, 2, 3, 4, 5], why: 'The post office opens Sunday to Friday morning.' },
+  { id: 'bank', en: 'Sign papers at the bank', key: 's.bank', days: WEEKDAYS, why: 'In this schedule, the bank is open Sunday through Thursday.' },
+  { id: 'post', en: 'Send a parcel', key: 's.post', days: [0, 1, 2, 3, 4, 5], why: 'This post office is open Sunday through Friday morning.' },
   { id: 'dinner', en: 'Shabbat dinner at friends', key: 'day.fri', days: [5], why: 'The Shabbat meal is on Friday evening.' },
   { id: 'bus', en: 'Bus trip to the north', key: 's.bus', days: [0, 1, 2, 3, 4, 5], why: 'Most buses do not run on Shabbat.' },
-  { id: 'bread', en: 'Buy bread for Shabbat', key: 's.bakery', days: [4, 5], why: 'Bread for Shabbat is bought on Thursday or Friday.' },
+  { id: 'bread', en: 'Buy bread for Shabbat', key: 's.bakery', days: [4, 5], why: 'This errand is scheduled for Thursday or Friday, before Shabbat.' },
   { id: 'beach', en: 'Beach day with friends who are free on Shabbat', key: 's.beach', days: [6], why: 'Your friends are free on Shabbat.' },
   { id: 'doctor', en: 'See the doctor', key: 'ph.doctor', days: WEEKDAYS, why: 'The clinic sees people Sunday to Thursday.' },
-  { id: 'market', en: 'Big shop at the market', key: 's.market', days: [0, 1, 2, 3, 4, 5], why: 'The market is shut on Shabbat.' },
+  { id: 'market', en: 'Big shop at the market', key: 's.market', days: [0, 1, 2, 3, 4, 5], why: 'This market is closed on Shabbat.' },
   { id: 'meeting', en: 'A work meeting', key: 'p.meeting', days: WEEKDAYS, why: 'The working week is Sunday to Thursday.' },
   { id: 'pharmacy', en: 'Collect a prescription', key: 's.pharmacy', days: [0, 1, 2, 3, 4, 5], why: 'The pharmacy is shut on Shabbat.' },
 ]);
@@ -62,7 +62,7 @@ const spec = {
     { name: 'Hebrew days', count: 4, cap: 2, busy: 1 },
     { name: 'A busier week', count: 5, cap: 2, busy: 2 },
     { name: 'One errand a day', count: 5, cap: 1, busy: 1 },
-    { name: 'Full week, bare days', count: 6, cap: 1, busy: 1, plain: true },
+    { name: 'Plan a week without vowel points', count: 6, cap: 1, busy: 1, plain: true },
   ],
   par: (l) => 3 * spec.levels[l - 1].count * 10,
   seconds: (l) => 60 + spec.levels[l - 1].count * 30,

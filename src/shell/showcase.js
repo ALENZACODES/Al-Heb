@@ -11,7 +11,7 @@ import { BOOKS, BOOK_PICTURED_PAGES, FIRST_WORDS, GAMES_ALL, fmt, dictionaryTitl
 export const TILES = [
   ['firstday', '#/firstday', 'Your First 10 Minutes', 'עֲשָׂרָה', 'Build your first word, letter by letter'],
   ['wordfinder', '#/wordfinder', 'Hebrew Word Finder · Level 2', 'מִלָּה', 'Hear, see and find your first real words. No Hebrew experience needed'],
-  ['letters', '#/letters', 'Letters', 'אָלֶף־בֵּית', 'All 27 letters — sounded, traced, remembered'],
+  ['letters', '#/letters', 'Letters', 'אָלֶף־בֵּית', 'Trace the 22 letters and learn their five final forms'],
   ['books', '#/books', 'Little Books', 'סְפָרִים', `${BOOKS} little books, ${fmt(BOOK_PICTURED_PAGES)} pictured pages`],
   ['games', '#/games', 'All the Games', 'מִשְׂחָקִים', 'Every game in one place — letters, words, roots and rhymes'],
   ['tugowar', '#/tugowar', 'Antonym Tug-of-War', 'מִשְׂחָק', 'Games — pull the rope with opposites'],
@@ -35,25 +35,25 @@ export const TILES = [
 // distinct, carefully chosen crops; no new requests, icon sprites or labels
 // baked into images. The links and all words remain accessible DOM content.
 const PORTALS = [
-  ['letters', '#/letters', 'Start with the letters', 'Meet the 27 letters one at a time: shape, name and sound', 'scroll'],
-  ['wordfinder', '#/wordfinder', 'Then your first words', `Two and three letters first — ${FIRST_WORDS} gentle words in all`, 'clay'],
-  ['books', '#/books', 'Open a little book', 'Read an illustrated story at your own pace', 'wood'],
-  ['games', '#/games', 'Enter the games', 'Explore games across Levels 1–9', 'harvest'],
-  ['read', '#/read', 'Read the prayers', 'Hebrew first, English beneath; go line by line', 'sky'],
+  ['letters', '#/letters', 'Start with the letters', 'Meet the 22 letters and their five final forms', 'scroll'],
+  ['wordfinder', '#/wordfinder', 'Build your first words', `Start with two or three letters and work through ${FIRST_WORDS} words`, 'clay'],
+  ['books', '#/books', 'Read a short story', 'Read an illustrated story at your own pace', 'wood'],
+  ['games', '#/games', 'Choose a game', 'Explore games across Levels 1–9', 'harvest'],
+  ['read', '#/read', 'Read the prayers', 'Read one line of Hebrew, then check its meaning in English', 'sky'],
 ];
 
 // The two things only Aleph does were reachable only through the Preview list in the More menu (27 Nov 2026 review). They
 // now have their own doorways on Home. Both pages keep their own "not yet checked by a Hebrew teacher" labels: this makes
 // them easy to find, it does not promote them to the reviewed set (docs/v0/SCOPE.md).
 export const FLAGSHIPS = [
-  ['prayer-practice', '#/prayer-practice', 'Prayer Practice', 'תְּפִלָּה', 'Your first service, line by line, in your own tradition, until you can follow it in synagogue.'],
-  ['vocab', '#/vocab', dictionaryTitle(), 'מִלּוֹן', 'Look up any word: its meaning, its root, and how often the Torah uses it.'],
+  ['prayer-practice', '#/prayer-practice', 'Prayer Practice', 'תְּפִלָּה', 'Choose a service and practice the prayers in the order you’ll encounter them.'],
+  ['vocab', '#/vocab', dictionaryTitle(), 'מִלּוֹן', 'Find a Hebrew word and its meaning. Some entries also show its root and where it appears in the Torah.'],
 ];
 function flagshipsNode(has, ctx) {
   const rows = FLAGSHIPS.filter(([name]) => has(name));
   if (!rows.length) return null;
   return h('section', { class: 'show-flagships', 'aria-labelledby': 'show-flagships-title' },
-    h('p', { id: 'show-flagships-title', class: 'show-section-title' }, 'Only in Aleph'),
+    h('p', { id: 'show-flagships-title', class: 'show-section-title' }, 'Prayer practice and dictionary'),
     h('ul', { class: 'show-flagship-grid' }, ...rows.map(([name, href, title, he, hook]) =>
       h('li', {}, h('a', { class: 'show-flagship', href },
         destIcon(name === 'prayer-practice' ? 'read' : name, 56),
@@ -64,8 +64,7 @@ function flagshipsNode(has, ctx) {
 
 function portalsNode(has) {
   return h('section', { class: 'show-portals', 'aria-labelledby': 'show-portals-title' },
-    h('p', { id: 'show-portals-title', class: 'show-section-title' }, 'Or choose another doorway'),
-    h('p', { class: 'show-portals-intro' }, 'Every doorway is open, and you can always return.'),
+    h('p', { id: 'show-portals-title', class: 'show-section-title' }, 'What would you like to practice?'),
     h('ul', { class: 'show-portal-grid' }, ...PORTALS.filter(([name]) => has(name)).map(([, href, title, summary, scene]) =>
       h('li', {},
         h('a', { class: 'show-portal show-portal--' + scene, href },
@@ -90,12 +89,12 @@ export function showcaseNode(ctx) {
     h('p', { class: 'show-sub' }, 'Read prayers, Torah and everyday Hebrew in your tradition. For now, listen with an Israeli voice.'),
     // One front door (27 Nov 2026 review: three competing starts). A first visit is told where to begin; the other two
     // buttons stay, as side doors. home.view.js hides the first button and this line once the first 10 minutes are done.
-    h('p', { class: 'show-start-here' }, 'New to Hebrew? Start here:'),
+    h('p', { class: 'show-start-here' }, 'New to Hebrew? Start here.'),
     h('p', { class: 'show-cta' },
       h('a', { class: 'btn show-btn', href: '#/firstday' }, 'Start your first 10 minutes'),
       ' ',
-      h('a', { class: 'btn secondary show-btn2', href: '#/books' }, 'Read a story book'),
-      has('shabbat') ? h('a', { class: 'btn secondary show-btn3', href: '#/shabbat' }, 'Shabbat: find the Shema and follow the service') : null)), // lane 5: Shabbat Companion
+      h('a', { class: 'btn secondary show-btn2', href: '#/books' }, 'Choose a storybook'),
+      has('shabbat') ? h('a', { class: 'btn secondary show-btn3', href: '#/shabbat' }, 'Find the Shema in the Shabbat service') : null)), // lane 5: Shabbat Companion
     mascotBox);
   return h('section', { class: 'showcase', 'aria-label': 'Explore Aleph' },
     h('div', { class: 'show-hero' },

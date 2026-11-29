@@ -17,7 +17,7 @@ export function replies(sc, g, { genderTrap = false } = {}) {
   }
   return out;
 }
-export const MOOD = Object.freeze({ natural: 'They smile: that sounded natural.', stiff: 'They understand, but it sounded like a textbook.', off: 'They look taken aback: wrong tone for the moment.', form: 'They blink: wrong form for you.' });
+export const MOOD = Object.freeze({ natural: 'They smile: that sounded natural.', stiff: 'They understand, but it sounded like a textbook.', off: 'Try a reply that fits this situation.', form: 'Try the form that fits the speaker.' });
 
 const spec = {
   id: 'g4-tone', title: 'Right Tone', titleHe: 'בְּבַקָּשָׁה',
@@ -28,7 +28,7 @@ const spec = {
     { name: 'How it sounds', count: 8, tr: true },
     { name: 'Hebrew only', count: 8 },
     { name: 'Your own form', count: 10, trap: true },
-    { name: 'A long day, bare text', count: 12, trap: true, plain: true },
+    { name: 'Twelve exchanges without vowel points', count: 12, trap: true, plain: true },
   ],
   par: (l) => spec.levels[l - 1].count * 10,
   seconds: (l) => 40 + spec.levels[l - 1].count * 25,

@@ -179,9 +179,9 @@ export async function mount(root, ctx) {
           const r = await recognizer.listen();
           if (!alive) return;
           st.machine = r.ok ? showName(r.alternatives[0]) : '';
-          if (!r.ok && r.error !== 'no-speech') { say('The recognizer did not work just now.'); }
+          if (!r.ok && r.error !== 'no-speech') { say('Speech recognition couldn’t pick up the line. Try again when you’re ready.'); }
           render('vs-machine-out');
-        } }, 'Read it to the machine'),
+        } }, 'Read aloud to check the words'),
         st.machine == null ? null : h('p', { id: 'vs-machine-out', tabindex: '-1', 'data-machine': '' }, ...(st.machine
           ? ['The machine heard: ', heSpan(st.machine), '. The line is: ', heSpan(l.plain), '. A machine guess, not a grade.']
           : [machineSentence('', l.plain)]))));

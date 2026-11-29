@@ -14,8 +14,9 @@ export const SECTIONS = [
 export function mount(root) {
   root.append(h('section', { class: 'card', 'aria-labelledby': 'view-title' },
     h('h1', { id: 'view-title', tabindex: '-1' }, 'The Jewish Table'),
-    h('p', {}, 'Jewish food from around the world, with a guide to keeping kosher written from a Reform point of view. It opens as its own page.'),
+    h('p', {}, 'Explore Jewish recipes from around the world and a guide to keeping kosher from a Reform perspective.'),
     h('p', {}, h('a', { class: 'btn', id: 'cookbook-open', href: COOKBOOK_HREF }, 'Open The Jewish Table')),
+    h('p', {}, h('a', { class: 'btn secondary', href: 'cookbook/ingredients.html' }, 'Learn 12 Hebrew ingredient names from photos')),
     h('ul', {}, ...SECTIONS.map(([name, text, hash]) => h('li', {},
       h('a', { href: COOKBOOK_HREF + (hash ? '#' + hash : '') }, name), '. ', text))),
     h('p', { class: 'muted' }, 'The Hebrew names and the recipes have not yet been reviewed by a Hebrew speaker or tested in a kitchen.')));

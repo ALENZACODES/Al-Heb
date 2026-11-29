@@ -104,7 +104,7 @@ export function ensureStyle() {
 .g1-word{display:flex;gap:.15rem;justify-content:center;direction:rtl;font-size:2.2rem;margin:.4rem 0;flex-wrap:wrap}
 .g1-word button{font:inherit;min-inline-size:2.6rem;border-radius:.5rem;border:1px solid var(--line,#8a8a8a66);background:var(--card,transparent);color:inherit;padding:0 .2rem}
 .g1-word button.is-on{outline:3px solid var(--accent,#2a6);background:var(--good,#cfeedd)}
-.g1-word .g1-gap{min-inline-size:1.4rem;font-size:1rem;padding:0;border-style:dashed}
+.g1-word .g1-gap{min-inline-size:2rem;font-size:1rem;padding:0;border-style:dashed}
 .g1-word .g1-gap.is-on{background:var(--accent,#2a6);color:#fff}
 .g1-hl{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.35em;background:var(--good,#cfeedd);border-radius:.3rem}
 .g1-chain{display:flex;flex-wrap:wrap;gap:.25rem;justify-content:center;direction:rtl;margin:.4rem 0;font-size:1.5rem}

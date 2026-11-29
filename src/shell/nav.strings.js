@@ -98,7 +98,7 @@ export const NAV_EN = {
   ...GB_LABELS,
   ...STUDY_LABELS,
   'nav.route.listen-practice': 'Listening Practice', // audio lane
-  'nav.route.synagogues': 'Reform Synagogues in Canada',
+  'nav.route.synagogues': 'Reform Synagogues',
   'nav.route.shabbat': 'Shabbat Companion', // lane 5
   'nav.route.prayer-practice': 'Prayer Practice', // siddur-speaking lane
   'nav.route.speak-studio': 'Speaking Studio', // siddur-speaking lane

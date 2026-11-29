@@ -1,15 +1,13 @@
-# Reform synagogues in Canada (directory screen, preview)
+# Reform synagogue directory
 
-A directory of the Reform congregations of Canada: 25 current members of the Reform movement and 2 legacy entries, grouped
-by province from west to east. Each one opens to a page with its pictures (where any are held), a story of two to five
-paragraphs, contact facts, the points still to confirm, and the sources the story rests on.
+Canada has 27 profiles and 46 photographs. The United States has 136 location profiles and 760 exterior photographs. Active congregations and former sites share the same directory. Each profile includes source links for its history. U.S. photographs carry their own creator, license and original source in the gallery.
 
 | Piece | Where |
 |---|---|
 | Routes | `#/synagogues` (directory) and `#/synagogues/<id>` (one congregation); `src/shell/router.js`, section `read`, tier preview |
 | View | `src/synagogues/synagogues.view.js` |
-| Data | `data/synagogues/canada.json`: 27 entries, 51 pictures, about 7,000 words of story |
-| Pictures | `assets/synagogues/<id>/<file>.jpg` (full, at most 1,400 px wide) and `assets/synagogues/<id>/thumb/<file>.jpg` (480 px) |
+| Data | `data/synagogues/canada.json`: 27 Canadian entries; `data/synagogues/usa.json`: 136 U.S. locations |
+| Pictures | `assets/synagogues/<id>/<file>.jpg` (full, at most 1,400 px wide) and thumbnails; U.S. files use WebP in the same directory structure |
 | Tests | `tests/synagogues.test.js` (data shape, picture files, routes, both screens in a fake DOM) |
 | Offline | on demand, group `od-synagogues` (`src/shell/offline.js`); nothing is installed up front (`tools/build-precache.mjs`) |
 

@@ -86,7 +86,7 @@ export function mount(root, ctx) {
       h('section', { 'aria-labelledby': 'jl-goal-h' }, h('h2', { id: 'jl-goal-h' }, 'What Are You Preparing For?'), goalBox, goalSaid),
       friday,
       fold('visit', g.visit.title, h('ol', {}, ...g.visit.steps.map((s) => h('li', {}, h('strong', {}, s.name + '. '), s.text))),
-        ctx?.hasRoute?.('synagogues') ? h('p', {}, h('a', { href: '#/synagogues' }, 'Find a Reform synagogue in Canada')) : null),
+        ctx?.hasRoute?.('synagogues') ? h('p', {}, h('a', { href: '#/synagogues' }, 'Find a Reform synagogue in Canada or the United States')) : null),
       fold('people', g.people.title, h('dl', {}, ...g.people.roles.flatMap((r) => [h('dt', {}, h('strong', {}, r.name)), h('dd', {}, r.help)]))),
       fold('singing', g.singing.title, h('ul', {}, ...g.singing.options.map((o) => h('li', {}, o)))),
       fold('dinner', g.dinner.title, h('ol', {}, ...g.dinner.steps.map((s) => h('li', {}, s))),

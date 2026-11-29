@@ -1,6 +1,3 @@
-// Prayer, calendar and community: N9 (one searchable synagogue directory, ready for a United States file) and N4 (My Prayer Book).
-// Logic and wiring in a fake DOM. The only congregation data in the repo is Canada's; the United States rows used here are made up
-// inside this file to prove the join works and are never written to data/.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync } from 'node:fs';
@@ -19,11 +16,11 @@ const canada = json('data/synagogues/canada.json');
 const csv = 'Congregation,City,State,Street Address,Zip,Website,Phone\n"Temple Example, The",Springfield,Illinois,"1 Main St, Springfield, IL",62701,example.org,555-0100\nBeth Sample,Portland,OR,,,,\nBeth Sample,Portland,OR,,,,\nNo City Shul,,NY,,,,\nBad State,Town,ZZ,,,,\n';
 const usFile = () => convert(parseCsv(csv), { country: 'US', takenIds: new Set(canada.congregations.map((c) => c.id)), updated: '2026-11-12' });
 
-test('N9: the sources list names Canada only, every listed file exists, and no United States file is in the repo', () => {
+test('N9: the sources list registers both countries and every listed file exists', () => {
   const src = json(D.SOURCES_FILE);
-  assert.deepEqual(D.normaliseSources(src).files, [{ country: 'CA', file: 'data/synagogues/canada.json' }]);
+  assert.deepEqual(D.normaliseSources(src).files, [{ country: 'CA', file: 'data/synagogues/canada.json' }, { country: 'US', file: OUT_FILE.US }]);
   for (const f of src.files) assert.ok(existsSync(new URL('../' + f.file, import.meta.url)), f.file);
-  assert.ok(!existsSync(new URL('../' + OUT_FILE.US, import.meta.url)), 'no US data has been supplied yet');
+  assert.deepEqual(D.validateDirectory(json(OUT_FILE.US), 'US'), []);
   // a broken or hostile list falls back to Canada alone
   assert.deepEqual(D.normaliseSources({ files: [{ country: 'XX', file: 'data/synagogues/x.json' }, { country: 'US', file: '../../etc/passwd' }] }), { files: [{ country: 'CA', file: 'data/synagogues/canada.json' }] });
   assert.deepEqual(D.normaliseSources(null).files.length, 1);
@@ -88,7 +85,7 @@ test('N9: a United States file joins the directory without touching Canada; a ba
 test('N9 view: the directory has a labelled search box that narrows the list; a second country adds a picker and changes the title', async () => {
   const { mount } = await import('../src/synagogues/synagogues.view.js');
   const env = environment();
-  await mount(env.root, { query: {}, hasRoute: () => true });
+  await mount(env.root, { query: {}, hasRoute: () => true, synagoguesData: canada });
   const r = env.root, tiles = () => r.querySelectorAll('li').filter((li) => li.getAttribute('data-id'));
   assert.equal(r.querySelector('h1').textContent, 'Reform Synagogues in Canada');
   assert.equal(tiles().length, 27);

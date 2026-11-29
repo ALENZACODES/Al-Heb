@@ -1,10 +1,15 @@
-// Writes synagogues/index.html from data/synagogues/canada.json. Run: node tools/synagogues/build-page.mjs [--check]
+// Writes synagogues/index.html from the registered country directories. Run: node tools/synagogues/build-page.mjs [--check]
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
+import { directoryTitle, mergeDirectories, normaliseSources, SOURCES_FILE } from '../../src/synagogues/directory.js';
+
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
-const D = JSON.parse(readFileSync(join(root, 'data/synagogues/canada.json'), 'utf8'));
+const read = (file) => JSON.parse(readFileSync(join(root, file), 'utf8'));
+const D = mergeDirectories(normaliseSources(read(SOURCES_FILE)).files.map(({ country, file }) => ({ country, data: read(file) })));
+if (D.problems.length) throw new Error(JSON.stringify(D.problems));
+const title = directoryTitle(D);
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 export function buildPage() {
@@ -12,12 +17,12 @@ export function buildPage() {
       const im = c.images[0];
       // no photo that verifies the congregation: a neutral card, never a stand-in picture (M-03)
       const pic = im ? `<img src="../assets/synagogues/${esc(c.id)}/thumb/${esc(im.file)}" alt="${esc(im.alt)}" width="240" height="160" loading="lazy">` : '<span class="soon">Photo to come</span>';
-      return `<li>\n<a href="../#/synagogues/${esc(c.id)}">${pic}<span class="name">${esc(c.name)}</span><span class="city">${esc(c.city)}</span></a>\n<p>${esc(c.summary)}</p>\n</li>`;
+      return `<li>\n<a href="../#/synagogues/${esc(c.id)}">${pic}<span class="name">${esc(c.name)}</span><span class="city">${esc([c.city, c.country === 'US' ? c.state : '', c.siteLabel].filter(Boolean).join(', '))}</span></a>\n<p>${esc(c.summary)}</p>\n</li>`;
   };
   const current = D.congregations.filter((c) => c.status !== 'legacy');
   const former = D.congregations.filter((c) => c.status === 'legacy');
   const sections = D.provinces.map((p) => {
-    const items = current.filter((c) => c.province === p.code).map(card).join('\n');
+    const items = current.filter((c) => c.province === p.code && c.country === p.country).map(card).join('\n');
     return items ? `<section>\n<h2>${esc(p.name)}</h2>\n<ul>\n${items}\n</ul>\n</section>` : '';
   }).filter(Boolean).join('\n') + (former.length ? `\n<section>\n<h2>Former Congregations</h2>\n<ul>\n${former.map(card).join('\n')}\n</ul>\n</section>` : '');
   return `<!doctype html>
@@ -25,8 +30,8 @@ export function buildPage() {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Reform Synagogues in Canada</title>
-<meta name="description" content="Reform synagogues across Canada, from Vancouver to Montreal, with the history, pictures and contact details of each congregation.">
+<title>${esc(title)}</title>
+<meta name="description" content="Photographs, histories and contact information for current and historic Reform synagogues in Canada and the United States.">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="../assets/icons/icon.svg" type="image/svg+xml">
 <style>
@@ -50,8 +55,8 @@ li p{margin:.4rem .8rem .8rem;font-size:.92rem}
 </head>
 <body>
 <main>
-<h1>Reform Synagogues in Canada</h1>
-<p class="lead">Find a Reform synagogue near you, from Vancouver to Montreal. Open any congregation to read its history, see its building and get directions.</p>
+<h1>${esc(title)}</h1>
+<p class="lead">Explore current and historic Reform synagogues in Canada and the United States. Choose a congregation to see its photographs and read its history.</p>
 <a class="open" href="../#/synagogues">Open the directory in the app</a>
 ${sections}
 </main>

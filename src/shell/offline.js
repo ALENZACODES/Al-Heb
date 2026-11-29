@@ -70,7 +70,7 @@ export const ON_DEMAND_GROUPS = Object.freeze([
   { id: "od-camera", label: "Camera Translator and the live camera (code and sign word list)", test: /^((src\/camera|data\/camera)\/|src\/photo\/live-capture\.js$)/, approxMB: 0.08 },
   { id: "od-vowel-marks", label: "Vowel mark button (code only; the vowel mark packs are downloaded separately)", test: /^src\/nikud\//, approxMB: 0.02 },
   { id: "od-books", label: "Little books (code and book texts)", test: /^(src\/books|data\/books)\//, approxMB: 0.04 },
-  { id: "od-synagogues", label: "Reform Synagogues in Canada", test: /^(src\/synagogues|data\/synagogues|assets\/synagogues)\//, approxMB: 14 },
+  { id: "od-synagogues", label: "Reform Synagogues", test: /^(src\/synagogues|data\/synagogues|assets\/synagogues)\//, approxMB: 111 },
   { id: "od-library", label: "Library articles", test: /^(src\/library|data\/library)\//, approxMB: 0.07 },
   { id: "od-videos", label: "Letter videos", test: /^(assets\/videos|data\/videos)\//, approxMB: 2 },
   { id: "od-lab", label: "Brain Lab", test: /^(src\/lab|data\/lab)\//, approxMB: 0.06 },

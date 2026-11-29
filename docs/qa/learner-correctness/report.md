@@ -1,12 +1,12 @@
 # ALEF verification report
 
-15 of 16 parts passed local acceptance checks. Part 15 remains incomplete for a tab still running the previously shipped update handler. Render deployment and verification of the public site are reserved for the owner.
+All 16 parts passed local acceptance checks across the initial pass and the update follow-up. Parts 1–14 and 16 were verified on the initial release. Part 15 was verified again on the build below, using two open tabs and the actual earlier releases. The owner handles Render deployment and public-site verification.
 
-Build 0.1.0 · 2026-11-29 20:37:07 UTC · cache `900ff4650272`. Application revision `ece90aaf1fd74323e35953325900243b5e29fafb`.
+Current build 0.1.0 · 2026-11-29 21:40:37 UTC · cache `4ceb717d2b40`. Application revision `c8512845b`. The initial release used cache `900ff4650272` at application revision `ece90aaf1fd74323e35953325900243b5e29fafb`.
 
 ## Local acceptance checks
 
-Local npm test exited successfully. Of 5,128 tests, 5,117 passed, 0 failed and 11 were skipped by their own conditions. The release asset check inspected 40,651 rows in eight lists and found zero gaps. The About screen showed “Version 0.1.0, built 2026-11-29 20:37 UTC Deploy 900ff465.”
+On the follow-up build, local `npm test` passed 5,121 tests with zero failures and 11 conditional skips (5,132 total, 158 seconds). On the initial release, local npm test passed 5,117 tests with zero failures and 11 conditional skips. The release asset check inspected 40,651 rows in eight lists and found zero gaps. The follow-up About screen showed “Version 0.1.0, built 2026-11-29 21:40 UTC Deploy 4ceb717d.”
 
 | Part | Check | Result | Evidence |
 | --- | --- | --- | --- |
@@ -24,9 +24,24 @@ Local npm test exited successfully. Of 5,128 tests, 5,117 passed, 0 failed and 1
 | 12 | Game fairness | PASS | Each of the six games was played. The lettered evidence below records each audited moment. |
 | 13 | Tracing and layout | PASS | At 375 × 667 the header ended at y=50 and the tracing stage occupied y=264–558. A rejected stroke showed corrective feedback. A valid stroke advanced to “Stroke 1 of 2 done”. The Bet memory image recovered on its second request. Screenshots and measured clearances appear below. |
 | 14 | Scan, Packs and Camera | PASS | One tap from “Translation unavailable” opened Hebrew to English as the first pack. The standard packs show version 4c1fb0794870, individual estimates of 91 and 93 MB, and 178.3 million bytes of combined transfer after deduplication. Installing Hebrew to English enabled Scan to translate “Coffee. 12.50” locally. Camera’s Optical Store sample produced separate entries חֲנוּת / Store and אוֹפְּטִיקָה / Optics. |
-| 15 | Update and reset | FAIL | Reset passed. An Ashkenazi/Ari/light profile returned to the default Sephardi/Noa/dark settings after deletion. On the corrected client, one tap changed the About stamp from aa000011 to aa000022 while a second tab remained open. An already-open original client at 7f1aced did not switch after that tap. Refreshing that tab manually then updated its stamp, with the second tab still open. |
+| 15 | Update and reset | PASS | One touch on Reload now changed the original build a6bbc073 to 4ceb717d in 3.902 s. The previous release 900ff465 updated in 3.739 s. Both tests kept the second document open and preserved the saved voice. Reset on the stamped build restored Sephardi/Noa/dark from Ashkenazi/Ari/light. |
 | 16 | Loading speed | PASS | With cache disabled at 1.6 Mbit/s and 150 ms latency, Torah offered its first usable reading link at 2.03 s and five book choices at 4.84 s. Books offered its first link at 2.05 s and 19 named choices at 2.84 s. All 63 decorated shelf entries arrived at 7.65 s. The full Torah index arrived at 11.25 s. A deliberately missing route module exposed “Retry page” after 4.8 s. |
 
+
+## Update follow-up
+
+The two-tab check runs the application from the earlier commit, including its original worker and cache manifest. With both tabs open, it switches the local server to the new release and taps the first tab’s update button once. It checks that the requesting document was replaced, the About stamp changed, the second tab kept the same document, and the saved voice survived. The second tab is marked busy to represent an exercise with unsaved input.
+
+| Starting release | Visible About stamp after one tap | Time to display the new stamp |
+| --- | --- | ---: |
+| Original `7f1aced46` · a6bbc073 | 4ceb717d | 3.902 s |
+| Initial correctness pass `a56d60ddd` · 900ff465 | 4ceb717d | 3.739 s |
+
+The original tab’s first touch could start loading the companion at the same time the old worker was giving up control. In a control run the old tab showed the failure message and took 301.7 seconds to update after one tap. The follow-up makes the five original companion resources available before the bulk shell download. The optional fetch checks the original file hashes and is limited to four seconds. An ordinary first installation skips it. In six runs with 1.4 seconds of added delay on each companion resource, touch and Enter both applied the update. The second document stayed open. On the final stamped build, an independent run with those delays displayed the new stamp after 3.252 seconds by touch and 4.255 seconds by keyboard.
+
+The corrected banner also handles a worker already installing when the page starts listening. A browser test attached the watcher after the native update notification, observed the worker finish installing, and saw “Reload now” appear. All 44 focused update tests passed.
+
+To repeat the two-tab check from a checkout containing the earlier commit, run `node tools/qa/update.cjs 7f1aced46` or `node tools/qa/update.cjs a56d60ddd` with the project’s browser-test dependency installed. Set `QA_CHROME` to select a browser executable.
 
 ## Individual audit items
 
@@ -88,7 +103,8 @@ Durations and starting cues are in seconds. The standalone closing study entry s
 ## Limits and differences from the live audit
 
 - At the start of this pass the review site was serving 0.1.0 built 2026-11-29 08:35 UTC. The owner will deploy the verified revision. Acceptance observations in this report are from the isolated local checkout.
-- A client still executing the previously shipped update handler sent SKIP_WAITING and remained on its earlier stamp. A manual refresh in that same tab then advanced the stamp with the second tab still open. The new handler performs that recovery automatically. The two-tab handoff passed when the requesting tab used the corrected handler.
+- If the old application first started listening after the browser had already announced an installation, it could miss the prompt for that installation. The follow-up covers that timing for clients running the corrected banner. The pending-button tests start with a visible update offer.
+- The original pass reproduced an already-open tab remaining on the previous stamp past the update banner’s failure message. A manual refresh worked in that test. The update follow-up above retested this case from both actual releases using a single tap.
 - The intermediate 20-second Torah and 30-second bookshelf timings reported in the audit were not reproduced verbatim. The cold measurements use an uncompressed local server, disabled cache, 150 ms round-trip latency, and 1.6 Mbit/s download. The opening veil was opted out for direct route measurement.
 - The first Snake target varied with the randomized board. Each target was checked by its displayed Hebrew syllable. The required fruit remained reachable at each bite across five levels.
 - About, Books, Read and the Book 58 finish gate already passed their quoted checks at the repository baseline. The checks are included as verification. The pass leaves the four held pages in place.

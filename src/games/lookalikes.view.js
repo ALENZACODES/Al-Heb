@@ -12,14 +12,14 @@ const GROUPS = [
 
 const spec = {
   id: 'lookalikes', title: 'Look-Alike Sorter', titleHe: 'דּוֹמִים',
-  blurb: 'Bet or kaf? Dalet or resh? He, chet or tav? One letter at a time, sort it into the right bin. These are the pairs every beginner mixes up, so this is the game to replay.',
-  howTo: ['A letter appears large in the middle.', 'Tap the bin with its name (or press 1, 2, 3).', 'Right sorts score; a wrong bin shows you the difference and costs a point.', 'Each level sets how many letters (16 to 26); the counter shows where you are, and the stopwatch keeps you honest.'],
+  blurb: 'Bet and kaf look similar. So do dalet and resh. Look closely at each letter, then choose its name.',
+  howTo: ['Look at the large Hebrew letter in the middle of the board.', 'Choose the bin with that name, or press the number shown on it.', 'A correct choice earns 10 points. A mistake costs 3 points and shows you how the two letters differ.', 'Level 1 has 16 letters. The counter shows how many you’ve sorted.'],
   levels: [
     { name: 'Bet, kaf · dalet, resh', groups: [0, 1], count: 16 },
     { name: 'He, chet, tav · vav, zayin', groups: [2, 3], count: 18 },
     { name: 'Gimel, nun · samekh, mem', groups: [4, 5, 6], count: 20 },
     { name: 'All groups', groups: [0, 1, 2, 3, 4, 5, 6, 7], count: 22 },
-    { name: 'All groups, timed tight', groups: [0, 1, 2, 3, 4, 5, 6, 7], count: 26 },
+    { name: 'All groups, shorter time limit', groups: [0, 1, 2, 3, 4, 5, 6, 7], count: 26 },
   ],
   par: (l, cfg) => cfg.count * 9,
   seconds: (l, cfg) => 110 - l * 10,

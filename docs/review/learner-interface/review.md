@@ -11,7 +11,7 @@ The public site review covered 516 destinations. The counts below record visible
 
 The review included first-visit and returning-learner navigation, the keyboard card turn and pause/resume in Letter Twins, hiding and showing a story translation, and moving between book pages. These are entry-screen observations. Counts vary with saved progress. Later rounds, every possible learner state and the contents of every story page were outside the observed set. Audio creation, microphone capture, purchases, data deletion and progress resets were excluded.
 
-The [before-and-after register](copy-changes.csv) records 135 revised copy locations. It counts shared labels once per source location. A blank after-field indicates removed text. Braces stand for values that depend on the lesson or game. New links, new print materials and the five lesson gloss corrections are listed separately.
+The [before-and-after register](copy-changes.csv) records 158 revised copy locations. It counts shared labels once per source location. A blank after-field indicates removed text. Braces stand for values that depend on the lesson or game. New links, new print materials and the five lesson gloss corrections are listed separately.
 
 ## Changes by location
 
@@ -26,6 +26,7 @@ The [before-and-after register](copy-changes.csv) records 135 revised copy locat
 | Books | “Hide English” and “Hide English on every page” | “Hide English on this page” and “Hide English throughout this book” |
 | Lesson worksheet | “Print” | “Print worksheet” and a direct link to the ready-to-print library |
 | Letter Twins | Eight indistinguishable “Face-down card” buttons on level 1 | Each card has a numbered label in both face-down and revealed states. Level 4 is correctly identified as sound matching. |
+| Starter game instructions | Look-Alike Sorter and Sound Snap each described a one-point penalty. | The instructions give the actual deductions of three and two points. |
 | Games hub, Level 1 | A moving maze was the second game in the beginner shelf. | The eight starter games now open with Hebrew Arch-Builder, Letter Twins and Look-Alike Sorter. The moving maze comes last. |
 | Arcade start | A text-only start button | Rimon greets the learner on focus, hover and press. The sprite stays still with reduced motion or calm mode and respects the companion visibility setting. |
 | Arcade | The level number followed the title on locked buttons | A level button announces its level, name and lock or star status in that order. |

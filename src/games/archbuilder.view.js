@@ -20,11 +20,11 @@ export function mount(root, ctx) {
   const leaveSfx = sfx.enter(ctx);
   let alive = true, deck = [], images = null, round = 0, step = 0, order = null, tried = new Set();
   let session = createSession({ store: ctx?.store, storeKey: STORE_KEY, par: 6 });
-  const status = h('p', { class: 'game-status', role: 'status', 'aria-live': 'polite' }, 'Loading authentic letter strokes…');
+  const status = h('p', { class: 'game-status', role: 'status', 'aria-live': 'polite' }, 'Loading the letters…');
   const board = h('div', { class: 'game-board' });
   const article = h('article', { class: 'card game-card game-archbuilder' },
     h('h1', { id: 'view-title' }, 'Hebrew Arch-Builder'),
-    h('p', {}, 'Build the letter by choosing its actual strokes in sequence.'), status, board);
+    h('p', {}, 'Look at the letter, then choose its strokes in writing order.'), status, board);
   root.replaceChildren(article);
   function paint(feedback) {
     if (!alive || !article.isConnected) return;
@@ -46,7 +46,7 @@ export function mount(root, ctx) {
     const diagram = document.createElementNS(svgNS, 'svg');
     diagram.setAttribute('viewBox', '0 0 1000 1000');
     diagram.setAttribute('class', 'game-arch-svg');
-    diagram.setAttribute('aria-label', 'Locked authentic letter strokes');
+    diagram.setAttribute('aria-label', 'Strokes placed so far');
     for (const stroke of letter.strokes.slice(0, step)) {
       const path = document.createElementNS(svgNS, 'path');
       path.setAttribute('d', stroke.path);
@@ -74,7 +74,7 @@ export function mount(root, ctx) {
       shape.setAttribute('stroke-linecap', 'round');
       miniature.append(shape);
       return h('button', { type: 'button', class: 'btn secondary game-choice' + (tried.has(stroke.id) ? ' is-tried' : ''), disabled: tried.has(stroke.id),
-        'aria-label': tried.has(stroke.id) ? 'Stroke shape already tried' : 'Try this stroke shape', onclick: () => {
+        'aria-label': tried.has(stroke.id) ? 'Stroke already tried' : 'Try this stroke', onclick: () => {
           if (!alive) return;
           const ok = acceptStroke(letter, stroke.id, step);
           session.answer(ok); sfx.play(ok ? 'success' : 'miss');

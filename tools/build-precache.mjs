@@ -111,7 +111,10 @@ const ON_DEMAND_PREFIXES = ['data/vocab/', 'data/roots/', 'data/knownwords/', 'd
   // (src/shell/profile-slots.js and src/shell/together-routes.js are the only installed files of the lane.)
   'src/together/',
   // lane games-books (12 Nov): This Week's Parashah, Torah Search (its 0.7 MB letters-only index) and the Verse Notebook, fetched on first open.
-  'src/torahstudy/', 'data/torahstudy/'];
+  'src/torahstudy/', 'data/torahstudy/',
+  // Torah and text study: the Trope Melody page, its note patterns and tone player, fetched when #/trope/melody first opens.
+  // (Word by Word and Cross-References live in src/torahstudy/ above.)
+  'src/chant/'];
 const ON_DEMAND_FILES = new Set([
   // Word-id aliases (26 Nov): lets the dictionary page (on demand itself) find Block J pictures under their older word ids.
   // Only word pictures use it, and those pictures are on demand too, so it is fetched on first use (about 18 KB).

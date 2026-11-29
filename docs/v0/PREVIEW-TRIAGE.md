@@ -364,6 +364,9 @@ Home shows a backup reminder after three finished lessons (`docs/progress/BACKUP
 | `dreidel-duo` | hide | Dreidel for two to four players (lane games-books); reached from the games hub's More Games section, and search finds it by name. |
 | `parashah` | keep | This Week's Parashah (lane games-books, 12 Nov): the calendar's portion with its aliyot, self-marked reading progress and a weekly goal. |
 | `torah-search` | keep | Torah Search (lane games-books, 12 Nov): find a Hebrew word, or the words the app's root data lists under a root, in every verse; results open the reader at the verse. |
+| `trope-melody` | keep | Trope Melody (idea M2, 12 Nov): plain tones made on the device from the cantillation marks, one tradition (Ashkenazi Torah reading). Labelled "Draft melody, waiting for a cantor's check"; every pattern is unchecked and names its source in `data/trope-trainer/melody-ashkenazi.json`. Preview until a cantor reviews the patterns. |
+| `word-study` | keep | Word by Word (idea M1, 12 Nov): a word-by-word page for each of the 54 portions, generated from the Torah text; meanings and roots come from the app's modern word list and root lists and cover only part of the Torah's words. Preview until a teacher reviews the matches. |
+| `cross-references` | keep | Cross-References (idea M4, 12 Nov): everywhere a word appears, a verse's rare words and the verses sharing them, computed from the Torah Search index by letters. |
 | `verse-notebook` | keep | Verse Notebook (lane games-books, 12 Nov): saved verses with the learner's own notes, kept on the device, exportable as a file. |
 | `collection` | keep | My Collection (group S, 12 Nov): everything the learner saved, in folders they name; favorites, their own dictionary, folders as review decks, saved searches, a folder as a file. |
 | `shelf` | keep | Reading Shelf (group S, 12 Nov): every text in progress with "Continue reading". |

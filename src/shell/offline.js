@@ -118,7 +118,7 @@ export const ON_DEMAND_GROUPS = Object.freeze([
   // reading lane (12 Nov): Reading Tools (#/readlab), its code and its two word lookups (family letters and patterns; stress)
   { id: "od-importer", label: "Read Your Own Text and the reading-ladder stage line (code only; it uses the dictionary already listed)", test: /^src\/importer\//, approxMB: 0.02 }, // group Q
   { id: "od-readlab", label: "Reading Tools: code, family-letter and stress word lists", test: /^(src|data)\/readlab\//, approxMB: 0.6 },
-  { id: "od-torah-study", label: "This week's parashah, Torah Search, the verse notebook, and the word tools behind Word Sprint and the books' word marks", test: /^(src\/torahstudy\/|data\/torahstudy\/|src\/sprint\/(model|loader)\.js$|src\/knownwords\/validate\.js$)/, approxMB: 0.75 }, // lane games-books
+  { id: "od-torah-study", label: "This week's parashah, Torah Search, Word by Word, Cross-References, Trope Melody, the verse notebook, and the word tools behind Word Sprint and the books' word marks", test: /^(src\/torahstudy\/|data\/torahstudy\/|src\/chant\/|src\/sprint\/(model|loader)\.js$|src\/knownwords\/validate\.js$)/, approxMB: 0.75 }, // lane games-books
 ]);
 /** Group a list of ALEF_ON_DEMAND paths into optional-download entries ({id,label,urls,approxMB}); empty groups are dropped. */
 export function onDemandGroups(onDemand = []) {

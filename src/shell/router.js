@@ -16,6 +16,7 @@ import { TOGETHER_ROUTES } from './together-routes.js'; // together lane (R1 to 
 import { COLLECTION_ROUTES } from './collection-routes.js';
 import { GB_ROUTES } from './gb-routes.js';
 import { WRITING_ROUTES } from './writing-routes.js'; // writing lane: journal, typed answers, rewriting
+import { STUDY_ROUTES } from './study-routes.js'; // Torah and text study: Trope Melody, Word by Word, Cross-References
 import { COURSE_ROUTES } from './course-routes.js'; // course lane: course map, checkpoints, mixed review, rules
 import { TRIP_ROUTES } from './trip-routes.js'; // Israel trip lane: Trip Planner, restaurant scene
 export const ROUTES = [
@@ -280,6 +281,7 @@ export const ROUTES = [
   ...PLATFORM_ROUTES, // lane platform (12 Nov): What's New, My Data, Mastery Map, Cram, My Week, Keyboard Shortcuts
   ...GB_ROUTES, // lane games-books
   ...WRITING_ROUTES, // writing lane (12 Nov): Writing
+  ...STUDY_ROUTES,
 ];
 
 /**

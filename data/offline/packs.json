@@ -539,7 +539,7 @@
     ],
     [
      "src/shell/nav-model.js",
-     13786,
+     13946,
      1
     ],
     [
@@ -604,7 +604,12 @@
     ],
     [
      "src/shell/router.js",
-     51900,
+     52039,
+     1
+    ],
+    [
+     "src/shell/study-routes.js",
+     1234,
      1
     ],
     [

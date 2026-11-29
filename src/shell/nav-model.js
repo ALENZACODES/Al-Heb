@@ -11,6 +11,7 @@ import { WRITING_SECTIONS } from './writing-routes.js'; // writing lane
 import { TOGETHER_ROUTES } from './together-routes.js';
 import { COLLECTION_ROUTES } from './collection-routes.js';
 import { GB_SECTION, GB_HIDDEN, GB_PARENT } from './gb-routes.js';
+import { STUDY_SECTION, STUDY_PARENT } from './study-routes.js';
 import { COURSE_SECTIONS } from './course-routes.js'; // course lane
 import { TRIP_SECTIONS } from './trip-routes.js'; // Israel trip lane
 export const SECTIONS = [
@@ -68,6 +69,7 @@ for (const r of COLLECTION_ROUTES) SECTION_ROUTES[r.section].push(r.name);
 SECTION_ROUTES.learn.push('readlab', 'readlab-tool'); // reading lane (12 Nov): Reading Tools
 SECTION_ROUTES.learn.push('import'); // group Q (12 Nov): Read Your Own Text
 SECTION_ROUTES.learn.push(...GB_SECTION('learn')); SECTION_ROUTES.read.push(...GB_SECTION('read'));
+SECTION_ROUTES.read.push(...STUDY_SECTION('read')); // Torah and text study
 
 /** Route name -> section id. */
 export const ROUTE_SECTION = Object.fromEntries(Object.entries(SECTION_ROUTES).flatMap(([s, names]) => names.map((n) => [n, s])));
@@ -81,6 +83,7 @@ export const PARENT = {
   'bridge-sec': 'bridge', 'bridge-text': 'bridge', 'trope-family': 'trope-families', // lane 6
   'readlab-tool': 'readlab', // reading lane
   ...GB_PARENT,
+  ...STUDY_PARENT,
 };
 
 /** Hidden from the menu (still searchable): first-run onboarding. */

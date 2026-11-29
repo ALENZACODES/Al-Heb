@@ -24,6 +24,7 @@ const SKIP_REST = (rel) => (rel.startsWith('assets/img/') && !rel.startsWith('as
   || /\.(mp3|wav|ogg|m4a|svg\.src|ttf|otf|txt)$/i.test(rel)  // original TTFs and licence texts are not precached; woff2 in assets/fonts/web/ is
   || rel.split('/').includes('tools')
   || (rel.startsWith('data/images/') && rel !== 'data/images/approvals.json' && rel !== 'data/images/word-cues.json' /* read live by the image resolver */) || rel === 'data/corpus/source-snapshot.json' || rel === 'data/audio/tts-prices.json'
+  || rel === 'data/alef-tools.lock.json' /* which vendored alef-tools files this build carries: read by tools/alef-tools/sync.mjs and tests, never by the app */
   || rel.startsWith('data/tts/') /* respelling files for the offline TTS factory: build-time inputs, never fetched by the app */
   || /^data\/audio\/manifest-words-[a-z]+\.json$/.test(rel)
   || rel === 'data/alef-tools.lock.json' /* the alef-tools pin: read by tools/alef-tools/sync.mjs, never by the app */
@@ -56,10 +57,16 @@ const ON_DEMAND_PREFIXES = ['data/vocab/', 'data/roots/', 'data/knownwords/', 'd
   'assets/game-art/', 'assets/letter-cartoons/', 'assets/books/', 'assets/speak-hold/', 'assets/speak-candidates/',
   // Lazy preview-route code + book content + image indexes: fetched on first view, runtime-cached (fix #4; #8 groups).
   'src/games/', 'src/books/', 'data/books/', 'data/images/',
+  'src/words/', // word notes (tap a Hebrew word): card, tap handling and the lesson section, fetched when a lesson first shows its Word Notes
+  'src/alef-tools/', // reader for the pinned alef-tools build in assets/vendor/_alef-tools/ (search index, checked extras): loaded when Ask the Torah or a unit page needs it
   'src/bridge/', // lane 6: Reading Without Vowels (#/bridge), view, model and loader, fetched on first open
+  'src/handcheck/', // letter check for the tracing screens and the photo-text tidy-up: hooks, pack handling and vendored-tool paths, fetched on first use
   'src/readlab/', 'data/readlab/', // reading lane: Reading Tools (#/readlab), code and its two lookup files, fetched on first open
   // Camera Translator (preview route /camera): view code, word list and config are fetched when the screen first opens, runtime-cached.
   'src/camera/', 'data/camera/',
+  // Vowel marks on this device (lane hf-nikud, 12 Nov): the panel and its service load only when Talk, the Camera Translator or the
+  // Settings group asks for them. The vendored alef-tools code and the per-unit nikud files live under assets/vendor/, which is never installed.
+  'src/nikud/',
   // Game data (word bank, prefix deck, arcade lists, the laws) and arcade art (backdrops, cast and letter sprites): fetched when a game first opens, runtime-cached.
   'data/games/', 'assets/games/',
   // Preview-route view code (pronunciation styles, vocabulary browser): not v0, fetched on first view, runtime-cached.
@@ -174,11 +181,14 @@ const ON_DEMAND_FILES = new Set([
   // Speaking score (word-by-word scoring from the browser recognizer) and the small check control used by the practical units' speaking cards:
   // imported by speak.js and loaded by practical.view.js on first use, runtime-cached.
   'src/speak/score.js', 'src/speak/check.js',
+  // Listening on this device (speech lane): the glue and the letter check are fetched the first time a screen listens with a pack;
+  // sw.js runtime-caches them. The packs themselves are never listed anywhere here.
+  'src/speak/ondevice.js', 'src/speak/lettercheck.js',
   // Talk screen (preview route /talk): route code and its on-device phrase engine, fetched on first open and runtime-cached (keeps first install under 3.95 MiB). Its sentence pairs are data/talk/.
   'src/talk/talk.view.js', 'src/talk/talk.model.js', 'src/talk/engine.js', 'src/talk/data.js', 'src/talk/speech.js',
   // Talk language pack code (tokenizer, decoding loop, downloader, worker): fetched with the Talk screen, runtime-cached. The packs themselves
   // (assets/vendor/_nmt, about 80 MB a direction) and their runtime (assets/vendor/_ort) are never listed here: assets/vendor/ is skipped above.
-  'src/talk/hybrid.js', 'src/talk/nmt/tokenizer.js', 'src/talk/nmt/decode.js', 'src/talk/nmt/runtime.js', 'src/talk/nmt/postedit.js', 'src/talk/nmt/pack.js', 'src/talk/nmt/worker.js', 'src/talk/nmt/client.js',
+  'src/talk/hybrid.js', 'src/talk/nmt/tokenizer.js', 'src/talk/nmt/decode.js', 'src/talk/nmt/runtime.js', 'src/talk/nmt/postedit.js', 'src/talk/nmt/pack.js', 'src/talk/nmt/worker.js', 'src/talk/nmt/client.js', 'src/talk/nmt/memory.js', 'src/talk/nmt/tools.js',
   'src/talk/nmt/sentences.js', 'src/talk/nmt/numbers.js', // what is done around a pack line (one sentence at a time; numbers, money and units as typed)
   // Torah reader view: route code only (the router loads views lazily; its model/loader files stay installed), fetched when the reader first opens, runtime-cached by sw.js (keeps first install under 3.95 MiB after the full-Torah reader landed).
   'src/torahreader/torahreader.view.js',
@@ -220,7 +230,9 @@ const ON_DEMAND_FILES = new Set([
   // Cursive display font: only fetched when the cursive script setting is on (font-display: swap falls back otherwise).
   'assets/fonts/web/gveret-levin.woff2',
   // Star of David light stylesheet: loaded when #/light first opens, runtime-cached.
-  'assets/css/light.css']);
+  'assets/css/light.css',
+  // Word notes stylesheet: loaded with the first Word Notes section, runtime-cached.
+  'assets/css/words.css']);
 export const isOnDemand = (rel) => !KEEP_DATA.has(rel) && (isToolCode(rel) || ON_DEMAND_FILES.has(rel) || /^data\/curriculum\/resource-concepts-/.test(rel) || ON_DEMAND_PREFIXES.some((p) => rel.startsWith(p)));
 const DATA_ONLY_JSON = (rel) => !rel.startsWith('data/') || rel.endsWith('.json');
 

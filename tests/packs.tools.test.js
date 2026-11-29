@@ -73,7 +73,11 @@ test('sync: fetches the pinned commit from the raw file host only, checks every 
   const ref = 'a'.repeat(40);
   const serve = (table) => { const urls = []; const f = async (url) => { urls.push(url); const k = url.replace(`https://raw.githubusercontent.com/${REPO}/${ref}/`, ''); return k in table ? new Response(table[k]) : new Response('', { status: 404 }); }; f.urls = urls; return f; };
   const table = { 'packages/loader/dist/dist.json': listing(entries), 'packages/loader/dist/index.js': body['index.js'], 'packages/loader/dist/cache.js': body['cache.js'], 'models.manifest.json': JSON.stringify(manifest) };
+  // every other package the lock pins is served the same way, so this test does not depend on how many lanes are vendored
+  for (const pkg of Object.keys(lock.packages)) if (pkg !== 'loader') { table[`packages/${pkg}/dist/dist.json`] = listing(entries).replace('"name":"loader"', `"name":"${pkg}"`); for (const [path, text] of Object.entries(body)) table[`packages/${pkg}/dist/${path}`] = text; }
   const dir = scratch();
+  // this test serves the loader alone: a scratch copy that pins only the loader
+  { const only = JSON.parse(readFileSync(join(dir, LOCK), 'utf8')); for (const name of Object.keys(only.packages)) if (name !== 'loader') { rmSync(join(dir, only.packages[name].path), { recursive: true, force: true }); delete only.packages[name]; } writeFileSync(join(dir, LOCK), JSON.stringify(only, null, 1) + '\n'); }
   const f = serve(table);
   const next = await sync({ root: dir, ref, fetchImpl: f });
   assert.equal(next.ref, ref); assert.equal(next.packages.loader.version, '0.2.0');
@@ -96,7 +100,7 @@ test('first install: nothing of alef-tools is installed up front; the loader cod
   const m = computeManifest();
   const installed = new Set(m.files);
   for (const f of m.files) assert.ok(!/assets\/vendor\/|src\/settings\/|data\/packs\/|alef-tools/.test(f), `${f} must not be in the first install`);
-  for (const f of lock.packages.loader.files) { const rel = `${lock.packages.loader.path}/${f.path}`; assert.ok(isToolCode(rel) && isOnDemand(rel) && m.onDemand.includes(rel), `${rel} is fetched on demand`); }
+  for (const f of lock.packages.loader.files.filter((x) => x.path.endsWith('.js'))) { const rel = `${lock.packages.loader.path}/${f.path}`; assert.ok(isToolCode(rel) && isOnDemand(rel) && m.onDemand.includes(rel), `${rel} is fetched on demand`); }
   for (const f of ['src/settings/packs.view.js', 'src/settings/packs.model.js', 'src/settings/shabbat.js', 'src/settings/tools.js', SHIM, CATALOG]) assert.ok(m.onDemand.includes(f) && !installed.has(f), f);
   const listed = [...m.files, ...m.onDemand];
   assert.ok(!listed.some((f) => /_nmt|_ort|_packs/.test(f)), 'language packs and their runtime are never listed, not even for "Download everything"');

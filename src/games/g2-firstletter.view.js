@@ -30,7 +30,7 @@ function setup(A) {
   const area = A.h('div');
   const after = A.h('p', { class: 'muted', 'aria-live': 'polite' });
   A.board.replaceChildren(host(A, 'noa', 'It has to fit both clues.'), prompt, big, area, after,
-    draftNote(A, 'Words and topics come from the app\'s word lists. A native reader has not checked them yet.'));
+    draftNote(A, 'Words and topics come from the app\'s word lists.'));
   numberKeys(A, () => area.querySelector('.arc-choices'));
   start(A, (D, T) => {
     let n = 0;

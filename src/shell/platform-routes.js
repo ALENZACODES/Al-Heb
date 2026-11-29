@@ -3,7 +3,9 @@
 export const PLATFORM_ROUTES = [
   ['whats-new', '/whats-new', 'whatsnew.view.js', "What's New", 'more'],
   ['my-data', '/my-data', 'mydata.view.js', 'My Data', 'more'],
+  ['profile', '/profile', 'profile.view.js', 'My Profile', 'more'],
   ['cram', '/cram', 'cram.view.js', 'Cram', 'learn'],
+  ['jewish-life', '/jewish-life', 'jewishlife.view.js', 'New to Jewish Life', 'learn'],
   ['mastery', '/mastery', 'mastery.view.js', 'Mastery Map', 'progress'],
   ['my-week', '/my-week', 'week.view.js', 'My Week', 'progress'],
   ['my-year', '/my-year', 'week.view.js', 'My Year', 'progress'],

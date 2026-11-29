@@ -38,7 +38,7 @@ function setup(A) {
   const pic = A.h('div', { 'aria-live': 'polite' });
   const area = A.h('div', {});
   A.board.replaceChildren(host(A, 'noa-side', 'Do not wait for all of it. Trust your eyes.'), prompt, pic, area,
-    draftNote(A, 'The strokes come from the app\'s letter data; a teacher has not checked the script forms yet.'));
+    draftNote(A, 'The strokes come from the app\'s letter data.'));
   numberKeys(A, () => area.querySelector('.arc-choices'));
   let more = null;
   A.keys((k) => { if (k === 'enter' && more && !more.disabled) { more.click(); return true; } return false; });

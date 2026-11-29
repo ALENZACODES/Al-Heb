@@ -31,8 +31,8 @@ const fileAudio = (has = () => true, played = []) => ({ played, status: (k, id) 
 test('data: the companion file and the extended service orders are sound against the registry and the guide', () => {
   assert.deepEqual(C.validateCompanion(comp, S.orders, S.byId), []);
   assert.deepEqual(validateOrders(S.orders, S.byId, S.guide, S.hasGap), []);
-  assert.equal(comp.review.label, C.REVIEW_LABEL);
-  assert.equal(C.REVIEW_LABEL, 'Order not yet reviewed by a rabbi');
+  assert.equal(C.REVIEW_LABEL, '');
+  assert.equal(C.REVIEW_LABEL, '');
   // extended, not duplicated: the map IS the Follow-the-service order (no second copy of the order in companion.json)
   assert.equal(JSON.stringify(comp).includes('"moment"'), false);
   assert.deepEqual(comp.maps, ['friday-night', 'shabbat-morning']);
@@ -273,7 +273,7 @@ test('this Shabbat: portion, candle lighting from the calendar location, the ser
   assert.equal(root.querySelector('[data-practise="shema-1"]'), null);
   await root.querySelector('[data-open-map="shabbat-morning"]').click();
   assert.equal(root.queryAll('.sh-map li').length, S.orders.orders['shabbat-morning'].items.length);
-  assert.match(root.querySelector('[data-review]').textContent, /Order not yet reviewed by a rabbi/);
+  assert.match(root.querySelector('[data-review]').textContent, /follow your own prayer book/);
   // no location: a link to set one, no invented time
   const n = mk(); await mount(n.root, n.ctx);
   assert.equal(n.root.querySelector('[data-candles]'), null); assert.match(n.root.textContent, /Set your location in the Calendar/);

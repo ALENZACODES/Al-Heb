@@ -1,0 +1,234 @@
+{
+ "schema": "aleph-jewishlife-guide/1",
+ "intro": "New to Jewish life, or taking an Introduction to Judaism class? Start here. You do not need to read Hebrew yet, and nobody expects you to know what to do. Customs differ from one congregation to the next, so where this guide and your own rabbi or class differ, follow them.",
+ "goals": [
+  {
+   "id": "friday",
+   "label": "My first Friday night service"
+  },
+  {
+   "id": "class",
+   "label": "My Introduction to Judaism class"
+  },
+  {
+   "id": "aliyah",
+   "label": "Reading from the Torah"
+  },
+  {
+   "id": "curious",
+   "label": "Exploring Jewish life"
+  }
+ ],
+ "friday": {
+  "title": "Join Friday Night",
+  "lead": "Shabbat begins at sunset on Friday. Four short moments come up again and again. Two belong mostly to the home table and two you will meet in the service. Learn to recognise each one first; reading it comes later.",
+  "moments": [
+   {
+    "id": "candles",
+    "name": "Lighting the candles",
+    "where": "Home, and in many synagogues at the start of the service",
+    "what": "Two candles are lit and a short blessing is said to welcome Shabbat. At home this happens just before sunset.",
+    "listenFor": "The blessing opens with the words Barukh atah Adonai, as most blessings do.",
+    "text": "candle-shabbat",
+    "linkLabel": "Practise the candle blessing"
+   },
+   {
+    "id": "kiddush",
+    "name": "Kiddush, the blessing over wine or grape juice",
+    "where": "The home table, and often during or after the service",
+    "what": "A cup of wine or grape juice is raised and a blessing is said over it. Grape juice is always fine.",
+    "listenFor": "The last words, borei peri hagafen: who creates the fruit of the vine.",
+    "text": "kiddush-wine-1",
+    "linkLabel": "Practise the blessing over wine"
+   },
+   {
+    "id": "motzi",
+    "name": "HaMotzi, the blessing over bread",
+    "where": "The home table, and at the gathering after the service",
+    "what": "A blessing is said over challah, the braided Shabbat bread, and then everyone has a piece.",
+    "listenFor": "The words hamotzi lechem: who brings forth bread.",
+    "text": "hamotzi",
+    "linkLabel": "Practise the blessing over bread"
+   },
+   {
+    "id": "shema",
+    "name": "The Shema",
+    "where": "In the service",
+    "what": "One line that the whole room says or sings together. Many people close or cover their eyes for it. Whether people stand or sit differs between congregations, so do what the room does.",
+    "listenFor": "The first two words, Shema Yisrael: Hear, O Israel.",
+    "text": "shema-1",
+    "linkLabel": "Practise the Shema"
+   }
+  ],
+  "next": [
+   {
+    "href": "#/shabbat",
+    "label": "Open the Shabbat Companion"
+   },
+   {
+    "href": "#/service",
+    "label": "Follow the service, prayer by prayer"
+   }
+  ]
+ },
+ "visit": {
+  "title": "I Have Never Been to a Synagogue",
+  "steps": [
+   {
+    "name": "Arriving",
+    "text": "Come ten minutes early. Someone at the door usually greets people; say it is your first visit and they will be glad you told them. Some congregations ask visitors to let the office know in advance, so check the website."
+   },
+   {
+    "name": "Head covering",
+    "text": "Many synagogues keep a basket of kippot (small round head coverings) near the entrance. In Reform congregations wearing one is usually your choice. Dress as you would for a family occasion."
+   },
+   {
+    "name": "Finding a seat",
+    "text": "Sit anywhere unless a seat is marked. In Reform congregations everyone sits together. Sitting beside someone who looks at home makes it easy to ask for the page."
+   },
+   {
+    "name": "The prayer book",
+    "text": "The prayer book is called a siddur. A Hebrew book opens from what feels like the back. Most pages show Hebrew, English letters for the Hebrew sounds, and an English translation. Reading the English is taking part."
+   },
+   {
+    "name": "Standing and sitting",
+    "text": "The service leader says when to rise and when to sit. If you miss it, follow the people around you. Anyone who cannot stand comfortably stays seated."
+   },
+   {
+    "name": "Your phone",
+    "text": "Switch it to silent before you go in. Many congregations ask people not to take photographs or use phones on Shabbat. Some are happy for you to follow the prayers on a screen; ask the greeter if you are unsure."
+   },
+   {
+    "name": "Afterwards",
+    "text": "There is often a gathering with food and drink after the service, called an oneg or a kiddush. Stay for it. It is where people introduce themselves, and where questions are welcome."
+   }
+  ]
+ },
+ "people": {
+  "title": "Who Could Help Me With This?",
+  "roles": [
+   {
+    "name": "The greeter or usher",
+    "help": "Where to sit, which book to take, what page the service is on."
+   },
+   {
+    "name": "The rabbi",
+    "help": "Questions about Jewish life, study and belief, and about joining a class. Rabbis expect questions from newcomers and welcome them."
+   },
+   {
+    "name": "The cantor",
+    "help": "The music of the service, and how to learn a melody. Not every congregation has a cantor; sometimes a soloist or the rabbi leads the singing."
+   },
+   {
+    "name": "The service leader",
+    "help": "Whoever is leading tonight, often the rabbi or cantor, sometimes a member of the congregation. They announce pages and when to stand."
+   },
+   {
+    "name": "The Torah reader",
+    "help": "The person who reads or chants from the scroll. Torah is read on Shabbat morning, and in some congregations on Friday night."
+   },
+   {
+    "name": "The person beside you",
+    "help": "Which page everyone is on. This is the most common question in any synagogue."
+   }
+  ]
+ },
+ "singing": {
+  "title": "What Can I Do While Everyone Is Singing?",
+  "options": [
+   "Listen for one word that repeats, such as Shabbat, shalom or Adonai, and notice each time it comes round.",
+   "Read the English translation of what is being sung.",
+   "Find one line you have practised in Aleph and follow just that line with your finger."
+  ]
+ },
+ "dinner": {
+  "title": "Invited to Shabbat Dinner",
+  "steps": [
+   "Ask your host whether you can bring anything. If the home keeps kosher, flowers or a sealed bottle of grape juice are safe; ask before bringing food.",
+   "Dinner usually opens with the candles, then the blessing over wine or grape juice, then the blessing over bread. Some families wash their hands and stay quiet between the washing and the bread; smile and follow along.",
+   "You do not have to say the blessings. Saying amen at the end of each one is taking part.",
+   "A good question for your host: what is your favourite part of Friday night?"
+  ]
+ },
+ "phrases": {
+  "title": "Questions You Can Always Ask",
+  "items": [
+   "Which page are we on?",
+   "Is there a version with English letters for the Hebrew?",
+   "Could you show me where we are?",
+   "Is it all right if I just listen tonight?",
+   "Who should I talk to about the Introduction to Judaism class?"
+  ]
+ },
+ "hebrewName": {
+  "title": "If You Are Asked for a Hebrew Name",
+  "text": "People called up to the Torah are traditionally called by a Hebrew name. If you do not have one, or do not use one, you can say this to the rabbi or the person organising the service ahead of time:",
+  "card": "I would be honoured to take part. I do not have a Hebrew name yet. How would you like to call me up, and is there anything I should prepare?"
+ },
+ "terms": [
+  {
+   "word": "Shabbat",
+   "he": "שַׁבָּת",
+   "means": "The weekly day of rest, from sunset on Friday to nightfall on Saturday."
+  },
+  {
+   "word": "siddur",
+   "he": "סִדּוּר",
+   "means": "The prayer book used in the service."
+  },
+  {
+   "word": "berakhah (also written bracha)",
+   "he": "בְּרָכָה",
+   "means": "A blessing: a short set of words said before or after doing something."
+  },
+  {
+   "word": "Kiddush",
+   "he": "קִדּוּשׁ",
+   "means": "The blessing said over wine or grape juice on Shabbat and festivals."
+  },
+  {
+   "word": "challah",
+   "he": "חַלָּה",
+   "means": "The braided bread eaten on Shabbat."
+  },
+  {
+   "word": "Torah",
+   "he": "תּוֹרָה",
+   "means": "The first five books of the Hebrew Bible, written by hand on a scroll and read aloud in the synagogue."
+  },
+  {
+   "word": "parashah",
+   "he": "פָּרָשָׁה",
+   "means": "The weekly Torah portion. The whole Torah is read through, portion by portion, over the year."
+  },
+  {
+   "word": "aliyah",
+   "he": "עֲלִיָּה",
+   "means": "Being called up to the Torah, and also one of the sections a portion is divided into."
+  },
+  {
+   "word": "haftarah",
+   "he": "הַפְטָרָה",
+   "means": "A reading from the Prophets that follows the Torah reading on Shabbat morning."
+  },
+  {
+   "word": "bimah",
+   "he": "בִּימָה",
+   "means": "The raised platform or table the service is led from."
+  },
+  {
+   "word": "oneg",
+   "he": "עֹנֶג",
+   "means": "The gathering with food and drink after a Friday night service. The word means delight."
+  },
+  {
+   "word": "kippah",
+   "he": "כִּפָּה",
+   "means": "A small round head covering. The plural is kippot."
+  }
+ ],
+ "notebook": {
+  "title": "My Class Notebook",
+  "lead": "After each class or service, write one thing you learned and one question to bring next time. Your notes stay on this device."
+ }
+}

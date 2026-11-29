@@ -26,7 +26,7 @@ const FORM_EN = { past: 'dictionary form (he did)', infinitive: 'to … form', p
 
 function setup(A) {
   const { T, big, prompt, area } = begin(A, 'rimon', 'Letters in, pattern on, verb out.',
-    'Verbs, their listed letters and pattern labels come from the app\'s verb list (dictionary source). A Hebrew reader has not yet confirmed which letters belong together. Not reviewed by a teacher.');
+    'Verbs, their listed letters and pattern labels come from the app\'s verb list (dictionary source). A Hebrew reader has not yet confirmed which letters belong together.');
   const cfg = A.cfg, rnd = A.rnd;
   numberKeys(A, () => area.querySelector('.arc-choices'));
   let verbs = [], deck = [], n = 0;

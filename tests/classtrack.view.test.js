@@ -21,12 +21,12 @@ class Node_ {
 globalThis.document = { createElement: (t) => new Node_(t), createTextNode: (d) => ({ nodeType: 3, data: String(d), parent: undefined }) };
 const { mount } = await import('../src/classtrack/classtrack.view.js');
 const memStore = (init = {}) => { const m = { ...init }; return { get: async (k, f) => m[k] ?? f, set: async (k, v) => { m[k] = v; }, m }; };
-const ready = (root) => waitFor(() => /Draft:/.test(root.text), { message: 'classtrack view never finished rendering' });
+const ready = (root) => waitFor(() => /Week \d|Aleph class track/.test(root.text), { message: 'classtrack view never finished rendering' });
 const go = async (query = {}, init = {}) => { const root = new Node_('div'); const un = mount(root, { store: memStore(init), query }); await ready(root); return { root, un }; };
 
 test('week list: ten weeks, draft notice, one h1, links to week and handout; no teacher plan', async () => {
   const { root, un } = await go();
-  assert.match(root.text, /Draft: Aleph's own plan/);
+  assert.doesNotMatch(root.text, /not reviewed/);
   assert.equal(root.find((n) => n.tag === 'h1').length, 1);
   assert.equal(root.find((n) => n.attrs['data-week']).length, 10);
   const hrefs = root.find((n) => n.tag === 'a').map((a) => a.attrs.href);
@@ -63,7 +63,7 @@ test('handout: print sheet with checkboxes, a print button and the draft line', 
   assert.equal(sheet.length, 1);
   assert.ok(sheet[0].find((n) => n.className === 'ct-box').length >= 5);
   assert.ok(root.find((n) => n.tag === 'button' && /Print/.test(n.text)).length === 1);
-  assert.match(sheet[0].text, /not reviewed by an educator|Draft/);
+  assert.match(sheet[0].text, /Aleph class track: original plan\./);
   const style = root.find((n) => n.tag === 'style')[0];
   assert.match(style.textContent, /@media print/);
   assert.doesNotMatch(style.textContent, /https?:\/\//);

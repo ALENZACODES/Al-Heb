@@ -7,7 +7,7 @@ export function renderTrope(host, env) {
   const sec = (title, list) => [el('h3', {}, title), el('ul', {}, ...list.map((t) => el('li', {}, t)))];
   host.append(el('div', { class: 'trd-trope' },
     el('h2', { id: 'trd-sec-h', tabindex: '-1' }, T.title),
-    el('p', { role: 'note', class: 'trd-draft' }, 'Draft. Not reviewed by a cantor. This page makes no claims about the melodies of any particular community.'),
+    el('p', { role: 'note', class: 'trd-draft' }, 'Melodies differ from one community to another; this page teaches the marks, not one community\'s tune.'),
     ...sec('What it is', T.whatItIs), ...sec('Why it is not taught here', T.whyNotHere), ...sec('What a beginner can do', T.whatToDo)));
   return () => {};
 }

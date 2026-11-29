@@ -32,7 +32,7 @@ function setup(A) {
   const hand = A.h('div', { class: 'g2-row', role: 'group', 'aria-label': 'Your tiles' });
   const after = A.h('p', { class: 'muted', 'aria-live': 'polite' });
   A.board.replaceChildren(host(A, 'rimon', 'Find the opposite of the open end.'), prompt, line, open, hand, after,
-    draftNote(A, 'Opposite pairs from the Antonym Tug-of-War bank. A native reader has not checked them yet.'));
+    draftNote(A, 'Opposite pairs from the Antonym Tug-of-War bank.'));
   start(A, (D, T) => {
     const pairs = D.sets.opposites || [];
     const opp = oppositeMap(pairs);

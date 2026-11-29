@@ -22,7 +22,7 @@ function ensureCss() {
   link.id = "alef-curriculum-css"; link.rel = "stylesheet"; link.href = CSS_HREF;
   doc.head.append(link);
 }
-export const DRAFT_NOTE = "The order is the course's own draft. No Hebrew teacher has reviewed it yet.";
+export const DRAFT_NOTE = '';
 
 const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 

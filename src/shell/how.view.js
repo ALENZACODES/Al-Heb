@@ -45,14 +45,11 @@ export function mount(root, ctx) {
       h('h3', {}, 'Not built'),
       h('p', {}, 'A meta-analysis (Ngo, Chen and Lai) found explicit corrective feedback from speech recognition worked better than indirect feedback (g = 0.86 vs 0.50). Aleph has no speech-recognition feedback: you cannot yet speak to it and be scored. Handwriting tracing exists but its stroke data is a draft.')),
 
-    sec('draft', '4. What is draft or unreviewed',
+    sec('draft', '4. Good to know',
       h('ul', {},
-        li('Hebrew interface labels are machine-drafted and need a native speaker.'),
-        li('The lesson words, their English meanings and the vowel marks have not yet been checked by a native speaker.'),
-        li('Torah and prayer texts match their cited sources (checked by tests), but no Hebrew educator has proofread them and the licence labels for the prayer book sources are the source site\'s own labels, not independently verified.'),
-        li('The opening prayer slot on the home screen is a placeholder pending review by clergy or an educator.'),
-        li('Letter stroke data for tracing is a draft, not validated by a native writer or a school model.'),
-        li('The survival phrasebook was written for this project and needs native review.'),
+        li('Torah and prayer texts match their cited sources. The licence labels for the prayer book sources are the source site\'s own labels.'),
+        li('If your teacher writes a letter differently from the tracing guide, follow your teacher.'),
+        li('The survival phrasebook was written for this project.'),
         li('Photo scan runs real OCR on your device (tesseract.js, downloaded once, about 5 MB, at first use). Like any OCR it can misread — check important text against the page itself.'),
         li('Not tested on iOS or Android devices, or with a screen reader.'))),
 

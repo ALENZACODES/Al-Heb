@@ -31,7 +31,7 @@ function setup(A) {
   const area = A.h('div');
   const after = A.h('p', { class: 'muted', 'aria-live': 'polite' });
   A.board.replaceChildren(host(A, 'rimon', 'Look closely at every window.'), prompt, clue, street, area, after,
-    draftNote(A, 'Words come from the app\'s word lists. A native reader has not checked them yet.'));
+    draftNote(A, 'Words come from the app\'s word lists.'));
   start(A, (D, T) => {
     let s = 0;
     const walk = () => {

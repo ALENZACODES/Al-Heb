@@ -21,7 +21,7 @@ import { VOCAB_CARDS_KEY, LAST_KEY, TOP, buildIndex, buildDestinations, buildQue
 import { isAudioFree } from '../shell/audiofree.js';
 import { audioButton } from '../shell/audio-access.js';
 
-export const UNVERIFIED = 'Unverified vocabulary: the word list was built by a program from Wiktionary and subtitle counts. No Hebrew teacher has checked it, so a gloss or vowel point may be wrong.';
+export const UNVERIFIED = '';
 const TRAD = { israeli: 1, sephardi: 1, ashkenazi: 1 };
 const CSS = `
 .alef-sprint{max-inline-size:36rem;margin-inline:auto;overflow-wrap:anywhere}

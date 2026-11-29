@@ -239,7 +239,7 @@ export async function mount(root, ctx) {
           h('p', {}, h('strong', {}, `${NOT_YET}: `), x.name),
           x.where ? h('p', { class: 'small' }, `Where: ${x.where}.`) : null,
           x.why ? h('details', {}, h('summary', {}, 'Why it is not here yet'), h('p', { class: 'small' }, x.why)) : null)))),
-      h('p', { class: 'small muted' }, `${REVIEW_LABEL}. Real services differ from congregation to congregation.`)];
+      h('p', { class: 'small muted' }, 'Real services differ from congregation to congregation.')];
   }
 
   // ---------- F9: festivals ----------

@@ -17,7 +17,7 @@ import { STORE_KEY, binyanName, BINYAN, verbTable, groupFamily, searchFamilies, 
 import { SEVEN, binyanPage, binyanDrill, observationText, NO_SIGN, REVIEW_NOTE } from './binyanim.js';
 import { rootsCoverage } from '../lib/counts.js';
 
-export const DRAFT_NOTE = 'Draft and unreviewed: family letters and patterns come from a dictionary-based word list, and no Hebrew teacher has checked them. Some links between words may be loose.';
+export const DRAFT_NOTE = 'Some links between words may be loose.';
 export const POS_LABEL = { verb: 'Verbs', noun: 'Nouns', adj: 'Adjectives', adv: 'Adverbs', prep: 'Prepositions', num: 'Numbers' };
 export const VERB_FORMS_NOTE = 'Each row is a form the word list holds for this verb, copied as it is. Nothing here is made by a pattern rule. A Listen button appears only where the app has a clip of that exact pointed form.';
 const MODES = [['families', 'Word families'], ['binyanim', 'Seven patterns'], ['verbs', 'Verb forms'], ['drill', 'Drill'], ['bdrill', 'Pattern drill']];

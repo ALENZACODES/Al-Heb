@@ -32,7 +32,7 @@ function setup(A) {
   const grid = A.h('div', { class: 'g2-grid', role: 'group', 'aria-label': 'Cards', style: 'grid-template-columns:repeat(3,auto)' });
   const after = A.h('p', { class: 'muted', 'aria-live': 'polite' });
   A.board.replaceChildren(host(A, 'ari', 'I am thinking of one of these words…'), prompt, clueList, A.h('div', { class: 'g2-row' }, nextClue), grid, after,
-    draftNote(A, 'Words, topics and genders come from the app\'s word lists. A native reader has not checked them yet.'));
+    draftNote(A, 'Words, topics and genders come from the app\'s word lists.'));
   start(A, (D, T) => {
     let n = 0, board = null, shown = 0;
     const showClues = () => {

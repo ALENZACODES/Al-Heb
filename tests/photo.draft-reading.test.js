@@ -40,7 +40,7 @@ test('pipeline words and word cards carry the confidence and the draft note', as
   assert.equal(w.confidence.checked, false);
   const c = buildWordCards(r, { transliterate: await loadTransliterator() })[0];
   assert.equal(c.draftNote, DRAFT_READING_NOTE);
-  assert.match(c.draftNote, /draft guess/);
+  assert.match(c.draftNote, /spelling rules/);
   assert.equal(c.confidence.checked, false);
 });
 

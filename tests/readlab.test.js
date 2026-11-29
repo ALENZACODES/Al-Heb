@@ -246,7 +246,7 @@ test('view: hub lists the five tools', async () => {
   const r = new N('div'); const un = mount(r, mkCtx({}));
   await waitFor(() => /Sh'va Detective/.test(r.text));
   for (const t of ['texts', 'shva', 'forms', 'stress', 'progress']) assert.ok(find(r, (n) => n.attrs.href === `#/readlab/${t}`), t);
-  assert.match(r.text, /Draft/); un();
+  assert.doesNotMatch(r.text, /no Hebrew teacher/i); un();
 });
 
 test('view: the slider sets the level for one section only; tapping a word opens the spotlight', async () => {

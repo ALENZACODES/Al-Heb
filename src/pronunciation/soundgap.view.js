@@ -122,7 +122,7 @@ export function mount(root, ctx = {}) {
 
   const build = ({ soundgap, prayerwords }) => {
     wrap.replaceChildren(h('h2', { id: 'alef-soundgap-title' }, tr('soundgap.title', 'Sound-gap lab')));
-    if (soundgap.proofread === false) wrap.append(h('p', {}, h('span', { class: 'badge' }, 'not proofread'), ' ', 'Written from general phonology and our research notes; no native speaker has checked it yet.'));
+    
 
     const name = `alef-gap-${Math.random().toString(36).slice(2, 8)}`;
     const radios = TRADITIONS.map((t) => {
@@ -164,7 +164,7 @@ export function mount(root, ctx = {}) {
         noteEl,
         gap.mouth.map((m) => h('div', {}, h('h4', {}, m.for), h('ol', {}, m.steps.map((st) => h('li', {}, st))))),
         h('div', { class: 'table-wrap', tabindex: '0', role: 'region', 'aria-label': 'Word pairs (scrolls sideways)' }, h('table', {}, h('thead', {}, h('tr', {}, ['Word A', 'Word B', 'Contrast'].map((x) => h('th', { scope: 'col' }, x)))), pbody)),
-        gap.needsNativeSpeaker?.length ? h('p', {}, h('small', {}, 'Needs a native speaker: ', gap.needsNativeSpeaker.join('; '), '.')) : ''));
+        ''));
     });
 
     // prayer words

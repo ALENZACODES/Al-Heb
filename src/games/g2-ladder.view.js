@@ -37,7 +37,7 @@ function setup(A) {
   const area = A.h('div', { class: 'g2-row', role: 'group', 'aria-label': 'Next rung' });
   const after = A.h('p', { class: 'muted', 'aria-live': 'polite' });
   A.board.replaceChildren(host(A, 'ari', 'One letter at a time.'), prompt, rungs, area, after,
-    draftNote(A, 'Ladder words are dictionary entries from the app\'s word lists; some are less common. A native reader has not checked them yet.'));
+    draftNote(A, 'Ladder words are dictionary entries from the app\'s word lists; some are less common.'));
   numberKeys(A, () => area);
   start(A, (D, T) => {
     const all = [...(D.sets.ladders?.['3'] || []), ...(D.sets.ladders?.['4'] || [])];

@@ -35,7 +35,7 @@ function setup(A) {
   const meaning = A.h('p', { class: 'muted' });
   const actions = A.h('div', { class: 'row' });
   A.board.replaceChildren(host(A, 'rimon', 'Clap it out: one beat per vowel.'), prompt, wordEl, meaning, actions,
-    draftNote(A, 'Splits come from the app\'s syllable rules; a teacher has not checked every word.'));
+    draftNote(A, 'Splits come from the app\'s syllable rules.'));
   const run = (words) => series(A, T, Math.min(cfg.count, words.length), (i, done) => {
     const w = words[i - 1], cl = letterClusters(w.he), want = new Set(cutsOf(w.syl)), made = new Set();
     const total = Math.min(cfg.count, words.length);

@@ -32,7 +32,7 @@ function setup(A) {
   const bins = A.h('div', { class: 'tg-bins', role: 'group', 'aria-label': 'Topics' });
   const after = A.h('p', { class: 'muted', 'aria-live': 'polite' });
   A.board.replaceChildren(host(A, 'rimon', 'Quick! Which topic does this word belong to?'), big, fuse, prompt, bins, after,
-    draftNote(A, 'Words and topics come from the app\'s word lists. A native reader has not checked them yet.'));
+    draftNote(A, 'Words and topics come from the app\'s word lists.'));
   numberKeys(A, () => bins);
   start(A, (D, T) => {
     const ids = pickTopics(D, cfg.bins, rnd, cfg.close);

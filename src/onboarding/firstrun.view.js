@@ -38,7 +38,7 @@ export const RIMON_LINES = Object.freeze({
 /** Screens in the first run, in order: the progress bar counts these. Israel skips the pronunciation screen. */
 export const firstRunPages = (goal) => (goal === 'israel' ? ['level', 'goal', 'daily', 'plan'] : ['level', 'goal', 'daily', 'congregation', 'plan']);
 
-export const DRAFT_NOTE = 'Draft: no learner has tried this plan yet. The minutes are goals, not measurements. The plan has one lesson a day and starts with the lesson shown on Home. It updates as you finish lessons.';
+export const DRAFT_NOTE = 'The minutes are goals, not measurements. The plan has one lesson a day and starts with the lesson shown on Home. It updates as you finish lessons.';
 
 export function mount(root, ctx) {
   const { settings, store } = ctx;

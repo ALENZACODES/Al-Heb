@@ -136,7 +136,7 @@ export async function mount(root, ctx) {
   }
   const orderSwitch = () => h('div', { class: 'sh-row', role: 'group', 'aria-label': 'Service' }, ...comp.maps.map((o) =>
     h('button', { type: 'button', class: 'btn secondary', 'data-order': o, 'aria-pressed': st.order === o ? 'true' : 'false', onclick: () => { st.order = o; st.i = 0; render(); } }, S.orders.orders[o].title)));
-  const review = () => h('p', { class: 'small', 'data-review': comp.review.status }, `${REVIEW_LABEL}. Every congregation runs the service a little differently: follow your own prayer book in the room.`);
+  const review = () => h('p', { class: 'small', 'data-review': comp.review.status }, 'Every congregation runs the service a little differently: follow your own prayer book in the room.');
 
   /** Transliteration for one line at the learner's fade level (0 shown, 1 faint, 2 on tap, 3 hidden). */
   function trNode(line, key) {

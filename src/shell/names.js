@@ -178,7 +178,7 @@ export function versionLabel(meta) {
   const unknown = uses.every((u) => u === 'unknown');
   if (varies) return { oneVersion: true, text: 'The common printed text. Some congregations use other wording.' };
   if (unknown) return { oneVersion: true, text: '' };
-  return { oneVersion: false, text: 'Same words in the movements checked (not reviewed by clergy).' };
+  return { oneVersion: false, text: 'Same words in the movements checked.' };
 }
 
 /** Shared morning destination title; views apply uiEnglish at render time. */

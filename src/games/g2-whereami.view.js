@@ -31,7 +31,7 @@ function setup(A) {
   const area = A.h('div');
   const after = A.h('p', { class: 'muted', 'aria-live': 'polite' });
   A.board.replaceChildren(host(A, 'noa', 'Look around. Where are we?'), prompt, list, A.h('div', { class: 'g2-row' }, more), area, after,
-    draftNote(A, 'Words come from the app\'s word lists; which things go with which place is the game\'s own choice. A native reader has not checked the words yet.'));
+    draftNote(A, 'Words come from the app\'s word lists; which things go with which place is the game\'s own choice.'));
   numberKeys(A, () => area.querySelector('.arc-choices'));
   start(A, (D, T) => {
     const places = D.sets.places || [];

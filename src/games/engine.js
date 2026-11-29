@@ -195,7 +195,7 @@ export function resultsCard(h, heSpan, session, { title, onAgain, homeHref = '#/
     h('h2', { id: 'game-results-h' }, title),
     h('p', { class: 'game-stars', 'aria-label': `${stars} of 3 stars` }, '★'.repeat(stars) + '☆'.repeat(3 - stars)),
     h('p', {}, `Score ${session.score} · ${session.correct} of ${session.rounds} right · best streak ${session.bestStreak}`),
-    rec ? h('p', { class: 'muted' }, `Your best on this device: ${rec.best} (played ${rec.plays} time${rec.plays === 1 ? '' : 's'})`) : null,
+    rec && Number.isFinite(rec.best) ? h('p', { class: 'muted' }, `Your best on this device: ${rec.best} (played ${rec.plays} time${rec.plays === 1 ? '' : 's'})`) : null,
     h('div', { class: 'row' },
       h('button', { type: 'button', class: 'btn', onclick: onAgain }, 'Play again'),
       nextStepLink(h),

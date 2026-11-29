@@ -63,7 +63,7 @@ function answerRight(root) {
 
 test("start screen: destination select, unverified-vocabulary note, attribution, native controls only", async () => {
   const { root } = await boot();
-  assert.ok(root.text.includes(UNVERIFIED) && /Unverified vocabulary/.test(root.text));
+  assert.ok(UNVERIFIED === '' && !/Unverified vocabulary/.test(root.text));
   assert.ok(/CC BY-SA 4.0/.test(root.text));
   const sel = byId(root, "sprint-dest");
   assert.equal(sel.tag, "select");

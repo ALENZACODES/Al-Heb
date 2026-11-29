@@ -96,7 +96,7 @@ export function buildCards(orders, orderId, byId, tradition) {
     const markers = markersFor(orders, orderId, it.id);
     return {
       n: i + 1, of: o.items.length, id: it.id, moment: it.moment, title: e.title, ref: e.ref,
-      he: lines, tr, en, englishSource: e.englishSource === 'original-gloss' ? "Aleph's own plain gloss (project-owned, not reviewed)" : (e.englishSource ?? null), language: e.language,
+      he: lines, tr, en, englishSource: e.englishSource === 'original-gloss' ? "Aleph's own plain gloss" : (e.englishSource ?? null), language: e.language,
       markers, markerKnown: markers.length > 0,
     };
   });

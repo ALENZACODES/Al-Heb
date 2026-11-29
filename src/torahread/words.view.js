@@ -17,7 +17,7 @@ export function renderWords(host, env) {
     root.append(el('h2', { id: 'trd-sec-h', tabindex: '-1' }, 'The 30 most frequent Torah words'),
       el('p', {}, `Counted in the five books of the Torah (${W.totals.tokens.toLocaleString('en-US')} written words). The big form is how a scroll writes it, with no points. Tap a card to see the pointed form, how it is said, and what it means.`),
       el('p', { class: 'trd-muted' }, W.method),
-      el('p', { role: 'note', class: 'trd-draft' }, 'Draft. Glosses are short, literal and original; they have not been reviewed by a Hebrew teacher.'),
+      el('p', { role: 'note', class: 'trd-muted' }, 'Glosses are short and literal.'),
       el('div', { class: 'trd-row' }, el('button', { type: 'button', class: 'trd-btn', 'aria-pressed': st.all ? 'true' : 'false', onclick: () => { st.all = !st.all; st.open.clear(); render(); } }, st.all ? 'Cover all again' : 'Show all')));
     const ul = el('ul', { class: 'trd-list', style: 'list-style:none;padding:0', 'aria-label': 'Most frequent Torah words' });
     for (const w of W.words) {

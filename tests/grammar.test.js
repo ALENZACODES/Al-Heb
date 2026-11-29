@@ -88,7 +88,7 @@ test('list page links to every topic; unmount removes the view', async () => {
   await waitFor(() => root.all((n) => n.tagName === 'A').length > 0, { message: "topic links rendered" });
   const links = root.all((n) => n.tagName === 'A');
   assert.deepEqual(links.map((a) => a.getAttribute('href')), TOPIC_IDS.map((i) => '#/grammar/' + i));
-  assert.ok(root.textContent.includes('Draft, unreviewed'));
+  assert.ok(!root.textContent.includes('unreviewed'));
   for (const a of links) assert.match(a.className, /btn/);
   unmount(); assert.equal(root.children.length, 0);
 });
@@ -97,7 +97,7 @@ test('topic page: notice, labels, Hebrew lang/dir, practice flow saves to gramma
   const store = makeStore(); const root = doc.createElement('div');
   const unmount = mount(root, { grammarData: data, query: { topic: 'plurals' }, store, rng: seededRng(5) });
   await waitFor(() => root.textContent.includes('rule-based'), { message: "topic page rendered" });
-  assert.ok(root.textContent.includes('Draft, unreviewed') && root.textContent.includes('rule-based'));
+  assert.ok(!root.textContent.includes('unreviewed') && root.textContent.includes('rule-based'));
   const hes = root.all((n) => n.getAttribute('lang') === 'he'); assert.ok(hes.length >= 6);
   assert.ok(hes.every((n) => n.getAttribute('dir') === 'rtl'));
   assert.equal(doc.activeElement.tagName, 'H1');

@@ -33,12 +33,12 @@ test("with a saved Toronto city: today, Hebrew date, parsha, candle lighting, ha
   const root = new Node_("div");
   const un = mount(root, ctxFor({ store })); await ready(root);
   const t = root.text;
-  assert.match(t, /Tuesday 2026-11-03/); assert.match(t, /23 Cheshvan 5787/);
+  assert.match(t, /Tuesday, November 3, 2026/); assert.match(t, /23 Cheshvan 5787/);
   assert.match(t, /Chayei Sara/);
-  assert.match(t, /2026-11-06: 16:43 America\/Toronto/);
-  assert.match(t, /2026-11-07: 17:4\d America\/Toronto/);
+  assert.match(t, /Friday, November 6, 2026: 16:43 America\/Toronto/);
+  assert.match(t, /Saturday, November 7, 2026: 17:4\d America\/Toronto/);
   assert.match(t, /Morning prompt/); assert.match(t, /Evening prompt/);
-  assert.match(t, /Draft, not reviewed by clergy/);
+  assert.doesNotMatch(t, /not reviewed by clergy/);
   assert.match(t, /Hanukkah/);
   for (const n of root.find((x) => x.attrs.lang === "he")) assert.equal(n.attrs.dir, "rtl");
   assert.ok(root.find((x) => x.attrs.lang === "he").length >= 4);
@@ -95,7 +95,7 @@ test("navigating to December shows Hanukkah; selecting a day shows details; Toda
   assert.equal(wed.tag, "button");
   await wed.click();
   const detail = root.find((n) => n.className === "alef-cal-detail")[0];
-  assert.match(detail.text, /Wednesday 2026-12-02/); assert.match(detail.text, /22 Kislev 5787/);
+  assert.match(detail.text, /Wednesday, December 2, 2026/); assert.match(detail.text, /22 Kislev 5787/);
   assert.ok(detail.find((n) => n.tag === "a" && n.attrs.href === "#/day/2026-12-02").length);
   // the legend names every marker
   assert.equal(root.find((n) => /alef-cal-legend/.test(n.className))[0].find((n) => n.tag === "li").length, 9);
@@ -126,7 +126,7 @@ test("choosing a city saves preferences, switches candle minutes (Jerusalem 40) 
   await byId(root, "alef-loc-select").fire("change", { target: { value: "jerusalem" } }); await waitFor(() => store.m["calendar.prefs"]?.locationId === "jerusalem" && /40 min before/.test(root.text), { message: "store.m[\"calendar.prefs\"]?.locationId === \"jerusalem\" && /40 min before/.test(root.text)" });
   assert.equal(store.m["calendar.prefs"].locationId, "jerusalem");
   assert.equal(store.m["calendar.prefs"].candleMinutes, 40);
-  assert.match(root.text, /2026-11-06: 16:05 Asia\/Jerusalem/);
+  assert.match(root.text, /Friday, November 6, 2026: 16:05 Asia\/Jerusalem/);
   assert.match(root.text, /40 min before/);
   assert.equal(byId(root, "alef-candle-min").attrs.value, "40");
   // custom candle minutes + havdalah choice persist
@@ -214,9 +214,9 @@ test("on a Saturday the Today card pairs THIS Shabbat's candle lighting (yesterd
   // Saturday 2026-11-07, 10:00 in Toronto (15:00 UTC). Before the fix the card read "2026-11-13: 16:36" beside "2026-11-07: 17:45".
   const un = mount(root, ctxFor({ store, now: () => new Date(Date.UTC(2026, 10, 7, 15, 0)) })); await ready(root);
   const t = root.text;
-  assert.match(t, /Saturday 2026-11-07/);
-  assert.match(t, /2026-11-06: 16:43 America\/Toronto/);
+  assert.match(t, /Saturday, November 7, 2026/);
+  assert.match(t, /Friday, November 6, 2026: 16:43 America\/Toronto/);
   assert.doesNotMatch(t, /2026-11-13: 16:36/);
-  assert.match(t, /2026-11-07: 17:45 America\/Toronto/);
+  assert.match(t, /Saturday, November 7, 2026: 17:45 America\/Toronto/);
   un();
 });

@@ -161,7 +161,7 @@ export function mount(root, ctx = {}) {
           n < weeks.length + ext().length ? h('p', {}, h('a', { class: 'btn secondary', href: `#/classtrack/${n + 1}` }, `Next: week ${n + 1}`)) : h('p', {}, h('strong', {}, 'This is the last week of your plan. Mazal tov!'))));
     }
 
-    function weekHeader(i) { const w = weeks[i]; return [h('h2', {}, `Week ${w.week}: ${w.title}`), h('p', { class: 'small' }, DRAFT)]; }
+    function weekHeader(i) { const w = weeks[i]; return [h('h2', {}, `Week ${w.week}: ${w.title}`), DRAFT ? h('p', { class: 'small' }, DRAFT) : null]; }
 
     function renderWeek(i) {
       const w = weeks[i], s = weekStatus(w, completed), nw = newInWeek(d, i), ra = readAloudTexts(d, w);
@@ -198,7 +198,7 @@ export function mount(root, ctx = {}) {
           h('h3', {}, 'Homework'), h('ul', { class: 'ct-checks' }, ...w.homework.map((x) => h('li', {}, h('span', { class: 'ct-box', 'aria-hidden': 'true' }), `${x.label} (about ${x.minutes} min)`))),
           h('h3', {}, 'Can you...'), h('ul', { class: 'ct-checks' }, ...w.canYou.map((c) => h('li', {}, h('span', { class: 'ct-box', 'aria-hidden': 'true' }), `...${c}?`))),
           h('p', { class: 'small' }, 'Culture note: ', w.culture),
-          h('p', { class: 'small' }, 'Aleph class track: original plan, draft, not reviewed by an educator.')));
+          h('p', { class: 'small' }, 'Aleph class track: original plan.')));
     }
 
     /** Help for this week: sounds English speakers mix up, common slips, and where to practise them. */

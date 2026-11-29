@@ -9,7 +9,7 @@
  * through calendar.day.js. ctx: { params:{date}, store, settings, hasRoute, now?() } plus optional `dayData` for tests
  * { copy, links, registry:[{id,title}], lessons:[[id,title]] }.
  */
-import { isoDate } from "./calendar.js";
+import { isoDate, longDate, shortDate } from "./calendar.js";
 import { CAL_PREFS_KEY, normalizePrefs, resolveLocation } from "./calendar.locations.js";
 import { dayPage, validISO, CALC_NOTE } from "./calendar.day.js";
 import { markerChip, artAvailable, ART_BASE } from "./calendar.markers.js";
@@ -77,7 +77,7 @@ export function mount(root, ctx) {
   function render(p, loc) {
     const isToday = p.iso === todayISO(ctx);
     const head = el("header", { class: "alef-cal-head alef-day-head" },
-      el("p", { class: "alef-day-kicker" }, el("a", { href: "#/calendar" }, "Calendar"), " › ", p.iso),
+      el("p", { class: "alef-day-kicker" }, el("a", { href: "#/calendar" }, "Calendar"), " › ", longDate(p.iso)),
       el("h1", { id: "view-title", class: "alef-h", tabindex: "-1" }, p.dateLabel, isToday ? el("span", { class: "alef-day-today" }, " (today)") : null),
       el("p", { class: "alef-hebdate" }, p.hebrew.label, " ", heText(p.hebrew.he, "alef-he alef-he-large")),
       p.markers.length ? el("p", { class: "alef-mk-row", "aria-label": "Day markers" }, ...p.markers.map((m) => markerChip(m, { el }))) : null);
@@ -91,7 +91,7 @@ export function mount(root, ctx) {
     // Torah portion (Shabbat) and times
     if (p.parsha || p.noPortion) kids.push(el("section", { class: "alef-day-sec", "aria-labelledby": "alef-day-parsha" },
       el("h2", { id: "alef-day-parsha" }, "Torah portion"),
-      p.parsha ? el("p", {}, el("strong", {}, p.parsha.href ? el("a", { href: p.parsha.href, "aria-label": `Practice reading the Torah portion ${p.parsha.en}` }, p.parsha.en) : p.parsha.en), " ", heText(p.parsha.he), " ", el("span", { class: "muted" }, "(The full portion text is not in Aleph yet; the link opens the Torah reading practice.)"))
+      p.parsha ? el("p", {}, el("strong", {}, p.parsha.href ? el("a", { href: p.parsha.href, "aria-label": `Practice reading the Torah portion ${p.parsha.en}` }, p.parsha.en) : p.parsha.en), " ", heText(p.parsha.he),)
         : el("p", {}, p.noPortion)));
 
     if (p.times.length || p.needsLocation) {
@@ -111,9 +111,9 @@ export function mount(root, ctx) {
       el("a", { class: "alef-cal-btn", href: `#/day/${n.prev}`, rel: "prev" }, "‹ Previous day"),
       el("a", { class: "alef-cal-btn", href: "#/calendar" }, "Calendar"),
       el("a", { class: "alef-cal-btn", href: `#/day/${n.next}`, rel: "next" }, "Next day ›"),
-      n.prevNotable ? el("a", { class: "alef-cal-btn", href: `#/day/${n.prevNotable.iso}` }, `‹ ${n.prevNotable.en} (${n.prevNotable.iso})`) : null,
-      n.nextNotable ? el("a", { class: "alef-cal-btn", href: `#/day/${n.nextNotable.iso}` }, `${n.nextNotable.en} (${n.nextNotable.iso}) ›`) : null));
-    kids.push(el("p", { class: "alef-cal-note" }, "Draft explanations written for Aleph in plain language; not reviewed by clergy. Customs differ between communities: your own congregation's practice comes first."));
+      n.prevNotable ? el("a", { class: "alef-cal-btn", href: `#/day/${n.prevNotable.iso}` }, `‹ ${n.prevNotable.en} (${shortDate(n.prevNotable.iso)})`) : null,
+      n.nextNotable ? el("a", { class: "alef-cal-btn", href: `#/day/${n.nextNotable.iso}` }, `${n.nextNotable.en} (${shortDate(n.nextNotable.iso)}) ›`) : null));
+    kids.push(el("p", { class: "alef-cal-note" }, "Customs differ between communities: your own congregation's practice comes first."));
     // the shell focused the loading heading when the route opened; keep focus on the real heading once it is replaced
     const hadFocus = typeof document !== "undefined" && document.activeElement && wrap.contains?.(document.activeElement);
     wrap.replaceChildren(...kids);

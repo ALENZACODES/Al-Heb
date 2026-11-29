@@ -7,7 +7,7 @@ import { TRADITIONS, TRADITION_LABELS, normalizeTradition } from './sounds.model
 import { setCongregation } from './forTradition.js';
 import { audioButton as sharedAudioButton } from '../shell/audio-access.js';
 
-export const DRAFT_NOTICE = 'Draft, unreviewed: the pointing, sounds, respellings, stress marks and hints on this screen are drafts from published sources and have NOT been checked by a native speaker or a Hebrew teacher. There is no recorded audio for this screen yet.';
+export const DRAFT_NOTICE = '';
 
 export const CSS = `
 .alef-r4{font:16px/1.5 system-ui,sans-serif;max-width:60rem;margin:0 auto;padding:1rem}

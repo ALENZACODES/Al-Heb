@@ -13,7 +13,7 @@ import { loadJson } from '../speak/loader.js';
 import { createRecorder, createSpeaker } from '../speak/recognizer.js';
 import { STORE_KEY, RECORD_MS, ANSWERS, ANSWER_LABEL, HONESTY, PRIVACY, listPairs, contrastsFor, normalizeState, recordAnswer, pickPairs, summaryText, describeError, BLIND_KEY, BLIND_NOTE, blindPick, blindVerdict, normalizeBlind, addBlind, blindSummary } from './model.js';
 
-export const DRAFT_NOTE = 'Draft and unreviewed: the pairs are made by rule from the word list and no Hebrew teacher has checked them.';
+export const DRAFT_NOTE = 'The pairs are made by rule from the word list.';
 // M-12: this page stays a self-check on purpose. A browser recognizer writes letters without vowel points, so it cannot separate
 // most of these pairs (same letters, different points or dagesh); for the rest (alef/ayin, het/khaf) it would pick the more common
 // word, not the sound you made. A score here would look objective without being so.

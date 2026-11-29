@@ -4,7 +4,7 @@
 // and keeps a weekly goal with sections the learner marks as read. Marks are self-reported and stay on this device.
 import { h, heSpan } from '../shell/ui.js';
 import { parshaOnShabbat } from '../curriculum/calendar.parsha.js';
-import { saturdayOnOrAfter } from '../curriculum/calendar.js';
+import { saturdayOnOrAfter, longDate } from '../curriculum/calendar.js';
 import { CAL_PREFS_KEY, normalizePrefs, resolveLocation } from '../curriculum/calendar.locations.js';
 import { portionsForCalendarIds } from '../torahreader/model.js';
 import { WEEK_KEY, GOALS, sections, weekRecord, toggleRead, setWeekGoal, weekProgress, rangeText, readerLink, isoOf } from './week.js';
@@ -38,7 +38,7 @@ export function mount(root, ctx) {
     const get = () => { try { return ctx?.store?.get?.(WEEK_KEY) || null; } catch { return null; } };
     const put = (v) => { try { ctx?.store?.set?.(WEEK_KEY, v); return true; } catch { return false; } };
     let rec = weekRecord(get(), wk.iso);
-    status.textContent = `Shabbat ${wk.iso}${israel ? ' (Israel schedule)' : ' (schedule outside Israel)'}.`;
+    status.textContent = `${longDate(wk.sat)}${israel ? ' (Israel schedule)' : ' (schedule outside Israel)'}. The parashah is the weekly Torah portion. It is read in seven sections, and each section is called an aliyah.`;
     function paint() {
       if (!wk.res || !wk.portions.length) {
         body.replaceChildren(h('p', {}, 'This Shabbat has no regular weekly portion (a festival falls on it). The reader still has every portion: ', h('a', { href: '#/torahreader' }, 'open the Torah reader'), '.'));

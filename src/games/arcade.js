@@ -178,7 +178,9 @@ export async function createArcade(root, ctx, spec) {
     }));
     quickBtn.textContent = `Start level ${level}`;
     const best = record.levels?.[level]?.best || 0;
-    hudBest.textContent = best ? `Best L${level}: ${best}` : 'No best yet';
+    // A level not played yet still shows the learner's real best (the Games Library shows the same number), never "No best yet" beside a saved score.
+    const overall = Math.max(0, ...Object.values(record.levels || {}).map((v) => Number(v?.best) || 0));
+    hudBest.textContent = best ? `Best L${level}: ${best}` : overall ? `Best so far: ${overall} (level ${level} not played yet)` : 'No best yet';
   }
   function renderStreak() {
     const a = get(ARCADE_KEY);

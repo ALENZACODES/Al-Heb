@@ -11,7 +11,7 @@ import { effectiveLevel, startLevel, LEVEL_NAMES, SCAFFOLD_KEY } from '../curric
 import { candleLighting, formatTime, floorToMinute, isoDate, saturdayOnOrAfter, shabbatFridayOf } from '../curriculum/calendar.js';
 
 export const COMPANION_KEY = 'service.companion';
-export const REVIEW_LABEL = 'Order not yet reviewed by a rabbi';
+export const REVIEW_LABEL = '';
 export const NOT_SCORED = 'Scored on timing and your own check only. Your pronunciation is not scored.';
 /** Timing bands for a join-in tap, in ms after the leader's clip ends. Hand-chosen for practice, not measured in a congregation. */
 export const IN_TIME_MS = 2500;

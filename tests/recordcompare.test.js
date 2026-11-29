@@ -63,7 +63,7 @@ const mk = (over = {}) => {
 test('view: honesty and privacy text, labelled 44px controls, no score wording', async () => {
   const V = await import('../src/recordcompare/recordcompare.view.js');
   const root = new N('main'), { ctx } = mk(); const un = V.mount(root, ctx); await tick();
-  assert.match(root.textContent, /does not judge your pronunciation/); assert.match(root.textContent, /not saved/); assert.match(root.textContent, /Draft and unreviewed/);
+  assert.match(root.textContent, /does not judge your pronunciation/); assert.match(root.textContent, /not saved/); assert.doesNotMatch(root.textContent, /unreviewed/);
   assert.doesNotMatch(root.textContent, /accuracy|% correct|you scored|score of|\d%/i);
   for (const b of root.all((n) => n.tag === 'button')) assert.match(b.attrs.style || '', /min-height:44px/);
   assert.ok(root.queryAll('[role="group"]').every((g) => g.attrs['aria-label'])); un();

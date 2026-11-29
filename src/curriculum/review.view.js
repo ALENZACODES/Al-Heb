@@ -66,12 +66,12 @@ export function describeCard(cardId, c, congregation, wordVocab = null, opts = {
   if (p.kind === "prayerLine") {
     const e = c.corpus.get(p.key); if (!e) return null;
     return { kind: "prayerLine", prompt: "Say the whole line from these first letters.", he: fade(e.he, 2).text, big: false, audio: ["line", p.key],
-      answer: [e.english || e.title || ""], answerHe: e.he, hint: "Prayer text: checked against its source by a computer, not proofread by a person." };
+      answer: [e.english || e.title || ""], answerHe: e.he, hint: "Prayer text, as in its source." };
   }
   if (p.kind === "gender") {
     const g = c.genderPairs?.get(p.key); if (!g) return null;
     return { kind: "gender", prompt: g.who === "speaker" ? "Is this said by a man or a woman?" : "Is this said to a man or a woman?", he: g.forms.f.he, big: false, audio: ["word", g.audio.f || `${p.key}-f`],
-      answer: [`The woman form of: ${g.en}`, `The man form: ${g.forms.m.he} (${g.forms.m.translit})`], answerHe: "", hint: "Draft sentence, not checked by a native speaker." };
+      answer: [`The woman form of: ${g.en}`, `The man form: ${g.forms.m.he} (${g.forms.m.translit})`], answerHe: "", hint: "" };
   }
   if (p.kind !== "word") return null;
   const lesson = byId[p.lessonId]; const w = lesson?.words[p.n - 1]; if (!w) return null;

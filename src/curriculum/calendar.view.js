@@ -11,7 +11,7 @@
  * ctx.now (optional, returns Date) is used by tests. Geolocation is never requested here.
  */
 import {
-  nextHolidays, candleLighting, havdalah, formatTime, floorToMinute, roundToMinute, isoDate, parseISO, addDays, weekday, saturdayOnOrAfter, shabbatFridayOf,
+  nextHolidays, candleLighting, havdalah, formatTime, floorToMinute, roundToMinute, isoDate, longDate, shortDate, parseISO, addDays, weekday, saturdayOnOrAfter, shabbatFridayOf,
 } from "./calendar.js";
 import { parshaOnShabbat } from "./calendar.parsha.js";
 import { monthGrid, yearGrid, dayDetail, hebrewInfo, WEEKDAYS_EN, MONTHS_EN } from "./calendar.grid.js";
@@ -115,7 +115,7 @@ export function mount(root, ctx) {
       sayIt ? el("p", { class: "alef-say", lang: "he-Latn" }, sayIt) : null,
       el("p", {}, card.gloss),
       el("p", { class: "alef-reflect" }, card.text),
-      el("p", { class: "alef-cal-draft" }, el("small", {}, `Draft, not reviewed by clergy. Hebrew line from the text registry (${card.registryRef || card.registryId}, status: ${card.registryStatus}).`)));
+      null);
   }
 
   function timesBlock(g, l) {
@@ -128,11 +128,11 @@ export function mount(root, ctx) {
     const how = prefs.havdalah.mode === "minutes" ? `${prefs.havdalah.minutes} min after sunset` : `${prefs.havdalah.degrees} degrees below the horizon`;
     return el("div", {},
       cl
-        ? el("p", { class: "alef-candles" }, `${isoDate(cl.date)}: ${formatTime(floorToMinute(cl.candles), tz)} ${tz || "UTC"} `,
+        ? el("p", { class: "alef-candles" }, `${longDate(cl.date)}: ${formatTime(floorToMinute(cl.candles), tz)} ${tz || "UTC"} `,
             el("small", {}, `(candle lighting in ${l.name}; sunset ${formatTime(cl.sunset, tz)}, ${l.candleMinutes} min before; approximate, check with your community)`))
         : el("p", { class: "alef-candles" }, "No sunset on that date at this latitude."),
       hv
-        ? el("p", { class: "alef-havdalah" }, `${isoDate(hv.date)}: ${formatTime(roundToMinute(hv.havdalah), tz)} ${tz || "UTC"} `, el("small", {}, `(havdalah, ${how})`))
+        ? el("p", { class: "alef-havdalah" }, `${longDate(hv.date)}: ${formatTime(roundToMinute(hv.havdalah), tz)} ${tz || "UTC"} `, el("small", {}, `(havdalah, ${how})`))
         : el("p", { class: "alef-havdalah" }, "Havdalah time is not computable at this latitude with the chosen method; choose \"minutes after sunset\"."));
   }
 
@@ -146,17 +146,17 @@ export function mount(root, ctx) {
     const hols = nextHolidays(isoDate(g), 3, { mode: prefs.observance });
     const slot = hour >= 16 ? "evening" : "morning";
     todayBox.replaceChildren(...[
-      el("p", { class: "alef-hebdate" }, `${det.weekdayName} ${isoDate(g)} · `, `${heb.label}`, " ", heText(`${heb.dayHe} ${heb.monthHe} ${heb.yearHe}`)),
+      el("p", { class: "alef-hebdate" }, `${longDate(g)} · `, `${heb.label}`, " ", heText(`${heb.dayHe} ${heb.monthHe} ${heb.yearHe}`)),
       det.holidays.length ? el("p", { class: "alef-today-holiday" }, det.holidays.map((h) => h.en).join("; ")) : null,
       cardBlock("morning", g, slot === "morning", "alef-prompt-m"),
       el("section", { "aria-labelledby": "alef-shabbat-h" },
         el("h2", { id: "alef-shabbat-h" }, tr(ctx, "cal.candles", "Shabbat candle lighting")),
-        el("p", { class: "alef-parsha" }, sp ? ["Torah portion this Shabbat (", isoDate(nextSat), "): ", el("strong", {}, el("a", { href: "#/torahread", "aria-label": `Read about the Torah portion ${sp.en}` }, sp.en)), " ", heText(sp.he), " ", el("span", { class: "muted" }, "(The full portion text is not in Aleph yet; the link opens the Torah reading page.)")] : `Shabbat ${isoDate(nextSat)}: no regular Torah portion (festival Shabbat).`),
+        el("p", { class: "alef-parsha" }, sp ? ["Torah portion this Shabbat (", longDate(nextSat), "): ", el("strong", {}, el("a", { href: "#/parashah", "aria-label": `Open this week's Torah portion, ${sp.en}, section by section` }, sp.en)), " ", heText(sp.he), " ", el("span", { class: "muted" }, "(The weekly Torah portion is called the parashah. The link opens it section by section.)")] : `Shabbat ${longDate(nextSat)}: no regular Torah portion (festival Shabbat).`),
         timesBlock(g, l)),
       el("section", { "aria-labelledby": "alef-up-h" },
         el("h2", { id: "alef-up-h" }, tr(ctx, "cal.upcoming", "Coming up")),
         el("ul", { class: "alef-holidays" }, ...hols.map((h) =>
-          el("li", { "data-holiday": h.id }, el("strong", {}, el("a", { href: `#/day/${h.start}` }, h.en)), " ", heText(h.he), ` ${h.start}${h.end !== h.start ? " to " + h.end : ""}`,
+          el("li", { "data-holiday": h.id }, el("strong", {}, el("a", { href: `#/day/${h.start}` }, h.en)), " ", heText(h.he), ` ${shortDate(h.start)}${h.end !== h.start ? " to " + shortDate(h.end) : ""}`,
             h.verified === "unverified" ? " (date rule unverified)" : "")))),
       cardBlock("evening", g, slot === "evening", "alef-prompt-e")].filter(Boolean));
   }
@@ -230,10 +230,10 @@ export function mount(root, ctx) {
     const d = dayDetail(g, gridOpt());
     const l = loc();
     const kids = [
-      el("h3", {}, `${d.weekdayName} ${d.iso}`),
+      el("h3", {}, longDate(d.iso)),
       el("p", {}, d.hebrew.label, " ", heText(`${d.hebrew.dayHe} ${d.hebrew.monthHe} ${d.hebrew.yearHe}`)),
     ];
-    if (d.parsha) kids.push(el("p", {}, "Torah portion: ", el("strong", {}, el("a", { href: "#/torahread", "aria-label": `Read about the Torah portion ${d.parsha.en}` }, d.parsha.en)), " ", heText(d.parsha.he), " ", el("span", { class: "muted" }, "(Full text not in Aleph yet.)")));
+    if (d.parsha) kids.push(el("p", {}, "Torah portion: ", el("strong", {}, el("a", { href: "#/torahreader", "aria-label": `Open the Torah reader to find the portion ${d.parsha.en}` }, d.parsha.en)), " ", heText(d.parsha.he)));
     else if (weekday(g) === 6) kids.push(el("p", {}, "No regular Torah portion this Shabbat (festival)."));
     for (const h of d.holidays) kids.push(el("p", {}, el("strong", {}, h.en), " ", heText(h.he), h.days > 1 ? ` (day ${h.dayIndex} of ${h.days})` : ""));
     for (const h of d.eveOf) kids.push(el("p", {}, `Begins at sundown this evening: ${h.en}.`));

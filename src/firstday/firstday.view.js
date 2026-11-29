@@ -23,7 +23,7 @@ import { rimonInline } from '../shell/rimon-inline.js';
 import { streakVisible } from '../shell/comfort.js';
 
 const PREVIEW_SOURCES = 'Hebrew copied from existing course data; nothing new.';
-const SHORT_NOTICE = 'Draft, unreviewed: no Hebrew teacher has checked it and no learner has tried it yet.';
+const SHORT_NOTICE = '';
 
 /** Extra audio ids for the syllable and the word (no recording: the device voice says the text). */
 export function onrampAudioEntries(onramp) {

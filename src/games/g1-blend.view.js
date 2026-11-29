@@ -40,7 +40,7 @@ function setup(A) {
   const area = A.h('div', {});
   const after = A.h('p', { class: 'muted' });
   A.board.replaceChildren(host(A, 'rimon', 'Piece by piece, then all together!'), prompt, cards, area, after,
-    draftNote(A, 'Syllables are split by the app\'s rules; a teacher has not checked every split.'));
+    draftNote(A, 'Syllables are split by the app\'s rules.'));
   numberKeys(A, () => area.querySelector('.arc-choices'));
   const run = (words) => series(A, T, Math.min(cfg.count, words.length), (i, done) => {
     const w = words[i - 1];

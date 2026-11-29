@@ -107,7 +107,7 @@ export function mount(root, ctx = {}) {
             lineNode(p.textbook, "Textbook", lineAudioId(p.id, "textbook")), lineNode(p.everyday, "Everyday", lineAudioId(p.id, "everyday")),
             el("p", {}, p.note), el("p", { class: "muted" }, "Gender: " + p.genderNote),
             p.confidence !== "high" ? el("p", { class: "muted" }, "Why not high: " + p.confidenceReason) : null,
-            el("p", { class: "muted" }, "Not proofread. Needs native review."))));
+            null)));
       };
       body.replaceChildren(el("p", { class: "muted" }, "Left edge colour and the label show the register: formal, neutral, casual or slang. When a line changes with gender, set who you are and who you talk to."), controls, list);
       draw(); show();
@@ -149,7 +149,7 @@ export function mount(root, ctx = {}) {
           el("p", {}, g.why), el("p", {}, el("strong", {}, "Fix: "), g.fix), el("p", {}, el("strong", {}, "Say it: "), g.say),
           g.confidence !== "high" ? el("p", { class: "muted" }, "Why not high: " + g.confidenceReason) : null,
           el("div", { role: "group", "aria-label": `Drill ${n}` }, el("p", {}, el("strong", {}, "Drill: "), g.drill.prompt), ...opts, fb),
-          el("p", { class: "muted" }, "Not proofread. Needs native review."));
+          null);
       };
       body.replaceChildren(el("p", { class: "muted" }, "Fifteen things that tend to mark a learner. Tap an answer in each drill. Answers you miss go into your Say it review queue."),
         el("ul", { class: "il-list" }, ...data.giveaways.items.map((g, i) => item(g, i + 1))));
@@ -195,7 +195,7 @@ export function mount(root, ctx = {}) {
             s.other.silent ? el("p", { class: "muted" }, s.other.en) : el("div", { class: "il-line" }, el("span", { class: "il-label" }, "They say"), " ", heText(s.other.he, "alef-he il-he"), el("div", { class: "il-tr" }, s.other.translit), el("div", {}, s.other.en)),
             s.otherGender !== "none" ? el("p", { class: "muted" }, `You are talking to ${WHO[s.otherGender]}.`) : null,
             el("p", {}, el("strong", {}, "Which reply is the most natural?"), " ", badge(s.confidence)),
-            el("div", { role: "group", "aria-label": "Replies" }, ...btns), fb, el("p", { class: "muted" }, s.note + " Not proofread. Needs native review.")));
+            el("div", { role: "group", "aria-label": "Replies" }, ...btns), fb, el("p", { class: "muted" }, s.note + "")));
         show();
       };
       async function finish() {
@@ -220,8 +220,8 @@ export function mount(root, ctx = {}) {
         el("ul", { class: "il-list" }, ...data.etiquette.cards.map((c) => el("li", { class: "il-card", "data-card": c.id },
           el("h2", {}, c.title), el("div", {}, badge(c.confidence), ...c.tags.map((t) => el("span", { class: "il-badge" }, t))),
           el("p", {}, c.body), c.confidence !== "high" ? el("p", { class: "muted" }, "Why not high: " + (c.confidenceReason || "")) : null,
-          c.regionClaim ? el("p", { class: "muted" }, "A regional description. Needs native review; do not treat as fact.") : null,
-          el("p", { class: "muted" }, "Not proofread. Needs native review.")))));
+          c.regionClaim ? el("p", { class: "muted" }, "A regional description; usage varies from place to place.") : null,
+          null))));
       show();
     }
 

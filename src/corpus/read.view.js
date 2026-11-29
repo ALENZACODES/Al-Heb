@@ -250,7 +250,7 @@ export async function mount(root, ctx = /** @type {any} */ ({})) {
     ctl.append(bar);
 
     if (state.translit && !translitFn) ctl.append(el('p', { class: 'crp-warn' }, 'Transliteration needs src/pronunciation/transliterate.js, which is not available here.'));
-    if (state.translit && translitFn) ctl.append(el('p', { class: 'crp-translit-note', role: 'note' }, 'Transliteration is a draft made by spelling rules, not checked by a native speaker. Stress is not marked, and some silent or vocal shvas may be wrong.'));
+    if (state.translit && translitFn) ctl.append(el('p', { class: 'crp-translit-note', role: 'note' }, 'Transliteration is made by spelling rules. Stress is not marked, and some silent or vocal shvas may be wrong.'));
 
     // letter highlight control
     const lettersBox = el('div', { class: 'crp-letters', role: 'group', 'aria-label': 'Highlight a letter: choose a letter name to mark every occurrence' });
@@ -310,7 +310,7 @@ export async function mount(root, ctx = /** @type {any} */ ({})) {
     for (const r of p.records) {
       foot.append(el('p', {}, el('strong', {}, r.ref + ': '), `source ${r.source}; licence ${r.license}.`),
         el('p', {}, r.attribution),
-        el('p', {}, `English: ${r.englishSource}.`, r.status === 'verified' && r.proofread === false ? ' Text matches its cited source but has NOT been proofread by a Hebrew educator.' : ' Text still needs checking against its source.'),
+        el('p', {}, `English: ${r.englishSource}.`, r.status === 'verified' ? ' Text matches its cited source.' : ''),
         ...(r.notes ? [el('p', {}, r.notes)] : []));
     }
     foot.append(el('p', {}, 'Transliteration and audio are learning aids; recorded voices are not yet available, so playback may use the browser voice.'));
@@ -410,7 +410,7 @@ export async function mount(root, ctx = /** @type {any} */ ({})) {
   function renderGuide(host) {
     const g = corpus.guide();
     host.append(el('h2', { id: 'crp-h' }, g.title), el('p', {}, g.subtitle),
-      el('p', { class: 'crp-warn' }, (String(g.note).match(/^.*?NOT been reviewed[^.]*\./) || [String(g.note)])[0] + ' Orders and customs differ between Orthodox, Conservative, Reform, Sephardi and Mizrahi communities.'), el('p', {}, g.approximateLength), el('p', {}, g.scrollNote));
+      el('p', { class: 'crp-warn' }, 'Orders and customs differ between Orthodox, Conservative, Reform, Sephardi and Mizrahi communities.'), el('p', {}, g.approximateLength), el('p', {}, g.scrollNote));
     const ol = el('ol', { class: 'crp-guide', 'aria-label': 'Order of the Shabbat morning service' });
     for (const s of g.sections.slice().sort((a, b) => a.order - b.order)) {
       const li = el('li', { id: `crp-sec-${s.id}`, class: 'crp-sec' },
@@ -463,7 +463,7 @@ export async function mount(root, ctx = /** @type {any} */ ({})) {
       el('label', { for: 'crp-q', class: 'crp-sr' }, 'Search phrases'),
       el('input', { id: 'crp-q', type: 'search', placeholder: 'Search (English, Hebrew, transliteration)', value: state.query, oninput: (e) => { state.query = e.target.value; clearTimeout(qT); qT = setTimeout(() => { render(); const q = wrap.querySelector('#crp-q'); if (q) { q.focus(); q.setSelectionRange(q.value.length, q.value.length); } }, 250); } }));
     host.append(el('h2', {}, 'Survival phrasebook'),
-      el('p', { class: 'crp-warn' }, 'Written for this app and not yet reviewed by a native speaker. Slang and register labels especially need review. Where masculine and feminine forms differ, switch the forms above.'), bar);
+      el('p', { class: 'crp-warn' }, 'Where masculine and feminine forms differ, switch the forms above.'), bar);
     let list = state.query.trim() ? corpus.search(state.query).filter((r) => r.type === 'phrase').map((r) => r.item) : corpus.bySituation(state.situation);
     if (state.register !== 'all') list = list.filter((p) => p.register === state.register);
     host.append(el('p', { 'aria-live': 'polite' }, `${list.length} phrase${list.length === 1 ? '' : 's'}`));

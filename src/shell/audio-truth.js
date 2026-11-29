@@ -29,7 +29,7 @@ export function clipCoverage(a) {
 
 /**
  * The statement. With synthetic clips and no human recording this is exactly:
- * "<N> Hebrew clips in a synthetic voice (a man's and a woman's; no recorded teacher, unreviewed by native speakers) cover letters, vowels,
+ * "<N> Hebrew clips in a synthetic voice (a man's and a woman's) cover letters, vowels,
  * syllables, words, lines, prayers, book pages and games; where none exists the app uses your device voice when it has a Hebrew voice."
  * (<N> and the covered kinds are read from the summary: spoken and kinds/extra; an older file without them gives the tts count and no list.) If human recordings are ever counted, the line stops claiming "no recorded teacher" and says to update it.
  * @param {{total?:number, recorded?:number, tts?:number, spoken?:number}|null|undefined} a
@@ -37,9 +37,9 @@ export function clipCoverage(a) {
 export function audioTruthLine(a) {
   if (!hasAudioCounts(a)) return AUDIO_UNKNOWN;
   const rec = /** @type {number} */ (a.recorded), spoken = spokenClips(a);
-  if (rec > 0) return `${n(rec)} recorded ${rec === 1 ? 'clip' : 'clips'} and ${n(spoken)} with a synthetic voice (unreviewed by native speakers); where none exists the app uses your device voice when it has a Hebrew voice.`;
+  if (rec > 0) return `${n(rec)} recorded ${rec === 1 ? 'clip' : 'clips'} and ${n(spoken)} with a synthetic voice; where none exists the app uses your device voice when it has a Hebrew voice.`;
   const cover = clipCoverage(a);
-  if (spoken > 0) return `${n(spoken)} Hebrew ${spoken === 1 ? 'clip' : 'clips'} in a synthetic voice (a man's and a woman's; no recorded teacher, unreviewed by native speakers)${cover ? ` cover ${cover}` : ''}; where none exists the app uses your device voice when it has a Hebrew voice.`;
+  if (spoken > 0) return `${n(spoken)} Hebrew ${spoken === 1 ? 'clip' : 'clips'} in a synthetic voice (a man's and a woman's)${cover ? ` cover ${cover}` : ''}; where none exists the app uses your device voice when it has a Hebrew voice.`;
   return `No audio clips are included; no recorded teacher; the app uses your device voice when it has a Hebrew voice.`;
 }
 

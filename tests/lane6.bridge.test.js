@@ -142,7 +142,7 @@ test('view: hub lists the ladder and the four shelves', async () => {
   const r = new N('div'); const un = mount(r, mkCtx({}));
   await waitFor(() => /Modern texts shelf/.test(r.text));
   for (const h of ['#/bridge/books', '#/bridge/lines', '#/bridge/words', '#/bridge/modern']) assert.ok(find(r, (n) => n.attrs.href === h), h);
-  assert.match(r.text, /Vowel marks off/); assert.match(r.text, /Both off/); assert.match(r.text, /Draft/);
+  assert.match(r.text, /Vowel marks off/); assert.match(r.text, /Both off/); assert.doesNotMatch(r.text, /no Hebrew teacher/i);
   un();
 });
 

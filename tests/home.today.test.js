@@ -85,7 +85,7 @@ test('home view: baby-step layout for a new learner (Today card, five destinatio
   assert.equal(root.querySelector('.opening'), null, 'opening prayer draft card is not on a new learner Home');
   assert.equal(root.querySelector('#today-streak'), null);
   const beginnerLinks = ['#home-dests-host', '#home-today-host', '#home-rest'].flatMap(id => root.querySelector(id)?.queryAll('a') || []);
-  assert.ok(beginnerLinks.length >= 5 && beginnerLinks.length <= 8, 'beginner actions stay compact beside the separate showcase');
+  assert.ok(beginnerLinks.length >= 5 && beginnerLinks.length <= 9, 'beginner actions stay compact beside the separate showcase');
   un();
 });
 test('home view: a returning learner keeps the full sections; the old opening-prayer placeholder card is gone (the opening prayer opens the app)', async () => {

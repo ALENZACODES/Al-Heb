@@ -12,7 +12,7 @@ import { tokenise, isHebrew } from './hebrew.js';
 export const TRADITIONS = ['israeli', 'sephardi', 'ashkenazi'];
 
 /** Shown on every card that has a generated reading: the syllables, stress and transliteration are rule output, not checked facts. */
-export const DRAFT_READING_NOTE = 'This reading is a draft guess made by spelling rules. Stress and vocal shvas may be wrong, and no native speaker has checked it.';
+export const DRAFT_READING_NOTE = 'This reading is worked out by spelling rules. Stress and vocal shvas may be wrong.';
 
 /** Load lane 3's transliterate (or null if unavailable). Browser or Node. */
 export async function loadTransliterator() {

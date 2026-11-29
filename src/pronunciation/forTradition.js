@@ -84,7 +84,7 @@ export function audioNote(tradition, { hasRecording = false } = {}) {
   const t = normalize(tradition);
   if (hasRecording) return '';
   if (t === 'israeli') return 'If a word has no recording yet, your device reads it in Israeli Hebrew.';
-  if (t === 'sephardi' || t === 'ashkenazi') { const art = t === 'ashkenazi' ? 'an' : 'a'; return `When ${art} ${LABELS[t]} clip is in the audio bank, you hear that file. If there is none, you hear the Israeli clip, and the ${LABELS[t]} reading is shown in English letters.` + (t === 'ashkenazi' ? ' If a word has no clip in either bank, nothing plays: read the English letters.' : ''); }
+  if (t === 'sephardi' || t === 'ashkenazi') { return `You hear the ${LABELS[t]} reading when Aleph has one. Otherwise you hear the Israeli voice, and the ${LABELS[t]} reading is shown in English letters.` + (t === 'ashkenazi' ? ' If a word has no sound at all, read the English letters.' : ''); }
 }
 
 /** Tradition for content that exists only in Modern Israeli Hebrew (phrasebook, Israel track): never the congregation. */
@@ -113,7 +113,7 @@ export function playLine(r, tradition, what = 'this') {
 /** Line for views that cannot know whether a recording exists: names the setting and what is shown instead. */
 export function settingLine(tradition) {
   const t = normalize(tradition);
-  return `Your setting: ${LABELS[t]}. The English-letter spelling below follows it${t === 'israeli' ? '' : ` (made by rules, not checked by a native ${LABELS[t]} speaker)`}.`;
+  return `Your setting: ${LABELS[t]}. The English-letter spelling below follows it${t === 'israeli' ? '' : ' (made by rules)'}.`;
 }
 
 /**
@@ -139,7 +139,7 @@ export function audioSupport(tradition, { browserVoiceAnyway = false, audioFree 
   if (audioFree) return { ...base, deviceVoice: false, supported: 'off', line: 'Sound is off: you chose to learn without audio. Every step can be done by reading.' };
   if (recorded > 0) return { ...base, deviceVoice: t === 'israeli', supported: 'recorded', line: `Some items have audio clips (synthetic voices). Anything else is read by your device voice, which is Israeli Hebrew${t === 'israeli' ? '' : `, not ${L}`}.` };
   if (t === 'israeli') return { ...base, deviceVoice: true, supported: 'device', line: 'Ari and Noa read every word aloud in Israeli Hebrew.' };
-  if (t === 'sephardi') return { ...base, deviceVoice: true, supported: 'device', line: 'When a Sephardi clip is in the audio bank, you hear that file. If there is none, you hear the Israeli clip, and the Sephardi reading is shown in English letters.' };
+  if (t === 'sephardi') return { ...base, deviceVoice: true, supported: 'device', line: 'You hear the Sephardi reading when Aleph has one. Otherwise you hear the Israeli voice, and the Sephardi reading is shown in English letters.' };
   if (browserVoiceAnyway) return { ...base, deviceVoice: true, supported: 'device-mismatch', line: `No ${L} audio yet. The device voice is on: it speaks Israeli Hebrew, so it will not sound ${L}.` };
-  return { ...base, deviceVoice: false, supported: 'none', line: `When an ${L} clip is in the audio bank, you hear that file. If there is none, you hear the Israeli clip, and the ${L} reading is shown in English letters.` };
+  return { ...base, deviceVoice: false, supported: 'none', line: `You hear the ${L} reading when Aleph has one. Otherwise you hear the Israeli voice, and the ${L} reading is shown in English letters.` };
 }

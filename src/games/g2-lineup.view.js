@@ -38,7 +38,7 @@ function setup(A) {
   const area = A.h('div');
   const after = A.h('p', { class: 'muted', 'aria-live': 'polite' });
   A.board.replaceChildren(host(A, 'ari', 'Everything in its place.'), prompt, area, after,
-    draftNote(A, 'Words come from the app\'s word lists (Friday from the reading books). A native reader has not checked them yet.'));
+    draftNote(A, 'Words come from the app\'s word lists (Friday from the reading books).'));
   numberKeys(A, () => area.querySelector('.tg-tray'));
   start(A, (D, T) => {
     const lines = shuffle(cfg.sets, rnd);

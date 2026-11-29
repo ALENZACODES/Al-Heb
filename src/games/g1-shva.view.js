@@ -47,7 +47,7 @@ function setup(A) {
   const meaning = A.h('p', { class: 'muted' });
   const area = A.h('div', {});
   A.board.replaceChildren(host(A, 'noa', 'Two little dots: say them, or keep quiet?'), prompt, wordEl, meaning, area,
-    draftNote(A, 'Verdicts come from the app\'s shva rules; only shvas where the simple and the full rules agree are asked. A teacher has not checked every word.'));
+    draftNote(A, 'Verdicts come from the app\'s shva rules; only shvas where the simple and the full rules agree are asked.'));
   numberKeys(A, () => area.querySelector('.arc-choices'));
   const run = (qs) => series(A, T, qs.length, (i, done) => {
     const q = qs[i - 1], cl = letterClusters(q.word.he);

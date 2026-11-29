@@ -249,7 +249,7 @@ export function mount(root, ctx = {}) {
         h('p', {}, h('strong', {}, 'Outsider marker: '), d.marker),
         h('p', {}, h('strong', {}, 'Listen for: '), d.listenFor),
         h('p', {}, h('strong', {}, 'Try this: '), d.tryThis),
-        d.verified === false ? h('p', {}, h('em', {}, 'A teacher has not checked this tip yet. Treat it as a hint, not a rule.')) : '',
+        d.verified === false ? h('p', {}, h('em', {}, 'Treat this tip as a hint, not a rule.')) : '',
         h('ul', {}, d.examples.map((e) => h('li', {}, he(e.he, 'he-small'), ` ${e.translit} - ${e.gloss}`))),
         d.sources.length ? h('p', {}, h('small', {}, 'Sources: '), d.sources.map((x, i) => [i ? ', ' : '', link(x)])) : '');
       for (const x of d.unverifiedExtras ?? []) {

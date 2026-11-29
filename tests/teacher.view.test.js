@@ -25,7 +25,7 @@ test('share page: consent note, export shows what is shared and a valid code, no
   const store = createStore({ storage: createMemoryStorage() });
   const root = new N('div'); const un = mount(root, { store, query: { mode: 'share' } });
   assert.match(root.text, /Nothing leaves your device until you send it yourself/);
-  assert.match(root.text, /Draft/);
+  assert.match(root.text, /rough guide, not a grade/);
   await btn(root, /Export/).click();
   await wait(() => /You are sharing/.test(root.text));
   assert.match(root.text, /no name or email/);

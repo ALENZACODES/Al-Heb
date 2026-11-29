@@ -79,9 +79,9 @@ test('wording: says what it certifies and what it cannot prove; no verified, acc
   assert.match(COPY.what(''), /first-try score/); assert.match(COPY.what(''), /own records/);
   assert.match(COPY.limits, /no server and no signature/); assert.match(COPY.limits, /not a proctored assessment/); assert.match(COPY.limits, /A teacher can check the rule and each lesson/);
   // the same limit the Awards page states about the pass mark
-  assert.match(EVIDENCE_SUMMARY, /have not been reviewed by a qualified Hebrew teacher/); assert.match(COPY.limits, /have not been reviewed by a qualified Hebrew teacher/);
+  assert.doesNotMatch(EVIDENCE_SUMMARY, /have not been reviewed/); assert.match(COPY.limits, /pass rule is Aleph’s own/);
   const gallery = readFileSync(new URL('../src/awards/gallery.view.js', import.meta.url), 'utf8');
-  assert.match(gallery, /#\/certificate/); assert.match(gallery, /self-issued from your own records, not reviewed/);
+  assert.match(gallery, /#\/certificate/); assert.match(gallery, /made from your own records on this device/);
 });
 
 test('the page prints only the sheet', () => {

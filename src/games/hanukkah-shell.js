@@ -181,7 +181,7 @@ export function createPage(root, ctx, { id, title, titleHe, blurb, howTo = [], c
     h('p', { class: 'arc-blurb' }, blurb),
     howTo.length ? h('details', { class: 'arc-howto', open: best?.plays ? undefined : true }, h('summary', {}, 'How to Play'), h('ol', {}, ...howTo.map((s) => h('li', {}, s)))) : null,
     envPicture(id), status, board, controls, results,
-    h('p', { class: 'muted arc-foot' }, best?.plays ? `Your best on this device: ${best.best} (played ${best.plays} time${best.plays === 1 ? '' : 's'}).` : 'Scores are saved on this device.'));
+    h('p', { class: 'muted arc-foot' }, best?.plays ? (Number.isFinite(best.best) ? `Your best on this device: ${best.best} (played ${best.plays} time${best.plays === 1 ? '' : 's'}).` : `Played ${best.plays} time${best.plays === 1 ? '' : 's'} on this device.`) : 'Scores are saved on this device.'));
   root.replaceChildren(article);
   return {
     article, status, board, controls, results,
@@ -201,7 +201,7 @@ export function pageResults(P, ctx, { id, heading, lines = [], score = 0, stars 
     hEl,
     h('p', { class: 'game-stars', 'aria-label': `${stars} of 3 stars` }, '★'.repeat(stars) + '☆'.repeat(3 - stars)),
     ...lines.map((l) => (typeof l === 'string' ? h('p', {}, l) : l)),
-    h('p', { class: 'muted' }, newBest ? `New best: ${rec.best}!` : `Your best on this device: ${rec.best} (played ${rec.plays} time${rec.plays === 1 ? '' : 's'}).`),
+    h('p', { class: 'muted' }, newBest ? `New best: ${rec.best}!` : Number.isFinite(rec.best) ? `Your best on this device: ${rec.best} (played ${rec.plays} time${rec.plays === 1 ? '' : 's'}).` : `Played ${rec.plays} time${rec.plays === 1 ? '' : 's'} on this device.`),
     h('div', { class: 'row hk-row' },
       h('button', { type: 'button', class: 'btn', onclick: onAgain }, 'Play Again'),
       next ? h('a', { class: 'btn secondary', href: `#/${next.id}` }, `Next: ${next.title}`) : null,

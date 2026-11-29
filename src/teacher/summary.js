@@ -10,7 +10,7 @@ export const MAX_SUMMARY_BYTES = 8 * 1024;      // one summary
 export const MAX_TOTAL_BYTES = 256 * 1024;      // everything a teacher pastes or loads at once
 export const MAX_LEARNERS = 60;
 export const MAX_NAME = 60;
-export const DRAFT_NOTE = 'Draft: not reviewed by an educator. Counts come from this device only and are a rough guide, not a grade.';
+export const DRAFT_NOTE = 'Counts come from this device only and are a rough guide, not a grade.';
 
 const ID = /^[a-z0-9][a-z0-9:_|-]{0,47}$/;
 const LESSON = /^[a-z]{1,3}\d{1,3}$/;

@@ -21,7 +21,7 @@ export const SIGNS = Object.freeze({
   "hitpa'el": 'the dictionary form starts with הת, the present with מת (before ס, ש, צ or ז the ת moves in one letter)',
 });
 export const NO_SIGN = 'No pattern sign is written for this pattern yet. The letters below are counted from the forms the word list holds.';
-export const REVIEW_NOTE = 'The meaning shifts and signs are the usual textbook summaries, and no Hebrew teacher has checked them here. Every Hebrew form on this page is copied from the word list; none is made by a rule.';
+export const REVIEW_NOTE = 'The meaning shifts and signs are the usual textbook summaries. Every Hebrew form on this page is copied from the word list; none is made by a rule.';
 
 const FORM_ORDER = ['dictionary', 'present', 'future', 'infinitive'];
 /** Short names for the forms, for sentences (the verb table keeps the longer FORM_LABELS). */

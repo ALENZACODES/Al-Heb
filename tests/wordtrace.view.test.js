@@ -52,7 +52,7 @@ test('empty state: with no traced letters there are no words and the screen says
   assert.doesNotMatch(root.textContent, /Wiktionary contributors/); // credits live once, on #/credits
   assert.equal(btn(root, 'next-word'), null);
   assert.ok(sel(root, '.notice'), 'draft notice present');
-  assert.match(txt(sel(root, '.notice')), /DRAFT/);
+  assert.match(txt(sel(root, '.notice')), /follow your teacher/);
   unmount();
 });
 

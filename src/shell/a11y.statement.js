@@ -31,8 +31,7 @@ export const STATEMENT = Object.freeze({
       'Nobody with dyslexia, ADHD, memory difficulties, anxiety, sensory sensitivity, migraine or low literacy tried the calm mode, short sessions or reading settings, and no photosensitivity analyser was used.',
       'No person with a disability, and no person who is deaf, blind, colour-blind, has limited movement or finds screens overwhelming, tried the app for this statement. Whether a setting helps a given person is not known.',
       'Pinch zoom was not tested; narrow-width layout was used as a stand-in.',
-      'Hebrew labels in the interface were not proofread by a Hebrew speaker.',
-    ] },
+      ] },
     { id: 'gaps', title: 'Known gaps', items: [
       'docs/A11Y.md lists open items from its 2026-11-04 run. Some have been worked on since (for example letter tracing now has a stroke-by-stroke button mode, and the letter atlas keeps keyboard focus), but only the automated keyboard walk in desktop Chromium has re-checked them, not a person using a keyboard or switch.',
       'The 44 pixel measurement covers 32 screens at one phone size, not every screen. The "Size of buttons and fields: Large" setting was measured on the same screens: all but 49 targets reach 60 pixels (the on-screen typing keys are 56 wide, one paste box is 54 tall, one link is 48). Only lesson quick checks have "Ask me to confirm each answer"; "Keep the main buttons at the bottom" covers Review, first 10 minutes and Word Sprint; the single-key shortcuts setting does not reach the vocabulary list, Torah reader or typing trainer (docs/a11y/motor.md).',

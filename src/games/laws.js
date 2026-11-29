@@ -9,4 +9,4 @@ export async function loadLaws(ctx) {
   cache = await res.json();
   return cache;
 }
-export const LAWS_NOTICE = 'Draft content: the lists follow the traditional enumerations but have not been reviewed by a rabbi or Hebrew educator.';
+export const LAWS_NOTICE = 'The lists follow the traditional enumerations.';

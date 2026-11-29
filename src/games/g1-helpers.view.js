@@ -58,7 +58,7 @@ function setup(A) {
   const meaning = A.h('p', { class: 'muted' });
   const actions = A.h('div', { class: 'row' });
   A.board.replaceChildren(host(A, 'ari-side', 'Some letters help quietly. Spot them.'), prompt, wordEl, meaning, actions,
-    draftNote(A, 'Helpers are found by a simple rule set over the app\'s pointed words; a teacher has not checked every word.'));
+    draftNote(A, 'Helpers are found by a simple rule set over the app\'s pointed words.'));
   const run = (words) => series(A, T, words.length, (i, done) => {
     const w = words[i - 1], cl = letterClusters(w.he), want = new Set(helperTargets(w.he));
     let found = 0;

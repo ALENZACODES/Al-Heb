@@ -22,5 +22,5 @@ test('the four preview features: preview tier, listed in the More sheet Preview 
   const v0 = new Set(menuSections(ROUTES, av).flatMap((g) => g.items.map((r) => r.name)));
   const pv = new Set(previewGroups(ROUTES, av).flatMap((g) => g.items.map((r) => r.name)));
   for (const n of FOUR) { const r = ROUTES.find((x) => x.name === n); assert.ok(r, n); assert.equal(tierOf(r), 'preview', n); assert.ok(PREVIEW_HIDDEN.has(n) ? !pv.has(n) : pv.has(n), n + (PREVIEW_HIDDEN.has(n) ? ' triaged hidden (docs/v0/PREVIEW-TRIAGE.md)' : ' in Preview group')); assert.ok(!v0.has(n), n + ' not in v0 groups'); }
-  assert.match(t('nav.preview.title'), /^Preview/);
+  assert.equal(t('nav.preview.title'), 'Explore more');
 });

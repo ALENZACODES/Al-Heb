@@ -36,7 +36,7 @@ function setup(A) {
   const grid = A.h('div', { class: 'g2-grid', role: 'group', 'aria-label': 'Pantry doors', style: `grid-template-columns:repeat(${cfg.size},auto)` });
   const after = A.h('p', { class: 'muted', 'aria-live': 'polite' });
   A.board.replaceChildren(host(A, 'rimon', 'Only the words of the target topic!'), head, grid, after,
-    draftNote(A, 'Words and topics come from the app\'s word lists. A native reader has not checked them yet.'));
+    draftNote(A, 'Words and topics come from the app\'s word lists.'));
   start(A, (D, T) => {
     const ids = cfg.close ? pickTopics(D, 3, rnd, true) : cfg.target ? [cfg.target, ...pickTopics(D, 4, rnd).filter((x) => x !== cfg.target)].slice(0, 4) : pickTopics(D, 4, rnd);
     let target = ids[0], hits = 0;

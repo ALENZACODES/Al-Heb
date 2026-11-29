@@ -112,7 +112,7 @@ test("calendar view: candle lighting with location, next holidays, prompt (locke
   await waitFor(() => /Morning prompt/.test(root.text) && /Hanukkah/.test(root.text), { message: "/Morning prompt/.test(root.text) && /Hanukkah/.test(root.text)" });
   const t = root.text;
   assert.match(t, /23 Cheshvan 5787/);
-  assert.match(t, /2026-11-06: 16:\d\d|2026-11-06: 17:\d\d/);
+  assert.match(t, /November 6, 2026: 1[67]:\d\d/);
   assert.match(t, /Hanukkah/);
   assert.match(t, /Morning prompt/);
   assert.ok(root.find((n) => n.attrs.lang === "he" && n.attrs.dir === "rtl").length >= 2);

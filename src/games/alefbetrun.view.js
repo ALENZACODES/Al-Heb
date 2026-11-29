@@ -43,7 +43,7 @@ function setup(A) {
     const it = placed[i]; if (!it || cell.disabled) return;
     if (it.id === run[idx].id) {
       cell.classList.add('is-good'); cell.disabled = true; A.addScore(10); A.sfx('tick'); A.sayLetter(it); idx++;
-      if (idx >= run.length) { const secs = (Date.now() - t0) / 1000; const bonus = Math.max(0, Math.round(60 - secs)); A.addScore(bonus); A.announce(`Run complete in ${secs.toFixed(1)} s. Time bonus ${bonus}.`); A.finish({ won: true }); return; }
+      if (idx >= run.length) { const secs = (Date.now() - t0) / 1000; const bonus = Math.max(0, Math.round(60 - secs)); A.addScore(bonus); prompt.replaceChildren(`All ${run.length} of ${run.length} done`); A.announce(`Run complete in ${secs.toFixed(1)} s. Time bonus ${bonus}.`); A.finish({ won: true }); return; }
       show();
     } else { A.addScore(-2); A.sfx('error_soft'); A.miss(); cell.classList.add('is-bad'); setTimeout(() => cell.classList.remove('is-bad'), A.quiet ? 0 : 400); A.announce(`That is ${it.name}. Next is ${run[idx].name}.`); }
   };

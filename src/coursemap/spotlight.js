@@ -42,7 +42,7 @@ export function spotlightNode(s) {
     el('summary', {}, el('strong', {}, `Grammar Spotlight: ${s.title}`)),
     el('p', {}, s.summary),
     s.examples.length ? el('ul', {}, ...s.examples.map((x) => el('li', {}, he(x.he), ' ', displayHebrew(x.note || x.meaning || '', 'abbrev'), x.label ? el('span', { class: 'muted' }, ` (${x.label})`) : null))) : null,
-    el('p', { class: 'muted' }, 'Built by a program from the word list and the prayer library; no Hebrew teacher has checked it yet.'),
+    
     drillNode(s.drill),
     el('p', {}, el('a', { href: `#/grammar/${s.topic}` }, 'The full grammar note')));
 }

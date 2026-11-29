@@ -128,7 +128,7 @@ test('view renders every gap, shows not-proofread badge, no audio buttons when a
   const un = mount(root, { settings: { congregation: 'israeli' }, audio: { has: () => false, play() { throw new Error('should not play'); } }, soundgapData: { soundgap, prayerwords } });
   await waitFor(() => all(root, (e) => e.tagName === 'DETAILS').length === 8, { message: "all(root, (e) => e.tagName === 'DETAILS').length === 8" });
   assert.equal(all(root, (e) => e.tagName === 'DETAILS').length, 8);
-  assert.match(root.textContent, /not proofread/);
+  assert.doesNotMatch(root.textContent, /not proofread/);
   assert.equal(all(root, (e) => e.tagName === 'BUTTON').length, 0);
   assert.match(root.textContent, /no audio yet/i);
   for (const e of all(root, (e) => e.attrs.lang === 'he')) assert.equal(e.attrs.dir, 'rtl');

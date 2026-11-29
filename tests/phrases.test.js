@@ -356,7 +356,7 @@ test('help-09 stays a masculine addressee line for either narrator; help-03 show
   assert.match(phoneNotes[0].text, /addresses a man/);
   assert.match(phoneNotes[0].text, /To a man; to a woman: shelach/);
   assert.match(phoneNotes[0].text, /narrator does not change who is addressed/);
-  assert.match(phoneNotes[0].text, /not checked/);
+  assert.doesNotMatch(phoneNotes[0].text, /has not checked/);
   assert.equal(/[֐-׿]/.test(phoneNotes[0].text), false);
   for (const voice of VOICES) assert.equal(phone.forms.filter((f) => formServes(f, voice)).length, 1);
 
@@ -369,7 +369,7 @@ test('help-09 stays a masculine addressee line for either narrator; help-03 show
   assert.match(clash[0].text, /tikri/);
   assert.match(clash[0].text, /tikre'i lamishtara/);
   assert.match(clash[0].text, /not a verified correction/);
-  assert.match(clash[0].text, /not checked/);
+  assert.doesNotMatch(clash[0].text, /has not checked/);
   assert.equal(clash[0].text.includes(police.forms.find((f) => f.key === 'f').he), false);
   assert.equal(addressNotices(ambulance).length, 0);
   assert.equal(addressNotices(straight).length, 0);

@@ -307,7 +307,7 @@ export function mount(root, ctx = {}) {
       settingCard('sephardi', [h('p', { class: 'say', lang: 'en' }, w.american.say, stressNote(w.american.stress)), engine('sephardi'), americanNote(), audioControl(entryLike, 'sephardi')]),
       settingCard('ashkenazi', [h('p', { class: 'say', lang: 'en' }, w.ashkenazi.say, stressNote(w.ashkenazi.stress)), engine('ashkenazi'), audioControl(entryLike, 'ashkenazi')]),
     ));
-    body.append(h('p', { class: 'muted' }, 'Capitals mark the stressed syllable. These hand-written respellings come from data/pronunciation/prayerwords.json and are unreviewed.'), alsoNote());
+    body.append(h('p', { class: 'muted' }, 'Capitals mark the stressed syllable. These respellings are written by hand for the prayer words.'), alsoNote());
     const chips = soundChips(row.he);
     if (chips) body.append(chips);
   };

@@ -84,7 +84,7 @@ test("view: mounts, flags draft, runs to a result, saves placement.v1, unmounts"
   const played = [];
   const un = mount(root, { store, placementData: P, audio: { play: async (k, i) => { played.push([k, i]); return { ok: true }; } }, clock: { now: () => 1 } });
   const start = await waitFor(() => find(root, (n) => n.attrs.id === "placement-start"));
-  assert.match(root.text, /Draft, unreviewed/); assert.ok(DRAFT_NOTE.includes("untested guesses"));
+  assert.doesNotMatch(root.text, /unreviewed/); assert.ok(DRAFT_NOTE.includes("start at lesson r01"));
   start.click();
   for (let guard = 0; guard < 25 && !find(root, (n) => n.attrs.id === "placement-go"); guard++) {
     const he = find(root, (n) => n.attrs.lang === "he").text;

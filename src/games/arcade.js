@@ -80,8 +80,9 @@ export async function createArcade(root, ctx, spec) {
   const showStreak = setting('showStreak') !== false && setting('calmMode') !== true;
   let record = { ...emptyRecord(), ...(get(storeKey) || {}) };
   const earnedUnlock = record.unlocked || 1;
-  const cap = Math.min((spec.levels || LEVELS || { length: 5 }).length || 5, earnedUnlock + (ctx?.store ? arcadeBoost(loadRetention(ctx.store)) : 0));
-  let level = Math.min(cap, Math.max(1, Number(ctx?.route?.query?.level) || earnedUnlock));
+  const boost = ctx?.store ? arcadeBoost(loadRetention(ctx.store)) : 0;
+  const highestOpen = () => Math.min(spec.levels.length, (record.unlocked || 1) + boost);
+  let level = Math.min(highestOpen(), Math.max(1, Number(ctx?.route?.query?.level) || earnedUnlock));
   const mode = roundMode(ctx, spec.id); // ?daily=1 opens on the daily board; ?tournament=1 plays the open tournament run at level 1
   if (mode.level) level = mode.level;
   let daily = mode.daily, rnd = Math.random, roundSetup = null, alive = true;
@@ -167,7 +168,7 @@ export async function createArcade(root, ctx, spec) {
 
   function renderLevels() {
     levelBar.replaceChildren(...LEVELS.map((l) => {
-      const locked = l > cap;
+      const locked = l > highestOpen();
       const lv = record.levels?.[l];
       const stars = lv ? '★'.repeat(lv.stars) + '☆'.repeat(3 - lv.stars) : '☆☆☆';
       return h('button', {

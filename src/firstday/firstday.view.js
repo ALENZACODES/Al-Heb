@@ -20,6 +20,8 @@ import { isAudioFree } from '../shell/audiofree.js';
 import { soundOn, hapticsOn } from '../curriculum/exercises.session.js';
 import { showRimon } from '../shell/rimon-show.js';
 import { rimonInline } from '../shell/rimon-inline.js';
+import { readReg } from '../shell/profile-slots.js';
+import { READ_INSTEAD } from '../audio/hebrew-speech.js';
 import { streakVisible } from '../shell/comfort.js';
 
 const PREVIEW_SOURCES = 'Hebrew copied from existing course data; nothing new.';
@@ -44,10 +46,10 @@ export function mount(root, ctx) {
   // one line, before step 1: which reading style this screen follows and what sound to expect with it (no recorded clips exist yet)
   const support = audioSupport(tradition, { browserVoiceAnyway: !!ctx?.settings?.get?.('browserVoiceAnyway'), audioFree: isAudioFree(ctx), recorded: ctx?.audio?.summary?.recorded || 0 });
   const styleLine = el('p', { class: 'fd-style muted small', id: 'fd-style', 'data-audio-support': support.supported },
-    el('strong', {}, `Pronunciation style: ${LABELS[tradition]}.`), ' ', support.line, ' ', el('a', { href: '#/settings' }, 'Change in Settings'));
+    el('strong', {}, `Reading style: ${LABELS[tradition]}.`), ' ', support.line, ' ', el('a', { href: '#/settings' }, 'Change in Settings'));
   // exit X + progress bar on top, one action area at the bottom (CSS: body.fd-player hides the shell chrome)
   const meterFill = el('span', { class: 'fd-meter-fill' });
-  const meter = el('div', { class: 'fd-meter', role: 'progressbar', 'aria-label': 'Lesson progress', 'aria-valuemin': '0', 'aria-valuemax': '100', 'aria-valuenow': '0' }, meterFill);
+  const meter = el('div', { class: 'fd-meter', role: 'progressbar', 'aria-label': 'Lesson progress', 'aria-valuemin': '1', 'aria-valuemax': '5', 'aria-valuenow': '1' }, meterFill);
   const top = el('div', { class: 'fd-top' }, el('a', { class: 'fd-x', href: '#/', 'aria-label': 'Leave the lesson. Your progress is saved.' }, '✕'), meter);
   const foot = el('div', { class: 'fd-foot' });
   h1.className = 'visually-hidden';
@@ -64,9 +66,10 @@ export function mount(root, ctx) {
   // A practice round and the "heard or traced it" marks live for this tab only (sessionStorage). Trace it opens another page and
   // comes back; without these the view came back from the saved record, which for a learner practising a finished lesson was the
   // completion screen: "5 of 5 wins" with steps 3 to 5 never shown (review 5).
+  const profile = readReg().active;
   const SS_PRACTICE = 'alef:firstday.practice', SS_TRIED = 'alef:firstday.tried', PRACTICE_MS = 2 * 60 * 60 * 1000;
-  const ssGet = (k) => { try { return JSON.parse(globalThis.sessionStorage?.getItem(k) || 'null'); } catch { return null; } };
-  const ssSet = (k, v) => { try { if (v === null) globalThis.sessionStorage?.removeItem(k); else globalThis.sessionStorage?.setItem(k, JSON.stringify(v)); } catch { /* private mode: the round simply is not kept */ } };
+  const ssGet = (k) => { try { return JSON.parse(globalThis.sessionStorage?.getItem(k + '.' + profile) || 'null'); } catch { return null; } };
+  const ssSet = (k, v) => { try { if (v === null) globalThis.sessionStorage?.removeItem(k + '.' + profile); else globalThis.sessionStorage?.setItem(k + '.' + profile, JSON.stringify(v)); } catch { /* private mode: the round simply is not kept */ } };
   let offStreak = null; // store subscription for the live flame on the finish screen
   const say = (t) => { status.textContent = t; };
   const save = () => { if (practice) { ssSet(SS_PRACTICE, { progress, at: Date.now() }); return Promise.resolve(); } return storeSet(ctx, PROGRESS_KEY, progress); };
@@ -77,15 +80,13 @@ export function mount(root, ctx) {
   const hearNote = () => (isAudioFree(ctx) || tradition === 'israeli' ? el('span', { hidden: '' }) : el('p', { class: 'muted small fd-audio-note' }, audioNote(tradition)));
   // Steps whose Hear it or Trace it was used in this visit: Continue on a learn screen waits for one of them (27 Nov 2026 review:
   // the step that teaches the sound could be skipped without hearing it). Sound-free mode has no Hear it, so nothing waits there.
-  const tried = new Set(Array.isArray(ssGet(SS_TRIED)) ? ssGet(SS_TRIED) : []); let onTried = () => {};
+  const tried = new Set(Array.isArray(ssGet(SS_TRIED)) ? ssGet(SS_TRIED) : []);
   const markTried = (id) => { tried.add(id); ssSet(SS_TRIED, [...tried]); };
-  const listen = (hook, label = 'Hear it') => isAudioFree(ctx) ? el('span', { hidden: '' }) : el('button', { class: 'btn', type: 'button', 'data-hear': '1', onclick: async () => {
-    onTried();
-    const r = await playHook(ctx?.audio, hook);
-    say(playLine(r, tradition, 'it')); // one shared, tradition-aware sentence (never presents the Israeli device voice as the learner's style)
-    // 28 Nov 2026 review: a sound that failed still opened Continue with no word about it. The learner is never trapped, but the gate says plainly
-    // that nothing was heard and where the sound is written out.
-    if (!r || r.source === 'none' || r.played === false || r.ok === false) { try { const g = globalThis.document?.getElementById?.('fd-gate'); if (g) g.textContent = 'No sound played on this device, so you have not heard this one yet. The card says how it sounds in English letters; you can Continue, and try Hear it again later.'; } catch { /* minimal DOMs */ } }
+  const listen = (hook, label = 'Hear it', onResult) => isAudioFree(ctx) ? el('span', { hidden: '' }) : el('button', { class: 'btn', type: 'button', 'data-hear': '1', onclick: async () => {
+    const result = await playHook(ctx?.audio, hook);
+    if (!alive || result?.stopped) return;
+    say(result?.readingHint || playLine(result, tradition, 'it'));
+    onResult?.(result);
   } }, label);
   const wantPreview = () => ctx?.query?.part === 'preview';
 
@@ -93,12 +94,11 @@ export function mount(root, ctx) {
   // App-style player: learn screen, then one question per screen (pick, Check, feedback panel, Continue). Same steps, saving and scoring.
   let stage = 'learn', sel = null, verdict = null, combo = 0;
   const startedAt = Date.now();
-  const units = () => onramp.steps.reduce((a, st) => a + 1 + stepQuestions(st, lessonQs).length, 0);
-  const unitsBefore = (i) => onramp.steps.slice(0, i).reduce((a, st) => a + 1 + stepQuestions(st, lessonQs).length, 0);
-  const setMeter = (done, label) => {
-    const pct = Math.max(0, Math.min(100, Math.round((done / Math.max(1, units())) * 100)));
-    meterFill.setAttribute('style', `width:${pct}%`);
-    meter.setAttribute('aria-valuenow', String(pct)); meter.setAttribute('aria-valuetext', label);
+  const setMeter = (step, label) => {
+    const total = onramp.steps.length;
+    meterFill.setAttribute('style', 'width:' + (100 * step / total) + '%');
+    meter.setAttribute('aria-valuemax', String(total));
+    meter.setAttribute('aria-valuenow', String(step)); meter.setAttribute('aria-valuetext', label);
   };
   const footSet = (...kids) => { foot.className = 'fd-foot'; foot.replaceChildren(...kids.filter(Boolean)); };
   const chime = (ok) => { try { if (soundOn(ctx)) ctx.sfx.play(ok ? 'success' : 'miss'); } catch { /* sound is never the only cue */ } try { if (hapticsOn(ctx)) globalThis.navigator.vibrate(ok ? [12] : [30, 40, 30]); } catch { /* optional */ } showRimon(ok ? 'correct' : 'wrong', { settings: ctx?.settings, ms: 1800 }); };
@@ -130,7 +130,7 @@ export function mount(root, ctx) {
     if (memCard) { memCard.destroy(); memCard = null; }
     const me = s.kind === 'letter' ? entryFor(chain, s.letter) : null; // memory card: the big letter turns into its picture; the chain follows
     if (me) memCard = buildMemoryCard({ entry: me, glyph: he, tradition, audio: ctx?.audio, compact: true, hideSoundLine: true });
-    setMeter(unitsBefore(i), stepLabel);
+    setMeter(i + 1, stepLabel);
     // Resuming past step 1 says so and offers step 1 (25 Nov 2026 audit: "Start with one letter" opened on Step 3 of 5 with no word why).
     const resumeNote = i > 0 && !resumeShown ? el('p', { class: 'fd-resume muted small', role: 'note', 'data-resume': '1' }, `Picking up where you left off: steps 1 to ${i} are done. `,
       el('button', { class: 'btn secondary', type: 'button', id: 'fd-from-start', onclick: () => { practice = true; progress = migrateProgress(null); answered = null; stage = 'learn'; verdict = null; sel = null; say('Starting again from step 1. What you finished before stays finished.'); renderStep(); focus(); } }, 'Go back to step 1')) : null;
@@ -143,14 +143,31 @@ export function mount(root, ctx) {
     if (s.kind === 'letter') nodes.push(el('p', { class: 'fd-say' }, saySound(content?.consonants?.get?.(s.letter), tradition, { fallbackEn: L?.sound?.en || '' })));
     if (s.kind === 'vowel') nodes.push(el('p', { class: 'fd-say' }, el('strong', {}, V?.name || s.vowel), ': ', vowelSound(V, tradition).en, ` (${LABELS[tradition]} sound)`));
     if (s.kind === 'syllable' || s.kind === 'word') nodes.push(el('p', { class: 'fd-say' }, el('strong', {}, respell(s.he, tradition) || s.id), s.en ? `, "${s.en}"` : '', ` (how it sounds in English letters, ${LABELS[tradition]} style)`));
-    const hook = s.kind === 'letter' ? { kind: 'letter', id: s.letter } : s.kind === 'vowel' ? { kind: 'vowel', id: s.vowel } : { kind: 'word', id: `firstday-${s.id}` };
+    const hook = s.kind === 'letter' ? { kind: 'letter', id: s.letter } : s.kind === 'vowel' ? { kind: 'vowel', id: s.vowel } : s.kind === 'syllable' && s.id === 'sha' ? { kind: 'letter-lecture', id: 'shin-sound', text: he }
+      : { kind: 'word', id: s.lessonWord ? onramp.lesson + '-w' + s.lessonWord : 'firstday-' + s.id, text: he };
     try {
       const doc = root?.ownerDocument || globalThis.document;
       const buddy = rimonInline({ action: s.kind === 'letter' ? 'wave' : 'point', size: 104, label: 'Rimon', doc }).el;
       buddy.classList?.add?.('fd-learn-rimon');
       nodes.push(buddy);
     } catch { /* test DOMs and missing document: the letter still renders without the drawing */ }
-    const tools = el('div', { class: 'fd-foot-tools' }, listen(hook));
+    let bypass = false;
+    const tools = el('div', { class: 'fd-foot-tools' }, listen({ ...hook, text: he }, 'Hear it', result => {
+      if (stage !== 'learn' || onramp.steps[stepIndex(onramp, progress)]?.id !== s.id) return;
+      const heard = result && !result.stopped && result.ok !== false && result.played !== false && (result.source === 'file' || result.source === 'tts-fallback' || result.played === true);
+      if (heard) {
+        markTried(s.id); bypass = false;
+        gateNote.textContent = '';
+      } else {
+        bypass = true;
+        gateNote.textContent = result?.readingHint || READ_INSTEAD + ': ' + (respell(he, tradition) || s.id);
+      }
+      const button = foot.querySelector('#fd-continue');
+      if (button) {
+        button.disabled = false; button.removeAttribute?.('disabled'); button.removeAttribute?.('aria-disabled');
+        button.textContent = bypass ? 'Continue anyway' : 'Continue';
+      }
+    }));
     // Trace it opens the letter page with a way straight back to this step (27 Nov 2026 review: the only way back was the browser's Back).
     if (s.kind === 'letter') tools.append(el('a', { class: 'btn secondary', href: `#/letters/${s.letter}?from=firstday`, id: 'fd-trace', onclick: () => { markTried(s.id); } }, 'Trace it'));
     // Instruction, Hear it and Trace it all live in the footer so Continue cannot cover them.
@@ -166,8 +183,12 @@ export function mount(root, ctx) {
     body.replaceChildren(...nodes);
     const needsTry = !isAudioFree(ctx) && !tried.has(s.id) && !isWon(progress, s.id);
     const gateNote = el('p', { class: 'fd-gate small', id: 'fd-gate', role: 'status' }, needsTry ? (s.kind === 'letter' ? 'Press Hear it or Trace it first, then Continue.' : 'Press Hear it first, then Continue.') : '');
-    onTried = () => { markTried(s.id); const c = foot.querySelector('#fd-continue'); if (c) { c.disabled = false; c.removeAttribute?.('disabled'); c.removeAttribute?.('aria-disabled'); } gateNote.textContent = ''; };
-    footSet(el('p', { class: 'fd-action fd-foot-action' }, s.action), tools, gateNote, el('button', { class: 'btn fd-cta', type: 'button', id: 'fd-continue', ...(needsTry ? { disabled: '', 'aria-disabled': 'true', 'aria-describedby': 'fd-gate' } : {}), onclick: () => { if (!qs.length) { win(s); return; } stage = 'q'; answered = { qi: 0 }; sel = null; verdict = null; say(''); renderStep(); focusFirst(); } }, qs.length ? 'Continue' : 'Next'));
+    footSet(el('p', { class: 'fd-action fd-foot-action' }, s.action), tools, gateNote, el('button', { class: 'btn fd-cta', type: 'button', id: 'fd-continue', ...(needsTry ? { disabled: '', 'aria-disabled': 'true', 'aria-describedby': 'fd-gate' } : {}), onclick: async () => {
+      if (bypass) {
+        progress = { ...progress, hearOverrides: [...new Set([...(progress.hearOverrides || []), s.id])] };
+        await save();
+      }
+      if (!qs.length) { win(s); return; } stage = 'q'; answered = { qi: 0 }; sel = null; verdict = null; say(''); renderStep(); focusFirst(); } }, qs.length ? 'Continue' : 'Next'));
   }
 
   function renderQuestion(s, i, stepLabel, qs, qi) {
@@ -175,7 +196,7 @@ export function mount(root, ctx) {
     const last = qi + 1 >= qs.length;
     const right = q.options[q.answerIndex];
     newScreen(`${i}:q${qi}`);
-    setMeter(unitsBefore(i) + 1 + qi + (verdict ? 1 : 0), `${stepLabel}, question ${qi + 1} of ${qs.length}`);
+    setMeter(i + 1, `${stepLabel}, question ${qi + 1} of ${qs.length}`);
     const tiles = q.options.map((o, k) => {
       const b = el('button', { type: 'button', class: 'fd-opt fd-tile', 'data-n': String(k + 1), 'aria-pressed': String(sel === k), onclick: () => pick(k) },
         el('span', { class: 'fd-tile-n', 'aria-hidden': 'true' }, String(k + 1)), o.he ? heLabeled(o.text, o.label, 'alef-he fd-tile-he') : el('span', { class: 'fd-tile-txt' }, o.text));
@@ -266,6 +287,9 @@ export function mount(root, ctx) {
     const err = !practice && onrampDone(onramp, progress) && lesson ? await countLesson() : null;
     stage = 'learn'; verdict = null; sel = null;
     say(''); renderStep(); focus(); focusFirst();
+    if (!practice && !err && onrampDone(onramp, progress) && lesson) {
+      globalThis.document?.dispatchEvent?.(new CustomEvent('alef:firstday-complete', { detail: { lessonId: lesson.id } }));
+    }
     if (err) showSaveFailed(err);
   }
   const PRAISE = ['Yes! Well done.', 'Yes, that is right!', 'Exactly right.', 'Yes! You are reading Hebrew.'];
@@ -302,7 +326,7 @@ export function mount(root, ctx) {
     const vals = Object.values(progress.answers || {});
     const acc = vals.length ? Math.round((vals.filter(Boolean).length / vals.length) * 100) : null;
     const mins = Math.max(1, Math.round((Date.now() - startedAt) / 60000));
-    setMeter(units(), 'Lesson complete');
+    setMeter(onramp.steps.length, 'Step 5 of 5 complete');
     const stat = (big, small) => el('li', { class: 'fd-stat' }, el('span', { class: 'fd-stat-big' }, big), ' ', el('span', { class: 'fd-stat-small' }, small));
     const repeat = !practice && !!(nextLesson && lesson && nextLesson.id === lesson.id);
     body.replaceChildren(

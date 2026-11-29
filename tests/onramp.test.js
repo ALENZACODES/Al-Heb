@@ -197,7 +197,7 @@ test('first day follows the chosen tradition: a style line before step 1, and th
   await waitFor(() => /Step 1 of/.test(root.textContent), { message: 'step 1 never rendered' });
   const style = root.queryAll('p').find((p) => p.getAttribute('id') === 'fd-style');
   assert.ok(style, 'style line present');
-  assert.match(style.textContent, /Pronunciation style: Ashkenazi\./);
+  assert.match(style.textContent, /Reading style: Ashkenazi\./);
   assert.equal(style.getAttribute('data-audio-support'), 'none');
   assert.match(style.textContent, /Ashkenazi reading is shown in English letters/);
   const hear = btns(root, /Hear it/)[0]; assert.ok(hear);

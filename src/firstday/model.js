@@ -65,7 +65,7 @@ export function audioEntries(data, ladder) {
   return out;
 }
 export async function playHook(audio, hook) {
-  try { if (!audio?.play || !hook) return { source: 'none' }; return await audio.play(hook.kind, hook.id); } catch { return { source: 'none' }; }
+  try { if (!audio?.play || !hook) return { source: 'none' }; return await audio.play(hook.kind, hook.id, { text: hook.text }); } catch { return { source: 'none' }; }
 }
 
 // ---- ladder ----

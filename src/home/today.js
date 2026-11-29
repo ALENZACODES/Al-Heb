@@ -90,9 +90,9 @@ export function buildToday(o) {
     if (placed && ok('learn')) primary = rampFor(placed) || { href: lessonHref(placed), label: `Continue: lesson ${placed}${tag(placed)}`, kind: 'lesson', minutes: Number((o.lessons || []).find((l) => l.id === placed)?.estMinutes) || 0 };
     else if (ok(start)) primary = start === 'placement' ? { href: '#/placement', label: 'Continue: placement check' + previewTag('placement'), kind: 'placement' } : onramp;
     else if (ok('firstday')) primary = onramp;
-    else if (ok('learn') && nexts[0]) primary = { href: lessonHref(nexts[0].id), label: 'Continue: ' + nexts[0].title + tag(nexts[0].id), kind: 'lesson' };
+    else if (ok('learn') && nexts[0]) primary = { href: lessonHref(nexts[0].id), label: 'Continue: ' + nexts[0].title + tag(nexts[0].id), kind: 'lesson', minutes: Number(nexts[0].estMinutes) || 0 };
   } else if (backlog) primary = { href: '#/learn?review=1', label: welcomeBack ? 'Ease back in: review some due cards' : `Review ${dueCount} due cards first`, kind: 'review' };
-  else if (nexts[0] && ok('learn')) primary = rampFor(nexts[0].id) || { href: lessonHref(nexts[0].id), label: 'Continue: ' + nexts[0].title + tag(nexts[0].id), kind: 'lesson' };
+  else if (nexts[0] && ok('learn')) primary = rampFor(nexts[0].id) || { href: lessonHref(nexts[0].id), label: 'Continue: ' + nexts[0].title + tag(nexts[0].id), kind: 'lesson', minutes: Number(nexts[0].estMinutes) || 0 };
   else if (dueCount > 0 && ok('learn')) primary = { href: '#/learn?review=1', label: 'Continue: review due cards', kind: 'review' };
   else if (ok('learn')) primary = { href: '#/learn', label: 'Continue: open Learn', kind: 'learn' };
 
@@ -100,7 +100,7 @@ export function buildToday(o) {
     state: firstRun ? 'first-run' : 'learning', firstRun, primary, backlog, welcomeBack,
     away: firstRun ? 0 : Math.max(0, Number(o.daysAway) || 0), // whole days since the last study day (a short gap gets a friendly hello, 7+ the welcome-back path)
     onramp: { wins: Array.isArray(o.firstday?.wins) ? Math.min(ONRAMP_WINS, o.firstday.wins.length) : 0, total: ONRAMP_WINS },
-    lessons: ok('learn') ? nexts.map((l) => ({ id: l.id, title: l.title, href: lessonHref(l.id), tag: tag(l.id) })) : [],
+    lessons: ok('learn') ? nexts.map((l) => ({ id: l.id, title: l.title, href: lessonHref(l.id), tag: tag(l.id), minutes: Number(l.estMinutes) || 0 })) : [],
     allDone: !firstRun && nexts.length === 0,
     due: { count: dueCount, href: dueCount > 0 && ok('learn') ? '#/learn?review=1' : null },
     streak,
@@ -132,16 +132,17 @@ export function renderToday(today, t, onGoal, opts = {}) {
     : today.allDone ? 'All lessons in your track are complete. Use Review to keep them fresh.'
     : today.primary?.kind === 'lesson' ? 'Your next lesson is ready.' : today.primary ? 'Pick up where you left off.' : '';
   // At most 3 secondary links: due cards (when not already the main action), the lesson a backlog displaces, the morning verse, then practice.
+  const estimate = (lesson) => lesson?.minutes ? ` · about ${lesson.minutes} min` : '';
   const sec = [];
   if (today.due.href && today.primary?.kind !== 'review') sec.push(h('a', { href: today.due.href }, today.welcomeBack ? 'Ease in: review a few cards (' + dueText + ')' : dueText));
-  if (today.backlog && today.lessons[0]) sec.push(h('a', { href: today.lessons[0].href, class: 'next-lesson-link' }, 'Next lesson: ' + today.lessons[0].title + (today.lessons[0].tag || '')));
+  if (today.backlog && today.lessons[0]) sec.push(h('a', { href: today.lessons[0].href, class: 'next-lesson-link' }, 'Next lesson: ' + today.lessons[0].title + (today.lessons[0].tag || '') + estimate(today.lessons[0])));
   if (today.morning && !today.firstRun) sec.push(h('a', { href: today.morning.href, id: 'today-morning' }, today.morning.label));
   const room = 3 - sec.length;
   const moreLinks = today.firstRun ? [] : today.more.slice(0, Math.max(0, room));
   return h('section', { class: 'card today', id: 'home-today', 'aria-labelledby': 'h-today', 'data-state': today.state },
     h('h2', { id: 'h-today' }, t('home.today')),
     why ? h('p', { class: 'today-why' }, why) : null,
-    today.primary ? h('p', { class: 'today-main' }, h('a', { class: 'btn', id: 'today-continue', href: today.primary.href, style: 'display:block;text-align:center;font-size:1.15rem;padding:0.9rem 1rem;font-weight:700' }, today.primary.label)) : null,
+    today.primary ? h('p', { class: 'today-main' }, h('a', { class: 'btn', id: 'today-continue', href: today.primary.href, style: 'display:block;text-align:center;font-size:1.15rem;padding:0.9rem 1rem;font-weight:700' }, today.primary.label + (!today.firstRun ? estimate(today.primary) : ''))) : null,
     h('p', { id: 'today-due', class: 'muted' }, today.due.count === 0 ? dueText : (today.primary?.kind === 'review' ? dueText : '')),
     // The other review decks, named, so one number is never read as all of them (review 4: Home's count "never moved" while
     // Dictionary and Say it cards were being reviewed: they are separate decks, and Home showed only lesson cards).

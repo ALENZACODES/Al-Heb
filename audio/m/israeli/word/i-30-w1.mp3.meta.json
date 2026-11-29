@@ -5,9 +5,10 @@
  "voiceId": "he-IL-Wavenet-B",
  "tradition": "israeli",
  "inputText": "סֻכָּה",
- "inputSha256": "113b0d45dd7cf741257308e2e4f475d78d8aa1834f186e8280566c673ea07372",
  "ingestedAt": null,
  "licence": "customer-owned",
  "note": "Backfilled from the manifest (fix #21): paid-cloud library rendered on Google Cloud TTS with the Israeli WaveNet pair the owner passed for production 2026-11-05 (m he-IL-Wavenet-B, f he-IL-Wavenet-A; docs/audio/CASTING-REPORT.md). Slot-level provenance, not per-clip verified; render date not recorded.",
- "inputTextKind": "hebrew"
+ "inputTextKind": "hebrew",
+ "take": "r12-wp",
+ "checkedBy": "Hebrew-trained sound check (renikud), match 1.0; round 12"
 }

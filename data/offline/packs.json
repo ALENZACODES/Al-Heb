@@ -534,7 +534,7 @@
     ],
     [
      "src/shell/nav-model.js",
-     13226,
+     13410,
      1
     ],
     [
@@ -599,12 +599,17 @@
     ],
     [
      "src/shell/router.js",
-     50886,
+     51046,
      1
     ],
     [
      "src/shell/transient.js",
      1592,
+     1
+    ],
+    [
+     "src/shell/trip-routes.js",
+     561,
      1
     ],
     [

@@ -70,7 +70,7 @@
    "id": "i-47-w5",
    "source": "data/curriculum/lessons.json#I-47.words[4]",
    "he": "שָׁלוֹם",
-   "en": "peace",
+   "en": "peace; hello, goodbye",
    "translit": "shalom",
    "review": "needs-native-review: lesson word, not native-checked",
    "listen": {
@@ -347,7 +347,7 @@
      "id": "i-47-w5",
      "source": "data/curriculum/lessons.json#I-47.words[4]",
      "he": "שָׁלוֹם",
-     "en": "peace",
+     "en": "peace; hello, goodbye",
      "translit": "shalom",
      "review": "needs-native-review: lesson word, not native-checked",
      "listen": {

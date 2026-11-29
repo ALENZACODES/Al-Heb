@@ -21,7 +21,7 @@
    "id": "he9919e02",
    "he": "לְ־",
    "translit": "le",
-   "en": "to",
+   "en": "to, for",
    "kind": "word",
    "audioId": "he9919e02",
    "source": "data/vocab/words.json"
@@ -57,7 +57,7 @@
    "id": "h7d05bcca",
    "he": "עַל",
    "translit": "al",
-   "en": "on, on top of",
+   "en": "on, upon; about",
    "kind": "word",
    "audioId": "vezot-hatorah-w9",
    "source": "data/vocab/words.json"
@@ -66,7 +66,7 @@
    "id": "h1ef19acb",
    "he": "הוּא",
    "translit": "hu",
-   "en": "he",
+   "en": "he; it",
    "kind": "word",
    "audioId": "r13-w1",
    "source": "data/vocab/words.json"
@@ -84,7 +84,7 @@
    "id": "h68843f80",
    "he": "אֶל",
    "translit": "el",
-   "en": "to, towards, into",
+   "en": "to, toward",
    "kind": "word",
    "audioId": "yigdal-w8",
    "source": "data/vocab/words.json"
@@ -93,7 +93,7 @@
    "id": "hb7b6cc8b",
    "he": "כִּי",
    "translit": "ki",
-   "en": "because, for, since",
+   "en": "because; that",
    "kind": "word",
    "audioId": "r10-w1",
    "source": "data/vocab/words.json"
@@ -102,7 +102,7 @@
    "id": "h0f231144",
    "he": "אִם",
    "translit": "im",
-   "en": "if, whether",
+   "en": "if",
    "kind": "word",
    "audioId": "soundgap-alef-ayin-0-a",
    "source": "data/vocab/words.json"
@@ -111,7 +111,7 @@
    "id": "hb8b78e51",
    "he": "בְּ־",
    "translit": "be",
-   "en": "in (a place or time)",
+   "en": "in, at; with",
    "kind": "word",
    "audioId": "hb8b78e51",
    "source": "data/vocab/words.json"

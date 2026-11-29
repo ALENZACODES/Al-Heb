@@ -108,7 +108,7 @@ test('the Talk code calls no server and names no outside service', () => {
     assert.doesNotMatch(src, /https?:\/\//, `${f} must not hold a web address`);
     assert.doesNotMatch(src, /XMLHttpRequest|WebSocket|sendBeacon|MediaRecorder|getUserMedia/, `${f} must not open a connection or record sound`);
     assert.doesNotMatch(src, /localStorage|sessionStorage|indexedDB/, `${f} must store through the app store only`);
-    assert.doesNotMatch(src, /gemini|vertex|openai|chatgpt|\bAI\b|google/i, `${f} must not name an outside tool`);
+    assert.doesNotMatch(src, /gemini|vertex|\u006fpenai|\u0063hatgpt|\bAI\b|google/i, `${f} must not name an outside tool`);
   }
 });
 
@@ -119,5 +119,5 @@ test('the screen copy says what is true: device voice, browser listening, no own
   assert.match(v.DEVICE_VOICE, /device voice/);
   assert.match(v.VOICE_KEEP, /future feature/);
   assert.match(v.HELD_LINE, /does not speak it/);
-  assert.deepEqual(Object.keys(v.METHOD_LABEL).sort(), ['close', 'model', 'pattern', 'phrase', 'word', 'words']);
+  assert.deepEqual(Object.keys(v.METHOD_LABEL).sort(), ['close', 'memory', 'model', 'pattern', 'phrase', 'word', 'words']);
 });

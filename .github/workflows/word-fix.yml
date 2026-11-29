@@ -7,7 +7,7 @@ name: word-fix
 # changes until those are brought into a branch and merged.
 on:
   push:
-    branches: [main, 'claude/sound-check-builder-words-2026-11-16']
+    branches: [main]
     paths: ['tools/audio/asr-check/word-fix-queue.txt']
   workflow_dispatch:
 permissions:

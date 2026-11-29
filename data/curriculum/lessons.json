@@ -90,7 +90,7 @@
     },
     {
      "he": "בַּת",
-     "en": "daughter",
+     "en": "daughter; girl",
      "translit": null
     }
    ],
@@ -155,7 +155,7 @@
     },
     {
      "he": "שָׁלוֹם",
-     "en": "peace",
+     "en": "peace; hello, goodbye",
      "translit": null
     },
     {
@@ -184,7 +184,7 @@
    "words": [
     {
      "he": "שָׁלוֹם",
-     "en": "peace",
+     "en": "peace; hello, goodbye",
      "translit": null
     }
    ],
@@ -325,7 +325,7 @@
    "words": [
     {
      "he": "שִׁיר",
-     "en": "song",
+     "en": "song; poem",
      "translit": null
     },
     {
@@ -335,7 +335,7 @@
     },
     {
      "he": "רֹאשׁ",
-     "en": "head",
+     "en": "head; top, chief",
      "translit": null
     },
     {
@@ -437,7 +437,7 @@
    "words": [
     {
      "he": "בֵּן",
-     "en": "son",
+     "en": "son; boy",
      "translit": null
     },
     {
@@ -478,7 +478,7 @@
    "words": [
     {
      "he": "הוּא",
-     "en": "he",
+     "en": "he; it",
      "translit": null
     },
     {
@@ -625,7 +625,7 @@
    "words": [
     {
      "he": "חַי",
-     "en": "alive",
+     "en": "alive, living",
      "translit": null
     },
     {
@@ -915,12 +915,12 @@
     },
     {
      "he": "קוֹל",
-     "en": "voice",
+     "en": "voice; sound",
      "translit": null
     },
     {
      "he": "קָדוֹשׁ",
-     "en": "holy",
+     "en": "holy, sacred",
      "translit": null
     },
     {
@@ -1000,7 +1000,7 @@
     },
     {
      "he": "שָׁלוֹם",
-     "en": "peace",
+     "en": "peace; hello, goodbye",
      "translit": null
     }
    ],
@@ -1175,7 +1175,7 @@
    "words": [
     {
      "he": "שָׁלוֹם",
-     "en": "peace",
+     "en": "peace; hello, goodbye",
      "translit": null
     },
     {
@@ -2013,7 +2013,7 @@
     },
     {
      "he": "כֵּן",
-     "en": "yes",
+     "en": "yes; so, thus",
      "translit": null
     },
     {
@@ -2224,7 +2224,7 @@
     },
     {
      "he": "שֶׁקֶל",
-     "en": "shekel",
+     "en": "shekel (Israeli money)",
      "translit": null
     },
     {
@@ -2396,7 +2396,7 @@
    "words": [
     {
      "he": "מְזֻמָּן",
-     "en": "cash",
+     "en": "invited guest",
      "translit": null
     },
     {
@@ -2507,7 +2507,7 @@
     },
     {
      "he": "רָחוֹק",
-     "en": "far",
+     "en": "far away",
      "translit": null
     },
     {
@@ -2829,7 +2829,7 @@
     },
     {
      "he": "עֶזְרָה",
-     "en": "help",
+     "en": "court (of the Temple)",
      "translit": null
     }
    ],
@@ -2910,7 +2910,7 @@
     },
     {
      "he": "אוּלַי",
-     "en": "maybe",
+     "en": "maybe, perhaps",
      "translit": null
     },
     {
@@ -3607,7 +3607,7 @@
     },
     {
      "he": "מָגֵן",
-     "en": "shield",
+     "en": "shield, protector",
      "translit": null,
      "pronunciation": {
       "israeli": "magen",
@@ -3621,7 +3621,7 @@
     },
     {
      "he": "קָדוֹשׁ",
-     "en": "holy",
+     "en": "holy, sacred",
      "translit": null,
      "pronunciation": {
       "israeli": "kadosh",
@@ -3855,7 +3855,7 @@
      "id": "I-02-e17",
      "type": "recall",
      "he": "מָגֵן",
-     "en": "shield"
+     "en": "shield, protector"
     }
    ],
    "note": "Modim and the middle blessings of the Amidah are corpus gaps (g-modim, g-shabbat-amidah-middle). The Kedushah verses here are the three congregational responses only."
@@ -4620,7 +4620,7 @@
    "words": [
     {
      "he": "נֵר",
-     "en": "oil lamp, candle",
+     "en": "candle",
      "translit": null,
      "pronunciation": {
       "israeli": "ner",
@@ -5029,7 +5029,7 @@
    "words": [
     {
      "he": "כּוֹס",
-     "en": "cup",
+     "en": "cup, glass",
      "translit": null,
      "pronunciation": {
       "israeli": "kos",
@@ -6735,7 +6735,7 @@
     },
     {
      "he": "שָׁלוֹם",
-     "en": "peace",
+     "en": "peace; hello, goodbye",
      "translit": null,
      "pronunciation": {
       "israeli": "shalom",
@@ -6928,7 +6928,7 @@
       },
       {
        "he": "שָׁלוֹם",
-       "en": "peace"
+       "en": "peace; hello, goodbye"
       }
      ]
     }
@@ -7472,7 +7472,7 @@
     },
     {
      "he": "מְזֻמָּן",
-     "en": "cash",
+     "en": "invited guest",
      "translit": null,
      "pronunciation": {
       "israeli": "mezuman"
@@ -7807,7 +7807,7 @@
     },
     {
      "he": "סֻכָּר",
-     "en": "sugar",
+     "en": "sugar (rare form)",
      "translit": null,
      "pronunciation": {
       "israeli": "sukar"
@@ -8271,7 +8271,7 @@
     },
     {
      "he": "אַחֲרֵי",
-     "en": "after",
+     "en": "after; behind",
      "translit": null,
      "pronunciation": {
       "israeli": "acharei"
@@ -8983,7 +8983,7 @@
     },
     {
      "he": "סִיסְמָה",
-     "en": "password",
+     "en": "slogan; password",
      "translit": null,
      "pronunciation": {
       "israeli": "sisemah"
@@ -9177,7 +9177,7 @@
       },
       {
        "he": "סִיסְמָה",
-       "en": "password"
+       "en": "slogan; password"
       }
      ]
     },
@@ -9294,7 +9294,7 @@
    "words": [
     {
      "he": "דִּירָה",
-     "en": "apartment",
+     "en": "flat, apartment",
      "translit": null,
      "pronunciation": {
       "israeli": "dirah"
@@ -9330,7 +9330,7 @@
     },
     {
      "he": "קוֹמָה",
-     "en": "story, floor",
+     "en": "floor, storey; height",
      "translit": null,
      "pronunciation": {
       "israeli": "komah"
@@ -10491,7 +10491,7 @@
     },
     {
      "he": "רוֹפֵא",
-     "en": "medical doctor, physician",
+     "en": "doctor, physician",
      "translit": null,
      "pronunciation": {
       "israeli": "rofe"
@@ -11001,7 +11001,7 @@
     },
     {
      "he": "סָגוּר",
-     "en": "closed",
+     "en": "closed, shut",
      "translit": null,
      "pronunciation": {
       "israeli": "sagur"
@@ -12024,7 +12024,7 @@
     },
     {
      "he": "לַח",
-     "en": "humid",
+     "en": "damp, moist",
      "translit": null,
      "pronunciation": {
       "israeli": "lach"
@@ -12072,7 +12072,7 @@
     },
     {
      "he": "סְתָו",
-     "en": "autumn",
+     "en": "autumn, fall",
      "translit": null,
      "pronunciation": {
       "israeli": "setav"
@@ -12251,7 +12251,7 @@
       },
       {
        "he": "סְתָו",
-       "en": "autumn"
+       "en": "autumn, fall"
       }
      ]
     },
@@ -12270,7 +12270,7 @@
      "id": "I-24-e11",
      "type": "recall",
      "he": "לַח",
-     "en": "humid"
+     "en": "damp, moist"
     },
     {
      "id": "I-24-e12",
@@ -13123,7 +13123,7 @@
    "words": [
     {
      "he": "קָדוֹשׁ",
-     "en": "holy",
+     "en": "holy, sacred",
      "translit": null,
      "pronunciation": {
       "israeli": "kadosh",
@@ -13471,7 +13471,7 @@
      "pairs": [
       {
        "he": "קָדוֹשׁ",
-       "en": "holy"
+       "en": "holy, sacred"
       },
       {
        "he": "כְּבוֹדוֹ",
@@ -13539,7 +13539,7 @@
     },
     {
      "he": "צוֹם",
-     "en": "fast",
+     "en": "fast (from food)",
      "translit": null,
      "pronunciation": {
       "israeli": "tzom",
@@ -13553,7 +13553,7 @@
     },
     {
      "he": "שׁוֹפָר",
-     "en": "shofar",
+     "en": "shofar (ram's horn)",
      "translit": null,
      "pronunciation": {
       "israeli": "shofar",
@@ -13567,7 +13567,7 @@
     },
     {
      "he": "סְלִיחָה",
-     "en": "forgiveness, pardon",
+     "en": "forgiveness; excuse me, sorry",
      "translit": null,
      "pronunciation": {
       "israeli": "selichah",
@@ -13659,7 +13659,7 @@
     },
     {
      "he": "מָגֵן",
-     "en": "shield",
+     "en": "shield, protector",
      "translit": null,
      "pronunciation": {
       "israeli": "magen",
@@ -13673,7 +13673,7 @@
     },
     {
      "he": "שָׁלוֹם",
-     "en": "peace",
+     "en": "peace; hello, goodbye",
      "translit": null,
      "pronunciation": {
       "israeli": "shalom",
@@ -13687,7 +13687,7 @@
     },
     {
      "he": "רַחֲמִים",
-     "en": "mercy",
+     "en": "mercy, compassion",
      "translit": null,
      "pronunciation": {
       "israeli": "rachamim",
@@ -13753,11 +13753,11 @@
       },
       {
        "he": "צוֹם",
-       "en": "fast"
+       "en": "fast (from food)"
       },
       {
        "he": "שׁוֹפָר",
-       "en": "shofar"
+       "en": "shofar (ram's horn)"
       },
       {
        "he": "סְלִיחָה",
@@ -13826,7 +13826,7 @@
      "id": "I-28-e08",
      "type": "recall",
      "he": "שׁוֹפָר",
-     "en": "shofar"
+     "en": "shofar (ram's horn)"
     },
     {
      "id": "I-28-e09",
@@ -14339,7 +14339,7 @@
     },
     {
      "he": "חַג",
-     "en": "holiday",
+     "en": "holiday, festival",
      "translit": null,
      "pronunciation": {
       "israeli": "chag",
@@ -14435,7 +14435,7 @@
     },
     {
      "he": "מִצְוָה",
-     "en": "commandment",
+     "en": "commandment; good deed",
      "translit": null,
      "pronunciation": {
       "israeli": "mitzvah",
@@ -14610,11 +14610,11 @@
       },
       {
        "he": "חַג",
-       "en": "holiday"
+       "en": "holiday, festival"
       },
       {
        "he": "מִצְוָה",
-       "en": "commandment"
+       "en": "commandment; good deed"
       },
       {
        "he": "שִׂמְחָה",
@@ -14650,7 +14650,7 @@
      "id": "I-30-e13",
      "type": "recall",
      "he": "חַג",
-     "en": "holiday"
+     "en": "holiday, festival"
     },
     {
      "id": "I-30-e14",
@@ -15063,7 +15063,7 @@
     },
     {
      "he": "נֵר",
-     "en": "oil lamp, candle",
+     "en": "candle",
      "translit": null,
      "pronunciation": {
       "israeli": "ner",
@@ -16540,7 +16540,7 @@
     },
     {
      "he": "לָקוֹחַ",
-     "en": "client",
+     "en": "customer, client",
      "translit": null,
      "pronunciation": {
       "israeli": "lakoach"
@@ -16672,7 +16672,7 @@
       },
       {
        "he": "לָקוֹחַ",
-       "en": "client"
+       "en": "customer, client"
       },
       {
        "he": "רֵאָיוֹן",
@@ -17181,7 +17181,7 @@
     },
     {
      "he": "חָמוּד",
-     "en": "cute, sweet, charming",
+     "en": "cute, sweet",
      "translit": null,
      "pronunciation": {
       "israeli": "chamud"
@@ -17573,7 +17573,7 @@
     },
     {
      "he": "מָנוֹעַ",
-     "en": "engine",
+     "en": "engine, motor",
      "translit": null,
      "pronunciation": {
       "israeli": "mano'a"
@@ -17962,7 +17962,7 @@
     },
     {
      "he": "רָחוֹק",
-     "en": "far",
+     "en": "far away",
      "translit": null,
      "pronunciation": {
       "israeli": "rachok"
@@ -18597,7 +18597,7 @@
     },
     {
      "he": "אִמָּא",
-     "en": "mother",
+     "en": "mum, mom",
      "translit": null,
      "pronunciation": {
       "israeli": "ima"
@@ -18609,7 +18609,7 @@
     },
     {
      "he": "אַבָּא",
-     "en": "father",
+     "en": "dad, father",
      "translit": null,
      "pronunciation": {
       "israeli": "aba"
@@ -18636,7 +18636,7 @@
     },
     {
      "he": "חָמוּד",
-     "en": "cute, sweet, charming",
+     "en": "cute, sweet",
      "translit": null,
      "pronunciation": {
       "israeli": "chamud"
@@ -18916,7 +18916,7 @@
     },
     {
      "he": "מְזֻמָּן",
-     "en": "cash",
+     "en": "invited guest",
      "translit": null,
      "pronunciation": {
       "israeli": "mezuman"
@@ -19229,7 +19229,7 @@
     },
     {
      "he": "קִיר",
-     "en": "wall",
+     "en": "wall (of a room)",
      "translit": null,
      "pronunciation": {
       "israeli": "kir"
@@ -19280,7 +19280,7 @@
     },
     {
      "he": "עֶזְרָה",
-     "en": "help",
+     "en": "court (of the Temple)",
      "translit": null,
      "pronunciation": {
       "israeli": "ezrah"
@@ -19336,7 +19336,7 @@
       },
       {
        "he": "קִיר",
-       "en": "wall"
+       "en": "wall (of a room)"
       },
       {
        "he": "מְקָרֵר",
@@ -19473,7 +19473,7 @@
      "id": "I-44-e14",
      "type": "recall",
      "he": "קִיר",
-     "en": "wall"
+     "en": "wall (of a room)"
     }
    ],
    "note": "'Plumber', 'leak', 'air-conditioner' and 'to fix' have no pointed token in the sources; the feminine and plural forms of 'broken' are not in the sources, so only the masculine form is used."
@@ -19552,7 +19552,7 @@
     },
     {
      "he": "קוֹמָה",
-     "en": "story, floor",
+     "en": "floor, storey; height",
      "translit": null,
      "pronunciation": {
       "israeli": "komah"
@@ -19926,7 +19926,7 @@
     },
     {
      "he": "רוֹפֵא",
-     "en": "medical doctor, physician",
+     "en": "doctor, physician",
      "translit": null,
      "pronunciation": {
       "israeli": "rofe"
@@ -20206,7 +20206,7 @@
     },
     {
      "he": "שָׁלוֹם",
-     "en": "peace",
+     "en": "peace; hello, goodbye",
      "translit": null,
      "pronunciation": {
       "israeli": "shalom"
@@ -20342,7 +20342,7 @@
       },
       {
        "he": "שָׁלוֹם",
-       "en": "peace"
+       "en": "peace; hello, goodbye"
       }
      ]
     },
@@ -20850,7 +20850,7 @@
     },
     {
      "he": "סִיסְמָה",
-     "en": "password",
+     "en": "slogan; password",
      "translit": null,
      "pronunciation": {
       "israeli": "sisemah"
@@ -20997,7 +20997,7 @@
       },
       {
        "he": "סִיסְמָה",
-       "en": "password"
+       "en": "slogan; password"
       },
       {
        "he": "אִינְטֶרְנֶט",
@@ -21274,7 +21274,7 @@
     },
     {
      "he": "סְלִיחָה",
-     "en": "forgiveness, pardon",
+     "en": "forgiveness; excuse me, sorry",
      "translit": null,
      "pronunciation": {
       "israeli": "selichah"

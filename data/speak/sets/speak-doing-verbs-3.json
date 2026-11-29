@@ -12,7 +12,7 @@
    "id": "h65a6363e",
    "he": "לִוָּה",
    "translit": "livah",
-   "en": "to accompany",
+   "en": "to escort, to accompany; to lend",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -30,7 +30,7 @@
    "id": "hc1da6daa",
    "he": "אִכֵּל",
    "translit": "ikel",
-   "en": "to corrode",
+   "en": "to consume, to eat away",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -39,7 +39,7 @@
    "id": "h83157e63",
    "he": "הִתְכַּוֵּן",
    "translit": "hitkaven",
-   "en": "to mean, intend",
+   "en": "to mean, to intend",
    "kind": "word",
    "audioId": "h83157e63",
    "source": "data/vocab/words.json"
@@ -48,7 +48,7 @@
    "id": "hdd8f02e6",
    "he": "נִבְהַל",
    "translit": "nivhal",
-   "en": "to be frightened, to be alarmed, to be terrified",
+   "en": "to be frightened, to panic",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -57,7 +57,7 @@
    "id": "h7a85525a",
    "he": "שִׁמֵּר",
    "translit": "shimer",
-   "en": "to preserve, to conserve, to maintain",
+   "en": "to preserve",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -66,7 +66,7 @@
    "id": "h8d72d084",
    "he": "מִמֵּן",
    "translit": "mimen",
-   "en": "to fund, to finance",
+   "en": "to finance, to fund",
    "kind": "word",
    "audioId": "h8d72d084",
    "source": "data/vocab/words.json"
@@ -75,7 +75,7 @@
    "id": "hfd48c471",
    "he": "כִּלָּה",
    "translit": "kilah",
-   "en": "to eliminate, annihilate, destroy completely",
+   "en": "to destroy, to finish off",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -84,7 +84,7 @@
    "id": "hb883c73f",
    "he": "בִּרְבֵּר",
    "translit": "birber",
-   "en": "to gibber, to babble, to chatter",
+   "en": "to babble, to talk nonsense",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -93,7 +93,7 @@
    "id": "hfb8393ff",
    "he": "אִלֵּם",
    "translit": "ilem",
-   "en": "to bundle, bind",
+   "en": "to silence",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -102,7 +102,7 @@
    "id": "h05a7fab0",
    "he": "הִתְבּוֹנֵן",
    "translit": "hitbonen",
-   "en": "to contemplate",
+   "en": "to observe, to look closely",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -111,7 +111,7 @@
    "id": "h692598a8",
    "he": "נָם",
    "translit": "nam",
-   "en": "to slumber",
+   "en": "to sleep, to doze",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"

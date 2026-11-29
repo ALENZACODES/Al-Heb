@@ -48,7 +48,7 @@
    "examples": [
     {
      "he": "הָיָה",
-     "gloss": "to be",
+     "gloss": "to be; was",
      "ipa": [
       "ha.ˈja",
       "ha.ˈja",
@@ -74,7 +74,7 @@
     },
     {
      "he": "אָמַר",
-     "gloss": "to say, tell",
+     "gloss": "to say",
      "ipa": [
       "a.ˈmaʁ",
       "ʔa.ˈmar",
@@ -87,7 +87,7 @@
     },
     {
      "he": "עָשָׂה",
-     "gloss": "to do (to perform an action, to…)",
+     "gloss": "to do, to make",
      "ipa": [
       "a.ˈsa",
       "ʕa.ˈsa",
@@ -100,7 +100,7 @@
     },
     {
      "he": "יָכֹל",
-     "gloss": "can, to be able to",
+     "gloss": "to be able to, can",
      "ipa": [
       "ja.ˈχol",
       "ja.ˈxol",
@@ -113,7 +113,7 @@
     },
     {
      "he": "רָאָה",
-     "gloss": "to see, to have vision",
+     "gloss": "to see",
      "ipa": [
       "ʁa.ˈa",
       "ra.ˈʔa",
@@ -177,7 +177,7 @@
     },
     {
      "he": "בַּיִת",
-     "gloss": "house",
+     "gloss": "house, home",
      "ipa": [
       "ˈba.jit",
       "ˈba.jit",
@@ -216,7 +216,7 @@
     },
     {
      "he": "זֹאת",
-     "gloss": "this (feminine)",
+     "gloss": "this, this one (feminine)",
      "ipa": [
       "ˈzot",
       "ˈzot",
@@ -280,7 +280,7 @@
    "examples": [
     {
      "he": "לֹא",
-     "gloss": "not",
+     "gloss": "no; not",
      "ipa": [
       "ˈlo",
       "ˈlo",
@@ -293,7 +293,7 @@
     },
     {
      "he": "יָכֹל",
-     "gloss": "can, to be able to",
+     "gloss": "to be able to, can",
      "ipa": [
       "ja.ˈχol",
       "ja.ˈxol",
@@ -306,7 +306,7 @@
     },
     {
      "he": "טוֹב",
-     "gloss": "good, fair, fine",
+     "gloss": "good",
      "ipa": [
       "ˈtov",
       "ˈtov",
@@ -345,7 +345,7 @@
     },
     {
      "he": "זֹאת",
-     "gloss": "this (feminine)",
+     "gloss": "this, this one (feminine)",
      "ipa": [
       "ˈzot",
       "ˈzot",
@@ -426,7 +426,7 @@
     },
     {
      "he": "לָקַח",
-     "gloss": "to take (grasp with the hands)",
+     "gloss": "to take",
      "ipa": [
       "la.ˈkaχ",
       "la.ˈkaħ",
@@ -439,7 +439,7 @@
     },
     {
      "he": "זָבַח",
-     "gloss": "to slaughter, to kill",
+     "gloss": "to offer a sacrifice",
      "ipa": [
       "za.ˈvaχ",
       "za.ˈvaħ",
@@ -452,7 +452,7 @@
     },
     {
      "he": "הִתְחִיל",
-     "gloss": "to start, to begin",
+     "gloss": "to begin, to start",
      "ipa": [
       "hit.ˈχil",
       "hit.ˈħil",
@@ -465,7 +465,7 @@
     },
     {
      "he": "שָׁלַח",
-     "gloss": "to send (someone or something)",
+     "gloss": "to send",
      "ipa": [
       "ʃa.ˈlaχ",
       "ʃa.ˈlaħ",
@@ -520,7 +520,7 @@
    "examples": [
     {
      "he": "עַל",
-     "gloss": "on, on top of",
+     "gloss": "on, upon; about",
      "ipa": [
       "ˈal",
       "ˈʕal",
@@ -533,7 +533,7 @@
     },
     {
      "he": "יָדַע",
-     "gloss": "to know (a fact)",
+     "gloss": "to know",
      "ipa": [
       "ja.ˈda",
       "ja.ˈdaʕ",
@@ -546,7 +546,7 @@
     },
     {
      "he": "פַּעַם",
-     "gloss": "a time",
+     "gloss": "time, occasion; once",
      "ipa": [
       "ˈpa.am",
       "ˈpa.ʕam",
@@ -559,7 +559,7 @@
     },
     {
      "he": "שָׁמַע",
-     "gloss": "to hear, to be able to hear",
+     "gloss": "to hear; to listen",
      "ipa": [
       "ʃa.ˈma",
       "ʃa.ˈmaʕ",
@@ -572,7 +572,7 @@
     },
     {
      "he": "הִגִּיעַ",
-     "gloss": "to arrive, to get, to reach",
+     "gloss": "to arrive, to reach",
      "ipa": [
       "hi.ˈɡi.a",
       "hi.ˈɡi.aʕ",
@@ -585,7 +585,7 @@
     },
     {
      "he": "רֶגַע",
-     "gloss": "a moment",
+     "gloss": "moment",
      "ipa": [
       "ˈʁe.ɡa",
       "ˈre.ɡaʕ",
@@ -653,7 +653,7 @@
     },
     {
      "he": "רָאָה",
-     "gloss": "to see, to have vision",
+     "gloss": "to see",
      "ipa": [
       "ʁa.ˈa",
       "ra.ˈʔa",
@@ -692,7 +692,7 @@
     },
     {
      "he": "דָּבָר",
-     "gloss": "thing",
+     "gloss": "thing; word, matter",
      "ipa": [
       "da.ˈvaʁ",
       "da.ˈvar",
@@ -705,7 +705,7 @@
     },
     {
      "he": "סִדֵּר",
-     "gloss": "to organize",
+     "gloss": "to arrange, to put in order",
      "ipa": [
       "si.ˈdeʁ",
       "si.ˈder",
@@ -756,7 +756,7 @@
    "examples": [
     {
      "he": "הִוָּה",
-     "gloss": "to constitute",
+     "gloss": "to be, to make up (something)",
      "ipa": [
       "hi.ˈva",
       "hi.ˈva",
@@ -769,7 +769,7 @@
     },
     {
      "he": "אָמַר",
-     "gloss": "to say, tell",
+     "gloss": "to say",
      "ipa": [
       "a.ˈmaʁ",
       "ʔa.ˈmar",
@@ -782,7 +782,7 @@
     },
     {
      "he": "עָשָׂה",
-     "gloss": "to do (to perform an action, to…)",
+     "gloss": "to do, to make",
      "ipa": [
       "a.ˈsa",
       "ʕa.ˈsa",
@@ -795,7 +795,7 @@
     },
     {
      "he": "יָכֹל",
-     "gloss": "can, to be able to",
+     "gloss": "to be able to, can",
      "ipa": [
       "ja.ˈχol",
       "ja.ˈxol",
@@ -808,7 +808,7 @@
     },
     {
      "he": "רָאָה",
-     "gloss": "to see, to have vision",
+     "gloss": "to see",
      "ipa": [
       "ʁa.ˈa",
       "ra.ˈʔa",

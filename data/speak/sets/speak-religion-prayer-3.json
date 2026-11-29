@@ -12,7 +12,7 @@
    "id": "hf1ccd0e6",
    "he": "אֱלוֹהַּ",
    "translit": "eloah",
-   "en": "a god",
+   "en": "a god; God",
    "kind": "word",
    "audioId": "hf1ccd0e6",
    "source": "data/vocab/words.json"
@@ -21,7 +21,7 @@
    "id": "h5cae87cc",
    "he": "בָּטַח",
    "translit": "batach",
-   "en": "to rely on, to have faith in, to depend on",
+   "en": "to trust",
    "kind": "word",
    "audioId": "h5cae87cc",
    "source": "data/vocab/words.json"
@@ -30,7 +30,7 @@
    "id": "hf95173f3",
    "he": "מִשְׁפָּט",
    "translit": "mishpat",
-   "en": "a trial",
+   "en": "sentence; trial, judgment",
    "kind": "word",
    "audioId": "r29-w2",
    "source": "data/vocab/words.json"
@@ -39,7 +39,7 @@
    "id": "h44d68d1e",
    "he": "חֹק",
    "translit": "chok",
-   "en": "law, statute",
+   "en": "law",
    "kind": "word",
    "audioId": "h44d68d1e",
    "source": "data/vocab/words.json"
@@ -57,7 +57,7 @@
    "id": "h66ce9ca4",
    "he": "מַזָּל",
    "translit": "mazal",
-   "en": "astrological sign",
+   "en": "luck; sign of the zodiac",
    "kind": "word",
    "audioId": "h66ce9ca4",
    "source": "data/vocab/words.json"
@@ -66,7 +66,7 @@
    "id": "h19702c85",
    "he": "מִקְוֶה",
    "translit": "mikveh",
-   "en": "mikveh",
+   "en": "ritual bath (mikveh); gathering of water",
    "kind": "word",
    "audioId": "h19702c85",
    "source": "data/vocab/words.json"
@@ -75,7 +75,7 @@
    "id": "h7475c7c8",
    "he": "פִּקֵּד",
    "translit": "piked",
-   "en": "to command, to oversee",
+   "en": "to command (troops)",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -84,7 +84,7 @@
    "id": "h967f68e9",
    "he": "צְדָקָה",
    "translit": "tzedakah",
-   "en": "charity",
+   "en": "charity; righteousness",
    "kind": "word",
    "audioId": "r24-w5",
    "source": "data/vocab/words.json"
@@ -93,7 +93,7 @@
    "id": "h56ac9aad",
    "he": "חֵלֶק",
    "translit": "chelek",
-   "en": "part, piece, portion, fraction",
+   "en": "part, share, portion",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -102,7 +102,7 @@
    "id": "h89486b6f",
    "he": "קׇרְבָּן",
    "translit": "korban",
-   "en": "a ritual sacrifice, as of an animal",
+   "en": "sacrifice, offering; victim",
    "kind": "word",
    "audioId": "h89486b6f",
    "source": "data/vocab/words.json"
@@ -111,7 +111,7 @@
    "id": "h39244df3",
    "he": "קָדוֹשׁ",
    "translit": "kadosh",
-   "en": "holy",
+   "en": "holy, sacred",
    "kind": "word",
    "audioId": "r24-w4",
    "source": "data/vocab/words.json"

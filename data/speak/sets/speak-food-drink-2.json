@@ -12,7 +12,7 @@
    "id": "h9790d078",
    "he": "מָתוֹק",
    "translit": "matok",
-   "en": "Sweet",
+   "en": "sweet",
    "kind": "word",
    "audioId": "h9790d078",
    "source": "data/vocab/words.json"
@@ -21,7 +21,7 @@
    "id": "h84bdc684",
    "he": "הִשְׁקָה",
    "translit": "hishkah",
-   "en": "to give drink to, to water",
+   "en": "to water, to give a drink to",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -39,7 +39,7 @@
    "id": "he078c9e6",
    "he": "מַשְׁקֶה",
    "translit": "mashkeh",
-   "en": "drink (a beverage)",
+   "en": "drink, beverage",
    "kind": "word",
    "audioId": "i-31-w10",
    "source": "data/vocab/words.json"
@@ -66,7 +66,7 @@
    "id": "h08e0fe5b",
    "he": "זַיִת",
    "translit": "zayit",
-   "en": "olive (species)",
+   "en": "olive; olive tree",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -84,7 +84,7 @@
    "id": "h99bdff0e",
    "he": "טָעִים",
    "translit": "ta'im",
-   "en": "tasty (having a pleasant taste)",
+   "en": "tasty, delicious",
    "kind": "word",
    "audioId": "i-45-w11",
    "source": "data/vocab/words.json"

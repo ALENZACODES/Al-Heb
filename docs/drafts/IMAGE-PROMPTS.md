@@ -7,7 +7,7 @@ Source of truth for each picture: `data/letters/memory-chain.json` (object, hook
 ## 1. How to use
 
 1. Paste "Shared rules" (section 2) once at the start of a chat, then paste ONE prompt from section 4, 5 or 6 per image. Ask for one image at a time, 1024 by 1024 PNG.
-2. Save each result as `docs/drafts/inbox/lane1/<file name>` using the file rule below. Do not put images anywhere else; the build agents do not read that folder until you move a file out.
+2. Save each result as `docs/drafts/inbox/lane1/<file name>` using the file rule below. Do not put images anywhere else; the build does not read that folder until you move a file out.
 3. Run the 5-line acceptance check (section 7) before keeping an image. If it fails, regenerate; after 3 failures, simplify the object (the prompt says how) and note the letter id.
 4. These pictures are reference art for a human or for the picture lane. They are not the in-app SVG pictures, which follow the strict contract in `docs/letters/MORPH-USAGE.md`.
 

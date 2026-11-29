@@ -3,7 +3,7 @@ name: torah-pace
 # Lines of tools/torah/audio/ipa/pace-queue.txt: "genesis 1", "genesis" or "all". Results go to john/torah-pace-r<run>-<shard>.
 on:
   push:
-    branches: [main, 'claude/audio-round4-2026-11-17']
+    branches: [main, 'john/audio-round4-2026-11-17']
     paths: ['tools/torah/audio/ipa/pace-queue.txt']
   workflow_dispatch:
 permissions:

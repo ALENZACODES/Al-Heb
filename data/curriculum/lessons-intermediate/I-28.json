@@ -26,7 +26,7 @@
   },
   {
    "he": "צוֹם",
-   "en": "fast",
+   "en": "fast (from food)",
    "translit": null,
    "pronunciation": {
     "israeli": "tzom",
@@ -40,7 +40,7 @@
   },
   {
    "he": "שׁוֹפָר",
-   "en": "shofar",
+   "en": "shofar (ram's horn)",
    "translit": null,
    "pronunciation": {
     "israeli": "shofar",
@@ -54,7 +54,7 @@
   },
   {
    "he": "סְלִיחָה",
-   "en": "forgiveness, pardon",
+   "en": "forgiveness; excuse me, sorry",
    "translit": null,
    "pronunciation": {
     "israeli": "selichah",
@@ -146,7 +146,7 @@
   },
   {
    "he": "מָגֵן",
-   "en": "shield",
+   "en": "shield, protector",
    "translit": null,
    "pronunciation": {
     "israeli": "magen",
@@ -160,7 +160,7 @@
   },
   {
    "he": "שָׁלוֹם",
-   "en": "peace",
+   "en": "peace; hello, goodbye",
    "translit": null,
    "pronunciation": {
     "israeli": "shalom",
@@ -174,7 +174,7 @@
   },
   {
    "he": "רַחֲמִים",
-   "en": "mercy",
+   "en": "mercy, compassion",
    "translit": null,
    "pronunciation": {
     "israeli": "rachamim",
@@ -240,11 +240,11 @@
     },
     {
      "he": "צוֹם",
-     "en": "fast"
+     "en": "fast (from food)"
     },
     {
      "he": "שׁוֹפָר",
-     "en": "shofar"
+     "en": "shofar (ram's horn)"
     },
     {
      "he": "סְלִיחָה",
@@ -313,7 +313,7 @@
    "id": "I-28-e08",
    "type": "recall",
    "he": "שׁוֹפָר",
-   "en": "shofar"
+   "en": "shofar (ram's horn)"
   },
   {
    "id": "I-28-e09",

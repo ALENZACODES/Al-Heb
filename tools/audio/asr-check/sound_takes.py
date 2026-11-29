@@ -47,7 +47,7 @@ EXTRA = {'gimel-u': ['גּוּ', 'גּוּ.', 'גוּא', 'גּוּא'], 'yod-e'
 # Round 4: syllables no lone take fixed, read inside a short phrase (the voice reads a lone ye as the word yihye).
 CARRIED = {'yod-e'}
 CARRIED_PHRASES = [('הַהֲבָרָה', None), ('תַּגִּיד', 'וְעוֹד'), ('אוֹמְרִים', None)]
-# Fixed already on the letter audit branch (claude/letter-audit-2026-11-13), or waiting for a decision on what the clip should say.
+# Fixed already on the letter audit branch (john/letter-audit-2026-11-13), or waiting for a decision on what the clip should say.
 SKIP = {'khaf', 'vet', 'vav-sound', 'vet-sound', 'vav-a', 'resh', 'shin', 'dagesh'}
 
 

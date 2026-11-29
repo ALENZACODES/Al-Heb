@@ -93,7 +93,7 @@ test('run 3: every key exists in its source data; trope and vocab lookups behave
   assert.equal(B.rows.filter((r) => r.command <= 152 && !r.key).length, 2, 'only the two Telisha rows stay unkeyed');
   assert.equal(tropeKey('Sof Pasuk'), 'sof-pasuk'); assert.equal(tropeKey('Mahapakh'), 'mahpach'); assert.equal(tropeKey('Segolta'), 'segol'); assert.equal(tropeKey('Telisha'), '');
   const idx = vocabIndex();
-  assert.equal(vocabKey('Eleven lemons', idx), 'h77944f4c'); assert.equal(vocabKey('nineteen grapes on a bunch', idx), '');
+  assert.equal(vocabKey('Eleven lemons', idx), 'h77944f4c'); assert.equal(vocabKey('nineteen grapes on a bunch', idx), 'hf1b8cedf');
   assert.equal(B.rows.find((r) => r.id === 'HERO_morning_01').key, 'modeh-ani-1');
   assert.equal(B.rows.find((r) => r.id === 'CTX_party_08').key, 'hanukkah');
 });

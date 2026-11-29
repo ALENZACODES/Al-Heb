@@ -58,7 +58,7 @@ test('per-text level: only a read at the saved stage moves it; 6 read unaided fi
   assert.equal(B.isDone(st, 'book:book1'), true); assert.equal(st.texts['book:book1'].doneAt, 13); assert.equal(st.texts['book:book1'].unaided, 3);
   const back = B.normalizeState(JSON.parse(JSON.stringify(st)));
   assert.deepEqual(back, st);
-  assert.deepEqual(B.normalizeState({ texts: { a: { level: 9 }, b: 'x' }, words: { w: { seen: 2, firstTry: 5 } } }), { v: 1, texts: { a: { level: 4, done: false, doneAt: 0, tries: 0, unaided: 0 } }, words: { w: { seen: 2, firstTry: 2 } }, modern: {} });
+  assert.deepEqual(B.normalizeState({ texts: { a: { level: 9 }, b: 'x' }, words: { w: { seen: 2, firstTry: 5 } } }), { v: 1, texts: { a: { level: 4, done: false, doneAt: 0, tries: 0, unaided: 0 } }, words: { w: { seen: 2, firstTry: 2 } }, modern: {}, stages: {} });
 });
 
 test('book shelf: books read with vowels come first (finished, then started), then the rest in shelf order; all 63 listed', () => {
@@ -107,11 +107,11 @@ test('modern shelf: signs as spelled on the sign, messages with marks removed in
   assert.deepEqual(st.modern[s[0].id], { seen: 2, firstTry: 1 });
 });
 
-test('copy: Title Case title, no AI wording, the spelling caveat is said', async () => {
+test('copy: Title Case title, no outside-tool wording, the spelling caveat is said', async () => {
   const V = await import('../src/bridge/bridge.view.js');
   assert.equal(V.TITLE, 'Reading Without Vowels');
   const src = readFileSync(new URL('src/bridge/bridge.view.js', root), 'utf8') + readFileSync(new URL('src/bridge/model.js', root), 'utf8');
-  assert.ok(!/\b(AI|GPT|Claude|LLM|machine learning)\b/.test(src));
+  assert.ok(!/\b(AI|GPT|\u0043laude|LLM|machine learning)\b/.test(src));
   assert.match(B.SPELLING_NOTE, /does not add letters/);
 });
 

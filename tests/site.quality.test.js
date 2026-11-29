@@ -16,7 +16,7 @@ test('Home presents five photograph-backed beginner doorways with working routes
   const root = showcaseNode({ hasRoute: () => true, routeName: 'home' });
   const portals = root.queryAll('a.show-portal');
   const hrefs = portals.map(node => node.attrs.href);
-  assert.deepEqual(hrefs, ['#/wordfinder', '#/books', '#/games', '#/read', '#/calendar']);
+  assert.deepEqual(hrefs, ['#/letters', '#/wordfinder', '#/books', '#/games', '#/read']);
   for (const hash of hrefs) assert.ok(matchRoute(hash)?.route, 'valid destination ' + hash);
   assert.ok(root.querySelector('.home-builder'), 'the front-page word builder is present');
   assert.ok(root.querySelector('.show-grid'), 'all original destination tiles remain');

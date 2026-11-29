@@ -74,11 +74,10 @@ export async function mount(root, ctx) {
       h('p', {}, 'Aleph has no software licence for its own code and original text yet. Until one is added, all rights are reserved.')),
     h('section', { class: 'card', 'aria-labelledby': 'cg-vocab-line' }, h('h2', { id: 'cg-vocab-line' }, 'Word meanings and example sentences'),
       h('p', {}, VOCAB_ATTRIBUTION),
-      h('p', {}, 'Word meanings: Wiktionary contributors (CC BY-SA 4.0). Example sentences: Tatoeba contributors (CC BY 2.0 FR). Speech recognition and the fallback voice come from your browser.'),
+      h('p', {}, 'Example sentences: Tatoeba contributors (CC BY 2.0 FR). Speech recognition and the fallback voice come from your browser.'),
       h('p', {}, h('a', { href: 'https://creativecommons.org/licenses/by-sa/4.0/', rel: 'license noopener' }, 'CC BY-SA 4.0'), ' · ',
         h('a', { href: 'https://github.com/hermitdave/FrequencyWords', rel: 'noopener' }, 'FrequencyWords'), ' · ',
-        h('a', { href: 'https://www.wiktionary.org/', rel: 'noopener' }, 'Wiktionary'), ' · ',
-        h('a', { href: 'https://kaikki.org/', rel: 'noopener' }, 'kaikki.org'))),
+        h('a', { href: 'https://tatoeba.org/', rel: 'noopener' }, 'Tatoeba'))),
     ...sections,
     packCredits.length ? h('section', { class: 'card', 'aria-labelledby': 'cg-packs' }, h('h2', { id: 'cg-packs' }, 'Language packs'), h('ul', { class: 'credits', 'aria-label': 'Language packs' }, ...packCredits.map((c) => h('li', {}, c)))) : null,
     h('p', {}, h('a', { class: 'btn secondary', href: '#/terms' }, 'Terms'), ' ', h('a', { class: 'btn secondary', href: '#/privacy' }, 'Privacy'), ' ', h('a', { class: 'btn secondary', href: '#/about' }, 'About'), ' ', h('a', { class: 'btn secondary', href: '#/how' }, 'How this works'))));

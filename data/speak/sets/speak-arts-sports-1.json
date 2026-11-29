@@ -12,7 +12,7 @@
    "id": "hddb5189f",
    "he": "שַׁעַר",
    "translit": "sha'ar",
-   "en": "gateway (entrance)",
+   "en": "gate",
    "kind": "word",
    "audioId": "hddb5189f",
    "source": "data/vocab/words.json"
@@ -21,7 +21,7 @@
    "id": "hbbbfa9a7",
    "he": "סֶרֶט",
    "translit": "seret",
-   "en": "ribbon",
+   "en": "film, movie; ribbon",
    "kind": "word",
    "audioId": "i-38-w4",
    "source": "data/vocab/words.json"
@@ -39,7 +39,7 @@
    "id": "h08e1b712",
    "he": "תְּמוּנָה",
    "translit": "temunah",
-   "en": "photograph, photo, picture",
+   "en": "picture, photo",
    "kind": "word",
    "audioId": "i-49-w2",
    "source": "data/vocab/words.json"
@@ -57,7 +57,7 @@
    "id": "hf423b369",
    "he": "תָּו",
    "translit": "tav",
-   "en": "character, mark, sign (symbol)",
+   "en": "mark, sign; musical note; the letter Tav",
    "kind": "word",
    "audioId": "hf423b369",
    "source": "data/vocab/words.json"
@@ -84,7 +84,7 @@
    "id": "h9aaba801",
    "he": "שׁוֹפֵט",
    "translit": "shofet",
-   "en": "judge",
+   "en": "judge; referee",
    "kind": "word",
    "audioId": "h9aaba801",
    "source": "data/vocab/words.json"
@@ -93,7 +93,7 @@
    "id": "h571c298a",
    "he": "מַלְכָּה",
    "translit": "malkah",
-   "en": "queen (female monarch)",
+   "en": "queen",
    "kind": "word",
    "audioId": "h571c298a",
    "source": "data/vocab/words.json"
@@ -102,7 +102,7 @@
    "id": "ha4183f7b",
    "he": "פָּרָשׁ",
    "translit": "parash",
-   "en": "horseman, cavalier, dragoon",
+   "en": "horseman, rider; knight (in chess)",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -111,7 +111,7 @@
    "id": "hb97cf298",
    "he": "הֶחְמִיץ",
    "translit": "hechmitz",
-   "en": "to sour or become leavened",
+   "en": "to miss (a chance); to make sour",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"

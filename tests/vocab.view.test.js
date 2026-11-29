@@ -107,7 +107,7 @@ test("browse: draft notice, attribution footer, RTL pointed Hebrew, transliterat
   assert.ok(root.text.includes(DRAFT_NOTICE));
   // credits live once, on #/credits (reached from the site-wide "Terms & sources" link), not on every screen
   assert.ok(!root.text.includes(ATTRIBUTION));
-  assert.match(ATTRIBUTION, /CC BY-SA 4\.0/); assert.match(ATTRIBUTION, /Hermit Dave/); assert.match(ATTRIBUTION, /Wiktionary/);
+  assert.match(ATTRIBUTION, /CC BY-SA 4\.0/); assert.match(ATTRIBUTION, /Hermit Dave/); assert.doesNotMatch(ATTRIBUTION, /Wiktionary/); assert.match(ATTRIBUTION, /written for Aleph/);
   assert.equal(byId(root, "view-title").tag, "h1");
   const lis = items(root); assert.equal(lis.length, 40);
   const he = lis[0].find((n) => n.attrs.lang === "he")[0];
@@ -170,7 +170,7 @@ test("search Hi leads with the shalom greeting, then the she transliteration, an
   assert.match(lis[0].text, /peace/);
   assert.match(lis[0].text, /English greeting/);
   assert.equal(lis[0].attrs["data-match"], "alias");
-  assert.match(lis[1].text, /she, it/);
+  assert.match(lis[1].text, /she; it/);
   assert.equal(lis[1].attrs["data-match"], "translit");
   assert.equal(lis.some((li) => /this, this one/.test(li.text)), false);
   search.value = "hello"; await search.fire("input");
@@ -181,7 +181,7 @@ test("search Hi leads with the shalom greeting, then the she transliteration, an
   assert.match(items(root)[0].text, /peace/);
   assert.equal(items(root)[0].text.includes("English greeting"), false);
   search.value = "she"; await search.fire("input");
-  assert.match(items(root)[0].text, /she, it/);
+  assert.match(items(root)[0].text, /she; it/);
   assert.equal(items(root).some((li) => /English greeting/.test(li.text)), false);
   search.value = "שָׁלוֹם"; await search.fire("input");
   assert.equal(items(root)[0].attrs["data-match"], "hebrew");
@@ -351,7 +351,7 @@ test("screen: function-word card lists forms; menus offer tag filter, form toggl
   const { root, ctx } = mk();
   mount(root, ctx); await idle(root);
   const first = items(root)[0];
-  assert.match(first.text, /Forms \(from Wiktionary/); assert.match(first.text, /1sg/);
+  assert.match(first.text, /Forms: /); assert.match(first.text, /1sg/);
   assert.match(first.text, /function word \(particle\)/); assert.doesNotMatch(first.text, /Misc Nouns/);
   assert.ok(byId(root, "vc-tag")); assert.equal(root.find((n) => n.tag === "label" && n.attrs.for === "vc-tag").length, 1);
   assert.equal(root.find((n) => n.tag === "label" && n.attrs.for === "vc-forms").length, 1);

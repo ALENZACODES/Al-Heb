@@ -2,16 +2,16 @@
 // id = route and file name (src/games/<id>.view.js); level = where it fits on the 1 to 5 ladder.
 import { TG_GAMES } from './tg-catalog.js';
 const BASE_GAMES = [
-  // Level 1: letters and their shapes
+  // Level 1: single letters only (shapes, names, sounds). Nothing here asks the learner to read a word.
   { id: 'letterchomp', title: 'Letter Chomp', titleHe: 'אוֹכֵל אוֹתִיּוֹת', level: 1, tag: 'Maze chase: eat only the target letter' },
-  { id: 'fallingletters', title: 'Falling Letters', titleHe: 'אוֹתִיּוֹת נוֹפְלוֹת', level: 1, tag: 'Steer falling letters to spell the word' },
+  { id: 'fallingletters', title: 'Falling Letters', titleHe: 'אוֹתִיּוֹת נוֹפְלוֹת', level: 2, tag: 'Steer falling letters to spell the word' },
   { id: 'lettertwins', title: 'Letter Twins', titleHe: 'תְּאוֹמִים', level: 1, tag: 'Memory pairs: letter and its name' },
   { id: 'soundsnap', title: 'Sound Snap', titleHe: 'שְׁמַע וְלַחֵץ', level: 1, tag: 'Hear a letter, tap it before it hides' },
   { id: 'lookalikes', title: 'Look-Alike Sorter', titleHe: 'דּוֹמִים', level: 1, tag: 'Sort the letters that look alike' },
   { id: 'alefbetrun', title: 'Aleph-Bet Run', titleHe: 'רִיצַת אָלֶף־בֵּית', level: 1, tag: 'Tap the letters in order, fast' },
-  { id: 'finalfive', title: 'Final Five', titleHe: 'אוֹתִיּוֹת סוֹפִיּוֹת', level: 1, tag: 'Pick the final form at the end of a word' },
+  { id: 'finalfive', title: 'Final Five', titleHe: 'אוֹתִיּוֹת סוֹפִיּוֹת', level: 2, tag: 'Pick the final form at the end of a word' },
   { id: 'letterdrop', title: 'Letter Drop', titleHe: 'אוֹתִיּוֹת יוֹרְדוֹת', level: 1, tag: 'Catch the matching letter in your basket' },
-  // Level 2: vowels, syllables, first words
+  // Level 2: vowel marks, then first short words (two and three letters), then final letters at the end of a word
   { id: 'vowelstack', title: 'Vowel Stack', titleHe: 'עֲרֵמַת נִקּוּד', level: 2, tag: 'Put the right vowel under the letter' },
   { id: 'syllablesnake', title: 'Syllable Snake', titleHe: 'נָחָשׁ', level: 2, tag: 'Eat the syllables in order to grow the word' },
   { id: 'wordbuilder', title: 'Word Builder', titleHe: 'בּוֹנֶה מִלִּים', level: 2, tag: 'Tap letters in order to build the word' },
@@ -50,8 +50,8 @@ export const HANUKKAH_GAMES = Object.freeze([
   { id: 'hanukkah-dreidel1', title: 'Dreidel, Beginner 1', titleHe: 'סְבִיבוֹן', level: 1, kind: 'table', tag: 'Spin with Rimon, Ari and Noa; every letter named and explained' },
   { id: 'hanukkah-dreidel2', title: 'Dreidel, Beginner 2', titleHe: 'סְבִיבוֹן', level: 2, kind: 'table', tag: 'Read the letter and pick the rule yourself; Israeli dreidel option' },
   { id: 'hanukkah-candles', title: 'Candle Blow-Out', titleHe: 'חֲנֻכִּיָּה', level: 1, kind: 'table', tag: 'Place and light the hanukkiah in the right order' },
-  { id: 'hanukkah-count', title: 'Count the Lights', titleHe: 'כַּמָּה נֵרוֹת', level: 1, kind: 'arcade', tag: 'Count candles and gelt in Hebrew' },
-  { id: 'hanukkah-pairs', title: 'Candle Pairs', titleHe: 'נֵרוֹת', level: 1, kind: 'arcade', tag: 'Memory pairs: Hanukkah word and its meaning' },
+  { id: 'hanukkah-count', title: 'Count the Lights', titleHe: 'כַּמָּה נֵרוֹת', level: 2, kind: 'arcade', tag: 'Count candles and gelt in Hebrew' },
+  { id: 'hanukkah-pairs', title: 'Candle Pairs', titleHe: 'נֵרוֹת', level: 2, kind: 'arcade', tag: 'Memory pairs: Hanukkah word and its meaning' },
   { id: 'hanukkah-colour', title: 'Colour by Letter', titleHe: 'צֶבַע', level: 1, kind: 'arcade', tag: 'Read the letter, paint the part' },
   { id: 'hanukkah-gelthunt', title: 'Gelt Hunt', titleHe: 'חַם אוֹ קַר', level: 2, kind: 'arcade', tag: 'Hot or cold in Hebrew: find the hidden gelt' },
   { id: 'hanukkah-slide', title: 'Sevivon Slide', titleHe: 'סְבִיבוֹן', level: 2, kind: 'arcade', tag: 'Slide the tiles until the word reads right to left' },

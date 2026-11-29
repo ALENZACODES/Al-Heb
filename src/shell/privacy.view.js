@@ -6,7 +6,7 @@ import { h } from './ui.js';
 export const FLOWS = [
   { id: 'own-site', what: 'Pages, scripts, fonts, lesson and corpus data files, and audio files if they exist', to: 'The site that serves Aleph (fetch of relative URLs, plus the service worker in sw.js)', sendsUserData: false, when: 'Whenever the app loads or updates. The request carries no progress or settings.', files: ['sw.js', 'src/app.js'] },
   { id: 'local-helper', what: 'Recognised Hebrew text to translate (and the photo itself only if you also choose the local OCR option)', to: 'A helper program on your own computer (loopback address only: 127.0.0.1, localhost or [::1])', sendsUserData: false, when: 'Only if you enter a helper address on the Scan screen. Addresses that are not loopback are refused. It leaves your browser but not your machine.', files: ['src/photo/engines/local-server.js', 'src/photo/scan.view.js'] },
-  { id: 'speech-recognition', what: 'Your voice, if the browser\'s speech recogniser is used on the Say it screen, the Talk screen or the Speaking Studio Machine Check', to: 'Decided by your browser, not by Aleph. Some browsers send the audio to the browser maker\'s servers.', sendsUserData: true, when: 'Only after you press the button. Aleph does not upload audio itself. The Permissions-Policy header in _headers sets microphone=(self), which does not block the recogniser on Aleph\'s own address; read in the file, not tested live.', files: ['src/speak/recognizer.js', 'src/speak/model.js', 'src/talk/speech.js', 'src/voice/voice.view.js', '_headers'] },
+  { id: 'speech-recognition', what: 'Your voice, if the browser\'s speech recogniser is used on the Say it screen, the Talk screen or the Speaking Studio Machine Check. It is the fallback: with a listening pack on this device (Language Packs page) it is not used and nothing leaves the device', to: 'Decided by your browser, not by Aleph. Some browsers send the audio to the browser maker\'s servers.', sendsUserData: true, when: 'Only after you press the button. Aleph does not upload audio itself. The Permissions-Policy header in _headers sets microphone=(self), which does not block the recogniser on Aleph\'s own address; read in the file, not tested live.', files: ['src/speak/recognizer.js', 'src/speak/model.js', 'src/talk/speech.js', 'src/voice/voice.view.js', '_headers'] },
 ];
 
 /** Things the code does on your device only. */
@@ -21,14 +21,18 @@ export const LOCAL_ONLY = [
   'Your location is read only when you press the button in Settings. The latitude and longitude are saved in your settings and used on your device for candle-lighting times. Nothing in the code sends them anywhere. You can type numbers instead, or clear them.',
   'Reminders: the app shows notifications while it is open or via the service worker only after you allow them. No push server is configured (the push key is empty in src/shell/notify.js), so nothing is pushed to you from a server.',
   'Calendar and progress files are made in your browser and handed to you as downloads. The Teacher screen can copy a code to your clipboard when you press its button.',
-  'A service worker (sw.js) keeps an offline copy of the app in the browser\'s Cache Storage, in caches named alef-shell-<version>, alef-data-<version>, alef-runtime-v1 (audio clips) and alef-music-v1 (music). Those four hold Aleph\'s own files only. A fifth cache, alef-retention, holds a short on-device plan of which Rimon reminders were already shown and when; it is not sent anywhere. A sixth cache, alef-talk-pack-v1, exists only if you add a language pack on the Talk screen; it holds the pack files, which are Aleph\'s own, and nothing you typed or said. In Settings, “Delete all my data” removes alef-retention, alef-data and alef-music. The shell and runtime caches and the language packs stay, so the installed app can still open offline, unless you also tick “Also remove the offline copy of the app”. The Talk screen has its own button to remove the language packs.',
+  'A service worker (sw.js) keeps an offline copy of the app in the browser\'s Cache Storage, in caches named alef-shell-<version>, alef-data-<version>, alef-runtime-v1 (audio clips) and alef-music-v1 (music). Those four hold Aleph\'s own files only. A fifth cache, alef-retention, holds a short on-device plan of which Rimon reminders were already shown and when; it is not sent anywhere. A sixth cache, alef-talk-pack-v1, exists only if you add a language pack on the Talk screen; it holds the pack files, which are Aleph\'s own, and nothing you typed or said. Two more, alef-pack-nikud-v1 and alef-pack-phonemes-v1, exist only if you add a vowel-mark pack in Settings or on the Talk screen; they hold the pack files and nothing you typed, said or photographed. In Settings, “Delete all my data” removes alef-retention, alef-data and alef-music. The shell and runtime caches and the language packs stay, so the installed app can still open offline, unless you also tick “Also remove the offline copy of the app”. The Talk screen has its own button to remove the language packs.',
+  'Listening on this device: if you download a listening pack on the Language Packs page, the speaking checks on the Say it screen, the Talk screen, the speaking cards and the Speaking Studio turn your speech into text on this device, and the precise pronunciation pack checks your letters the same way. The microphone opens only after you press the button. The sound stays in the page\'s memory for that one check and is then dropped: Aleph does not save it, does not upload it and does not send it anywhere, and the browser\'s own speech recogniser is not used. The pack files are Aleph\'s own; they are fetched from the Aleph site or its file host (alenzacodes.github.io) only when you press Download, and kept in caches named alef-pack-listen-lite-v1, alef-pack-listen-best-v1 and alef-pack-pron-check-v1 until you delete them on that page. No download starts by itself.',
   'The Camera Translator reads and translates your photo in your browser and draws the English on it there. It has no server: no photo or text is sent anywhere. The photo is redrawn first, which drops its location and camera details, and it is not kept: it is gone when you leave the screen unless you press Save.',
-  'On the Scan screen, "Take or choose a photo" is the browser\'s own file picker, which on a phone can open the camera. Aleph itself never calls the camera API and reads the chosen photo in your browser. The Permissions-Policy header in _headers also allows camera=(self); read in the file, not tested on a device.',
+  'On the Scan screen, "Take or choose a photo" is the browser\'s own file picker, which on a phone can open the camera. The Permissions-Policy header in _headers also allows camera=(self); read in the file, not tested on a device.',
+  'On the Scan and Camera Translator screens, "Live camera" asks the browser for the camera only after you press it. The picture is shown to you so you can aim; small copies of each frame are checked in your browser for focus, light and shake and then thrown away. Only the one photo taken is kept, and it is read on this device like a chosen photo: nothing from the camera is saved or sent anywhere. The camera is released as soon as the photo is taken, when you press Close Camera, or when you leave the screen.',
   'On the Light screen, after you press the control that uses the phone flash, Aleph may ask the browser for the camera so it can turn on the torch (the LED flash). A hidden video element keeps the track alive; the picture is not shown to you, is not saved and is not sent anywhere. The camera is released when you turn the flash off or leave the screen. The torch stays off during Shabbat and festival quiet hours, and when reduced motion or calm mode is on.',
 ];
 
 /** localStorage keys (all written with the prefix "alef:"). `file` is one source file that defines or uses the key. */
 export const STORE_KEYS = [
+  ['alef.listen.pack', 'Which listening pack is on this device (its name only), so the speaking checks know to listen here', 'src/speak/recognizer.js'],
+  ['alef.pron.pack', 'Whether the precise pronunciation pack is on this device (yes or nothing)', 'src/speak/recognizer.js'],
   ['daystart.v1', 'Date and time you first opened the app today', 'src/awards/daystart.js'],
   ['opening-prayer:listens:v1', 'Count of opening prayer listens, read by Awards', 'src/awards/observe.js'],
   ['dialogues.done.v1', 'Completed dialogue records, read by Awards', 'src/awards/observe.js'],
@@ -68,6 +72,12 @@ export const STORE_KEYS = [
   ['games.scores.v1', 'Last and best score of each game', 'src/games/scores.js'],
   ['games.daily.v1', 'Daily challenge: first score each day', 'src/games/daily.js'],
   ['games.tournament.v1', 'Tournament runs on this device', 'src/games/tournament.js'],
+  // together lane (R1 to R10): sharing without accounts. All of it stays on this device unless the learner sends a link, QR code or file.
+  ['games.challenges.v1', 'Challenge boards you made or were sent, your score on each, and the names and scores friends sent you', 'src/together/challenge.js'],
+  ['buddies.v1', 'Your buddies: the name, streak and lesson counts in the latest update each one sent you', 'src/together/buddy.js'],
+  ['ratings.v1', 'Your own star ratings of lessons, games and books', 'src/together/ratings.js'],
+  ['together.name', 'The name you chose to show friends on challenges, buddy updates and gifts', 'src/together/challenge.view.js'],
+  ['alef-profiles', 'The profiles on this device (names only), which one is in use, a guest session if one is open, and the household weekly goal. Each profile that is not in use is kept under keys that begin with alefp:', 'src/shell/profile-slots.js'],
   ['games.rootbuilder.v1', 'Game: best score, plays and stars', 'src/games/rootbuilder.model.js'],
   ['games.sprint60.v1', 'Game: best score, plays and stars', 'src/games/sprint60.model.js'],
   ['games.listenspot.v1', 'Game: best score, plays and stars', 'src/games/listenspot.view.js'],
@@ -240,7 +250,8 @@ export const STORE_KEYS = [
   ['backup.reminder.v1', 'When you last downloaded a backup file, and "Not now" on the backup reminder', 'src/shell/backup-reminder.js'],
   ['placement.v1', 'Placement check result', 'src/placement/placement.view.js'],
   // lane 6 (12 Nov round 2)
-  ['bridge.v1', 'Reading without vowels: your stage for each book and prayer line, and your word and modern-text reads', 'src/bridge/model.js'],
+  ['bridge.v1', 'Reading without vowels: your stage for each book and prayer line, the day you passed each reading stage, and your word and modern-text reads', 'src/bridge/model.js'],
+  ['importer.v1', 'Read Your Own Text: the dictionary words you marked "I know this word". The text you paste is never saved', 'src/importer/model.js'],
   ['readlab.v1', 'Reading Tools: your vowel-mark level for stories, prayers and Torah, Three Versions and Fade Challenge reads, and drill set counts', 'src/readlab/model.js'], // reading lane (12 Nov)
   ['trope.practice.v1', 'Trope practice by aliyah: the portion, aliyah and phrase you were on', 'src/trope/families.js'],
   ['curriculum.progress', 'Completed lessons', 'src/curriculum/dom.js'],
@@ -283,15 +294,19 @@ export const STORE_KEYS = [
   ['talk.settings', 'Talk choices: direction, read aloud, vowel marks, who is speaking', 'src/talk/talk.model.js'],
   ['sprint.last', 'Last word sprint', 'src/sprint/model.js'],
   ['typing.v1', 'Typing practice results', 'src/typing/typing.js'],
+  ['writing.v1', 'Your journal entries and the Hebrew answers you typed on the Writing page', 'src/writing/writing.js'],
+  ['trip.v1', 'Your Israel trip plan and your best restaurant score', 'src/trip/trip.js'],
   ['trope.v1', 'Chanting-mark trainer results', 'src/trope/trope.view.js'],
   ['nikkudfade.v1', 'Vowel-fade practice progress (which words you saw pointed, and which you revealed)', 'src/nikkudfade/model.js'],
   ['roots.v1', 'Word-roots drill counts', 'src/roots/model.js'],
+  ['pairs.v1', 'Look-alike words: how many times you got each pair right or wrong, and your totals', 'src/pairs/model.js'],
   // lane 3 (12 Nov, #15d): the Dictionary review option
   ['vocab.reviewGroup', 'Dictionary review option: whether words that share family letters are reviewed together (on or off)', 'src/vocab/vocab.view.js'],
   ['gender.v1', 'Gender drill: checked-question counts (your gender choice itself is kept in the settings row above; older copies of it in this row, in Gender pair practice and in Sound-like-a-local preferences are read once and then no longer used)', 'src/genderdrill/model.js'],
   ['recordcompare.v1', 'Record-and-compare: counts of your own answers (no recordings are stored)', 'src/recordcompare/model.js'],
   // siddur-speaking lane (12 Nov, CODER-100 F and G)
   ['recordcompare.blind.v1', 'Record-and-compare blind check: how many blind checks you did and how many times you named your own take (no recordings are stored)', 'src/recordcompare/model.js'],
+  ['service.mybook.v1', 'My Prayer Book: the prayers you picked, their order, the name on the cover and what to print', 'src/service/prayerbook.model.js'],
   ['service.practice', 'Prayer Practice: lines you marked as read, words you marked as known and the fluency-ladder steps you marked, per service', 'src/lib/counts.js'],
   ['service.shabbatMode', 'Shabbat Companion: whether Shabbat Mode (menu hidden on that page) is on', 'src/service/shabbat.view.js'],
   ['voice.v1', 'Speaking Studio: your own 1-3 ratings per line (vowels, stress, fluency), how many recordings you made each day, and your weekly speaking goal (no recordings are stored here)', 'src/voice/voice.model.js'],
@@ -326,9 +341,15 @@ export const STORE_KEYS = [
   ['goals.week.v1', 'The weekly XP, minutes and lesson goals you chose on My Week', 'src/platform/week.js'],
   ['whatsnew.seen', 'The newest change you have seen on What\'s New, so later changes can be marked new', 'src/platform/whatsnew.js'],
   ['books.marks.v1', 'Little books: new-word marks on or off', 'src/books/extras.js'],
+  ['collection.v1', 'My Collection: what you saved, your folders, hearts, notes and own translations', 'src/collection/model.js'],
+  ['collection.cards', 'Review cards for collection folders you use as decks', 'src/collection/model.js'],
+  ['collection.searches.v1', 'Your saved searches and the results you have already seen', 'src/collection/model.js'],
+  ['collection.visits.v1', 'Pages you opened each day, your place in texts and your day notes (timeline, reading shelf)', 'src/collection/diary.js'],
+  ['paths.v1', 'Interest paths you picked and the steps you ticked', 'src/collection/diary.js'],
   ['books.challenge.v1', 'Reading challenge you chose', 'src/books/challenge.js'],
   ['torah.week.v1', 'Weekly parashah goal and sections marked read', 'src/torahstudy/week.js'],
   ['torah.notebook.v1', 'Verse notebook: saved verses and notes', 'src/torahstudy/notebook.js'],
+  ['torah.wordstudy.v1', 'Word by Word: the portions you opened and the aliyah you were on', 'src/torahstudy/wordstudy.js'],
 ];
 
 const table = (caption, head, rows) => h('div', { class: 'table-wrap', role: 'region', 'aria-label': caption, tabindex: '0' }, h('table', { class: 'priv-table' }, h('caption', {}, caption),
@@ -349,7 +370,7 @@ export function mount(root, ctx) {
         h('strong', {}, f.what), h('span', { class: 'block' }, h('span', { class: 'muted' }, 'Goes to: '), f.to), h('span', { class: 'block' }, h('span', { class: 'muted' }, 'When: '), f.when))))),
     sec('local', 'What stays on your device', h('ul', {}, ...LOCAL_ONLY.map((x) => h('li', {}, x)))),
     sec('not', 'What was searched for and not found',
-      h('p', {}, 'The source was searched for analytics or tracking libraries, cookies, beacons, push subscriptions with a live key, camera or microphone uploads by Aleph itself, and any request that sends progress or settings anywhere. None was found in this build. The Light screen may use the camera API on the device to drive the phone torch; nothing from that stream is uploaded. The Vision OCR adapter in src/photo/engines/web.js exists as code but nothing in the app creates it. This is a code reading, not a network capture on a live site.'),
+      h('p', {}, 'The source was searched for analytics or tracking libraries, cookies, beacons, push subscriptions with a live key, camera or microphone uploads by Aleph itself, and any request that sends progress or settings anywhere. None was found in this build. The Light screen may use the camera API on the device to drive the phone torch, and the Live camera on the Scan and Camera Translator screens uses it to take a photo; nothing from either stream is uploaded. The Vision OCR adapter in src/photo/engines/web.js exists as code but nothing in the app creates it. This is a code reading, not a network capture on a live site.'),
       h('p', {}, 'Your browser, your device vendor and the site\'s host can still log ordinary things such as your IP address when the app loads. Aleph cannot see or control that.')),
     sec('keys', 'What is stored in your browser',
       h('p', {}, 'Stored in localStorage on this device (one row, the scroll position, uses sessionStorage as it says). Each key below is saved with the prefix "alef:", except the three rows that say they use an exact name. Aleph uses no cookies. It uses IndexedDB (the browser\'s on-device database) for one thing only: the Speaking Studio voice journal (alef-voice-journal), which holds recordings you chose to keep with Keep in my voice journal. They never leave the device, and Delete all my data removes them. The browser\'s Cache Storage holds copies of Aleph\'s own files (and audio or music files, if any). The alef-retention cache also holds which Rimon reminders were already shown and when; that is not progress or settings, it is not sent anywhere, and it is removed when you delete all your data. If localStorage is unavailable (for example private browsing), the app keeps this data in memory only and it is lost when you close the tab. Review cards, progress and settings contain what you did in the app, not your name or account.'),

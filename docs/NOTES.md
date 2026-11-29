@@ -9,7 +9,7 @@
 - Corrected a derived transliteration with the shared transliterator and synchronized its dependent records. This does not constitute human language approval.
 - Recorded two existing raw OCR observations in the lint baseline. They are provenance evidence, not learner-facing Hebrew; the original observations remain intact.
 - Fixed Windows file URLs, generated font/image URLs, test paths and command entry points. Test-runner launch failures now return a failing exit code.
-- Removed requested assistant-name references from tracked text, including a machine-specific research path. Detection rules retain their behavior through escaped patterns. No commit history was rewritten; licence and provenance records remain available.
+- Removed requested tool-name references from tracked text, including a machine-specific research path. Detection rules retain their behavior through escaped patterns. No commit history was rewritten; licence and provenance records remain available.
 - Corrected browser smoke selectors to target visible lesson content and wait for loaded review counts.
 
 ## Validation

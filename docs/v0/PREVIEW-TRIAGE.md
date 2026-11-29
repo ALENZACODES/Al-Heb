@@ -38,7 +38,9 @@ decision, so the More sheet stays short and the first session stays coherent (we
 | `placement` | keep | Linked from the welcome screen for learners who can already read. |
 | `reminders` | keep | Study reminders. |
 | `typing` | keep | Typing practice. |
+| `write` | keep | Writing: the daily journal, typed Hebrew answers, sentence rewriting. |
 | `festivals` | keep | Calendar content. |
+| `trip` | keep | Israel Trip: the Trip Planner and the restaurant scene. |
 | `listen` | keep | Needs audio; useful once recordings exist. |
 | `trope` | keep | Names of the marks only; no audio claims. |
 | `tradition-quiz` | keep | Needs audio to be worth much; keep as preview. |
@@ -76,6 +78,7 @@ decision, so the More sheet stays short and the first session stays coherent (we
 | `vocab` | keep | Vocabulary list and review (shared audio button). |
 | `nikkud-fade` | hide | Same idea as `fade`; to be merged into it. |
 | `roots` | keep | Roots and verb families. |
+| `pairs` | keep | Look-Alike Words: a tell-them-apart drill over pairs found by rule from the word list. |
 | `gender-drill` | merge | Into the gender page. |
 | `record-compare` | hide | Needs a recorded model voice, and there are no recordings yet; to be merged into `compare` later. |
 | `scheduler` | hide | Developer explainer of review spacing; not learner-facing. |
@@ -86,6 +89,12 @@ decision, so the More sheet stays short and the first session stays coherent (we
 | `awards` | keep | Practice-game activity and a sample beginner certificate. Not a lesson score. |
 | `certificate` | keep | The learner's own record of lessons passed under the pass rule, with first-try scores and dates, and a link that recomputes it. Self-issued, not reviewed; says what it cannot prove. (lane 4, 12 Nov) |
 | `packs` | keep | Language Packs: every optional download in plain words, its size, whether it is on this device, download and delete, "Only download on Wi-Fi" and a storage limit. Nothing downloads by itself; on Shabbat and holidays only a download the learner starts goes ahead. Lists only packs that exist (today the two Talk translation packs). (alef-tools lane 7, 12 Nov) |
+| `profiles` | keep | Profiles (R2, R3): several learners on one device, each with their own progress, streak and settings, and a guest session that keeps nothing unless asked. Slots on the device; no accounts, no sync. (together lane, 12 Nov) |
+| `study-hall` | keep | Study Hall (R5, R9): the profiles on this device side by side, a shared weekly goal, what each did lately, milestones, and buddies on other devices. Real people, nothing invented. (together lane, 12 Nov) |
+| `friend-challenge` | keep | Challenge A Friend (R1, R7): a short code for the same arcade board on two devices, both scores on the results card, and a table passed on as a file. No server. (together lane, 12 Nov) |
+| `buddy` | keep | Buddy Pairing (R4): send a progress summary (name, streak, lesson counts) by link, QR code or file; the other device keeps the latest. (together lane, 12 Nov) |
+| `gift` | keep | Gift A Lesson (R6): a link, QR code or file that opens one lesson and up to three games with a note. A guided first session, not a copy of progress. (together lane, 12 Nov) |
+| `ratings` | keep | My Ratings (R8): the learner's own stars for lessons, games and books, kept on the device, and suggestions from the 5-star ones. (together lane, 12 Nov) |
 | `move` | keep | Move progress to another of the learner's own devices by link, QR code or file; the import merges, never overwrites. No account, no server. (lane 4, 12 Nov) |
 | `phrases` | keep | Common phrases and sentences; supports the speaking goal. |
 | `books` | keep | The little-books shelf; listed in the Preview group so the books can be found. |
@@ -329,6 +338,7 @@ Home shows a backup reminder after three finished lessons (`docs/progress/BACKUP
 | `light` | keep | Star of David light: on-screen glow, optional phone flash, and a printable stencil. Preview until a real-phone check. |
 | `bridge` | keep | Reading Without Vowels (lane 6, 12 Nov): the Fade-out ladder's last three stages per text, books, prayer lines, word recognition and the modern texts shelf. Self-graded; preview until a teacher reviews it. |
 | `readlab` | keep | Reading Tools (reading lane, 12 Nov): vowel-mark slider per section and the Fade Challenge, Word Spotlight with syllable taps, family letters and verb-pattern colours by exact spelling, Three Versions, Sh'va Detective, Final Forms and Dagesh, Stress Drill, Reading by Text Type. Self-graded reads; drills checked against the app's data. Preview until a teacher reviews it. |
+| `import` | keep | Read Your Own Text (group Q, 12 Nov): paste any Hebrew, tap a word for its dictionary meaning and recording, and see the words met, the words to learn and the words not in the dictionary. Looks words up by letters only and translates no sentences; preview until a teacher reviews how it labels possible prefixes and endings. |
 | `trope-families` | keep | Trope Families (lane 6, 12 Nov): signs and names from the app's trope table with real-verse examples; no melody audio exists. Names not reviewed. |
 | `trope-aliyah` | keep | Trope Practice by Aliyah (lane 6, 12 Nov): phrase-by-phrase stepping with the existing verse recording; no chant audio exists. Names not reviewed. |
 | `whats-new` | keep | What's New (lane platform, 12 Nov): the change list generated from the project history, new entries marked. |
@@ -353,8 +363,17 @@ Home shows a backup reminder after three finished lessons (`docs/progress/BACKUP
 | `quizladder-duo` | hide | Quiz Ladder for Two (lane games-books); reached from the games hub's More Games section, and search finds it by name. |
 | `dreidel-duo` | hide | Dreidel for two to four players (lane games-books); reached from the games hub's More Games section, and search finds it by name. |
 | `parashah` | keep | This Week's Parashah (lane games-books, 12 Nov): the calendar's portion with its aliyot, self-marked reading progress and a weekly goal. |
+| `my-prayer-book` | keep | My Prayer Book (idea N4, 12 Nov): pick prayers from the three service outlines, order them and print them with the learner's own progress marks. Texts come from the registry by id; marks are self-reported. |
 | `torah-search` | keep | Torah Search (lane games-books, 12 Nov): find a Hebrew word, or the words the app's root data lists under a root, in every verse; results open the reader at the verse. |
+| `trope-melody` | keep | Trope Melody (idea M2, 12 Nov): plain tones made on the device from the cantillation marks, one tradition (Ashkenazi Torah reading). Labelled "Draft melody, waiting for a cantor's check"; every pattern is unchecked and names its source in `data/trope-trainer/melody-ashkenazi.json`. Preview until a cantor reviews the patterns. |
+| `word-study` | keep | Word by Word (idea M1, 12 Nov): a word-by-word page for each of the 54 portions, generated from the Torah text; meanings and roots come from the app's modern word list and root lists and cover only part of the Torah's words. Preview until a teacher reviews the matches. |
+| `cross-references` | keep | Cross-References (idea M4, 12 Nov): everywhere a word appears, a verse's rare words and the verses sharing them, computed from the Torah Search index by letters. |
 | `verse-notebook` | keep | Verse Notebook (lane games-books, 12 Nov): saved verses with the learner's own notes, kept on the device, exportable as a file. |
+| `collection` | keep | My Collection (group S, 12 Nov): everything the learner saved, in folders they name; favorites, their own dictionary, folders as review decks, saved searches, a folder as a file. |
+| `shelf` | keep | Reading Shelf (group S, 12 Nov): every text in progress with "Continue reading". |
+| `timeline` | keep | My Timeline (group S, 12 Nov): a day-by-day diary from the device's own records, with the learner's notes. |
+| `my-hebrew` | keep | My Hebrew (group S, 12 Nov): one summary page counted from local data. |
+| `paths` | keep | Interest Paths (group S, 12 Nov): ordered walks through existing pages by interest. |
 | `reading-challenge` | keep | Reading Challenges (lane games-books, 12 Nov): a learner-chosen number of little books in a month or a week, counted from books finished with the story check. |
 | `course-map` | keep | Course Map (course lane, 12 Nov): every lesson of both paths drawn from its prerequisites, with done/open/locked and where the learner is. Preview until learners have used it. |
 | `mixed-review` | keep | Mixed Review (course lane): a short quick-check set from the weakest reviewed cards; updates review cards. |

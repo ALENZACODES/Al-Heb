@@ -30,7 +30,7 @@
    "id": "h00fd9c4f",
    "he": "פַּעַם",
    "translit": "pa'am",
-   "en": "a time",
+   "en": "time, occasion; once",
    "kind": "word",
    "audioId": "h00fd9c4f",
    "source": "data/vocab/words.json"
@@ -48,7 +48,7 @@
    "id": "h14635975",
    "he": "עוֹד",
    "translit": "od",
-   "en": "again, once more",
+   "en": "more, still, another",
    "kind": "word",
    "audioId": "aleinu-1-w56",
    "source": "data/vocab/words.json"
@@ -66,7 +66,7 @@
    "id": "h139c94a9",
    "he": "שָׁהָה",
    "translit": "shahah",
-   "en": "to stay, spend (time)",
+   "en": "to stay, to linger",
    "kind": "word",
    "audioId": "h139c94a9",
    "source": "data/vocab/words.json"
@@ -93,7 +93,7 @@
    "id": "hffd9b904",
    "he": "מֵאָה",
    "translit": "me'ah",
-   "en": "hundred, one hundred",
+   "en": "hundred",
    "kind": "word",
    "audioId": "il05-w3",
    "source": "data/vocab/words.json"

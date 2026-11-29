@@ -59,7 +59,7 @@ test('words30.json: 30 entries sorted by count, pointed forms consistent with th
     assert.ok(x.gloss.length > 1);
     for (const o of x.others) assert.equal(unpoint(o.he).replace(/ /g, ''), x.unpointed);
   }
-  assert.match(w.glossNote, /CC BY-SA/);
+  assert.match(w.glossNote, /written separately from data\/vocab/);
 });
 test('words30 vocabId cross-references point at data/vocab entries with the same pointed form (read-only)', () => {
   const w = J('data/torahread/words30.json').words.filter((x) => x.vocabId);

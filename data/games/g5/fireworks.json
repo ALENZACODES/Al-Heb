@@ -54,7 +54,7 @@
   },
   {
    "he": "שִׁיר",
-   "en": "song",
+   "en": "song; poem",
    "tr": "shir",
    "src": {
     "kind": "words",
@@ -63,7 +63,7 @@
   },
   {
    "he": "שִׂמְחָה",
-   "en": "joy, happiness, glee",
+   "en": "joy, happiness; a celebration",
    "tr": "simchah",
    "src": {
     "kind": "words",
@@ -72,7 +72,7 @@
   },
   {
    "he": "חַג",
-   "en": "holiday",
+   "en": "holiday, festival",
    "tr": "chag",
    "src": {
     "kind": "words",
@@ -81,7 +81,7 @@
   },
   {
    "he": "אֶרֶץ",
-   "en": "country, land",
+   "en": "land, country; earth",
    "tr": "eretz",
    "src": {
     "kind": "words",
@@ -99,7 +99,7 @@
   },
   {
    "he": "עִיר",
-   "en": "city",
+   "en": "city, town",
    "tr": "ir",
    "src": {
     "kind": "words",
@@ -108,7 +108,7 @@
   },
   {
    "he": "עַם",
-   "en": "a nation, a people",
+   "en": "people, nation",
    "tr": "am",
    "src": {
     "kind": "words",

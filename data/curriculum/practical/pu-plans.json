@@ -58,7 +58,7 @@
    "id": "il20-w4",
    "source": "data/curriculum/lessons.json#il20.words[3]",
    "he": "אוּלַי",
-   "en": "maybe",
+   "en": "maybe, perhaps",
    "translit": null,
    "review": "needs-native-review: lesson word, not native-checked",
    "listen": {
@@ -188,7 +188,7 @@
      "id": "il20-w4",
      "source": "data/curriculum/lessons.json#il20.words[3]",
      "he": "אוּלַי",
-     "en": "maybe",
+     "en": "maybe, perhaps",
      "translit": null,
      "review": "needs-native-review: lesson word, not native-checked",
      "listen": {

@@ -7,8 +7,14 @@ import { ROUTES } from './router.js'; // lane g1
 
 import { G4_NAMES } from './g4-routes.js'; // lane 4 (g4)
 import { PLATFORM_ROUTES } from './platform-routes.js';
+import { WRITING_SECTIONS } from './writing-routes.js'; // writing lane
+import { TOGETHER_ROUTES } from './together-routes.js';
+import { COLLECTION_ROUTES } from './collection-routes.js';
+import { COMMUNITY_SECTION } from './community-routes.js';
 import { GB_SECTION, GB_HIDDEN, GB_PARENT } from './gb-routes.js';
+import { STUDY_SECTION, STUDY_PARENT } from './study-routes.js';
 import { COURSE_SECTIONS } from './course-routes.js'; // course lane
+import { TRIP_SECTIONS } from './trip-routes.js'; // Israel trip lane
 export const SECTIONS = [
   { id: 'learn',    labelKey: 'nav.section.learn',    descKey: 'nav.section.learn.desc',    heKey: 'nav.learn', primary: ['learn'] },
   { id: 'read',     labelKey: 'nav.section.read',     descKey: 'nav.section.read.desc',     heKey: 'nav.read',  primary: ['readhub', 'read'] },
@@ -26,7 +32,7 @@ export const SECTION_ROUTES = {
   learn: ['home', 'firstday', 'firstwin', 'wordfinder', 'learn', 'curriculum', 'letters', 'atlas', 'letter', 'sounds', 'rules', 'rules-page', 'loanwords', 'loanword', 'spotit', 'checkpoint',
     'ladder', 'fade', 'fadeline', 'scaffold', 'gender', 'roles', 'firstday-ladder', 'vocab', 'vocab-themes', 'sprint', 'wordtrace', 'dialogues', 'dialogue', 'phrases', 'phrase',
     'israel', 'israelsec', 'israelunits', 'israelunit', 'intermediate', 'intermediatelesson', 'practical', 'practicalunit', 'practicalpage', 'grammar', 'grammartopic', 'typing', 'classtrack', 'classtrackweek', 'classtrackmode',
-    'soundgap', 'vowelboard', 'niqquddial', 'dottile', 'syllablechips', 'nikkud-fade', 'roots', 'gender-drill', 'scheduler', 'known-words',
+    'soundgap', 'vowelboard', 'niqquddial', 'dottile', 'syllablechips', 'nikkud-fade', 'roots', 'pairs', 'gender-drill', 'scheduler', 'known-words',
     // Brain Lab (daily drills) and the Library (articles, letter videos), with their detail pages
     'lab', 'labgame', 'library', 'libraryarticle', 'pictures',
     // Retention: weekly practice league and the streak-freeze shop
@@ -55,10 +61,17 @@ SECTION_ROUTES.progress.push('certificate'); SECTION_ROUTES.more.push('move'); /
 // lane 6 (12 Nov round 2): unvocalized bridge (Learn) and trope families / per-aliyah practice (Read)
 SECTION_ROUTES.learn.push('bridge', 'bridge-sec', 'bridge-text');
 for (const [sec, names] of Object.entries(COURSE_SECTIONS)) SECTION_ROUTES[sec].push(...names); // course lane
+for (const [sec, names] of Object.entries(TRIP_SECTIONS)) SECTION_ROUTES[sec].push(...names); // Israel trip lane
 SECTION_ROUTES.read.push('trope-families', 'trope-family', 'trope-aliyah');
 for (const r of PLATFORM_ROUTES) SECTION_ROUTES[r.section].push(r.name); // lane platform (12 Nov)
+for (const [sec, names] of Object.entries(WRITING_SECTIONS)) SECTION_ROUTES[sec].push(...names); // writing lane
+for (const r of TOGETHER_ROUTES) SECTION_ROUTES[r.section].push(r.name); // together lane (12 Nov)
+for (const r of COLLECTION_ROUTES) SECTION_ROUTES[r.section].push(r.name);
+SECTION_ROUTES.read.push(...COMMUNITY_SECTION('read')); // prayer and community
 SECTION_ROUTES.learn.push('readlab', 'readlab-tool'); // reading lane (12 Nov): Reading Tools
+SECTION_ROUTES.learn.push('import'); // group Q (12 Nov): Read Your Own Text
 SECTION_ROUTES.learn.push(...GB_SECTION('learn')); SECTION_ROUTES.read.push(...GB_SECTION('read'));
+SECTION_ROUTES.read.push(...STUDY_SECTION('read')); // Torah and text study
 
 /** Route name -> section id. */
 export const ROUTE_SECTION = Object.fromEntries(Object.entries(SECTION_ROUTES).flatMap(([s, names]) => names.map((n) => [n, s])));
@@ -72,6 +85,7 @@ export const PARENT = {
   'bridge-sec': 'bridge', 'bridge-text': 'bridge', 'trope-family': 'trope-families', // lane 6
   'readlab-tool': 'readlab', // reading lane
   ...GB_PARENT,
+  ...STUDY_PARENT,
 };
 
 /** Hidden from the menu (still searchable): first-run onboarding. */

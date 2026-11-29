@@ -107,7 +107,7 @@
    "id": "politeness-08",
    "source": "data/corpus/phrasebook.json",
    "he": "כֵּן",
-   "en": "yes",
+   "en": "yes; so, thus",
    "translit": "ken",
    "review": "native-speaker-needed: pointing and register",
    "listen": {
@@ -131,7 +131,7 @@
    "id": "politeness-10",
    "source": "data/corpus/phrasebook.json",
    "he": "אוּלַי",
-   "en": "maybe",
+   "en": "maybe, perhaps",
    "translit": "ulai",
    "review": "native-speaker-needed: pointing and register",
    "listen": {
@@ -673,7 +673,7 @@
      "id": "politeness-08",
      "source": "data/corpus/phrasebook.json",
      "he": "כֵּן",
-     "en": "yes",
+     "en": "yes; so, thus",
      "translit": "ken",
      "review": "native-speaker-needed: pointing and register",
      "listen": {
@@ -697,7 +697,7 @@
      "id": "politeness-10",
      "source": "data/corpus/phrasebook.json",
      "he": "אוּלַי",
-     "en": "maybe",
+     "en": "maybe, perhaps",
      "translit": "ulai",
      "review": "native-speaker-needed: pointing and register",
      "listen": {

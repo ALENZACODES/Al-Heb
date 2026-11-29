@@ -38,7 +38,7 @@ M = match, E = exceed.
 | 5c graded library | partial | partial | 70 corpus entries (`data/corpus/registry.json`), `data/corpus/gaps.json`. No Ben-Yehuda content. |
 | 6a many native speakers | blocked | blocked | Casting brief and kits exist; nobody contacted. |
 | 6b SRS | done | not started | `srs.js`, `srs.vocab`/`srs.cards` keys. Reading-first cards not verified. |
-| 6c AI chat partner | not started | not started | `docs/photo/TRANSLATION.md`: no cloud calls by design. |
+| 6c chat partner | not started | not started | `docs/photo/TRANSLATION.md`: no cloud calls by design. |
 | 7a Word Sprint | not started | not started | No "sprint" in `src/`. |
 | 7b done-for-today | partial | partial | Daily goal (`goalInfo`); Shabbat times in `data/calendar/hebcal-fixtures.json`, `src/curriculum/reminders*.js`; no pre-Shabbat finish mode. |
 | 7c topic + frequency index | done | partial | `#/vocab`, `data/vocab/packs`, prayer weighting `readWeight` in `data/vocab/meta.json`. |
@@ -78,7 +78,7 @@ M = match, E = exceed.
 | "Aleph's code already flags the Dicta endpoint" | **True.** `docs/photo/ENGINES.md`: "No terms/rate limit found: ask Dicta before shipping". The code ships it behind an opt-in checkbox. |
 | "31 strengths" | **Self-contradiction.** I count 30 (1a to 10c). Also the repo's belts borrow Aleph Champ-style names while the doc says avoid its trade dress. |
 | Route 2: 14,036 clips in 8-20 machine-hours | **Inconsistent with the doc's own rule** that Chatterbox can only produce Israeli. Honest TTS scope is ~5,224 Israeli clips (2,612 x 2); the rest is human. |
-| §M.4 "author = John Khan only; no co-author trailers; strip AI/tool names" | **Applied.** The published repo shows John Khan as the only author and carries no tool names. Disclosure of AI-made art is a separate question: `docs/images/RIGHTS.md` and `IMAGE-RUN.md` say to disclose it and to answer store AI-disclosure questions truthfully, so John should decide that wording knowingly. |
+| §M.4 "author = John Khan only; no co-author trailers; strip tool names" | **Applied.** The published repo shows John Khan as the only author and carries no tool names. Disclosure of generated art is a separate question: `docs/images/RIGHTS.md` and `IMAGE-RUN.md` say to disclose it and to answer store AI-disclosure questions truthfully, so John should decide that wording knowingly. |
 
 ## 4. "Free now, sale later" against Aleph's actual licences
 
@@ -94,7 +94,7 @@ No NC, ND or personal-use material was found **in shipped data**. Non-commercial
 | Corpus: Sefaria-labelled siddurim | CC0 (15), Public Domain (6), **CC-BY Metsudah (21)**. All **labels unverified** | Metsudah (21 of 70 entries) is the risk: label may not cover the 1981 vocalisation. Replace before sale, as the repo already says. |
 | Tesseract.js, `heb`; Hebcal data; JPS 1917 | Apache-2.0 (`assets/vendor/_tesseract/README.md`); Hebcal CC BY 4.0; JPS PD per unverified Sefaria label | Clear with notices/credit. |
 | Dicta Nakdan | No terms found | Not licensed. Opt-in feature; do not ship as dependable. |
-| AI images | OpenAI terms read via a summariser, not the live page (`docs/images/RIGHTS.md`) | Commercial use per vendor terms, but little copyright protection in the US; no exclusivity. 0 approved anyway. |
+| Generated images | OpenAI terms read via a summariser, not the live page (`docs/images/RIGHTS.md`) | Commercial use per vendor terms, but little copyright protection in the US; no exclusivity. 0 approved anyway. |
 | TTS output | `buyout-contract-terms.md`: redistribution rights for Azure/Google/ElevenLabs "no official page confirming this" | Open item for counsel before any TTS audio ships. |
 | Repo code | `README.md`: "License: not chosen yet", no LICENSE file | All rights reserved by default. John must choose before anyone else relies on it. |
 
@@ -137,7 +137,7 @@ Risks in the doc itself:
 | Audio | John: decide Sephardi equivalence (`equivalence.json` is empty); pick 2 donors; counsel on consent form and TTS redistribution. | Build: add donor consent form and `recordings_needed.csv`; record priority subset (about 700 per tradition-voice). | Ingest first clips through a metadata-clean pipeline; coverage report. |
 | Retention | Build: spec Shabbat/Yom Tov auto-freeze from `calendar.js` on top of existing rest days. | Build streak + 5-minute timer; morning card (`data/morning-verses.json`, `#/morning`). | Simulated-date QA walk. |
 | Licences | Build: replace or confirm Metsudah records; credits page for BY-SA/BY. | John: lawyer on vocab share-alike; choose a code licence. | Re-run licence audit. |
-| Images | John: approve or reject the 286 PNGs. | Build: ingest decisions. | Decide AI-disclosure wording. |
+| Images | John: approve or reject the 286 PNGs. | Build: ingest decisions. | Decide image-disclosure wording. |
 | Outreach | John only: Holy Blossom (new-member series starts Nov 4, likely too soon), City Shul (Nov 14), Chanukah (Dec 4-12). | Drafts prepared, John sends. | Review responses. |
 | Scoring | Build: whisper.cpp spike on 50 recordings. | Honest "reading accuracy" label. | Decide go/no-go. |
 

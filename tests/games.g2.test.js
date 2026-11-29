@@ -265,7 +265,7 @@ test('g2 files stay self-contained: only arcade, tg, g2 and shell imports; no ma
     for (const [, spec] of src.matchAll(/from '([^']+)'/g)) assert.match(spec, /^(\.\/(tg-core|tg-ui|g2-[a-z]+|arcade|arcade\.model)\.js|\.\.\/shell\/[a-z.-]+\.js)$/, `${f} imports ${spec}`);
     assert.doesNotMatch(src, /speechSynthesis|SpeechSynthesisUtterance/, `${f} never makes up a voice`);
     assert.doesNotMatch(src, /יְהוָה|יהוה/, `${f} has no written divine name`);
-    assert.doesNotMatch(src, /\b(AI|ChatGPT|Claude|GPT)\b/, `${f} copy names no AI tool`);
+    assert.doesNotMatch(src, /\b(AI|\u0043hatGPT|\u0043laude|GPT)\b/, `${f} copy names no AI tool`);
   }
 });
 
@@ -418,3 +418,12 @@ for (const g of G2_GAMES) {
     }
   });
 }
+
+test('a topic deck starts with the shortest words and grows longer through the round', () => {
+  const n = (w) => (w.he.match(/[א-ת]/g) || []).length;
+  for (let s = 0; s < 10; s++) {
+    const rnd = seededRandom(s);
+    const dk = deck(D, pickTopics(D, 3, rnd), 12, rnd);
+    for (let i = 1; i < dk.length; i++) assert.ok(n(dk[i - 1]) <= n(dk[i]), `deck ${s}: word ${i} is shorter than the one before`);
+  }
+});

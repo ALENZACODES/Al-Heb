@@ -1,6 +1,6 @@
 # Letter audit branch: the same sound check
 
-The clips re-recorded on `claude/letter-audit-2026-11-13` (not on main when this was written, 16 Nov 2026) were heard three times each by `tools/audio/asr-check/scan_sounds.py`, the same way as the clips on main. A machine check.
+The clips re-recorded on `john/letter-audit-2026-11-13` (not on main when this was written, 16 Nov 2026) were heard three times each by `tools/audio/asr-check/scan_sounds.py`, the same way as the clips on main. A machine check.
 
 | clip | should sound | on main | heard on main | on the branch | heard on the branch |
 |---|---|---|---|---|---|

@@ -12,7 +12,7 @@ Short list. Each item says what to answer and which file to open. All items are 
 
 5. **Native speaker, teacher and clergy review.** 0 of 3,718 rows are reviewed in the 7 packs (`docs/review/STATUS.md`). The wider area packets total 8,508 items in 25 areas, about 92.9 hours by an estimate (`docs/review/README.md`). Answer: who reviews which pack (Hebrew teacher for packs 01 to 03, 06, 07; cantor or rabbi for pack 04; native speakers for pack 05). Send with `docs/review/INSTRUCTIONS.md`. Clergy also need to decide how divine-name forms with a prefix are spoken (72 audio targets wait on this: `docs/sensitivity/OPEN.md`; questions in `docs/sensitivity/REVIEW-FOR-CLERGY.md`).
 
-6. **Delete the extra remote branch `codex/complete-alef-review`? Do not merge it.** It sits on the remote next to `main` (`git ls-remote --heads origin` showed it today); it is not a local branch. Answer: yes or no. If yes, from your own machine: `git push origin --delete codex/complete-alef-review`. I did not compare its contents with `main`.
+6. **Extra remote branch: resolved.** The stray branch that sat on the remote next to `main` is gone (`git ls-remote --heads origin`, 28 November 2026). Nothing is left to decide here.
 
 7. **Ashkenazi cholam: "o" or "oy".** Today the app uses `o` (sholom) in most places but `oy` in a few prayer words, so one setting mixes both. Answer: `o` with an `oy` option (the brief's recommendation), `oy` by default, or a three-way choice with the Lithuanian `ey`; and name an Ashkenazi reader to check it. Open `docs/review/ASHKENAZI-CHOLAM.md`.
 

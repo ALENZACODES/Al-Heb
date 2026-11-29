@@ -19,6 +19,7 @@ import { h, heSpan, unavailableCard, isStaleBuildError } from './shell/ui.js';
 import { holdMain, rememberPage, watchFallbackHeading } from './shell/loading-contract.js';
 import { loadImageResolver, img as imgEl } from './img/resolve.js';
 import { updateCompanions } from './shell/companions.js';
+import { watchFit } from './shell/fit-text.js';
 import { applyMotor, MOTOR_KEYS, shortcutsOn } from './shell/motor.js';
 import { gameMusic } from './audio/music.js';
 import { mountGameMusic, syncGameMusic } from './audio/music-bar.js';
@@ -27,6 +28,7 @@ import { stampDayStart } from './awards/daystart.js';
 import { rosterById } from './letters/roster.js';
 import { installSpeechChunker } from './shell/speech-chunker.js';
 import { sfx } from './audio/sfx.js';
+watchFit(); // long words shrink to fit their game tile instead of spilling out
 // Work that is not needed on the first screen (retention, due badges, warming on-demand pages) waits this long after the first paint,
 // which is after the first-load window tools/qa/perf.mjs measures on slow 4G (about 8 s).
 const LATE_MS = 10000;
@@ -316,6 +318,7 @@ async function show(match, ctxBase, { quiet = false } = {}) {
     // Superseded while mounting: this view's cleanup would never be registered (unmount now belongs to the newer navigation), so run it here.
     if (token !== navToken) { if (typeof u === 'function') { try { u(); } catch (e) { console.warn('unmount failed', e); } } return; }
     if (typeof u === 'function') unmount = u;
+    import('./collection/heart.js').then((m) => token === navToken && m.attach(root, route, ctx)).catch(() => {}); // save button on every page, fetched after the page shows
   } catch (err) {
     if (token !== navToken) { console.warn(`view ${route.name} failed after being superseded`, err); return; }
     console.error(`view ${route.name} failed`, err);

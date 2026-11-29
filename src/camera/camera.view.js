@@ -66,28 +66,48 @@ export function mount(root, ctx = {}) {
   let glossary = null; let engine = null; let photo = null; let result = null; let showing = 'english'; let selected = null; let alive = true;
 
   // The Hebrew to English language pack (shared with the Talk screen): used when it is already on this device; never downloaded from here.
-  /** @type {((he:string)=>Promise<string>)|null} */
+  /** @type {((he:string)=>Promise<string|{en:string, source:string}>)|null} */
   let translator = ctx.cameraTranslator || null;
+  let packReady = !!ctx.cameraTranslator;
   const packNote = h('p', { class: 'muted camera-pack', role: 'note', hidden: true });
   const armPack = async () => {
-    if (translator || typeof Worker !== 'function' || typeof caches === 'undefined') return;
+    if (translator || typeof fetch !== 'function') return;
+    // Sentences of the lessons with their English (data/talk/tm): answered with or without a pack. Fetched only when a line is looked up.
+    /** @type {any} */ let memory = null;
+    try { memory = (await import('../talk/nmt/memory.js')).sharedMemory(); } catch { memory = null; }
+    const fromMemory = async (he) => { const hit = memory ? await memory.lookup(he) : null; return hit && hit.en ? { en: hit.en, source: 'lesson-sentence' } : null; };
+    if (memory) translator = async (he) => (await fromMemory(he)) || '';
+    if (typeof Worker !== 'function' || typeof caches === 'undefined') return;
     try {
-      const [{ sharedPack }, { finishLine }] = await Promise.all([import('../talk/nmt/client.js'), import('../talk/nmt/postedit.js')]);
+      const [{ sharedPack }, { finishLine }, { HQ_PACK }] = await Promise.all([import('../talk/nmt/client.js'), import('../talk/nmt/postedit.js'), import('../talk/nmt/pack.js')]);
       const pack = sharedPack();
-      const st = await pack.state('he-en');
+      // The high-quality pack answers when it is on this device; otherwise the ordinary one. Neither is downloaded from here.
+      let ready = false;
+      try { const hq = await pack.state(HQ_PACK); if (hq.ready && hq.offered !== false) ready = await pack.load(HQ_PACK); } catch { /* no such pack in the list */ }
       if (!alive) return;
-      if (!st.ready) { packNote.hidden = false; packNote.replaceChildren(PACK_MISSING_NOTE + ' ', h('a', { href: '#/talk' }, 'Open Talk')); return; }
-      if (!(await pack.load('he-en')) || !alive) return;
+      if (!ready) {
+        const st = await pack.state('he-en');
+        if (!alive) return;
+        if (!st.ready) { packNote.hidden = false; packNote.replaceChildren(PACK_MISSING_NOTE + ' ', h('a', { href: '#/talk' }, 'Open Talk')); return; }
+        if (!(await pack.load('he-en')) || !alive) return;
+      }
       let terms = null; try { terms = await (await fetch(new URL('../../data/talk/terms.json', import.meta.url))).json(); } catch { /* optional */ }
-      translator = async (he) => finishLine(await pack.translate('he-en', he), he, 'he-en', terms);
+      translator = async (he) => (await fromMemory(he)) || finishLine(await pack.translate('he-en', he), he, 'he-en', terms);
+      packReady = true;
       packNote.hidden = false; packNote.textContent = PACK_READY_NOTE;
-    } catch { /* no pack list (offline and nothing kept): the word list and the dictionary still work */ }
+    } catch { /* no pack list (offline and nothing kept): the word list, the lesson sentences and the dictionary still work */ }
   };
   const status = h('p', { class: 'camera-status', role: 'status', 'aria-live': 'polite' });
   const modeNote = h('p', { class: 'note camera-mode', role: 'note' }, ON_DEVICE_NOTICE);
   const takeInput = h('input', { type: 'file', accept: 'image/*', capture: 'environment', 'aria-label': 'Take a photo' });
   const chooseInput = h('input', { type: 'file', accept: 'image/jpeg,image/png,image/webp', 'aria-label': 'Choose a photo' });
   const sampleBtn = h('button', { type: 'button', class: 'btn secondary', id: 'camera-sample' }, 'Try A Sample Sign');
+  // Live camera: a viewfinder that says what to fix and takes the photo once it is sharp and steady (src/photo/live-capture.js).
+  // Same test as liveCameraAvailable() in live-capture.js, inline so that module loads only when Live Camera is pressed.
+  const liveOk = ctx.liveCapture !== false && (ctx.liveCapture || (!!win?.navigator?.mediaDevices?.getUserMedia && win?.isSecureContext !== false));
+  const liveBtn = liveOk ? h('button', { type: 'button', class: 'btn', id: 'camera-live' }, 'Live Camera') : null;
+  const liveSlot = h('div', { class: 'camera-live' });
+  let live = null;
   const out = h('div', { class: 'camera-out' });
   const helper = rimonSays('Point me at a sign. We will read it together.', { action: 'point', size: 96 });
   const wrap = h('section', { class: 'card camera-tr', 'aria-labelledby': 'view-title' },
@@ -96,10 +116,11 @@ export function mount(root, ctx = {}) {
     h('p', {}, 'Take a photo of a Hebrew sign or menu. The English is drawn over the Hebrew, right on your photo. Tap any line to hear the Hebrew and see how to say it.'),
     modeNote, packNote,
     h('div', { class: 'row' },
+      liveBtn,
       h('label', { class: 'btn pick' }, 'Take A Photo', takeInput),
       h('label', { class: 'btn secondary pick' }, 'Choose A Photo', chooseInput),
       sampleBtn),
-    status, out,
+    liveSlot, status, out,
     h('p', { class: 'muted camera-accuracy', role: 'note' }, ACCURACY_NOTICE));
   root.replaceChildren(wrap);
 
@@ -167,8 +188,18 @@ export function mount(root, ctx = {}) {
     const wordsBox = h('div', { class: 'camera-words', 'aria-live': 'polite' });
     const say = await sayIt(r);
     if (!alive || selected !== r.id) return;
+    // Vowel marks from the optional packs (src/nikud): offered for a line that came without points, when a pack is on this device.
+    const heLine = h('p', {}, heSpan(r.pointed || r.he));
+    const marksBox = h('div', { class: 'camera-marks' });
+    if (!r.pointed && !isPointed(r.he)) import('../nikud/panel.js').then((m) => {
+      if (!alive || selected !== r.id) return;
+      const sounds = h('div', {});
+      const c = m.marksControl({ getText: () => r.he, settings: ctx.settings,
+        show: (got) => { heLine.replaceChildren(heSpan(got.text)); sounds.replaceChildren(...m.soundLines(got)); } });
+      marksBox.append(c.el, sounds); c.refresh();
+    }).catch(() => { /* no vowel-mark code in this copy of the site */ });
     detail.replaceChildren(...[
-      h('p', {}, heSpan(r.pointed || r.he)),
+      heLine, marksBox,
       say ? h('p', {}, h('strong', {}, 'Sounds like: '), say) : h('p', { class: 'muted' }, 'This line has no vowel points and is not in the built-in word list, so a reliable way to say it cannot be shown.'),
       r.en ? h('p', {}, h('strong', {}, 'English: '), r.en) : h('p', {}, 'No English is available for this line here.'),
       r.en ? h('p', { class: 'muted' }, sourceLabel(r.translationSource)) : null,
@@ -223,7 +254,8 @@ export function mount(root, ctx = {}) {
     out.replaceChildren(h('figure', {}, h('img', { src: objectUrl(photo.blob), width: String(photo.width), height: String(photo.height), alt: 'Your photo as taken', style: 'max-inline-size:100%;block-size:auto;border-radius:6px' })));
     try {
       const { translateOnDevice } = await import('./on-device.js');
-      const r = await translateOnDevice(photo.blob, { glossary, engine: ctx.cameraEngine || engine || undefined, doc, dictionaryLoader: getDictionary, translator: translator || undefined,
+      const fixer = ctx.cameraFixer !== undefined ? ctx.cameraFixer : await (await import('../handcheck/ocr-fix.js')).loadFix();
+      const r = await translateOnDevice(photo.blob, { glossary, engine: ctx.cameraEngine || engine || undefined, doc, dictionaryLoader: getDictionary, translator: translator || undefined, fixer,
         onProgress: (m) => { if (alive && m?.status) status.textContent = `Reading on this device: ${m.status}${typeof m.progress === 'number' ? ` ${Math.round(m.progress * 100)}%` : ''}`; } });
       engine = r.engine;
       if (!alive) return;
@@ -243,6 +275,18 @@ export function mount(root, ctx = {}) {
   const onTake = () => { take(takeInput.files?.[0]); takeInput.value = ''; };
   const onChoose = () => { take(chooseInput.files?.[0]); chooseInput.value = ''; };
   takeInput.addEventListener('change', onTake); chooseInput.addEventListener('change', onChoose);
+  liveBtn?.addEventListener('click', async () => {
+    if (live) return;
+    liveBtn.setAttribute('disabled', '');
+    try {
+      const open = ctx.liveCapture?.open || (await import('../photo/live-capture.js')).openLiveCapture;
+      live = await open({ doc, announce: (t) => { status.textContent = t; },
+        onPhoto: (blob) => { live = null; liveBtn.removeAttribute('disabled'); take(blob); },
+        onClose: () => { live = null; liveBtn.removeAttribute('disabled'); liveBtn.focus?.(); } });
+      if (!alive) { live.close(); live = null; return; }
+      liveSlot.replaceChildren(live.el);
+    } catch (e) { live = null; liveBtn.removeAttribute('disabled'); status.textContent = e?.message || 'The camera could not be opened. You can still take or choose a photo.'; }
+  });
   sampleBtn.addEventListener('click', async () => {
     sampleBtn.setAttribute('disabled', '');
     try {
@@ -253,11 +297,16 @@ export function mount(root, ctx = {}) {
     sampleBtn.removeAttribute('disabled');
   });
 
-  armPack().finally(() => { if (alive) wrap.dataset.pack = translator ? 'ready' : 'none'; });
+  armPack().finally(() => { if (alive) wrap.dataset.pack = packReady ? 'ready' : 'none'; });
   wrap.dataset.mode = 'device';
 
+  // Word notes on tapped Hebrew: only when the Words language pack is already on this device (src/words/anywhere.js, lazy).
+  let offWords = () => {};
+  import('../words/anywhere.js').then((m) => m.armIfPackReady(root, h)).then((off) => { if (alive) offWords = off; else off(); }).catch(() => {});
+
   return () => {
-    alive = false;
+    alive = false; offWords();
+    try { live?.close(); } catch { /* ignore */ } live = null;
     takeInput.removeEventListener('change', onTake); chooseInput.removeEventListener('change', onChoose);
     try { win?.speechSynthesis?.cancel(); } catch { /* ignore */ }
     try { engine?.terminate?.(); } catch { /* ignore */ }

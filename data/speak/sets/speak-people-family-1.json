@@ -12,7 +12,7 @@
    "id": "h4aa6ad2a",
    "he": "בֵּן",
    "translit": "ben",
-   "en": "son",
+   "en": "son; boy",
    "kind": "word",
    "audioId": "r12-w1",
    "source": "data/vocab/words.json"
@@ -30,7 +30,7 @@
    "id": "h93f568f7",
    "he": "שֶׂה",
    "translit": "seh",
-   "en": "lamb, kid (young of Caprinae)",
+   "en": "lamb, young sheep or goat",
    "kind": "word",
    "audioId": "h93f568f7",
    "source": "data/vocab/words.json"
@@ -39,7 +39,7 @@
    "id": "hef6e1613",
    "he": "אִישׁ",
    "translit": "ish",
-   "en": "a man, adult male human being",
+   "en": "man; person",
    "kind": "word",
    "audioId": "hef6e1613",
    "source": "data/vocab/words.json"
@@ -48,7 +48,7 @@
    "id": "he943571e",
    "he": "אִשָּׁה",
    "translit": "ishah",
-   "en": "woman (an adult female human)",
+   "en": "woman; wife",
    "kind": "word",
    "audioId": "he943571e",
    "source": "data/vocab/words.json"
@@ -66,7 +66,7 @@
    "id": "h020c4fa8",
    "he": "עַם",
    "translit": "am",
-   "en": "a nation, a people",
+   "en": "people, nation",
    "kind": "word",
    "audioId": "r19-w2",
    "source": "data/vocab/words.json"
@@ -84,7 +84,7 @@
    "id": "h0a70642a",
    "he": "אַבָּא",
    "translit": "aba",
-   "en": "father",
+   "en": "dad, father",
    "kind": "word",
    "audioId": "r07-w1",
    "source": "data/vocab/words.json"
@@ -93,7 +93,7 @@
    "id": "hc6cdec2b",
    "he": "דּוֹד",
    "translit": "dod",
-   "en": "uncle",
+   "en": "uncle; beloved",
    "kind": "word",
    "audioId": "hc6cdec2b",
    "source": "data/vocab/words.json"
@@ -102,7 +102,7 @@
    "id": "hfe4ebf2c",
    "he": "אָדָם",
    "translit": "adam",
-   "en": "a man, a human",
+   "en": "person, human being; Adam",
    "kind": "word",
    "audioId": "havdalah-opening-w37",
    "source": "data/vocab/words.json"
@@ -111,7 +111,7 @@
    "id": "hcb31fc0d",
    "he": "בַּת",
    "translit": "bat",
-   "en": "daughter",
+   "en": "daughter; girl",
    "kind": "word",
    "audioId": "r02-w2",
    "source": "data/vocab/words.json"

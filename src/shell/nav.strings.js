@@ -1,10 +1,12 @@
 // Navigation and search strings (English). Merged into the shared `en` table by nav-model consumers (nav.js, menu.js, search.view.js)
 // so the table in i18n.js stays untouched. Hebrew is NOT added here: no new Hebrew was written for this lane. The only Hebrew shown in
 // the menu is what already exists in i18n.js `he` (looked up with tHe); sections without an existing label show English only.
+import { COMMUNITY_LABELS } from './community-routes.js';
 import { en } from './i18n.js';
 import { ROUTES } from './router.js'; // lane g1 labels
 import { G4_ROUTES } from './g4-routes.js'; // lane 4 (g4)
 import { GB_LABELS } from './gb-routes.js';
+import { STUDY_LABELS } from './study-routes.js';
 
 export const NAV_EN = {
   'nav.ask': 'Ask the Torah',
@@ -23,11 +25,12 @@ export const NAV_EN = {
   'nav.games': 'Games',
   'nav.route.awards': 'Awards and certificate',
   'nav.route.move': 'Move to another device', 'nav.route.certificate': 'Certificate of lessons completed', // lane 4 (12 Nov)
+  'nav.route.collection': 'My Collection', 'nav.route.shelf': 'Reading Shelf', 'nav.route.timeline': 'My Timeline', 'nav.route.my-hebrew': 'My Hebrew', 'nav.route.paths': 'Interest Paths',
   'nav.route.whats-new': "What's New", 'nav.route.my-data': 'My Data', 'nav.route.profile': 'My Profile', 'nav.route.jewish-life': 'New to Jewish Life', 'nav.route.cookbook': 'The Jewish Table', 'nav.route.cram': 'Cram', 'nav.route.mastery': 'Mastery Map', 'nav.route.my-week': 'My Week', 'nav.route.my-year': 'My Year', 'nav.route.lesson-badges': 'Lesson Badges', 'nav.route.shortcuts': 'Keyboard Shortcuts', 'nav.route.worksheet': 'Printable Worksheet', 'nav.route.focus': 'Focus Mode', // lane platform (12 Nov)
+  ...COMMUNITY_LABELS, // prayer and community
   'nav.route.songs': 'Songs',
   'nav.route.camera': 'Camera Translator',
   // games hub and every game
-  'nav.route.games': 'Games',
   'nav.route.library': 'Library', 'nav.route.pictures': 'Picture library', 'nav.route.libraryarticle': 'Library article',
   'nav.route.league': 'League', 'nav.route.shop': 'Shop',
   'nav.route.lab': 'Brain Lab', 'nav.route.labgame': 'Brain Lab drill',
@@ -93,50 +96,16 @@ export const NAV_EN = {
   ...Object.fromEntries(ROUTES.filter((r) => r.name.startsWith('g3-')).map((r) => ['nav.route.' + r.name, r.title])), // lane g3
   ...Object.fromEntries(G4_ROUTES.map(([id, title]) => ['nav.route.g4-' + id, title])), // lane 4 (g4)
   ...GB_LABELS,
-  'nav.route.wordfinder': 'Hebrew Word Finder: Level 1',
-  'nav.route.tugowar': 'Antonym Tug-of-War',
-  'nav.route.vowelcatcher': 'Vowel Catcher',
-  'nav.route.pinball': 'Hebrew Pinball',
-  'nav.route.prefixblast': 'Prefix Blast',
-  'nav.route.memorypalace': 'Memory Palace',
-  'nav.route.shabbatrush': 'Shabbat Rush',
-  'nav.route.typewriter': 'Typewriter Belt',
-  'nav.route.petclinic': 'Pet Clinic Helper',
-  'nav.route.trainswitch': 'Train Track Switchboard',
-  'nav.route.weatherstudio': 'Weather Presenter Studio',
-  'nav.route.rentalagent': 'Apartment Rental Agent',
-  'nav.route.echochamber': 'Acoustic Echo Chamber',
-  'nav.route.museumcurator': 'The Museum Curator',
-  'nav.route.karaokebeat': 'Karaoke Beat',
-  'nav.route.archbuilder': 'Hebrew Arch-Builder',
-  'nav.route.lasermaze': 'Laser Mirror Maze',
-  'nav.route.roottree': 'Root Tree',
-  'nav.route.letterbridge': 'Letter Bridge Builder',
-  'nav.route.shadowcraft': 'Shadow Craft',
-  'nav.route.ciphergrid': 'Cipher Grid',
-  'nav.route.shuktaxi': 'Shuk Taxi Driver',
-  'nav.route.barter': 'Shuk Barter',
-  'nav.route.submarinesonar': 'Sonar Vowels',
-  'nav.route.rhymelab': 'Rhyme Lab',
-  'nav.route.bumperverbs': 'Verb Bumper Cars',
-  'nav.route.bumpercar': 'Verb Bumper Cars',
-  'nav.route.traintrack': 'Train Track Switchboard',
-  'nav.route.weatherpresenter': 'Weather Presenter Studio',
-  'nav.route.karaoke': 'Karaoke Beat',
-  'nav.route.cipher': 'Cipher Grid',
-  'nav.route.fleamarket': 'Shuk Barter',
-  'nav.route.listen-shelf': 'Sacred Listen',
+  ...STUDY_LABELS,
   'nav.route.listen-practice': 'Listening Practice', // audio lane
-  'nav.route.books': 'Little books',
-  'nav.route.book': 'Read a book',
   'nav.route.synagogues': 'Reform Synagogues in Canada',
   'nav.route.shabbat': 'Shabbat Companion', // lane 5
   'nav.route.prayer-practice': 'Prayer Practice', // siddur-speaking lane
   'nav.route.speak-studio': 'Speaking Studio', // siddur-speaking lane
   'nav.route.synagogue': 'Synagogue',
   'nav.route.nikkud-fade': 'Vowel marks, fading out',
-  'nav.route.bridge': 'Reading Without Vowels', 'nav.route.readlab': 'Reading Tools', 'nav.route.packs': 'Language Packs', 'nav.route.trope-families': 'Trope Families', 'nav.route.trope-aliyah': 'Trope Practice by Aliyah', // lane 6
-  'nav.route.roots': 'Roots and verb families',
+  'nav.route.bridge': 'Reading Without Vowels', 'nav.route.readlab': 'Reading Tools', 'nav.route.packs': 'Language Packs', 'nav.route.trope-families': 'Trope Families', 'nav.route.trope-aliyah': 'Trope Practice by Aliyah', 'nav.route.profiles': 'Profiles', 'nav.route.study-hall': 'Study Hall', 'nav.route.friend-challenge': 'Challenge A Friend', 'nav.route.buddy': 'Buddy Pairing', 'nav.route.gift': 'Gift A Lesson', 'nav.route.ratings': 'My Ratings', 'nav.route.import': 'Read Your Own Text', // lane 6
+  'nav.route.roots': 'Roots and verb families', 'nav.route.pairs': 'Look-Alike Words',
   'nav.route.gender-drill': 'Gender drill',
   'nav.route.record-compare': 'Record and compare',
   'nav.route.scheduler': 'How reviews could be spaced',
@@ -144,7 +113,7 @@ export const NAV_EN = {
   'nav.route.syllabus': 'Syllabus and goals',
   'nav.route.time-budget': 'Time budget',
   'nav.route.daily': 'Daily goal and quests',
-  'nav.route.app-rules': 'How hearts, streaks, minutes and passing work', 'nav.route.course-map': 'Course map', 'nav.route.mixed-review': 'Mixed review', 'nav.route.five-minutes': 'Daily five-minute set', 'nav.route.checkpoints': 'Checkpoint tests', 'nav.route.benchmarks': 'Benchmark map', // course lane
+  'nav.route.app-rules': 'How hearts, streaks, minutes and passing work', 'nav.route.course-map': 'Course map', 'nav.route.write': 'Writing', 'nav.route.mixed-review': 'Mixed review', 'nav.route.five-minutes': 'Daily five-minute set', 'nav.route.checkpoints': 'Checkpoint tests', 'nav.route.benchmarks': 'Benchmark map', 'nav.route.trip': 'Israel trip', // course lane
   'nav.route.firstwin': 'Build Hebrew words',
   'nav.accessibility': 'Accessibility',
   'nav.route.welcome': 'Welcome', 'nav.route.how': 'How this works', 'nav.route.search': 'Search',

@@ -12,7 +12,7 @@
    "id": "he0a1c6a5",
    "he": "אֻמָּה",
    "translit": "umah",
-   "en": "nation, people",
+   "en": "nation",
    "kind": "word",
    "audioId": "he0a1c6a5",
    "source": "data/vocab/words.json"
@@ -21,7 +21,7 @@
    "id": "h8123d4c2",
    "he": "חוֹלֶה",
    "translit": "choleh",
-   "en": "sick person",
+   "en": "sick person, patient",
    "kind": "word",
    "audioId": "i-10-w5",
    "source": "data/vocab/words.json"
@@ -30,7 +30,7 @@
    "id": "h62c7d533",
    "he": "בּוֹס",
    "translit": "bos",
-   "en": "a (male) boss, manager, supervisor",
+   "en": "boss",
    "kind": "word",
    "audioId": "h62c7d533",
    "source": "data/vocab/words.json"
@@ -39,7 +39,7 @@
    "id": "heece315f",
    "he": "חַיָּה",
    "translit": "chayah",
-   "en": "animal (organism other than man)",
+   "en": "animal, wild animal",
    "kind": "word",
    "audioId": "heece315f",
    "source": "data/vocab/words.json"
@@ -48,7 +48,7 @@
    "id": "h8ecefcd6",
    "he": "חָבַר",
    "translit": "chavar",
-   "en": "to join (person), to join in, to team up with, to join forces with",
+   "en": "to join together",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -57,7 +57,7 @@
    "id": "h352fc545",
    "he": "חָם",
    "translit": "cham",
-   "en": "father-in-law, in relation to the bride",
+   "en": "father-in-law (the husband's father)",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -66,7 +66,7 @@
    "id": "h6e6c1bf1",
    "he": "גְּבִירָה",
    "translit": "gevirah",
-   "en": "mistress, grande dame, a wealthy upper class woman, lady",
+   "en": "lady, madam; mistress",
    "kind": "word",
    "audioId": "h6e6c1bf1",
    "source": "data/vocab/words.json"
@@ -75,7 +75,7 @@
    "id": "h4d76dd5a",
    "he": "יָדִיד",
    "translit": "yadid",
-   "en": "a (male) friend",
+   "en": "friend",
    "kind": "word",
    "audioId": "h4d76dd5a",
    "source": "data/vocab/words.json"
@@ -84,7 +84,7 @@
    "id": "hc8e03f62",
    "he": "רוֹפֵא",
    "translit": "rofe",
-   "en": "medical doctor, physician",
+   "en": "doctor, physician",
    "kind": "word",
    "audioId": "il18-w4",
    "source": "data/vocab/words.json"
@@ -93,7 +93,7 @@
    "id": "h19e80411",
    "he": "בַּחוּרָה",
    "translit": "bachurah",
-   "en": "young woman",
+   "en": "young woman, girl",
    "kind": "word",
    "audioId": "h19e80411",
    "source": "data/vocab/words.json"
@@ -102,7 +102,7 @@
    "id": "h1ce4e205",
    "he": "אֻמַּן",
    "translit": "uman",
-   "en": "to be trained, to be coached",
+   "en": "to be trained",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -111,7 +111,7 @@
    "id": "h0c3b1f78",
    "he": "רֵעַ",
    "translit": "re'a",
-   "en": "friend, colleague",
+   "en": "friend, companion; neighbour",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"

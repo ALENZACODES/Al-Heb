@@ -1,4 +1,4 @@
-// One small, consistent "Sources" line for screens that show word meanings (Wiktionary-derived) or example sentences (Tatoeba),
+// One small, consistent "Sources" line for screens that show word meanings (written for Aleph) or example sentences (Tatoeba),
 // plus the per-sentence credit for a Tatoeba example. `mk` is the screen's own element factory (el or h: tag, attrs, ...kids).
 // Full credits and licences: #/credits. Not legal advice.
 const TATOEBA_HOST = /^https:\/\/tatoeba\.org\//;

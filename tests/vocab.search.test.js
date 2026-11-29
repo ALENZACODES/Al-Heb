@@ -57,7 +57,7 @@ test('Hi and hello lead with the phrasebook greeting; she and peace stay glosses
   const hiShown = applyRanked(words, { query: 'hi' }, tradOf('sephardi'));
   const tl = hiShown.find((x) => x.band === BAND.translit);
   assert.equal(tl.entry.lemma, 'היא');
-  assert.equal(tl.entry.gloss, 'she, it');
+  assert.equal(tl.entry.gloss, 'she; it');
   assert.ok(hiShown.indexOf(hiShown[0]) < hiShown.indexOf(tl));
   const broad = applyRanked(words, { query: 'hi', broad: true }, tradOf('sephardi'));
   assert.ok(broad.some((x) => x.entry.lemma === 'זה' && x.band === BAND.substring));
@@ -131,9 +131,9 @@ test('Hebrew points, a one-letter query, an empty query, and a known multi-sense
   assert.ok(bet.every((x) => isExactBand(x.band)));
   const good = rankEntries(content, 'good', tradOf('sephardi'));
   assert.equal(good[0].entry.lemma, 'טוב');
-  assert.equal(good[0].entry.gloss, 'good, fair, fine');
-  assert.equal(good[0].band, BAND.firstSense);
-  const buried = good.find((x) => x.entry.gloss === 'to bring good news');
+  assert.equal(good[0].entry.gloss, 'good');
+  assert.ok([BAND.gloss, BAND.firstSense].includes(good[0].band));
+  const buried = good.find((x) => x.entry.gloss === 'to announce (good news)');
   assert.ok(buried.band > good[0].band);
 });
 

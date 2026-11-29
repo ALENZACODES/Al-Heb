@@ -13,7 +13,7 @@
      "id": "h88576753",
      "he": "שׁוֹפָר",
      "translit": "shofar",
-     "en": "shofar",
+     "en": "shofar (ram's horn)",
      "pos": "noun",
      "line": null
     },
@@ -51,7 +51,7 @@
      "id": "h53c53bdf",
      "he": "חָדָשׁ",
      "translit": "chadash",
-     "en": "new, recently made",
+     "en": "new",
      "pos": "adj",
      "line": {
       "he": "הֲשִׁיבֵנוּ יְהוָה אֵלֶיךָ וְנָשׁוּבָה חַדֵּשׁ יָמֵינוּ כְּקֶדֶם׃",
@@ -65,7 +65,7 @@
      "id": "h61f0d2fb",
      "he": "תָּקַע",
      "translit": "taka",
-     "en": "to sound, blow",
+     "en": "to blow (a horn); to stick in, to drive in",
      "pos": "verb",
      "line": null
     },
@@ -73,7 +73,7 @@
      "id": "h725d19e2",
      "he": "זִכָּרוֹן",
      "translit": "zikaron",
-     "en": "memory",
+     "en": "memory; memorial",
      "pos": "noun",
      "senseNote": "Memory; Rosh Hashanah is called Yom HaZikaron in the liturgy.",
      "line": {
@@ -88,7 +88,7 @@
      "id": "h8b7d0341",
      "he": "דִּין",
      "translit": "din",
-     "en": "judgement",
+     "en": "law; judgment",
      "pos": "noun",
      "line": null
     },
@@ -110,7 +110,7 @@
      "id": "h93295b86",
      "he": "בְּרָכָה",
      "translit": "berakhah",
-     "en": "blessing, congratulation",
+     "en": "blessing; congratulations",
      "pos": "noun",
      "line": {
       "he": "שִׂים שָׁלוֹם טוֹבָה וּבְרָכָה חֵן וָחֶסֶד וְרַחֲמִים עָלֵינוּ וְעַל כָּל־יִשְׂרָאֵל עַמֶּךָ בָּרְכֵנוּ אָבִינוּ כֻּלָּנוּ כְּאֶחָד בְּאוֹר פָּנֶיךָ כִּי בְאוֹר פָּנֶיךָ נָתַתָּ לָּנוּ יְהוָה אֱלֹהֵינוּ תּוֹרַת חַיִּים וְאַהֲבַת חֶסֶד וּצְדָקָה וּבְרָכָה וְרַחֲמִים וְחַיִּים וְשָׁלוֹם וְטוֹב בְּעֵינֶיךָ לְבָרֵךְ אֶת עַמְּךָ יִשְׂרָאֵל בְּכָל־עֵת וּבְכָל־שָׁעָה בִּשְׁלוֹמֶךָ׃",
@@ -124,7 +124,7 @@
      "id": "h9790d078",
      "he": "מָתוֹק",
      "translit": "matok",
-     "en": "Sweet",
+     "en": "sweet",
      "pos": "adj",
      "line": null
     },
@@ -160,7 +160,7 @@
      "id": "hb7990a7a",
      "he": "כִּפּוּר",
      "translit": "kipur",
-     "en": "Repentance, atonement",
+     "en": "atonement",
      "pos": "noun",
      "senseNote": "Gloss is \"repentance, atonement\"; the festival name is Yom Kippur.",
      "line": null
@@ -169,7 +169,7 @@
      "id": "hf8b5d278",
      "he": "צוֹם",
      "translit": "tzom",
-     "en": "fast",
+     "en": "fast (from food)",
      "pos": "noun",
      "line": null
     },
@@ -177,7 +177,7 @@
      "id": "h33cf0d1b",
      "he": "סְלִיחָה",
      "translit": "selichah",
-     "en": "forgiveness, pardon",
+     "en": "forgiveness; excuse me, sorry",
      "pos": "noun",
      "line": {
       "he": "סְלִיחָה",
@@ -215,7 +215,7 @@
      "id": "h89d3ba77",
      "he": "חֲרָטָה",
      "translit": "charatah",
-     "en": "regret (instance of such an emotion), remorse",
+     "en": "regret, remorse",
      "pos": "noun",
      "line": null
     },
@@ -223,7 +223,7 @@
      "id": "h5271b622",
      "he": "עָווֹן",
      "translit": "avon",
-     "en": "iniquity",
+     "en": "sin, wrongdoing",
      "pos": "noun",
      "line": null
     },
@@ -231,7 +231,7 @@
      "id": "hccd921cd",
      "he": "אָשָׁם",
      "translit": "asham",
-     "en": "guilt",
+     "en": "guilt; guilt offering",
      "pos": "noun",
      "line": null
     },
@@ -239,7 +239,7 @@
      "id": "hc09d494d",
      "he": "טָהוֹר",
      "translit": "tahor",
-     "en": "pure",
+     "en": "pure, ritually clean",
      "pos": "adj",
      "line": null
     },
@@ -247,7 +247,7 @@
      "id": "h9a1ab3f5",
      "he": "רַחֲמִים",
      "translit": "rachamim",
-     "en": "mercy",
+     "en": "mercy, compassion",
      "pos": "noun",
      "line": {
       "he": "שִׂים שָׁלוֹם טוֹבָה וּבְרָכָה חֵן וָחֶסֶד וְרַחֲמִים עָלֵינוּ וְעַל כָּל־יִשְׂרָאֵל עַמֶּךָ בָּרְכֵנוּ אָבִינוּ כֻּלָּנוּ כְּאֶחָד בְּאוֹר פָּנֶיךָ כִּי בְאוֹר פָּנֶיךָ נָתַתָּ לָּנוּ יְהוָה אֱלֹהֵינוּ תּוֹרַת חַיִּים וְאַהֲבַת חֶסֶד וּצְדָקָה וּבְרָכָה וְרַחֲמִים וְחַיִּים וְשָׁלוֹם וְטוֹב בְּעֵינֶיךָ לְבָרֵךְ אֶת עַמְּךָ יִשְׂרָאֵל בְּכָל־עֵת וּבְכָל־שָׁעָה בִּשְׁלוֹמֶךָ׃",
@@ -261,7 +261,7 @@
      "id": "h0d9fc785",
      "he": "חָתַם",
      "translit": "chatam",
-     "en": "to sign, to affix a seal",
+     "en": "to sign; to seal",
      "pos": "verb",
      "senseNote": "Gloss is \"to sign, seal\"; the Yom Kippur use is being sealed in the Book of Life.",
      "line": null
@@ -303,7 +303,7 @@
      "id": "h81fd04d9",
      "he": "חַג",
      "translit": "chag",
-     "en": "holiday",
+     "en": "holiday, festival",
      "pos": "noun",
      "line": {
       "he": "חַג שָׂמֵחַ",
@@ -317,7 +317,7 @@
      "id": "hff7974cf",
      "he": "אוֹרֵחַ",
      "translit": "oreach",
-     "en": "guest, visitor",
+     "en": "guest",
      "pos": "noun",
      "line": null
     },
@@ -339,7 +339,7 @@
      "id": "h519ce338",
      "he": "קָצִיר",
      "translit": "katzir",
-     "en": "a harvest",
+     "en": "harvest",
      "pos": "noun",
      "line": null
     },
@@ -355,7 +355,7 @@
      "id": "h3612be9c",
      "he": "שִׂמְחָה",
      "translit": "simchah",
-     "en": "joy, happiness, glee",
+     "en": "joy, happiness; a celebration",
      "pos": "noun",
      "line": {
       "he": "מִקְרָא קֹדֶשׁ זֵכֶר לִיצִיאַת מִצְרָיִם כִּי בָנוּ בָחַרְתָּ וְאוֹתָנוּ קִדַּשְׁתָּ מִכָּל הָעַמִּים וּמוֹעֲדֵי קָדְשֶׁךָ בְּשִׂמְחָה וּבְשָׂשׂוֹן הִנְחַלְתָּנוּ׃ בָּרוּךְ אַתָּה יְהוָה מְקַדֵּשׁ יִשְׂרָאֵל וְהַזְּמַנִּים׃",
@@ -369,7 +369,7 @@
      "id": "h991d080e",
      "he": "עָנָף",
      "translit": "anaf",
-     "en": "branch",
+     "en": "branch; field, sector",
      "pos": "noun",
      "line": null
     },
@@ -391,7 +391,7 @@
      "id": "h5b3d2b4c",
      "he": "מִין",
      "translit": "min",
-     "en": "kind",
+     "en": "kind, sort, species; sex, gender",
      "pos": "noun",
      "line": null
     },
@@ -413,7 +413,7 @@
      "id": "hd2fac0d2",
      "he": "עֵץ",
      "translit": "etz",
-     "en": "tree",
+     "en": "tree; wood",
      "pos": "noun",
      "line": {
       "he": "עֵץ חַיִּים הִיא לַמַּחֲזִיקִים בָּהּ וְתוֹמְכֶיהָ מְאֻשָּׁר׃ דְּרָכֶיהָ דַרְכֵי נֹעַם וְכָל נְתִיבוֹתֶיהָ שָׁלוֹם׃ אֹרֶךְ יָמִים בִּימִינָהּ בִּשְׂמֹאלָהּ עֹשֶׁר וְכָבוֹד׃ יְהוָה חָפֵץ לְמַעַן צִדְקוֹ יַגְדִּיל תּוֹרָה וְיַאְדִּיר׃",
@@ -453,7 +453,7 @@
      "id": "h63ca5856",
      "he": "עֲצֶרֶת",
      "translit": "atzeret",
-     "en": "Gathering of an organization",
+     "en": "rally, assembly",
      "pos": "noun",
      "senseNote": "Gloss is a general word for a gathering; Atzeret is the festival's name.",
      "line": {
@@ -482,7 +482,7 @@
      "id": "h16b7af50",
      "he": "תּוֹרָה",
      "translit": "torah",
-     "en": "instruction, teaching",
+     "en": "Torah; teaching",
      "pos": "noun",
      "line": {
       "he": "וְזֹאת הַתּוֹרָה אֲשֶׁר שָׂם מֹשֶׁה לִפְנֵי בְּנֵי יִשְׂרָאֵל׃ עַל פִּי יְהוָה בְּיַד מֹשֶׁה׃",
@@ -496,7 +496,7 @@
      "id": "h3612be9c",
      "he": "שִׂמְחָה",
      "translit": "simchah",
-     "en": "joy, happiness, glee",
+     "en": "joy, happiness; a celebration",
      "pos": "noun",
      "line": {
       "he": "מִקְרָא קֹדֶשׁ זֵכֶר לִיצִיאַת מִצְרָיִם כִּי בָנוּ בָחַרְתָּ וְאוֹתָנוּ קִדַּשְׁתָּ מִכָּל הָעַמִּים וּמוֹעֲדֵי קָדְשֶׁךָ בְּשִׂמְחָה וּבְשָׂשׂוֹן הִנְחַלְתָּנוּ׃ בָּרוּךְ אַתָּה יְהוָה מְקַדֵּשׁ יִשְׂרָאֵל וְהַזְּמַנִּים׃",
@@ -510,7 +510,7 @@
      "id": "h57665cd9",
      "he": "שָׂמֵחַ",
      "translit": "sameach",
-     "en": "happy, glad, pleased",
+     "en": "happy, glad",
      "pos": "adj",
      "line": {
       "he": "חַג שָׂמֵחַ",
@@ -524,7 +524,7 @@
      "id": "h06992de5",
      "he": "סִיּוּם",
      "translit": "siyum",
-     "en": "completion, finishing",
+     "en": "end, conclusion",
      "pos": "noun",
      "line": null
     },
@@ -532,7 +532,7 @@
      "id": "h617c6136",
      "he": "דֶּגֶל",
      "translit": "degel",
-     "en": "a flag",
+     "en": "flag",
      "pos": "noun",
      "line": null
     },
@@ -556,7 +556,7 @@
      "id": "h0fc2ca76",
      "he": "הִתְחִיל",
      "translit": "hitchil",
-     "en": "to start, to begin",
+     "en": "to begin, to start",
      "pos": "verb",
      "line": null
     },
@@ -564,7 +564,7 @@
      "id": "h2d1e4a74",
      "he": "סוֹף",
      "translit": "sof",
-     "en": "an end, a finish",
+     "en": "end",
      "pos": "noun",
      "line": {
       "he": "צוֹפֶה וְיוֹדֵעַ סְתָרֵינוּ מַבִּיט לְסוֹף דָּבָר בְּקַדְמָתוֹ׃",
@@ -578,7 +578,7 @@
      "id": "h8cbd3155",
      "he": "רָקַד",
      "translit": "rakad",
-     "en": "dance, skip",
+     "en": "to dance",
      "pos": "verb",
      "line": null
     }
@@ -603,7 +603,7 @@
      "id": "h64fb7d35",
      "he": "נֵר",
      "translit": "ner",
-     "en": "oil lamp, candle",
+     "en": "candle",
      "pos": "noun",
      "line": {
       "he": "בָּרוּךְ אַתָּה יְהוָה אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו וְצִוָּנוּ לְהַדְלִיק נֵר חֲנֻכָּה׃",
@@ -617,7 +617,7 @@
      "id": "h8459058d",
      "he": "שֶׁמֶן",
      "translit": "shemen",
-     "en": "oil (liquid fat)",
+     "en": "oil",
      "pos": "noun",
      "line": null
     },
@@ -625,7 +625,7 @@
      "id": "h3674f19e",
      "he": "נֵס",
      "translit": "nes",
-     "en": "a miracle",
+     "en": "miracle; banner",
      "pos": "noun",
      "line": null
     },
@@ -633,7 +633,7 @@
      "id": "hf1772ec6",
      "he": "מִקְדָּשׁ",
      "translit": "mikdash",
-     "en": "temple",
+     "en": "temple, sanctuary",
      "pos": "noun",
      "line": {
       "he": "מִקְרָא קֹדֶשׁ זֵכֶר לִיצִיאַת מִצְרָיִם כִּי בָנוּ בָחַרְתָּ וְאוֹתָנוּ קִדַּשְׁתָּ מִכָּל הָעַמִּים וּמוֹעֲדֵי קָדְשֶׁךָ בְּשִׂמְחָה וּבְשָׂשׂוֹן הִנְחַלְתָּנוּ׃ בָּרוּךְ אַתָּה יְהוָה מְקַדֵּשׁ יִשְׂרָאֵל וְהַזְּמַנִּים׃",
@@ -647,7 +647,7 @@
      "id": "he10c2446",
      "he": "מְנוֹרָה",
      "translit": "menorah",
-     "en": "a light, a lamp",
+     "en": "lamp; menorah",
      "pos": "noun",
      "senseNote": "Gloss is \"a light, a lamp\"; this is the word for the menorah.",
      "line": null
@@ -656,7 +656,7 @@
      "id": "h4700de9c",
      "he": "אוֹר",
      "translit": "or",
-     "en": "light, visible light",
+     "en": "light",
      "pos": "noun",
      "senseNote": "Light in general; Hanukkah is the Festival of Lights.",
      "line": {
@@ -671,7 +671,7 @@
      "id": "h8246132a",
      "he": "הִדְלִיק",
      "translit": "hidlik",
-     "en": "to light, light up, ignite (a fire, lamp, or the like)",
+     "en": "to light, to switch on",
      "pos": "verb",
      "line": {
       "he": "בָּרוּךְ אַתָּה יְהוָה אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו וְצִוָּנוּ לְהַדְלִיק נֵר חֲנֻכָּה׃",
@@ -685,7 +685,7 @@
      "id": "h8e236dac",
      "he": "מִלְחָמָה",
      "translit": "milchamah",
-     "en": "warfare, war",
+     "en": "war",
      "pos": "noun",
      "line": null
     },
@@ -707,7 +707,7 @@
      "id": "h1999d835",
      "he": "יְהוּדִי",
      "translit": "yehudi",
-     "en": "Jew, Jewish person",
+     "en": "Jew; Jewish",
      "pos": "noun",
      "line": null
     },
@@ -715,7 +715,7 @@
      "id": "h81fd04d9",
      "he": "חַג",
      "translit": "chag",
-     "en": "holiday",
+     "en": "holiday, festival",
      "pos": "noun",
      "line": {
       "he": "חַג שָׂמֵחַ",
@@ -729,7 +729,7 @@
      "id": "hf16db4f8",
      "he": "שִׁיר",
      "translit": "shir",
-     "en": "song",
+     "en": "song; poem",
      "pos": "noun",
      "line": {
       "he": "שִׁיר הַמַּעֲלוֹת בְּשׁוּב יְהוָה אֶת־שִׁיבַת צִיּוֹן הָיִינוּ כְּחֹלְמִים׃",
@@ -769,7 +769,7 @@
      "id": "hd2fac0d2",
      "he": "עֵץ",
      "translit": "etz",
-     "en": "tree",
+     "en": "tree; wood",
      "pos": "noun",
      "line": {
       "he": "עֵץ חַיִּים הִיא לַמַּחֲזִיקִים בָּהּ וְתוֹמְכֶיהָ מְאֻשָּׁר׃ דְּרָכֶיהָ דַרְכֵי נֹעַם וְכָל נְתִיבוֹתֶיהָ שָׁלוֹם׃ אֹרֶךְ יָמִים בִּימִינָהּ בִּשְׂמֹאלָהּ עֹשֶׁר וְכָבוֹד׃ יְהוָה חָפֵץ לְמַעַן צִדְקוֹ יַגְדִּיל תּוֹרָה וְיַאְדִּיר׃",
@@ -805,7 +805,7 @@
      "id": "h08e0fe5b",
      "he": "זַיִת",
      "translit": "zayit",
-     "en": "olive (species)",
+     "en": "olive; olive tree",
      "pos": "noun",
      "line": null
     },
@@ -813,7 +813,7 @@
      "id": "h5d939fef",
      "he": "תָּמָר",
      "translit": "tamar",
-     "en": "date palm, palm tree in general",
+     "en": "date palm",
      "pos": "noun",
      "line": null
     },
@@ -821,7 +821,7 @@
      "id": "h5ef32c54",
      "he": "תְּאֵנָה",
      "translit": "te'enah",
-     "en": "a fig tree",
+     "en": "fig",
      "pos": "noun",
      "senseNote": "Fig tree; one of the seven species named for Tu BiShvat.",
      "line": null
@@ -830,7 +830,7 @@
      "id": "hf1b8cedf",
      "he": "עֵנָב",
      "translit": "enav",
-     "en": "the grains of various plants that grow in bunches",
+     "en": "grape",
      "pos": "noun",
      "senseNote": "Gloss is \"the grains of various...\"; the entry is about grapes, one of the seven species.",
      "line": null
@@ -839,7 +839,7 @@
      "id": "h2a49fab3",
      "he": "נָטַע",
      "translit": "nata",
-     "en": "to plant, implant (also figurative)",
+     "en": "to plant (a tree)",
      "pos": "verb",
      "line": {
       "he": "בָּרוּךְ אַתָּה יְהוָה אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם אֲשֶׁר נָתַן לָנוּ תּוֹרַת אֱמֶת וְחַיֵּי עוֹלָם נָטַע בְּתוֹכֵנוּ׃ בָּרוּךְ אַתָּה יְהוָה נוֹתֵן הַתּוֹרָה׃",
@@ -875,7 +875,7 @@
      "id": "h2d90f840",
      "he": "אֲדָמָה",
      "translit": "adamah",
-     "en": "earth, soil, land",
+     "en": "ground, soil; land",
      "pos": "noun",
      "line": {
       "he": "עָלֵינוּ לְשַׁבֵּחַ לַאֲדוֹן הַכֹּל לָתֵת גְּדֻלָּה לְיוֹצֵר בְּרֵאשִׁית שֶׁלֹּא עָשָׂנוּ כְּגוֹיֵי הָאֲרָצוֹת וְלֹא שָׂמָנוּ כְּמִשְׁפְּחוֹת הָאֲדָמָה שֶׁלֹּא שָׂם חֶלְקֵנוּ כָּהֶם וְגוֹרָלֵנוּ כְּכָל־הֲמוֹנָם שֶׁהֵם מִשְׁתַּחֲוִים לָהֶבֶל וָרִיק וּמִתְפַּלְּלִים אֶל־אֵל לֹא יוֹשִׁיעַ וַאֲנַחְנוּ מִשְׁתַּחֲוִים לִפְנֵי מֶלֶךְ מַלְכֵי הַמְּלָכִים הַקָּדוֹשׁ בָּרוּךְ הוּא שֶׁהוּא נוֹטֶה שָׁמַיִם וְיוֹסֵד אָרֶץ וּמוֹשַׁב יְקָרוֹ בַּשָּׁמַיִם מִמַּעַל וּשְׁכִינַת עֻזּוֹ בְּגָבְהֵי מְרוֹמִים הוּא אֱלֹהֵינוּ וְאֵין עוֹד אַחֵר אֱמֶת מַלְכֵּנוּ וְאֶפֶס זוּלָתוֹ כַּכָּתוּב בַּתּוֹרָה וְיָדַעְתָּ הַיּוֹם וַהֲשֵׁבֹתָ אֶל־לְבָבֶךָ כִּי יְהוָה הוּא הָאֱלֹהִים בַּשָּׁמַיִם מִמַּעַל וְעַל־הָאָרֶץ מִתָּחַת אֵין עוֹד׃",
@@ -889,7 +889,7 @@
      "id": "h991d080e",
      "he": "עָנָף",
      "translit": "anaf",
-     "en": "branch",
+     "en": "branch; field, sector",
      "pos": "noun",
      "line": null
     }
@@ -934,7 +934,7 @@
      "id": "h571c298a",
      "he": "מַלְכָּה",
      "translit": "malkah",
-     "en": "queen (female monarch)",
+     "en": "queen",
      "pos": "noun",
      "line": null
     },
@@ -942,7 +942,7 @@
      "id": "hffd4de51",
      "he": "מִשְׁלוֹחַ",
      "translit": "mishloach",
-     "en": "shipment",
+     "en": "shipment, delivery",
      "pos": "noun",
      "senseNote": "Gloss is \"shipment\"; the Purim custom is mishloach manot, gifts of food.",
      "line": null
@@ -951,7 +951,7 @@
      "id": "h3612be9c",
      "he": "שִׂמְחָה",
      "translit": "simchah",
-     "en": "joy, happiness, glee",
+     "en": "joy, happiness; a celebration",
      "pos": "noun",
      "line": {
       "he": "מִקְרָא קֹדֶשׁ זֵכֶר לִיצִיאַת מִצְרָיִם כִּי בָנוּ בָחַרְתָּ וְאוֹתָנוּ קִדַּשְׁתָּ מִכָּל הָעַמִּים וּמוֹעֲדֵי קָדְשֶׁךָ בְּשִׂמְחָה וּבְשָׂשׂוֹן הִנְחַלְתָּנוּ׃ בָּרוּךְ אַתָּה יְהוָה מְקַדֵּשׁ יִשְׂרָאֵל וְהַזְּמַנִּים׃",
@@ -979,7 +979,7 @@
      "id": "hfcc1a370",
      "he": "גּוֹרָל",
      "translit": "goral",
-     "en": "a lot",
+     "en": "fate, destiny; lot (drawn)",
      "pos": "noun",
      "line": null
     },
@@ -987,7 +987,7 @@
      "id": "he1fb2094",
      "he": "פּוּר",
      "translit": "pur",
-     "en": "lot, fate",
+     "en": "lot (drawn); Purim",
      "pos": "noun",
      "line": null
     },
@@ -995,7 +995,7 @@
      "id": "hb88ee2ce",
      "he": "הָפַךְ",
      "translit": "hafakh",
-     "en": "to turn about, to turn over, to invert, to flip, to change",
+     "en": "to turn over; to become",
      "pos": "verb",
      "line": null
     },
@@ -1003,7 +1003,7 @@
      "id": "h407a8f11",
      "he": "רָעַשׁ",
      "translit": "ra'ash",
-     "en": "to be noisy",
+     "en": "to make noise; to quake",
      "pos": "verb",
      "line": null
     },
@@ -1011,7 +1011,7 @@
      "id": "hc5b0c1a0",
      "he": "מַתָּנָה",
      "translit": "matanah",
-     "en": "gift",
+     "en": "gift, present",
      "pos": "noun",
      "line": null
     },
@@ -1019,7 +1019,7 @@
      "id": "h492d82b0",
      "he": "אֶבְיוֹן",
      "translit": "evyon",
-     "en": "poor, needy",
+     "en": "poor person, pauper",
      "pos": "noun",
      "line": null
     },
@@ -1027,7 +1027,7 @@
      "id": "h6e73aa1f",
      "he": "סְעוּדָה",
      "translit": "se'udah",
-     "en": "banquet, feast",
+     "en": "meal, feast",
      "pos": "noun",
      "line": null
     }
@@ -1064,7 +1064,7 @@
      "id": "h4ebf1a3c",
      "he": "מַצָּה",
      "translit": "matzah",
-     "en": "matzo, unleavened bread",
+     "en": "matzah, unleavened bread",
      "pos": "noun",
      "line": null
     },
@@ -1072,7 +1072,7 @@
      "id": "h5f4ecfc7",
      "he": "חָמֵץ",
      "translit": "chametz",
-     "en": "chametz",
+     "en": "leavened food (chametz)",
      "pos": "noun",
      "line": null
     },
@@ -1095,7 +1095,7 @@
      "id": "hd60cd96a",
      "he": "יְצִיאָה",
      "translit": "yetzi'ah",
-     "en": "exit (a place to exit)",
+     "en": "exit; going out",
      "pos": "noun",
      "line": null
     },
@@ -1103,7 +1103,7 @@
      "id": "h1414a3a2",
      "he": "עֶבֶד",
      "translit": "eved",
-     "en": "a slave, a serf",
+     "en": "slave, servant",
      "pos": "noun",
      "line": null
     },
@@ -1111,7 +1111,7 @@
      "id": "h8c6b1e0c",
      "he": "חֵרוּת",
      "translit": "cherut",
-     "en": "liberty, freedom",
+     "en": "freedom, liberty",
      "pos": "noun",
      "line": null
     },
@@ -1119,7 +1119,7 @@
      "id": "h129dd70a",
      "he": "שָׁאַל",
      "translit": "sha'al",
-     "en": "to ask (a question), to query",
+     "en": "to ask",
      "pos": "verb",
      "line": null
     },
@@ -1127,7 +1127,7 @@
      "id": "hf9047f4b",
      "he": "כּוֹס",
      "translit": "kos",
-     "en": "cup",
+     "en": "cup, glass",
      "pos": "noun",
      "line": {
       "he": "הִנֵּה אֵל יְשׁוּעָתִי אֶבְטַח וְלֹא אֶפְחָד׃ כִּי עָזִּי וְזִמְרָת יָהּ יְהוָה וַיְהִי לִי לִישׁוּעָה׃ וּשְׁאַבְתֶּם מַיִם בְּשָׂשׁוֹן מִמַּעַיְנֵי הַיְשׁוּעָה׃ לַיהֹוָה הַיְשׁוּעָה עַל עַמְּךָ בִרְכָתֶךָ סֶּלָה׃ יְהוָה צְבָאוֹת עִמָּנוּ מִשְׂגָּב לָנוּ אֱלֹהֵי יַעֲקֹב סֶלָה׃ יְהוָה צְבָאוֹת אַשְׁרֵי אָדָם בֹּטֵחַ בָּךְ׃ יְהוָה הוֹשִׁיעָה הַמֶּלֶךְ יַעֲנֵנוּ בְּיוֹם קָרְאֵנוּ׃ לַיְּהוּדִים הָיְתָה אוֹרָה וְשִׂמְחָה וְשָׂשׁוֹן וִיקָר כֵּן תִּהְיֶה לָנוּ׃ כּוֹס יְשׁוּעוֹת אֶשָּׂא וּבְשֵׁם יְהוָה אֶקְרָא׃",
@@ -1141,7 +1141,7 @@
      "id": "h050cbd4d",
      "he": "גָּאַל",
      "translit": "ga'al",
-     "en": "to redeem",
+     "en": "to redeem, to rescue",
      "pos": "verb",
      "line": null
     },
@@ -1149,7 +1149,7 @@
      "id": "h0073b076",
      "he": "פַּרְעֹה",
      "translit": "par'oh",
-     "en": "pharaoh",
+     "en": "Pharaoh",
      "pos": "noun",
      "line": null
     },
@@ -1157,7 +1157,7 @@
      "id": "h5ad2503a",
      "he": "מִצְרִי",
      "translit": "mitzri",
-     "en": "Egyptian (person)",
+     "en": "Egyptian",
      "pos": "noun",
      "line": null
     },
@@ -1165,7 +1165,7 @@
      "id": "h8f56fc93",
      "he": "אָבִיב",
      "translit": "aviv",
-     "en": "early stage of ripening, especially of grains",
+     "en": "spring (season)",
      "pos": "noun",
      "senseNote": "Spring; Pesach is the spring festival, the word is not a Pesach term as such.",
      "line": null
@@ -1203,7 +1203,7 @@
      "id": "h16b7af50",
      "he": "תּוֹרָה",
      "translit": "torah",
-     "en": "instruction, teaching",
+     "en": "Torah; teaching",
      "pos": "noun",
      "line": {
       "he": "וְזֹאת הַתּוֹרָה אֲשֶׁר שָׂם מֹשֶׁה לִפְנֵי בְּנֵי יִשְׂרָאֵל׃ עַל פִּי יְהוָה בְּיַד מֹשֶׁה׃",
@@ -1217,7 +1217,7 @@
      "id": "h8b8da70a",
      "he": "בִּכּוּרִים",
      "translit": "bikurim",
-     "en": "first fruits, early crops",
+     "en": "first fruits",
      "pos": "noun",
      "line": null
     },
@@ -1256,7 +1256,7 @@
      "id": "hc91c0d80",
      "he": "הַר",
      "translit": "har",
-     "en": "mountain (mass of earth and rock)",
+     "en": "mountain",
      "pos": "noun",
      "line": {
       "he": "לְךָ יְהוָה הַגְּדֻלָּה וְהַגְּבוּרָה וְהַתִּפְאֶרֶת וְהַנֵּצַח וְהַהוֹד כִּי כֹל בַּשָּׁמַיִם וּבָאָרֶץ׃ לְךָ יְהוָה הַמַּמְלָכָה וְהַמִּתְנַשֵּׂא לְכֹל לְרֹאשׁ׃ רוֹמְמוּ יְהוָה אֱלֹהֵינוּ וְהִשְׁתַּחֲווּ לַהֲדֹם רַגְלָיו קָדוֹשׁ הוּא׃ רוֹמְמוּ יְהוָה אֱלֹהֵינוּ וְהִשְׁתַּחֲווּ לְהַר קָדְשׁוֹ כִּי קָדוֹשׁ יְהוָה אֱלֹהֵינוּ׃",
@@ -1270,7 +1270,7 @@
      "id": "h44a725b6",
      "he": "עֲשֶׂרֶת",
      "translit": "aseret",
-     "en": "group of ten",
+     "en": "a group of ten",
      "pos": "noun",
      "line": null
     },
@@ -1278,7 +1278,7 @@
      "id": "h519ce338",
      "he": "קָצִיר",
      "translit": "katzir",
-     "en": "a harvest",
+     "en": "harvest",
      "pos": "noun",
      "line": null
     },
@@ -1286,7 +1286,7 @@
      "id": "h2ff06831",
      "he": "מִצְוָה",
      "translit": "mitzvah",
-     "en": "commandment",
+     "en": "commandment; good deed",
      "pos": "noun",
      "line": null
     },
@@ -1294,7 +1294,7 @@
      "id": "h39b463af",
      "he": "בְּרִית",
      "translit": "berit",
-     "en": "covenant, alliance",
+     "en": "covenant",
      "pos": "noun",
      "line": {
       "he": "וְשָׁמְרוּ בְנֵי־יִשְׂרָאֵל אֶת־הַשַּׁבָּת לַעֲשׂוֹת אֶת־הַשַּׁבָּת לְדֹרֹתָם בְּרִית עוֹלָם׃",
@@ -1308,7 +1308,7 @@
      "id": "ha3fb2785",
      "he": "סְפִירָה",
      "translit": "sefirah",
-     "en": "an act of counting",
+     "en": "counting; sphere; the Omer count",
      "pos": "noun",
      "line": null
     },
@@ -1316,7 +1316,7 @@
      "id": "h92151b55",
      "he": "שָׁבוּעַ",
      "translit": "shavu'a",
-     "en": "week, period of seven days",
+     "en": "week",
      "pos": "noun",
      "senseNote": "Week; Shavuot means \"weeks\", the seven weeks counted from Pesach.",
      "line": {
@@ -1353,7 +1353,7 @@
      "id": "hf8b5d278",
      "he": "צוֹם",
      "translit": "tzom",
-     "en": "fast",
+     "en": "fast (from food)",
      "pos": "noun",
      "line": null
     },
@@ -1361,7 +1361,7 @@
      "id": "hf1772ec6",
      "he": "מִקְדָּשׁ",
      "translit": "mikdash",
-     "en": "temple",
+     "en": "temple, sanctuary",
      "pos": "noun",
      "line": {
       "he": "מִקְרָא קֹדֶשׁ זֵכֶר לִיצִיאַת מִצְרָיִם כִּי בָנוּ בָחַרְתָּ וְאוֹתָנוּ קִדַּשְׁתָּ מִכָּל הָעַמִּים וּמוֹעֲדֵי קָדְשֶׁךָ בְּשִׂמְחָה וּבְשָׂשׂוֹן הִנְחַלְתָּנוּ׃ בָּרוּךְ אַתָּה יְהוָה מְקַדֵּשׁ יִשְׂרָאֵל וְהַזְּמַנִּים׃",
@@ -1375,7 +1375,7 @@
      "id": "hb629c4c6",
      "he": "אֵבֶל",
      "translit": "evel",
-     "en": "mourning, bereavement",
+     "en": "mourning",
      "pos": "noun",
      "line": {
       "he": "אֲבָל",
@@ -1397,7 +1397,7 @@
      "id": "h4bb1b2a9",
      "he": "גָּלוּת",
      "translit": "galut",
-     "en": "exile",
+     "en": "exile, diaspora",
      "pos": "noun",
      "line": null
     },
@@ -1405,7 +1405,7 @@
      "id": "h2d75f6cf",
      "he": "דִּמְעָה",
      "translit": "dim'ah",
-     "en": "tear",
+     "en": "tear (from the eye)",
      "pos": "noun",
      "line": {
       "he": "הַזֹּרְעִים בְּדִמְעָה בְּרִנָּה יִקְצֹרוּ׃",
@@ -1419,7 +1419,7 @@
      "id": "h9432ab7f",
      "he": "בָּכָה",
      "translit": "bakhah",
-     "en": "to cry, weep",
+     "en": "to cry, to weep",
      "pos": "verb",
      "line": {
       "he": "הָלוֹךְ יֵלֵךְ וּבָכֹה נֹשֵׂא מֶשֶׁךְ־הַזָּרַע בֹּא־יָבוֹא בְרִנָּה נֹשֵׂא אֲלֻמֹּתָיו׃",
@@ -1433,7 +1433,7 @@
      "id": "ha8df8ecd",
      "he": "הָרַס",
      "translit": "haras",
-     "en": "to destroy, to demolish, to tear down",
+     "en": "to destroy",
      "pos": "verb",
      "line": null
     },
@@ -1449,7 +1449,7 @@
      "id": "h141dc740",
      "he": "גּוֹלֶה",
      "translit": "goleh",
-     "en": "an exile",
+     "en": "exile (a person)",
      "pos": "noun",
      "line": null
     },
@@ -1457,7 +1457,7 @@
      "id": "h5b3adbaf",
      "he": "אֵיכָה",
      "translit": "eikhah",
-     "en": "how, alas",
+     "en": "how? alas! (Biblical)",
      "pos": "intj",
      "senseNote": "\"How, alas\"; the opening word of the Book of Lamentations read on Tisha B'Av.",
      "line": null

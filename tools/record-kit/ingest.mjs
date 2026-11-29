@@ -201,7 +201,7 @@ export function formatReport(res, apply) {
   L.push(apply ? 'INGEST (applied)' : 'DRY RUN: nothing was written. Re-run with --apply to post-process and update the manifest.');
   for (const f of res.fatal) L.push(`FATAL: ${f}`);
   L.push(`same-text copies ${res.copies.length}`);
-  L.push(`accepted ${res.accepted.length}, rejected ${res.rejected.length}, warnings ${res.warnings.length}${res.donor ? `, donor ${res.donor}, AI-clone consent: ${res.aiClone ? 'YES' : 'no'}` : ''}`);
+  L.push(`accepted ${res.accepted.length}, rejected ${res.rejected.length}, warnings ${res.warnings.length}${res.donor ? `, donor ${res.donor}, voice-clone consent: ${res.aiClone ? 'YES' : 'no'}` : ''}`);
   for (const r of res.rejected) L.push(`  REJECT ${r.name}: ${r.errors.join('; ')}`);
   for (const w of res.warnings.slice(0, 40)) L.push(`  warn ${w}`);
   if (res.warnings.length > 40) L.push(`  ... ${res.warnings.length - 40} more warnings`);

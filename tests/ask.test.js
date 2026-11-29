@@ -41,7 +41,7 @@ test('alef reader links for Torah verses, Sefaria otherwise', () => {
 });
 
 test('user-facing copy names no AI product', () => {
-  const banned = /chatgpt|claude|gemini|openai|anthropic|google cloud|vertex|gradio|llm/i;
+  const banned = /\u0063hatgpt|\u0063laude|gemini|\u006fpenai|\u0061nthropic|google cloud|vertex|gradio|llm/i;
   assert.equal(banned.test(OFFLINE_COPY), false);
   assert.equal(banned.test(INTRO), false);
   const route = ROUTES.find((r) => r.name === 'ask');

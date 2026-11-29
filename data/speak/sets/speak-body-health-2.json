@@ -30,7 +30,7 @@
    "id": "h0047024c",
    "he": "תְּרוּפָה",
    "translit": "terufah",
-   "en": "medicine, medication, medicament, drug",
+   "en": "medicine, remedy",
    "kind": "word",
    "audioId": "i-14-w2",
    "source": "data/vocab/words.json"
@@ -48,7 +48,7 @@
    "id": "hc0cdd8d1",
    "he": "הִגִּישׁ",
    "translit": "higish",
-   "en": "to submit (something), to hand (something) in",
+   "en": "to serve (food); to submit, to hand in",
    "kind": "word",
    "audioId": "hc0cdd8d1",
    "source": "data/vocab/words.json"
@@ -57,7 +57,7 @@
    "id": "hd5fd5e2d",
    "he": "מְעִי",
    "translit": "me'i",
-   "en": "intestine, gut, innard, entrail, bowel",
+   "en": "intestine, gut",
    "kind": "word",
    "audioId": "hd5fd5e2d",
    "source": "data/vocab/words.json"
@@ -66,7 +66,7 @@
    "id": "hc04987b4",
    "he": "דָּחָה",
    "translit": "dachah",
-   "en": "to push away, push aside",
+   "en": "to postpone; to reject, to push aside",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -84,7 +84,7 @@
    "id": "h41425dbf",
    "he": "שָׁד",
    "translit": "shad",
-   "en": "breast",
+   "en": "demon, evil spirit",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -102,7 +102,7 @@
    "id": "h3ce0fc6a",
    "he": "חִמֵּשׁ",
    "translit": "chimesh",
-   "en": "to arm, to equip with weapons",
+   "en": "to arm",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -111,7 +111,7 @@
    "id": "h127c6e1e",
    "he": "נִתּוּחַ",
    "translit": "nituach",
-   "en": "operation, surgery",
+   "en": "surgery, operation; analysis",
    "kind": "word",
    "audioId": "h127c6e1e",
    "source": "data/vocab/words.json"

@@ -2,7 +2,7 @@
 
 **Sprint:** Voice SUPER COMMAND · 2026-11-05 · America/Toronto  
 **Status:** DRAFT rubric (drafting lane) — freeze before Blind Judge Passes #1–#3  
-**Law:** Sale-clear only · Tradition is a promise · No engine/AI brand names on this sheet (judges see A, B, C… only)
+**Law:** Sale-clear only · Tradition is a promise · No engine brand names on this sheet (judges see A, B, C… only)
 
 ---
 

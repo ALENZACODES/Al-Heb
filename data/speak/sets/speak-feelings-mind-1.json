@@ -12,7 +12,7 @@
    "id": "hf28ba308",
    "he": "יָדַע",
    "translit": "yada",
-   "en": "to know (a fact)",
+   "en": "to know",
    "kind": "word",
    "audioId": "hf28ba308",
    "source": "data/vocab/words.json"
@@ -21,7 +21,7 @@
    "id": "h1b96f9f4",
    "he": "אָהַב",
    "translit": "ahav",
-   "en": "to love",
+   "en": "to love; to like",
    "kind": "word",
    "audioId": "h1b96f9f4",
    "source": "data/vocab/words.json"
@@ -30,7 +30,7 @@
    "id": "ha7e901e9",
    "he": "יָרֵא",
    "translit": "yare",
-   "en": "to fear, be afraid",
+   "en": "to fear, to be afraid",
    "kind": "word",
    "audioId": "ha7e901e9",
    "source": "data/vocab/words.json"
@@ -75,7 +75,7 @@
    "id": "h78d6aa81",
    "he": "שָׂמַח",
    "translit": "samach",
-   "en": "to be happy, glad, joyous, cheerful, merry",
+   "en": "to be happy, to rejoice",
    "kind": "word",
    "audioId": "h78d6aa81",
    "source": "data/vocab/words.json"
@@ -84,7 +84,7 @@
    "id": "h6fd09fff",
    "he": "דֵּעָה",
    "translit": "de'ah",
-   "en": "opinion, point of view",
+   "en": "opinion",
    "kind": "word",
    "audioId": "h6fd09fff",
    "source": "data/vocab/words.json"
@@ -93,7 +93,7 @@
    "id": "h0cdd730a",
    "he": "אִוָּה",
    "translit": "ivah",
-   "en": "to greatly desire, want, long for, lust for",
+   "en": "to desire, to long for",
    "kind": "word",
    "audioId": "h0cdd730a",
    "source": "data/vocab/words.json"
@@ -102,7 +102,7 @@
    "id": "h23e0b2a4",
    "he": "בָּחַר",
    "translit": "bachar",
-   "en": "to choose, to opt, to select",
+   "en": "to choose",
    "kind": "word",
    "audioId": "r38-w2",
    "source": "data/vocab/words.json"

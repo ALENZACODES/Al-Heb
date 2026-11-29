@@ -160,7 +160,7 @@ Shuffle seeds / playback orders:
 
 ## Provenance note
 
-User-facing copy and learner-facing sample wording in kits must contain **zero** AI / engine brand names. Engine names appear **only** in internal ledger sections of this report and in VOICE-SEARCH licence tables.
+User-facing copy and learner-facing sample wording in kits must contain **zero** engine brand names. Engine names appear **only** in internal ledger sections of this report and in VOICE-SEARCH licence tables.
 
 ## Owner production authorization — 2026-11-05 ~6:25 PM ET
 

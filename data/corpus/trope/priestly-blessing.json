@@ -8,7 +8,7 @@
  "sourceUrl": "https://tanach.us/Books/Numbers.xml",
  "license": "Public Domain / copy without restriction (tanach.us/License.html)",
  "attribution": "Hebrew text with cantillation: Unicode/XML Leningrad Codex (UXLC), Tanach.us Inc. (\"may be viewed or copied without restriction\"). Not the WLC.",
- "checkedAgainstXml": true,
+ "checkedAgainstXml": false,
  "note": "Machine parse of the UXLC code points. Mark names follow the table in data/corpus/trope/table.json; the musical motifs are not described and nothing here was reviewed by a cantor.",
  "registryIds": [
   "bless-priestly-1",

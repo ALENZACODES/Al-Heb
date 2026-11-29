@@ -12,7 +12,7 @@
    "id": "h0e071b5c",
    "he": "יֻדַּע",
    "translit": "yuda",
-   "en": "to be informed",
+   "en": "to be informed, to be made known",
    "kind": "word",
    "audioId": "h0e071b5c",
    "source": "data/vocab/words.json"
@@ -30,7 +30,7 @@
    "id": "hac94b307",
    "he": "שָׂדֶה",
    "translit": "sadeh",
-   "en": "field (wide space for crops)",
+   "en": "field",
    "kind": "word",
    "audioId": "hac94b307",
    "source": "data/vocab/words.json"
@@ -39,7 +39,7 @@
    "id": "h1c9d2f5e",
    "he": "יָחִיד",
    "translit": "yachid",
-   "en": "individual",
+   "en": "individual; single one",
    "kind": "word",
    "audioId": "yigdal-w12",
    "source": "data/vocab/words.json"
@@ -57,7 +57,7 @@
    "id": "h7e5cc0c5",
    "he": "עֲבוֹדָה",
    "translit": "avodah",
-   "en": "worship, service",
+   "en": "work, job; worship",
    "kind": "word",
    "audioId": "i-36-w1",
    "source": "data/vocab/words.json"
@@ -66,7 +66,7 @@
    "id": "h6c2b8669",
    "he": "גּוּף",
    "translit": "guf",
-   "en": "a body",
+   "en": "body",
    "kind": "word",
    "audioId": "h6c2b8669",
    "source": "data/vocab/words.json"
@@ -75,7 +75,7 @@
    "id": "he527093f",
    "he": "חֹם",
    "translit": "chom",
-   "en": "Heat, warmth",
+   "en": "heat, warmth; fever",
    "kind": "word",
    "audioId": "i-14-w8",
    "source": "data/vocab/words.json"
@@ -84,7 +84,7 @@
    "id": "h2111adc7",
    "he": "לֹג",
    "translit": "log",
-   "en": "a unit of liquid measurement",
+   "en": "log (a small Biblical measure of liquid)",
    "kind": "word",
    "audioId": "h2111adc7",
    "source": "data/vocab/words.json"
@@ -93,7 +93,7 @@
    "id": "h5cc95d6e",
    "he": "נְחֹשֶׁת",
    "translit": "nechoshet",
-   "en": "copper",
+   "en": "copper, bronze",
    "kind": "word",
    "audioId": "h5cc95d6e",
    "source": "data/vocab/words.json"
@@ -102,7 +102,7 @@
    "id": "h812fda2f",
    "he": "מֻשָּׂג",
    "translit": "musag",
-   "en": "a concept",
+   "en": "concept, idea",
    "kind": "word",
    "audioId": "h812fda2f",
    "source": "data/vocab/words.json"
@@ -111,7 +111,7 @@
    "id": "hab527ee7",
    "he": "יֶתֶר",
    "translit": "yeter",
-   "en": "remainder, rest, residue",
+   "en": "the rest, remainder",
    "kind": "word",
    "audioId": "hab527ee7",
    "source": "data/vocab/words.json"

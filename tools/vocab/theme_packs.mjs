@@ -124,7 +124,7 @@ export function buildThemes(root = ROOT) {
       });
       themes.push({
         schema: 'alef-vocab-theme/1', id, topic, title: `${titleOf(topic)}, set ${s + 1} of ${sets}`, set: s + 1, sets, size: out.length,
-        license: 'Word data CC BY-SA 4.0 (derived from Wiktionary and the FrequencyWords lists, see docs/vocab/LICENSES.md); example lines keep the licence of their source file',
+        license: 'Meanings written for Aleph by John Khan (all rights reserved); word ranking from the FrequencyWords lists by Hermit Dave (CC BY-SA 4.0), see docs/vocab/LICENSES.md; example lines keep the licence of their source file',
         note: 'Projection of data/vocab/words.json; not native-reviewed. Examples are verbatim lines from the project corpus and lesson text (never composed). Built by tools/vocab/theme_packs.mjs.',
         words: out,
       });

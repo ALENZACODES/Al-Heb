@@ -49,21 +49,29 @@ const ON_DEMAND_PREFIXES = ['data/vocab/', 'data/roots/', 'data/knownwords/', 'd
   'data/curriculum/practical-pages/', // Practical course outline and written pages: not read at first install
   'assets/screens/', 'assets/screenshots/', 'assets/letters/morph/',
   // course lane (12 Nov): every course-map page (syllabus, time budget, map, checkpoints, mixed review, daily set, benchmarks, rules) is a lazy route; fetched on first open.
-  'src/coursemap/',
+  'src/coursemap/', 'src/trip/',
   // Light WebP copies of Rimon's animated sheets and still sprite (originals stay as PNG under assets/img/rimon/ and are not listed).
   'assets/img/rimon/web/',
   // Large image sets: runtime-cached on first view (and listed for "Download everything"), never installed up front (fix #4 / R39).
   'assets/game-art/', 'assets/letter-cartoons/', 'assets/books/', 'assets/speak-hold/', 'assets/speak-candidates/',
   // Lazy preview-route code + book content + image indexes: fetched on first view, runtime-cached (fix #4; #8 groups).
   'src/games/', 'src/books/', 'data/books/', 'data/images/',
+  'src/words/', // word notes (tap a Hebrew word): card, tap handling and the lesson section, fetched when a lesson first shows its Word Notes
+  'src/alef-tools/', // reader for the pinned alef-tools build in assets/vendor/_alef-tools/ (search index, checked extras): loaded when Ask the Torah or a unit page needs it
+  'src/importer/', // group Q: Read Your Own Text (#/import), fetched on first open
+  'src/collection/', // My Collection, reading shelf, timeline, My Hebrew, interest paths and the Save button: fetched on first use
   'src/bridge/', // lane 6: Reading Without Vowels (#/bridge), view, model and loader, fetched on first open
+  'src/handcheck/', // letter check for the tracing screens and the photo-text tidy-up: hooks, pack handling and vendored-tool paths, fetched on first use
   'src/readlab/', 'data/readlab/', // reading lane: Reading Tools (#/readlab), code and its two lookup files, fetched on first open
   // Camera Translator (preview route /camera): view code, word list and config are fetched when the screen first opens, runtime-cached.
   'src/camera/', 'data/camera/',
+  // Vowel marks on this device (lane hf-nikud, 12 Nov): the panel and its service load only when Talk, the Camera Translator or the
+  // Settings group asks for them. The vendored alef-tools code and the per-unit nikud files live under assets/vendor/, which is never installed.
+  'src/nikud/',
   // Game data (word bank, prefix deck, arcade lists, the laws) and arcade art (backdrops, cast and letter sprites): fetched when a game first opens, runtime-cached.
   'data/games/', 'assets/games/',
   // Preview-route view code (pronunciation styles, vocabulary browser): not v0, fetched on first view, runtime-cached.
-  'src/traditions/', 'src/vocab/', 'src/wordtrace/', 'src/typing/',
+  'src/traditions/', 'src/vocab/', 'src/wordtrace/', 'src/typing/', 'src/writing/',
   // Reform synagogues in Canada: the directory data, the view and 66 pictures (about 9 MB), fetched on first view, runtime-cached.
   'src/synagogues/', 'data/synagogues/', 'assets/synagogues/',
   // Follow the Service screen code: fetched when the screen first opens, runtime-cached (its service orders stay installed for the v0 offline contract).
@@ -99,8 +107,14 @@ const ON_DEMAND_PREFIXES = ['data/vocab/', 'data/roots/', 'data/knownwords/', 'd
   'src/grammar/', 'src/speak/dss.model.js',
   // alef-tools lane 7 (12 Nov): the Language packs page (#/packs), the Shabbat-safe check and the list of packs, fetched on first open.
   'src/settings/', 'data/packs/',
+  // together lane (12 Nov, R1 to R10): Profiles, Study Hall, Challenge A Friend, Buddy Pairing, Gift A Lesson, My Ratings: fetched on first open.
+  // (src/shell/profile-slots.js and src/shell/together-routes.js are the only installed files of the lane.)
+  'src/together/',
   // lane games-books (12 Nov): This Week's Parashah, Torah Search (its 0.7 MB letters-only index) and the Verse Notebook, fetched on first open.
-  'src/torahstudy/', 'data/torahstudy/'];
+  'src/torahstudy/', 'data/torahstudy/',
+  // Torah and text study: the Trope Melody page, its note patterns and tone player, fetched when #/trope/melody first opens.
+  // (Word by Word and Cross-References live in src/torahstudy/ above.)
+  'src/chant/'];
 const ON_DEMAND_FILES = new Set([
   // Word-id aliases (26 Nov): lets the dictionary page (on demand itself) find Block J pictures under their older word ids.
   // Only word pictures use it, and those pictures are on demand too, so it is fetched on first use (about 18 KB).
@@ -136,6 +150,9 @@ const ON_DEMAND_FILES = new Set([
   // lane 3 (12 Nov, points plan #15): the seven-patterns pages and the Dictionary's family links, loaded with the Roots page or when
   // the Dictionary first shows a family line (data/roots/dict-links.json is on demand through the data/roots/ prefix).
   'src/roots/binyanim.js', 'src/roots/links.js',
+  // vocabulary systems (12 Nov): the family tree and the shared Listen button load with the Roots page; Look-Alike Words (#/pairs) is a
+  // lazy route, and its pair list (data/vocab/confusables.json) is on demand through the data/vocab/ prefix.
+  'src/roots/tree.js', 'src/roots/listen.js', 'src/pairs/pairs.view.js', 'src/pairs/model.js', 'src/pairs/loader.js',
   // Non-v0 data (the integration test's must-install list is the v0 offline contract; these are fetched on first use, then runtime-cached).
   'data/audio/english-glosses.json',
   // Book 63's clip record (37 KB): no screen reads it (the reader plays the page files directly), so it stays out of the first install.
@@ -152,6 +169,9 @@ const ON_DEMAND_FILES = new Set([
   // optional Awards gallery. Cache them on first gallery visit, preserving
   // the existing 3.95 MiB first-install target and its 0.05 MiB headroom.
   'src/awards/proof-font.js', 'src/awards/certificate.js', 'src/awards/icons.js',
+  // Live camera viewfinder (Scan, Camera Translator) and the finger guide's word timing: each is imported only when first used
+  // (Live camera pressed; a verse played with the guide on), runtime-cached by sw.js (keeps first install headroom).
+  'src/photo/live-capture.js', 'src/torahreader/word-timing.js',
   // Day page (preview route /day/<date>): its view and model are loaded lazily by the router when a day is opened, runtime-cached by sw.js; the markers module stays installed because the Calendar (v0) draws them. Morning screen view (optional route /morning): route code only, its verses/model files stay installed. Both moved here when the day pages landed (keeps first install under 3.95 MiB).
   'src/curriculum/day.view.js', 'src/curriculum/calendar.day.js', 'src/morning/morning.view.js',
   'src/curriculum/calendar.addpanel.js', 'src/curriculum/calendar.quickadd.js' /* calendar quick-add box: loaded when the Calendar opens */,
@@ -174,11 +194,15 @@ const ON_DEMAND_FILES = new Set([
   // Speaking score (word-by-word scoring from the browser recognizer) and the small check control used by the practical units' speaking cards:
   // imported by speak.js and loaded by practical.view.js on first use, runtime-cached.
   'src/speak/score.js', 'src/speak/check.js',
+  // Listening on this device (speech lane): the glue and the letter check are fetched the first time a screen listens with a pack;
+  // sw.js runtime-caches them. The packs themselves are never listed anywhere here.
+  'src/speak/ondevice.js', 'src/speak/lettercheck.js',
   // Talk screen (preview route /talk): route code and its on-device phrase engine, fetched on first open and runtime-cached (keeps first install under 3.95 MiB). Its sentence pairs are data/talk/.
   'src/talk/talk.view.js', 'src/talk/talk.model.js', 'src/talk/engine.js', 'src/talk/data.js', 'src/talk/speech.js',
   // Talk language pack code (tokenizer, decoding loop, downloader, worker): fetched with the Talk screen, runtime-cached. The packs themselves
   // (assets/vendor/_nmt, about 80 MB a direction) and their runtime (assets/vendor/_ort) are never listed here: assets/vendor/ is skipped above.
-  'src/talk/hybrid.js', 'src/talk/nmt/tokenizer.js', 'src/talk/nmt/decode.js', 'src/talk/nmt/runtime.js', 'src/talk/nmt/postedit.js', 'src/talk/nmt/pack.js', 'src/talk/nmt/worker.js', 'src/talk/nmt/client.js',
+  'src/talk/hybrid.js', 'src/talk/nmt/tokenizer.js', 'src/talk/nmt/decode.js', 'src/talk/nmt/runtime.js', 'src/talk/nmt/postedit.js', 'src/talk/nmt/pack.js', 'src/talk/nmt/worker.js', 'src/talk/nmt/client.js', 'src/talk/nmt/memory.js', 'src/talk/nmt/tools.js',
+  'src/talk/nmt/sentences.js', 'src/talk/nmt/numbers.js', // what is done around a pack line (one sentence at a time; numbers, money and units as typed)
   // Torah reader view: route code only (the router loads views lazily; its model/loader files stay installed), fetched when the reader first opens, runtime-cached by sw.js (keeps first install under 3.95 MiB after the full-Torah reader landed).
   'src/torahreader/torahreader.view.js',
   // Ask the Torah (#/ask): route code only, fetched on first open, runtime-cached (keeps first install under 3.95 MiB).
@@ -219,7 +243,9 @@ const ON_DEMAND_FILES = new Set([
   // Cursive display font: only fetched when the cursive script setting is on (font-display: swap falls back otherwise).
   'assets/fonts/web/gveret-levin.woff2',
   // Star of David light stylesheet: loaded when #/light first opens, runtime-cached.
-  'assets/css/light.css']);
+  'assets/css/light.css',
+  // Word notes stylesheet: loaded with the first Word Notes section, runtime-cached.
+  'assets/css/words.css']);
 export const isOnDemand = (rel) => !KEEP_DATA.has(rel) && (isToolCode(rel) || ON_DEMAND_FILES.has(rel) || /^data\/curriculum\/resource-concepts-/.test(rel) || ON_DEMAND_PREFIXES.some((p) => rel.startsWith(p)));
 const DATA_ONLY_JSON = (rel) => !rel.startsWith('data/') || rel.endsWith('.json');
 

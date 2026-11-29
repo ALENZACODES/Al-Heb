@@ -19,7 +19,7 @@
     ],
     [
      "data/corpus/phrasebook.json",
-     99175,
+     99223,
      1
     ],
     [
@@ -59,7 +59,7 @@
     ],
     [
      "data/curriculum/lessons.json",
-     481536,
+     482173,
      1
     ],
     [
@@ -114,7 +114,7 @@
     ],
     [
      "src/audio/player.js",
-     30042,
+     30890,
      1
     ],
     [
@@ -269,7 +269,7 @@
     ],
     [
      "src/curriculum/lesson.view.js",
-     22642,
+     23105,
      1
     ],
     [
@@ -399,7 +399,7 @@
     ],
     [
      "src/lib/counts.js",
-     25518,
+     25797,
      1
     ],
     [
@@ -409,7 +409,7 @@
     ],
     [
      "src/platform/sched-state.js",
-     3698,
+     3743,
      0
     ],
     [
@@ -448,6 +448,26 @@
      1
     ],
     [
+     "src/settings/alef-tools.generated.js",
+     1202,
+     0
+    ],
+    [
+     "src/settings/packs.model.js",
+     6687,
+     0
+    ],
+    [
+     "src/settings/shabbat.js",
+     1970,
+     0
+    ],
+    [
+     "src/settings/tools.js",
+     452,
+     0
+    ],
+    [
      "src/shell/answer-band.js",
      3769,
      1
@@ -469,7 +489,7 @@
     ],
     [
      "src/shell/audio.js",
-     18714,
+     19220,
      1
     ],
     [
@@ -478,8 +498,18 @@
      1
     ],
     [
+     "src/shell/collection-routes.js",
+     579,
+     1
+    ],
+    [
      "src/shell/comfort.js",
      4382,
+     1
+    ],
+    [
+     "src/shell/community-routes.js",
+     810,
      1
     ],
     [
@@ -514,7 +544,7 @@
     ],
     [
      "src/shell/nav-model.js",
-     13041,
+     14085,
      1
     ],
     [
@@ -579,7 +609,17 @@
     ],
     [
      "src/shell/router.js",
-     50726,
+     52160,
+     1
+    ],
+    [
+     "src/shell/study-routes.js",
+     1234,
+     1
+    ],
+    [
+     "src/shell/together-routes.js",
+     872,
      1
     ],
     [
@@ -588,9 +628,39 @@
      1
     ],
     [
-     "src/shell/ui.js",
-     8168,
+     "src/shell/trip-routes.js",
+     561,
      1
+    ],
+    [
+     "src/shell/ui.js",
+     8137,
+     1
+    ],
+    [
+     "src/shell/writing-routes.js",
+     604,
+     1
+    ],
+    [
+     "src/words/card.js",
+     3772,
+     0
+    ],
+    [
+     "src/words/lesson-notes.js",
+     2600,
+     0
+    ],
+    [
+     "src/words/morph.js",
+     2015,
+     0
+    ],
+    [
+     "src/words/tap.js",
+     5676,
+     0
     ]
    ]
   },
@@ -636,12 +706,12 @@
     ],
     [
      "data/corpus/trope/priestly-blessing.json",
-     32154,
+     32155,
      0
     ],
     [
      "data/corpus/trope/shema.json",
-     37614,
+     37615,
      0
     ],
     [
@@ -656,12 +726,12 @@
     ],
     [
      "data/curriculum/lessons.json",
-     481536,
+     482173,
      1
     ],
     [
      "data/firstday/ladder.json",
-     5507,
+     5539,
      1
     ],
     [
@@ -696,7 +766,7 @@
     ],
     [
      "src/audio/player.js",
-     30042,
+     30890,
      1
     ],
     [
@@ -707,6 +777,21 @@
     [
      "src/audiolab/ui.js",
      10974,
+     0
+    ],
+    [
+     "src/bridge/chip.js",
+     1339,
+     0
+    ],
+    [
+     "src/bridge/model.js",
+     12048,
+     0
+    ],
+    [
+     "src/bridge/progress.js",
+     6439,
      0
     ],
     [
@@ -721,7 +806,7 @@
     ],
     [
      "src/corpus/read.view.js",
-     38800,
+     38985,
      1
     ],
     [
@@ -740,8 +825,23 @@
      1
     ],
     [
+     "src/curriculum/fade.js",
+     5582,
+     1
+    ],
+    [
+     "src/curriculum/hebrew.js",
+     1331,
+     1
+    ],
+    [
      "src/curriculum/ranks.js",
      5499,
+     1
+    ],
+    [
+     "src/curriculum/spotit.js",
+     4377,
      1
     ],
     [
@@ -761,7 +861,12 @@
     ],
     [
      "src/lib/counts.js",
-     25518,
+     25797,
+     1
+    ],
+    [
+     "src/nikkudfade/model.js",
+     8526,
      1
     ],
     [
@@ -856,7 +961,7 @@
     ],
     [
      "src/shell/ui.js",
-     8168,
+     8137,
      1
     ],
     [
@@ -888,7 +993,7 @@
     ],
     [
      "data/corpus/phrasebook.json",
-     99175,
+     99223,
      1
     ],
     [
@@ -913,7 +1018,7 @@
     ],
     [
      "data/curriculum/lessons.json",
-     481536,
+     482173,
      1
     ],
     [
@@ -958,7 +1063,7 @@
     ],
     [
      "src/audio/player.js",
-     30042,
+     30890,
      1
     ],
     [
@@ -1133,12 +1238,12 @@
     ],
     [
      "src/lib/counts.js",
-     25518,
+     25797,
      1
     ],
     [
      "src/platform/sched-state.js",
-     3698,
+     3743,
      0
     ],
     [
@@ -1193,7 +1298,7 @@
     ],
     [
      "src/shell/audio.js",
-     18714,
+     19220,
      1
     ],
     [
@@ -1263,7 +1368,7 @@
     ],
     [
      "src/shell/ui.js",
-     8168,
+     8137,
      1
     ]
    ]

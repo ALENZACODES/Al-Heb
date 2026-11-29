@@ -82,7 +82,7 @@
    "id": "i-39-w6",
    "source": "data/curriculum/lessons.json#I-39.words[5]",
    "he": "מָנוֹעַ",
-   "en": "engine",
+   "en": "engine, motor",
    "translit": "mano'a",
    "review": "needs-native-review: lesson word, not native-checked",
    "listen": {
@@ -417,7 +417,7 @@
      "id": "i-39-w6",
      "source": "data/curriculum/lessons.json#I-39.words[5]",
      "he": "מָנוֹעַ",
-     "en": "engine",
+     "en": "engine, motor",
      "translit": "mano'a",
      "review": "needs-native-review: lesson word, not native-checked",
      "listen": {

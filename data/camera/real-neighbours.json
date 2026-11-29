@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "note": "Real Hebrew word forms that sit one letter (or two look-alike letters) from a word in the sign list. The Camera Translator never treats one of these as a misreading of a listed word unless the result forms a listed phrase with the word beside it. Built by tools/camera-translate/build_real_neighbours.py; do not edit by hand.",
- "licence": "Derived from data/vocab (Wiktionary via kaikki.org, Tatoeba examples) and from FrequencyWords 2018 Hebrew (hermitdave, from OpenSubtitles2018). CC BY-SA 4.0. See data/vocab/LICENSE-NOTES.md.",
+ "licence": "Word forms from data/vocab (meanings written for Aleph) and from FrequencyWords 2018 Hebrew (hermitdave, from OpenSubtitles2018, CC BY-SA 4.0). See data/vocab/LICENSE-NOTES.md.",
  "signVocabularySha": "c925f917bc685816",
  "frequencyListSha256": "0069e931eb1ca0aaf638ea806b0d9d5810d787c51ada944da564a2fb213af41d",
  "fromRepoDataOnly": 1610,

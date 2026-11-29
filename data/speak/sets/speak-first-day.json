@@ -12,7 +12,7 @@
    "id": "hf8c8316a",
    "he": "שָׁלוֹם",
    "translit": "shalom",
-   "en": "peace",
+   "en": "peace; hello, goodbye",
    "kind": "word",
    "audioId": "r03-w1",
    "source": "data/vocab/words.json"
@@ -21,7 +21,7 @@
    "id": "he0b2f96b",
    "he": "תּוֹדָה",
    "translit": "todah",
-   "en": "gratitude",
+   "en": "thanks, thank you; thanksgiving",
    "kind": "word",
    "audioId": "il01-w2",
    "source": "data/vocab/words.json"

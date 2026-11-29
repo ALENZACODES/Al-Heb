@@ -11,6 +11,10 @@ import { mount } from '../src/games/wordfinder.view.js';
 const bankData = JSON.parse(readFileSync(new URL('../data/games/firstwords.json', import.meta.url), 'utf8'));
 const indexData = JSON.parse(readFileSync(new URL('../data/vocab/index.json', import.meta.url), 'utf8'));
 const bank = assertWordBank(bankData);
+// New words come shortest first (two letters, then three, then longer); ties keep the bank's order.
+const letterCount = (w) => (w.he.match(/[\u05D0-\u05EA]/g) || []).length;
+const shortFirst = (list) => list.map((w, i) => [w, i]).sort((a, b) => letterCount(a[0]) - letterCount(b[0]) || a[1] - b[1]).map(([w]) => w);
+const ordered = shortFirst(bank.slice(0, 24)); // the 'first words' pool
 
 test('Word Finder: 240 distinct sourced pointed Hebrew words, first 24 truly easy', () => {
   assert.equal(bank.length, 240);
@@ -34,15 +38,16 @@ test('Word Finder: five new words per gentle round, then review without resettin
   let progress = { found: [] };
   const first = nextRound(bank, progress);
   assert.equal(first.length, 5);
-  assert.deepEqual(first.map((w) => w.id), bank.slice(0, 5).map((w) => w.id));
+  assert.deepEqual(first.map((w) => w.id), ordered.slice(0, 5).map((w) => w.id));
+  assert.ok(first.every((w) => letterCount(w) <= 3), 'a first round is only two- and three-letter words');
   for (const w of first) progress = recordFound(progress, w.id, bank);
   assert.equal(progress.found.length, 5);
-  assert.equal(nextRound(bank, progress)[0].id, bank[5].id);
-  for (let i = 5; i < 24; i++) progress = recordFound(progress, bank[i].id, bank);
+  assert.equal(nextRound(bank, progress)[0].id, ordered[5].id);
+  for (let i = 5; i < 24; i++) progress = recordFound(progress, ordered[i].id, bank);
   const review = nextRound(bank, progress, 'first', 5, () => 0);
   assert.equal(review.length, 5);
   assert.ok(review.every((w) => progress.found.includes(w.id)));
-  assert.equal(nextRound(bank, progress, 'all')[0].id, bank[24].id);
+  assert.equal(nextRound(bank, progress, 'all')[0].id, shortFirst(bank.slice(24))[0].id);
   assert.equal(nextRound(bank, progress, 'Food & drinks').length, 5);
   const duplicate = recordFound(progress, bank[0].id, bank);
   assert.equal(duplicate.found.length, progress.found.length);
@@ -64,11 +69,11 @@ test('Word Finder: three distinct choices, only one target and no made-up altern
 test('Every existing game has a suggested skill level 1–9 without reclassifying as certified', () => {
   assert.equal(GAMES.length, 24);
   assert.equal(Object.keys(LEVEL_BY_GAME).length, 26 + 30 + TG_GAMES.length, 'the 26 originals, the 30 arcade games and the Torah and Hebrew games');
-  assert.equal(LEVEL_BY_GAME.wordfinder, 1);
+  assert.equal(LEVEL_BY_GAME.wordfinder, 2, 'whole words come after the single-letter games');
   for (const [id] of GAMES) assert.ok(LEVEL_BY_GAME[id] >= 1 && LEVEL_BY_GAME[id] <= 9);
   assert.deepEqual([...new Set(Object.values(LEVEL_BY_GAME))].sort((a, b) => a - b), [1,2,3,4,5,6,7,8,9]);
   const route = matchRoute('#/wordfinder').route;
-  assert.equal(route?.title, 'Hebrew Word Finder: Level 1');
+  assert.equal(route?.title, 'Hebrew Word Finder: Level 2');
   assert.equal(route?.module, '../games/wordfinder.view.js');
   assert.equal(route?.tier, 'v0'); // promoted 2026-11-25 at the owner's order (docs/v0/SCOPE.md)
 });
@@ -90,11 +95,11 @@ test('Day-0 view loads a lesson, asks a three-card find question, and saves only
   await root.querySelector('button.wf-next').click();
   const buttons = root.queryAll('button.wf-choice');
   assert.equal(buttons.length, 3);
-  const wrong = buttons.find((b) => !b.textContent.includes(bank[0].he));
+  const wrong = buttons.find((b) => !b.textContent.includes(ordered[0].he));
   assert.ok(wrong);
   await wrong.click();
   assert.equal(store.get(STORE_KEY), undefined, 'wrong tap is not counted as found');
-  const correct = root.queryAll('button.wf-choice').find((b) => b.textContent.includes(bank[0].he));
+  const correct = root.queryAll('button.wf-choice').find((b) => b.textContent.includes(ordered[0].he));
   assert.ok(correct);
   await correct.click();
   assert.equal(store.get(STORE_KEY), undefined, 'C-01: a find after a wrong pick is not a clean find, so it is not saved as found');
@@ -103,9 +108,9 @@ test('Day-0 view loads a lesson, asks a three-card find question, and saves only
   assert.ok(root.querySelector('.wf-word-card'), 'next learn card appears');
   // the next word, picked right on the first try, is a clean find and is saved
   await root.querySelector('button.wf-next').click();
-  const right2 = root.queryAll('button.wf-choice').find((b) => b.textContent.includes(bank[1].he));
+  const right2 = root.queryAll('button.wf-choice').find((b) => b.textContent.includes(ordered[1].he));
   assert.ok(right2); await right2.click();
-  assert.deepEqual(store.get(STORE_KEY).found, [bank[1].id]);
+  assert.deepEqual(store.get(STORE_KEY).found, [ordered[1].id]);
   assert.match(root.textContent, /first try! It counts as found/);
   unmount();
 });
@@ -121,7 +126,7 @@ test('keyboard focus moves to a usable choice after a miss, then to the answer o
   });
   await tick(40);
   await root.querySelector('button.wf-next').click();
-  const wrong = root.queryAll('button.wf-choice').find((b) => !b.textContent.includes(bank[0].he));
+  const wrong = root.queryAll('button.wf-choice').find((b) => !b.textContent.includes(ordered[0].he));
   await wrong.click();
   const remaining = root.queryAll('button.wf-choice');
   assert.ok(remaining.some((b) => b.focused && b.attrs.disabled === undefined),

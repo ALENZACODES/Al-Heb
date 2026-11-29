@@ -53,20 +53,22 @@ export function optionalGroups(tradition = "sephardi") {
  * First match wins; anything unmatched lands in "More pages and data".
  */
 export const ON_DEMAND_GROUPS = Object.freeze([
-  { id: "od-practice", label: "Vowel-point, root, gender, known-word and record-and-compare practice data", test: /^(data\/(nikkudfade|roots|gender|knownwords)\/|src\/(recordcompare|roots|nikkudfade|genderdrill|knownwords|fsrs)\/[a-z]+\.view\.js$|src\/roots\/(model|binyanim|links)\.js$)/, approxMB: 1.3 }, // lane 3 (12 Nov): + binyanim.js, links.js, dict-links.json
+  { id: "od-practice", label: "Vowel-point, root, gender, known-word and record-and-compare practice data", test: /^(data\/(nikkudfade|roots|gender|knownwords)\/|src\/(recordcompare|roots|nikkudfade|genderdrill|knownwords|fsrs)\/[a-z]+\.view\.js$|src\/roots\/(model|binyanim|links|tree|listen)\.js$|src\/pairs\/)/, approxMB: 1.3 }, // lane 3 (12 Nov): + binyanim.js, links.js, dict-links.json
   { id: "od-picture-index", label: "Picture index (which picture goes with which word, letter and lesson)", test: /^data\/img\/index\.json$/, approxMB: 0.26 },
   { id: "od-vocab", label: "Vocabulary data and theme packs", test: /^(data\/vocab\/|data\/img\/word-aliases\.json$)/, approxMB: 5.9 }, // the aliases let the dictionary find its word pictures
   { id: "od-listen-tools", label: "Playback bar, Listening Practice, play-all lists and audio packs", test: /^src\/audiolab\//, approxMB: 0.1 }, // audio lane
   { id: "od-audio-index", label: "Audio clip list (core)", test: /^data\/audio\//, approxMB: 2.6 },
   { id: "od-pronunciation", label: "Sounds and pronunciation data", test: /^data\/pronunciation\//, approxMB: 0.8 },
-  { id: "od-speak", label: "Speaking, Israel dialogues, everyday phrases, listening, typing, word tracing", test: /^(data\/(speak|israel|listen|typing|wordtrace)\/|src\/(wordtrace|typing)\/|src\/israel\/israel\.view\.js$|src\/phrases\/phrases\.view\.js$)/, approxMB: 0.53 },
+  { id: "od-speak", label: "Speaking, Israel dialogues, everyday phrases, listening, typing, writing, word tracing", test: /^(data\/(speak|israel|listen|typing|wordtrace)\/|src\/(wordtrace|typing|handcheck|writing)\/|src\/israel\/israel\.view\.js$|src\/phrases\/phrases\.view\.js$)/, approxMB: 0.53 },
+  { id: "od-trip", label: "Israel trip: the Trip Planner and the restaurant scene", test: /^src\/trip\//, approxMB: 0.03 },
   { id: "od-reading", label: "Reading, festivals, calendar, grammar and pronunciation-style data", test: /^data\/((corpus|torahread|festivals|calendar|grammar|traditions|trope-trainer)\/|torah-quotes\.json$)/, approxMB: 0.5 },
   { id: "od-intermediate", label: "Intermediate lessons and class track", test: /^data\/curriculum\//, approxMB: 0.6 },
   { id: "od-letter-pictures", label: "Letter memory pictures (the rest of the alphabet)", test: /^assets\/letters\/morph\//, approxMB: 0.09 },
   { id: "od-screens", label: "Install-prompt screenshots", test: /^assets\/screen(s|shots)\//, approxMB: 0.5 },
   { id: "od-pictures", label: "Book, story and speaking-practice pictures", test: /^assets\/(game-art|letter-cartoons|books|speak-hold|speak-candidates)\//, approxMB: 123.45 },
   { id: "od-games", label: "Games (preview-game code, word data and arcade art)", test: /^(src\/games\/|data\/games\/|assets\/games\/)/, approxMB: 1.4 },
-  { id: "od-camera", label: "Camera Translator (code and sign word list)", test: /^(src\/camera|data\/camera)\//, approxMB: 0.07 },
+  { id: "od-camera", label: "Camera Translator and the live camera (code and sign word list)", test: /^((src\/camera|data\/camera)\/|src\/photo\/live-capture\.js$)/, approxMB: 0.08 },
+  { id: "od-vowel-marks", label: "Vowel mark button (code only; the vowel mark packs are downloaded separately)", test: /^src\/nikud\//, approxMB: 0.02 },
   { id: "od-books", label: "Little books (code and book texts)", test: /^(src\/books|data\/books)\//, approxMB: 0.04 },
   { id: "od-synagogues", label: "Reform Synagogues in Canada", test: /^(src\/synagogues|data\/synagogues|assets\/synagogues)\//, approxMB: 14 },
   { id: "od-library", label: "Library articles", test: /^(src\/library|data\/library)\//, approxMB: 0.07 },
@@ -75,21 +77,22 @@ export const ON_DEMAND_GROUPS = Object.freeze([
   { id: "od-retention", label: "Streak, gems, hearts and practice league", test: /^src\/retention\//, approxMB: 0.1 },
   { id: "od-service", label: "Follow the Service, the Shabbat Companion and Prayer Practice", test: /^(src\/service\/|data\/service\/companion\.json$)/, approxMB: 0.1 }, // lane 5: Shabbat Companion data
   { id: "od-awards", label: "Awards gallery and certificate", test: /^src\/awards\/(?:gallery\.view|proof-font|certificate|icons)\.js$/, approxMB: 0.11 },
-  { id: "od-torahreader", label: "Torah reader page and its Hebrew recording index", test: /^src\/(torahreader\/torahreader\.view|shell\/torah-he-index)\.js$/, approxMB: 0.05 },
+  { id: "od-torahreader", label: "Torah reader page, its Hebrew recording index and the finger guide's word timing", test: /^src\/(torahreader\/(torahreader\.view|word-timing)|shell\/torah-he-index)\.js$/, approxMB: 0.06 },
   { id: "od-preview-pages", label: "Class track, pronunciation comparison, Sound like a local, the calendar, the privacy screen, Sounds, Scan a photo, Word Sprint and Timed read-aloud (route code)", test: /^src\/(classtrack\/classtrack|pronunciation\/compare|israel\/israel|curriculum\/calendar|shell\/privacy|photo\/scan|pronunciation\/sounds|sprint\/sprint|timedread\/timedread)\.view\.js$/, approxMB: 0.09 },
   { id: "od-rimon", label: "Rimon's stills (code, styles and light WebP sheets)", test: /^(src\/shell\/(rimon-(stage|triggers|stills\.generated|model)|mascot)\.js|assets\/css\/rimon-stills.css|assets\/img\/rimon\/web\/)/, approxMB: 1.6 },
   { id: "od-images", label: "Picture approvals and word cues", test: /^data\/images\//, approxMB: 0.20 },
   { id: "od-letters", label: "Letter art concepts and keyboard layout", test: /^data\/letters\//, approxMB: 0.08 },
   { id: "od-home", label: "Home prayers and morning verses", test: /^(data\/homepage\/|data\/morning-verses\.json)/, approxMB: 0.09 },
-  { id: "od-ask", label: "Ask the Torah: the checked answers", test: /^(data\/ask\/|src\/ask\/)/, approxMB: 2.8 },
+  { id: "od-ask", label: "Ask the Torah: the checked answers", test: /^(data\/ask\/|src\/ask\/|src\/alef-tools\/)/, approxMB: 2.8 },
   { id: "od-firstday", label: "First-day minute-one data and the word builder", test: /^(data\/builder_symbols\.json$|data\/firstday\/|src\/firstday\/minuteone\.view\.js$|data\/builder_words\.json$)/, approxMB: 0.2 },
   { id: "od-fonts", label: "Cursive display font (used only with the cursive script setting)", test: /^assets\/fonts\//, approxMB: 0.03 },
   { id: "od-traditions-code", label: "Traditions pages (preview-route code)", test: /^src\/traditions\//, approxMB: 0.04 },
   { id: "od-coursemap", label: "Syllabus, time budget, course map, checkpoints, mixed review, benchmarks, rules and grammar notes (page code)", test: /^src\/(coursemap\/|grammar\/(grammar\.view|model)\.js$)/, approxMB: 0.15 },
   { id: "od-vocab-code", label: "Vocabulary browser (preview-route code)", test: /^src\/vocab\//, approxMB: 0.06 },
-  { id: "od-talk", label: "Talk page and its stored lines", test: /^(src\/talk\/|data\/talk\/)/, approxMB: 0.12 },
+  { id: "od-talk", label: "Talk page and its stored lines", test: /^(src\/talk\/|data\/talk\/)/, approxMB: 0.25 },
   { id: "od-speak-code", label: "Say it page and speaking scores (preview-route code)", test: /^src\/speak\/(speak|score|check)\.js$/, approxMB: 0.08 },
   { id: "od-voice", label: "Speaking Studio (record and compare, shadowing, voice journal)", test: /^src\/voice\//, approxMB: 0.04 }, // siddur-speaking lane
+  { id: "od-listen-device", label: "Listening on this device (the code only; the listening packs are downloaded on the Language Packs page)", test: /^(src\/speak\/(ondevice|lettercheck)\.js$)/, approxMB: 0.03 }, // speech lane
   { id: "od-music", label: "Game music player, Songs page, English read-aloud and the playing state", test: /^src\/(audio\/(synth-music|sting)|shell\/(speak-english|play-state)|listen\/songs\.view)\.js$/, approxMB: 0.04 },
   { id: "od-day-code", label: "Calendar day pages, add-to-calendar box, morning screen, intermediate lessons, practical units, the Curriculum page and Israel units (route code)", test: /^(src\/curriculum\/(day\.view|calendar\.day|calendar\.addpanel|calendar\.quickadd|intermediate\.view|practical\.view|practical-progress|practical-written|israel-units|israel-units\.view|path\.view|path\.model)\.js|src\/morning\/morning\.view\.js|assets\/css\/curriculum\.css)$/, approxMB: 0.11 },
   { id: "od-learn-practice", label: "Learn practice screens (review, loanwords, drills and dialogues)", test: /^src\/curriculum\/(review|loanwords|spotit|checkpoint|dialogues|ladder|fade|gender|scaffold)\.view\.js$/, approxMB: 0.07 },
@@ -98,19 +101,24 @@ export const ON_DEMAND_GROUPS = Object.freeze([
   // Lane 1 (M-08, 12 Nov): the code for About's Held Recordings list (its data file is in "Audio clip list" above).
   { id: "od-held", label: "Held Recordings list on About", test: /^src\/shell\/held-recordings\.js$/, approxMB: 0.01 },
   { id: "od-data-health", label: "Data health (the file-check page)", test: /^(data\/dev\/|src\/shell\/data-health\.view\.js$)/, approxMB: 0.22 },
+  // Word notes (12 Nov): the per-lesson notes and the card code. Listed before the Language Packs group, which would otherwise claim the tools folder.
+  { id: "od-words", label: "Word notes for every lesson (tap a Hebrew word)", test: /^(src\/words\/|assets\/vendor\/_alef-tools\/morph@|assets\/css\/words\.css$)/, approxMB: 1.2 },
   // alef-tools lane 7 (12 Nov): the Language Packs page and the pack downloader. Code only: a pack itself is downloaded on that page, on request.
   { id: "od-packs", label: "Language Packs page and the pack downloader (the packs themselves are downloaded on that page)", test: /^(src\/settings\/|data\/packs\/|assets\/vendor\/_alef-tools\/)/, approxMB: 0.05 },
+  // together lane (12 Nov, R1 to R10): profiles, Study Hall, challenge codes, buddy pairing, gifts and ratings (page code)
+  { id: "od-together", label: "Profiles, Study Hall, Challenge A Friend, Buddy Pairing, Gift A Lesson and My Ratings (page code)", test: /^src\/together\//, approxMB: 0.08 },
   { id: "od-sync", label: "Move to another device, your certificate and the offline pack lists", test: /^(src\/sync\/|data\/offline\/)/, approxMB: 0.08 }, // lane 4 (12 Nov)
   // lane 6 (12 Nov round 2): Reading Without Vowels, the placement check page, trope families and per-aliyah practice (route code)
   { id: "od-bridge-trope-placement", label: "Reading without vowels, the placement check, trope families and aliyah practice (route code)", test: /^src\/(bridge\/|placement\/(placement\.view|model|loader)\.js$|trope\/(families|practice\.view)\.js$)/, approxMB: 0.07 },
   // lane platform (12 Nov): its pages and models (scheduler state and fit, what's new, my data, mastery, cram, my week, shortcuts) and the change list
   // printable workbooks per belt (25 Nov 2026 critique): the Workbook page and the code that builds the pages from the lessons
   { id: "od-workbook", label: "Printable workbooks (the Workbook page and its page builder)", test: /^(src\/workbook\/|src\/shell\/workbook\.view\.js$)/, approxMB: 0.04 },
-  { id: "od-platform", label: "Review scheduler details, What's New, My Data, Mastery Map, Cram, My Week and Keyboard Shortcuts (route code and the change list)", test: /^(src\/platform\/|data\/platform\/|src\/fsrs\/fsrs6\.js$)/, approxMB: 0.06 },
+  { id: "od-platform", label: "Review scheduler details, What's New, My Data, Mastery Map, Cram, My Week and Keyboard Shortcuts (route code and the change list)", test: /^(src\/(platform|collection)\/|data\/platform\/|src\/fsrs\/fsrs6\.js$)/, approxMB: 0.06 },
   { id: "od-grammar", label: "Grammar notes (route code) and a speaking-check model", test: /^src\/(grammar\/|speak\/dss\.model\.js$)/, approxMB: 0.05 },
   // reading lane (12 Nov): Reading Tools (#/readlab), its code and its two word lookups (family letters and patterns; stress)
+  { id: "od-importer", label: "Read Your Own Text and the reading-ladder stage line (code only; it uses the dictionary already listed)", test: /^src\/importer\//, approxMB: 0.02 }, // group Q
   { id: "od-readlab", label: "Reading Tools: code, family-letter and stress word lists", test: /^(src|data)\/readlab\//, approxMB: 0.6 },
-  { id: "od-torah-study", label: "This week's parashah, Torah Search, the verse notebook, and the word tools behind Word Sprint and the books' word marks", test: /^(src\/torahstudy\/|data\/torahstudy\/|src\/sprint\/(model|loader)\.js$|src\/knownwords\/validate\.js$)/, approxMB: 0.75 }, // lane games-books
+  { id: "od-torah-study", label: "This week's parashah, Torah Search, Word by Word, Cross-References, Trope Melody, the verse notebook, and the word tools behind Word Sprint and the books' word marks", test: /^(src\/torahstudy\/|data\/torahstudy\/|src\/chant\/|src\/sprint\/(model|loader)\.js$|src\/knownwords\/validate\.js$)/, approxMB: 0.75 }, // lane games-books
 ]);
 /** Group a list of ALEF_ON_DEMAND paths into optional-download entries ({id,label,urls,approxMB}); empty groups are dropped. */
 export function onDemandGroups(onDemand = []) {

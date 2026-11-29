@@ -158,7 +158,7 @@
   {
    "he": "בֵּן",
    "plain": "בן",
-   "en": "son",
+   "en": "son; boy",
    "letters": [
     "bet",
     "nun-final"
@@ -173,7 +173,7 @@
   {
    "he": "בַּת",
    "plain": "בת",
-   "en": "daughter",
+   "en": "daughter; girl",
    "letters": [
     "bet",
     "tav"
@@ -263,7 +263,7 @@
   {
    "he": "חַג",
    "plain": "חג",
-   "en": "holiday",
+   "en": "holiday, festival",
    "letters": [
     "chet",
     "gimel"
@@ -278,7 +278,7 @@
   {
    "he": "חַי",
    "plain": "חי",
-   "en": "alive",
+   "en": "alive, living",
    "letters": [
     "chet",
     "yod"
@@ -413,7 +413,7 @@
   {
    "he": "כֵּן",
    "plain": "כן",
-   "en": "yes",
+   "en": "yes; so, thus",
    "letters": [
     "kaf",
     "nun-final"
@@ -473,7 +473,7 @@
   {
    "he": "לַח",
    "plain": "לח",
-   "en": "humid",
+   "en": "damp, moist",
    "letters": [
     "lamed",
     "chet"
@@ -578,7 +578,7 @@
   {
    "he": "נֵר",
    "plain": "נר",
-   "en": "oil lamp, candle",
+   "en": "candle",
    "letters": [
     "nun",
     "resh"
@@ -713,7 +713,7 @@
   {
    "he": "עַל",
    "plain": "על",
-   "en": "on, on top of",
+   "en": "on, upon",
    "letters": [
     "ayin",
     "lamed"
@@ -723,7 +723,7 @@
    "src": "vocab",
    "lesson": "r19",
    "rank": 10,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "שֶׁל",
@@ -738,7 +738,7 @@
    "src": "vocab",
    "lesson": "r11",
    "rank": 13,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "יָא",
@@ -753,12 +753,12 @@
    "src": "vocab",
    "lesson": "r07",
    "rank": 43,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "שֶׂה",
    "plain": "שה",
-   "en": "lamb, kid (young of Caprinae)",
+   "en": "lamb, young sheep or goat",
    "letters": [
     "shin",
     "he"
@@ -768,7 +768,7 @@
    "src": "vocab",
    "lesson": "r20",
    "rank": 44,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "אוֹ",
@@ -783,12 +783,12 @@
    "src": "vocab",
    "lesson": "r07",
    "rank": 48,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "יָד",
    "plain": "יד",
-   "en": "arm",
+   "en": "hand",
    "letters": [
     "yod",
     "dalet"
@@ -798,7 +798,7 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 49,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "מָן",
@@ -813,12 +813,12 @@
    "src": "vocab",
    "lesson": "r12",
    "rank": 74,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "גַּם",
    "plain": "גם",
-   "en": "also, too, additionally",
+   "en": "also, too",
    "letters": [
     "gimel",
     "mem-final"
@@ -828,12 +828,12 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 87,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "כֹּה",
    "plain": "כה",
-   "en": "thus, in this way",
+   "en": "so, thus",
    "letters": [
     "kaf",
     "he"
@@ -843,7 +843,7 @@
    "src": "vocab",
    "lesson": "r10",
    "rank": 149,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "אֵשׁ",
@@ -858,7 +858,7 @@
    "src": "vocab",
    "lesson": "r08",
    "rank": 230,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "שֵׁן",
@@ -873,12 +873,12 @@
    "src": "vocab",
    "lesson": "r12",
    "rank": 239,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "בַּד",
    "plain": "בד",
-   "en": "fabric, cloth, linen",
+   "en": "cloth, fabric",
    "letters": [
     "bet",
     "dalet"
@@ -888,7 +888,7 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 246,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "עֵץ",
@@ -903,12 +903,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 254,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "עֵת",
    "plain": "עת",
-   "en": "a time",
+   "en": "time, season",
    "letters": [
     "ayin",
     "tav"
@@ -918,7 +918,7 @@
    "src": "vocab",
    "lesson": "r19",
    "rank": 309,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "כֹּחַ",
@@ -933,12 +933,12 @@
    "src": "vocab",
    "lesson": "r17",
    "rank": 319,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "טָח",
    "plain": "טח",
-   "en": "to daub",
+   "en": "to plaster, to coat",
    "letters": [
     "tet",
     "chet"
@@ -948,7 +948,7 @@
    "src": "vocab",
    "lesson": "r23",
    "rank": 327,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "בַּל",
@@ -963,12 +963,12 @@
    "src": "vocab",
    "lesson": "r03",
    "rank": 329,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "חֹק",
    "plain": "חק",
-   "en": "law, statute",
+   "en": "law",
    "letters": [
     "chet",
     "qof"
@@ -978,7 +978,7 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 334,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "זָז",
@@ -993,12 +993,12 @@
    "src": "vocab",
    "lesson": "r23",
    "rank": 338,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "אֵד",
    "plain": "אד",
-   "en": "a vapour, a fume",
+   "en": "mist, vapour",
    "letters": [
     "alef",
     "dalet"
@@ -1008,12 +1008,12 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 347,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "כַּר",
    "plain": "כר",
-   "en": "cushion",
+   "en": "pillow",
    "letters": [
     "kaf",
     "resh"
@@ -1023,12 +1023,12 @@
    "src": "vocab",
    "lesson": "r10",
    "rank": 360,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "דַּק",
    "plain": "דק",
-   "en": "thin",
+   "en": "thin, fine",
    "letters": [
     "dalet",
     "qof"
@@ -1038,12 +1038,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 362,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "קַל",
    "plain": "קל",
-   "en": "light (of low weight)",
+   "en": "easy",
    "letters": [
     "qof",
     "lamed"
@@ -1053,12 +1053,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 369,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "חָל",
    "plain": "חל",
-   "en": "to apply (of a law, method, etc.)",
+   "en": "to fall on (a date)",
    "letters": [
     "chet",
     "lamed"
@@ -1068,12 +1068,12 @@
    "src": "vocab",
    "lesson": "r17",
    "rank": 437,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "לָן",
    "plain": "לן",
-   "en": "to stay overnight (at a hotel or other lodging)",
+   "en": "to stay overnight",
    "letters": [
     "lamed",
     "nun-final"
@@ -1083,12 +1083,12 @@
    "src": "vocab",
    "lesson": "r12",
    "rank": 504,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "כַּף",
    "plain": "כף",
-   "en": "palm, paw",
+   "en": "spoon",
    "letters": [
     "kaf",
     "pe-final"
@@ -1098,12 +1098,12 @@
    "src": "vocab",
    "lesson": "r16",
    "rank": 505,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "סַם",
    "plain": "סם",
-   "en": "drug, narcotic",
+   "en": "drug",
    "letters": [
     "samekh",
     "mem-final"
@@ -1113,12 +1113,12 @@
    "src": "vocab",
    "lesson": "r20",
    "rank": 580,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "לֹג",
    "plain": "לג",
-   "en": "a unit of liquid measurement",
+   "en": "log (a small Biblical measure of liquid)",
    "letters": [
     "lamed",
     "gimel"
@@ -1128,12 +1128,12 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 592,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "עָף",
    "plain": "עף",
-   "en": "to fly (by one's own power, like a bird)",
+   "en": "to fly",
    "letters": [
     "ayin",
     "pe-final"
@@ -1143,7 +1143,7 @@
    "src": "vocab",
    "lesson": "r19",
    "rank": 594,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "וָו",
@@ -1158,12 +1158,12 @@
    "src": "vocab",
    "lesson": "r03",
    "rank": 602,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "רֹב",
    "plain": "רב",
-   "en": "majority",
+   "en": "most, majority",
    "letters": [
     "resh",
     "bet"
@@ -1173,7 +1173,7 @@
    "src": "vocab",
    "lesson": "r09",
    "rank": 636,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "מַס",
@@ -1188,7 +1188,7 @@
    "src": "vocab",
    "lesson": "r20",
    "rank": 642,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "לָשׁ",
@@ -1203,12 +1203,12 @@
    "src": "vocab",
    "lesson": "r03",
    "rank": 662,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "תָּא",
    "plain": "תא",
-   "en": "cell, cubicle, locker, stall",
+   "en": "cell",
    "letters": [
     "tav",
     "alef"
@@ -1218,12 +1218,12 @@
    "src": "vocab",
    "lesson": "r07",
    "rank": 678,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "עֹז",
    "plain": "עז",
-   "en": "might, strength",
+   "en": "strength, might",
    "letters": [
     "ayin",
     "zayin"
@@ -1233,12 +1233,12 @@
    "src": "vocab",
    "lesson": "r23",
    "rank": 759,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "בֹּשׁ",
    "plain": "בש",
-   "en": "to feel embarrassed, be ashamed",
+   "en": "to be ashamed",
    "letters": [
     "bet",
     "shin"
@@ -1248,7 +1248,7 @@
    "src": "vocab",
    "lesson": "r03",
    "rank": 767,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "קַו",
@@ -1263,12 +1263,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 768,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "תָּר",
    "plain": "תר",
-   "en": "to explore",
+   "en": "to tour, to scout, to explore",
    "letters": [
     "tav",
     "resh"
@@ -1278,12 +1278,12 @@
    "src": "vocab",
    "lesson": "r09",
    "rank": 791,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "תָּו",
    "plain": "תו",
-   "en": "character, mark, sign (symbol)",
+   "en": "mark, sign",
    "letters": [
     "tav",
     "vav"
@@ -1293,12 +1293,12 @@
    "src": "vocab",
    "lesson": "r03",
    "rank": 827,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "חָשׁ",
    "plain": "חש",
-   "en": "to sense, to feel",
+   "en": "to feel, to sense",
    "letters": [
     "chet",
     "shin"
@@ -1308,7 +1308,7 @@
    "src": "vocab",
    "lesson": "r17",
    "rank": 919,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "צָב",
@@ -1323,7 +1323,7 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 926,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "אַט",
@@ -1338,7 +1338,7 @@
    "src": "vocab",
    "lesson": "r23",
    "rank": 1019,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "חֵץ",
@@ -1353,12 +1353,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 1041,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "שַׂק",
    "plain": "שק",
-   "en": "a sack",
+   "en": "sack, bag",
    "letters": [
     "shin",
     "qof"
@@ -1368,12 +1368,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 1103,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "סַף",
    "plain": "סף",
-   "en": "threshold, verge",
+   "en": "threshold, doorstep",
    "letters": [
     "samekh",
     "pe-final"
@@ -1383,12 +1383,12 @@
    "src": "vocab",
    "lesson": "r20",
    "rank": 1181,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "רַךְ",
    "plain": "רך",
-   "en": "soft",
+   "en": "soft, tender",
    "letters": [
     "resh",
     "kaf-final"
@@ -1398,12 +1398,12 @@
    "src": "vocab",
    "lesson": "r10",
    "rank": 1195,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "דַּד",
    "plain": "דד",
-   "en": "breast",
+   "en": "breast, nipple",
    "letters": [
     "dalet",
     "dalet"
@@ -1413,7 +1413,7 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 1235,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "דֹּב",
@@ -1428,7 +1428,7 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 1251,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "גַּג",
@@ -1443,12 +1443,12 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 1313,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "שַׁי",
    "plain": "שי",
-   "en": "gift (present)",
+   "en": "gift, present",
    "letters": [
     "shin",
     "yod"
@@ -1458,12 +1458,12 @@
    "src": "vocab",
    "lesson": "r06",
    "rank": 1325,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "שָׁד",
    "plain": "שד",
-   "en": "breast",
+   "en": "demon, evil spirit",
    "letters": [
     "shin",
     "dalet"
@@ -1473,12 +1473,12 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 1385,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "רֹעַ",
    "plain": "רע",
-   "en": "evil, badness, cruelty",
+   "en": "evil, badness",
    "letters": [
     "resh",
     "ayin"
@@ -1488,12 +1488,12 @@
    "src": "vocab",
    "lesson": "r19",
    "rank": 1479,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "צֵל",
    "plain": "צל",
-   "en": "a shadow",
+   "en": "shadow, shade",
    "letters": [
     "tsadi",
     "lamed"
@@ -1503,7 +1503,7 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 1529,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "סַל",
@@ -1518,12 +1518,12 @@
    "src": "vocab",
    "lesson": "r20",
    "rank": 1560,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "צַו",
    "plain": "צו",
-   "en": "decree, court order, injunction",
+   "en": "order, decree",
    "letters": [
     "tsadi",
     "vav"
@@ -1533,12 +1533,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 1585,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "רַן",
    "plain": "רן",
-   "en": "to sing",
+   "en": "to sing joyfully",
    "letters": [
     "resh",
     "nun-final"
@@ -1548,12 +1548,12 @@
    "src": "vocab",
    "lesson": "r12",
    "rank": 1667,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "כַּת",
    "plain": "כת",
-   "en": "cult, sect",
+   "en": "sect, cult",
    "letters": [
     "kaf",
     "tav"
@@ -1563,12 +1563,12 @@
    "src": "vocab",
    "lesson": "r10",
    "rank": 1696,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "נָד",
    "plain": "נד",
-   "en": "to wander, to roam",
+   "en": "to wander",
    "letters": [
     "nun",
     "dalet"
@@ -1578,12 +1578,12 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 1749,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "קֵן",
    "plain": "קן",
-   "en": "nest (bird-built structure)",
+   "en": "nest",
    "letters": [
     "qof",
     "nun-final"
@@ -1593,12 +1593,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 1760,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "דַּף",
    "plain": "דף",
-   "en": "a sheet of paper",
+   "en": "page, sheet",
    "letters": [
     "dalet",
     "pe-final"
@@ -1608,12 +1608,12 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 1848,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "צָץ",
    "plain": "צץ",
-   "en": "to pop up",
+   "en": "to pop up, to spring up",
    "letters": [
     "tsadi",
     "tsadi-final"
@@ -1623,7 +1623,7 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 1857,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "דָּת",
@@ -1638,12 +1638,12 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 1880,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "תָּג",
    "plain": "תג",
-   "en": "serif, tag",
+   "en": "tag, label",
    "letters": [
     "tav",
     "gimel"
@@ -1653,12 +1653,12 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 1881,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "קָט",
    "plain": "קט",
-   "en": "tiny",
+   "en": "small, little (Biblical)",
    "letters": [
     "qof",
     "tet"
@@ -1668,12 +1668,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 1907,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "כַּד",
    "plain": "כד",
-   "en": "jar, pitcher, pot",
+   "en": "jug, jar, pitcher",
    "letters": [
     "kaf",
     "dalet"
@@ -1683,12 +1683,12 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 1936,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "מָג",
    "plain": "מג",
-   "en": "a mage, a sorcerer",
+   "en": "magus, sorcerer",
    "letters": [
     "mem",
     "gimel"
@@ -1698,12 +1698,12 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 1995,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "פֹּת",
    "plain": "פת",
-   "en": "vulva, female genitalia",
+   "en": "vulva (vulgar)",
    "letters": [
     "pe",
     "tav"
@@ -1713,12 +1713,12 @@
    "src": "vocab",
    "lesson": "r16",
    "rank": 2057,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "דַּל",
    "plain": "דל",
-   "en": "weak, poor",
+   "en": "poor, meagre",
    "letters": [
     "dalet",
     "lamed"
@@ -1728,12 +1728,12 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 2070,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "רַף",
    "plain": "רף",
-   "en": "bar",
+   "en": "shelf",
    "letters": [
     "resh",
     "pe-final"
@@ -1743,7 +1743,7 @@
    "src": "vocab",
    "lesson": "r16",
    "rank": 2138,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "צָף",
@@ -1758,7 +1758,7 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 2166,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "הֵד",
@@ -1773,7 +1773,7 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 2238,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "צָם",
@@ -1788,12 +1788,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 2276,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "גַּס",
    "plain": "גס",
-   "en": "coarse, rough",
+   "en": "rude, crude",
    "letters": [
     "gimel",
     "samekh"
@@ -1803,7 +1803,7 @@
    "src": "vocab",
    "lesson": "r20",
    "rank": 2303,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "תֹּף",
@@ -1818,12 +1818,12 @@
    "src": "vocab",
    "lesson": "r16",
    "rank": 2309,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "צִי",
    "plain": "צי",
-   "en": "a navy",
+   "en": "fleet",
    "letters": [
     "tsadi",
     "yod"
@@ -1833,12 +1833,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 2317,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "שָׁט",
    "plain": "שט",
-   "en": "to drift, to float",
+   "en": "to sail, to float along",
    "letters": [
     "shin",
     "tet"
@@ -1848,12 +1848,12 @@
    "src": "vocab",
    "lesson": "r23",
    "rank": 2318,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "עָב",
    "plain": "עב",
-   "en": "cloud",
+   "en": "thick cloud",
    "letters": [
     "ayin",
     "bet"
@@ -1863,12 +1863,12 @@
    "src": "vocab",
    "lesson": "r19",
    "rank": 2429,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "תֹּם",
    "plain": "תם",
-   "en": "innocence, simplicity",
+   "en": "innocence",
    "letters": [
     "tav",
     "mem-final"
@@ -1878,7 +1878,7 @@
    "src": "vocab",
    "lesson": "r03",
    "rank": 2488,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "פָּג",
@@ -1893,7 +1893,7 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 2627,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "קַשׁ",
@@ -1908,12 +1908,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 2735,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "סָב",
    "plain": "סב",
-   "en": "an elderly man",
+   "en": "grandfather (old form)",
    "letters": [
     "samekh",
     "bet"
@@ -1923,12 +1923,12 @@
    "src": "vocab",
    "lesson": "r20",
    "rank": 2805,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "קַת",
    "plain": "קת",
-   "en": "haft, handle",
+   "en": "handle, butt (of a gun)",
    "letters": [
     "qof",
     "tav"
@@ -1938,12 +1938,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 2824,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "נָם",
    "plain": "נם",
-   "en": "to slumber",
+   "en": "to sleep, to doze",
    "letters": [
     "nun",
     "mem-final"
@@ -1953,12 +1953,12 @@
    "src": "vocab",
    "lesson": "r12",
    "rank": 2838,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "פַּס",
    "plain": "פס",
-   "en": "band, bar, stripe",
+   "en": "strip, stripe",
    "letters": [
     "pe",
     "samekh"
@@ -1968,12 +1968,12 @@
    "src": "vocab",
    "lesson": "r20",
    "rank": 2853,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "נֵץ",
    "plain": "נץ",
-   "en": "hawk",
+   "en": "blossom",
    "letters": [
     "nun",
     "tsadi-final"
@@ -1983,12 +1983,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 2990,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "פַּז",
    "plain": "פז",
-   "en": "the color gold",
+   "en": "fine gold",
    "letters": [
     "pe",
     "zayin"
@@ -1998,12 +1998,12 @@
    "src": "vocab",
    "lesson": "r23",
    "rank": 3241,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "רָז",
    "plain": "רז",
-   "en": "a secret",
+   "en": "secret (Aramaic)",
    "letters": [
     "resh",
     "zayin"
@@ -2013,12 +2013,12 @@
    "src": "vocab",
    "lesson": "r23",
    "rank": 3341,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "צַח",
    "plain": "צח",
-   "en": "pure, clear, unblemished",
+   "en": "clear, bright, pure",
    "letters": [
     "tsadi",
     "chet"
@@ -2028,12 +2028,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 3372,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "זֵד",
    "plain": "זד",
-   "en": "a wicked person",
+   "en": "arrogant, insolent person",
    "letters": [
     "zayin",
     "dalet"
@@ -2043,12 +2043,12 @@
    "src": "vocab",
    "lesson": "r23",
    "rank": 3430,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "אָץ",
    "plain": "אץ",
-   "en": "to hurry",
+   "en": "to hurry, to rush",
    "letters": [
     "alef",
     "tsadi-final"
@@ -2058,12 +2058,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 3478,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "בָּס",
    "plain": "בס",
-   "en": "bass",
+   "en": "bass (music)",
    "letters": [
     "bet",
     "samekh"
@@ -2073,12 +2073,12 @@
    "src": "vocab",
    "lesson": "r20",
    "rank": 3590,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "לֹעַ",
    "plain": "לע",
-   "en": "pharynx",
+   "en": "mouth (of an animal or cave)",
    "letters": [
     "lamed",
     "ayin"
@@ -2088,12 +2088,12 @@
    "src": "vocab",
    "lesson": "r19",
    "rank": 3759,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "גֵּט",
    "plain": "גט",
-   "en": "a get, a document effecting the divorce of a wife from her husband",
+   "en": "divorce document (get)",
    "letters": [
     "gimel",
     "tet"
@@ -2103,12 +2103,12 @@
    "src": "vocab",
    "lesson": "r23",
    "rank": 3761,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "חָח",
    "plain": "חח",
-   "en": "hook, ring",
+   "en": "hook, ring (Biblical)",
    "letters": [
     "chet",
     "chet"
@@ -2118,12 +2118,12 @@
    "src": "vocab",
    "lesson": "r17",
    "rank": 3868,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "הֶל",
    "plain": "הל",
-   "en": "cardamom",
+   "en": "hell (slang)",
    "letters": [
     "he",
     "lamed"
@@ -2133,12 +2133,12 @@
    "src": "vocab",
    "lesson": "r11",
    "rank": 3870,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "הַס",
    "plain": "הס",
-   "en": "silence! quiet!",
+   "en": "hush!",
    "letters": [
     "he",
     "samekh"
@@ -2148,12 +2148,12 @@
    "src": "vocab",
    "lesson": "r20",
    "rank": 4551,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "פַּךְ",
    "plain": "פך",
-   "en": "a jar, a jug, a flask",
+   "en": "flask, jug (as in the Hanukkah story)",
    "letters": [
     "pe",
     "kaf-final"
@@ -2163,7 +2163,7 @@
    "src": "vocab",
    "lesson": "r16",
    "rank": 4575,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "אַבָּא",
@@ -3112,7 +3112,7 @@
   {
    "he": "כּוֹס",
    "plain": "כוס",
-   "en": "cup",
+   "en": "cup, glass",
    "letters": [
     "kaf",
     "vav",
@@ -3256,7 +3256,7 @@
   {
    "he": "מָגֵן",
    "plain": "מגן",
-   "en": "shield",
+   "en": "shield, protector",
    "letters": [
     "mem",
     "gimel",
@@ -3464,7 +3464,7 @@
   {
    "he": "סֻכָּר",
    "plain": "סכר",
-   "en": "sugar",
+   "en": "sugar (rare form)",
    "letters": [
     "samekh",
     "kaf",
@@ -3528,7 +3528,7 @@
   {
    "he": "סְתָו",
    "plain": "סתו",
-   "en": "autumn",
+   "en": "autumn, fall",
    "letters": [
     "samekh",
     "tav",
@@ -3688,7 +3688,7 @@
   {
    "he": "צוֹם",
    "plain": "צום",
-   "en": "fast",
+   "en": "fast (from food)",
    "letters": [
     "tsadi",
     "vav",
@@ -3720,7 +3720,7 @@
   {
    "he": "קוֹל",
    "plain": "קול",
-   "en": "voice",
+   "en": "voice; sound",
    "letters": [
     "qof",
     "vav",
@@ -3768,7 +3768,7 @@
   {
    "he": "קִיר",
    "plain": "קיר",
-   "en": "wall",
+   "en": "wall (of a room)",
    "letters": [
     "qof",
     "yod",
@@ -3800,7 +3800,7 @@
   {
    "he": "רֹאשׁ",
    "plain": "ראש",
-   "en": "head",
+   "en": "head; top, chief",
    "letters": [
     "resh",
     "alef",
@@ -3880,7 +3880,7 @@
   {
    "he": "שִׁיר",
    "plain": "שיר",
-   "en": "song",
+   "en": "song; poem",
    "letters": [
     "shin",
     "yod",
@@ -4040,7 +4040,7 @@
   {
    "he": "שֶׁקֶל",
    "plain": "שקל",
-   "en": "shekel",
+   "en": "shekel (Israeli money)",
    "letters": [
     "shin",
     "qof",
@@ -4088,7 +4088,7 @@
   {
    "he": "הִוָּה",
    "plain": "הוה",
-   "en": "to constitute",
+   "en": "to be, to make up (something)",
    "letters": [
     "he",
     "vav",
@@ -4099,7 +4099,7 @@
    "src": "vocab",
    "lesson": "r07",
    "rank": 5,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "אֲשֶׁר",
@@ -4115,12 +4115,12 @@
    "src": "vocab",
    "lesson": "r21",
    "rank": 8,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "אָמַר",
    "plain": "אמר",
-   "en": "to say, tell",
+   "en": "to say",
    "letters": [
     "alef",
     "mem",
@@ -4131,12 +4131,12 @@
    "src": "vocab",
    "lesson": "r09",
    "rank": 14,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "עָשָׂה",
    "plain": "עשה",
-   "en": "to do (to perform an action, to accomplish a thing)",
+   "en": "to do, to make",
    "letters": [
     "ayin",
     "shin",
@@ -4147,12 +4147,12 @@
    "src": "vocab",
    "lesson": "r20",
    "rank": 16,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "יָכֹל",
    "plain": "יכל",
-   "en": "can, to be able to",
+   "en": "to be able to, can",
    "letters": [
     "yod",
     "kaf",
@@ -4163,12 +4163,12 @@
    "src": "vocab",
    "lesson": "r10",
    "rank": 17,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "רָאָה",
    "plain": "ראה",
-   "en": "to see, to have vision",
+   "en": "to see",
    "letters": [
     "resh",
     "alef",
@@ -4179,7 +4179,7 @@
    "src": "vocab",
    "lesson": "r09",
    "rank": 21,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "רָצָה",
@@ -4195,7 +4195,7 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 24,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "יוֹם",
@@ -4211,7 +4211,7 @@
    "src": "vocab",
    "lesson": "r06",
    "rank": 31,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "כְּמוֹ",
@@ -4227,12 +4227,12 @@
    "src": "vocab",
    "lesson": "r10",
    "rank": 52,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "דִּבֵּר",
    "plain": "דבר",
-   "en": "to speak (say words)",
+   "en": "to speak, to talk",
    "letters": [
     "dalet",
     "bet",
@@ -4243,7 +4243,7 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 63,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "זְמַן",
@@ -4259,7 +4259,7 @@
    "src": "vocab",
    "lesson": "r23",
    "rank": 64,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "אָהַב",
@@ -4275,12 +4275,12 @@
    "src": "vocab",
    "lesson": "r07",
    "rank": 69,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "חָזַר",
    "plain": "חזר",
-   "en": "to return",
+   "en": "to return, to come back",
    "letters": [
     "chet",
     "zayin",
@@ -4291,7 +4291,7 @@
    "src": "vocab",
    "lesson": "r23",
    "rank": 79,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "אִחֵר",
@@ -4307,7 +4307,7 @@
    "src": "vocab",
    "lesson": "r17",
    "rank": 90,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "קִבֵּל",
@@ -4323,7 +4323,7 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 91,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "מָצָא",
@@ -4339,7 +4339,7 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 98,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "עַיִן",
@@ -4355,12 +4355,12 @@
    "src": "vocab",
    "lesson": "r19",
    "rank": 100,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "יָצָא",
    "plain": "יצא",
-   "en": "to come out, come away",
+   "en": "to go out, to leave",
    "letters": [
     "yod",
     "tsadi",
@@ -4371,12 +4371,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 104,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "בָּרַר",
    "plain": "ברר",
-   "en": "to select, to pick, to sort",
+   "en": "to choose, to pick out",
    "letters": [
     "bet",
     "resh",
@@ -4387,7 +4387,7 @@
    "src": "vocab",
    "lesson": "r09",
    "rank": 106,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "קָרָא",
@@ -4403,12 +4403,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 109,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "זָבַח",
    "plain": "זבח",
-   "en": "to slaughter, to kill",
+   "en": "to offer a sacrifice",
    "letters": [
     "zayin",
     "bet",
@@ -4419,12 +4419,12 @@
    "src": "vocab",
    "lesson": "r23",
    "rank": 117,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "נִסָּה",
    "plain": "נסה",
-   "en": "to try, to attempt",
+   "en": "to try",
    "letters": [
     "nun",
     "samekh",
@@ -4435,12 +4435,12 @@
    "src": "vocab",
    "lesson": "r20",
    "rank": 118,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "שָׁהָה",
    "plain": "שהה",
-   "en": "to stay, spend (time)",
+   "en": "to stay, to linger",
    "letters": [
     "shin",
     "he",
@@ -4451,12 +4451,12 @@
    "src": "vocab",
    "lesson": "r07",
    "rank": 122,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "בֵּין",
    "plain": "בין",
-   "en": "between, among, amid",
+   "en": "between, among",
    "letters": [
     "bet",
     "yod",
@@ -4467,12 +4467,12 @@
    "src": "vocab",
    "lesson": "r12",
    "rank": 127,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "קָשֶׁה",
    "plain": "קשה",
-   "en": "hard (resistant to pressure)",
+   "en": "hard, difficult",
    "letters": [
     "qof",
     "shin",
@@ -4483,7 +4483,7 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 129,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "חֻשַּׁב",
@@ -4499,12 +4499,12 @@
    "src": "vocab",
    "lesson": "r17",
    "rank": 138,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "יָרֵא",
    "plain": "ירא",
-   "en": "to fear, be afraid",
+   "en": "to fear, to be afraid",
    "letters": [
     "yod",
     "resh",
@@ -4515,12 +4515,12 @@
    "src": "vocab",
    "lesson": "r09",
    "rank": 139,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "בִּקֵּשׁ",
    "plain": "בקש",
-   "en": "to ask for, request",
+   "en": "to ask for, to request",
    "letters": [
     "bet",
     "qof",
@@ -4531,7 +4531,7 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 143,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "שִׁלֵּם",
@@ -4547,12 +4547,12 @@
    "src": "vocab",
    "lesson": "r08",
    "rank": 158,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "חִכָּה",
    "plain": "חכה",
-   "en": "to wait, wait for",
+   "en": "to wait",
    "letters": [
     "chet",
     "kaf",
@@ -4563,12 +4563,12 @@
    "src": "vocab",
    "lesson": "r17",
    "rank": 159,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "נָשָׂא",
    "plain": "נשא",
-   "en": "to lift",
+   "en": "to carry, to lift",
    "letters": [
     "nun",
     "shin",
@@ -4579,7 +4579,7 @@
    "src": "vocab",
    "lesson": "r20",
    "rank": 170,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "אֹהֶל",
@@ -4595,7 +4595,7 @@
    "src": "vocab",
    "lesson": "r11",
    "rank": 173,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "עָמַד",
@@ -4611,12 +4611,12 @@
    "src": "vocab",
    "lesson": "r19",
    "rank": 175,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "דָּמַם",
    "plain": "דמם",
-   "en": "to pause",
+   "en": "to be silent, to be still",
    "letters": [
     "dalet",
     "mem",
@@ -4627,12 +4627,12 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 182,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "עָזַב",
    "plain": "עזב",
-   "en": "to leave, leave behind, depart",
+   "en": "to leave, to abandon",
    "letters": [
     "ayin",
     "zayin",
@@ -4643,12 +4643,12 @@
    "src": "vocab",
    "lesson": "r23",
    "rank": 186,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "יֻדַּע",
    "plain": "ידע",
-   "en": "to be informed",
+   "en": "to be informed, to be made known",
    "letters": [
     "yod",
     "dalet",
@@ -4659,12 +4659,12 @@
    "src": "vocab",
    "lesson": "r19",
    "rank": 199,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "יָרַד",
    "plain": "ירד",
-   "en": "to go down, descend",
+   "en": "to go down, to descend",
    "letters": [
     "yod",
     "resh",
@@ -4675,7 +4675,7 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 212,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "סָלַח",
@@ -4691,12 +4691,12 @@
    "src": "vocab",
    "lesson": "r20",
    "rank": 215,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "צִוָּה",
    "plain": "צוה",
-   "en": "to command",
+   "en": "to command, to order",
    "letters": [
     "tsadi",
     "vav",
@@ -4707,12 +4707,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 217,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "שִׂחֵק",
    "plain": "שחק",
-   "en": "to play",
+   "en": "to play (a game)",
    "letters": [
     "shin",
     "chet",
@@ -4723,12 +4723,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 224,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "יָרָה",
    "plain": "ירה",
-   "en": "to flow as water (that is, to rain)",
+   "en": "to shoot",
    "letters": [
     "yod",
     "resh",
@@ -4739,12 +4739,12 @@
    "src": "vocab",
    "lesson": "r09",
    "rank": 231,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "עַתָּה",
    "plain": "עתה",
-   "en": "now",
+   "en": "now (formal)",
    "letters": [
     "ayin",
     "tav",
@@ -4755,7 +4755,7 @@
    "src": "vocab",
    "lesson": "r19",
    "rank": 240,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "דָּאַג",
@@ -4771,12 +4771,12 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 256,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "חִפֵּשׂ",
    "plain": "חפש",
-   "en": "to look for, search for, seek",
+   "en": "to look for, to search",
    "letters": [
     "chet",
     "pe",
@@ -4787,7 +4787,7 @@
    "src": "vocab",
    "lesson": "r20",
    "rank": 258,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "פָּגַשׁ",
@@ -4803,12 +4803,12 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 260,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "חָנָה",
    "plain": "חנה",
-   "en": "to camp",
+   "en": "to park",
    "letters": [
     "chet",
     "nun",
@@ -4819,12 +4819,12 @@
    "src": "vocab",
    "lesson": "r17",
    "rank": 263,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "שָׁאַל",
    "plain": "שאל",
-   "en": "to ask (a question), to query",
+   "en": "to ask",
    "letters": [
     "shin",
     "alef",
@@ -4835,12 +4835,12 @@
    "src": "vocab",
    "lesson": "r07",
    "rank": 267,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "צֹאן",
    "plain": "צאן",
-   "en": "sheep, flock of sheep",
+   "en": "flock",
    "letters": [
     "tsadi",
     "alef",
@@ -4851,12 +4851,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 275,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "סִבָּה",
    "plain": "סבה",
-   "en": "cause",
+   "en": "reason, cause",
    "letters": [
     "samekh",
     "bet",
@@ -4867,12 +4867,12 @@
    "src": "vocab",
    "lesson": "r20",
    "rank": 276,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "עָנָה",
    "plain": "ענה",
-   "en": "to answer, to reply",
+   "en": "to answer",
    "letters": [
     "ayin",
     "nun",
@@ -4883,12 +4883,12 @@
    "src": "vocab",
    "lesson": "r19",
    "rank": 277,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "חָצָה",
    "plain": "חצה",
-   "en": "to halve",
+   "en": "to cross",
    "letters": [
     "chet",
     "tsadi",
@@ -4899,12 +4899,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 279,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "הִכָּה",
    "plain": "הכה",
-   "en": "to hit, smite, strike",
+   "en": "to hit, to strike",
    "letters": [
     "he",
     "kaf",
@@ -4915,12 +4915,12 @@
    "src": "vocab",
    "lesson": "r10",
    "rank": 287,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "אָנוּ",
    "plain": "אנו",
-   "en": "we",
+   "en": "we (formal)",
    "letters": [
     "alef",
     "nun",
@@ -4931,12 +4931,12 @@
    "src": "vocab",
    "lesson": "r13",
    "rank": 289,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "נָסַע",
    "plain": "נסע",
-   "en": "to travel",
+   "en": "to travel, to go (by vehicle)",
    "letters": [
     "nun",
     "samekh",
@@ -4947,12 +4947,12 @@
    "src": "vocab",
    "lesson": "r20",
    "rank": 299,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "מְכָל",
    "plain": "מכל",
-   "en": "container, bin",
+   "en": "container, tank",
    "letters": [
     "mem",
     "kaf",
@@ -4963,12 +4963,12 @@
    "src": "vocab",
    "lesson": "r10",
    "rank": 303,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "דֵּעָה",
    "plain": "דעה",
-   "en": "opinion, point of view",
+   "en": "opinion",
    "letters": [
     "dalet",
     "ayin",
@@ -4979,12 +4979,12 @@
    "src": "vocab",
    "lesson": "r19",
    "rank": 311,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "אַתֶּם",
    "plain": "אתם",
-   "en": "you, y'all, you guys",
+   "en": "you (to several people)",
    "letters": [
     "alef",
     "tav",
@@ -4995,7 +4995,7 @@
    "src": "vocab",
    "lesson": "r11",
    "rank": 314,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "הֵגֵן",
@@ -5011,7 +5011,7 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 321,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "נָפַל",
@@ -5027,12 +5027,12 @@
    "src": "vocab",
    "lesson": "r16",
    "rank": 323,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "בָּדַק",
    "plain": "בדק",
-   "en": "to check, examine, verify",
+   "en": "to check, to examine",
    "letters": [
     "bet",
     "dalet",
@@ -5043,7 +5043,7 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 330,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "אִבֵּד",
@@ -5059,12 +5059,12 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 339,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "גִּדֵּל",
    "plain": "גדל",
-   "en": "to grow, make bigger, magnify",
+   "en": "to raise, to grow (something)",
    "letters": [
     "gimel",
     "dalet",
@@ -5075,7 +5075,7 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 343,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "רֶגֶל",
@@ -5091,12 +5091,12 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 349,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "וִתֵּר",
    "plain": "ותר",
-   "en": "to give up (on)",
+   "en": "to give up, to give way",
    "letters": [
     "vav",
     "tav",
@@ -5107,7 +5107,7 @@
    "src": "vocab",
    "lesson": "r09",
    "rank": 352,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "מָוֶת",
@@ -5123,7 +5123,7 @@
    "src": "vocab",
    "lesson": "r11",
    "rank": 356,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "מֹתֶק",
@@ -5139,12 +5139,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 363,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "טָמֵא",
    "plain": "טמא",
-   "en": "ritually unclean",
+   "en": "ritually impure",
    "letters": [
     "tet",
     "mem",
@@ -5155,12 +5155,12 @@
    "src": "vocab",
    "lesson": "r23",
    "rank": 377,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "מְעַט",
    "plain": "מעט",
-   "en": "little, few (not much)",
+   "en": "a little, few",
    "letters": [
     "mem",
     "ayin",
@@ -5171,7 +5171,7 @@
    "src": "vocab",
    "lesson": "r23",
    "rank": 380,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "צָחַק",
@@ -5187,12 +5187,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 381,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "טִפֵּל",
    "plain": "טפל",
-   "en": "to care for, to look after, to take care of",
+   "en": "to take care of, to treat",
    "letters": [
     "tet",
     "pe",
@@ -5203,12 +5203,12 @@
    "src": "vocab",
    "lesson": "r23",
    "rank": 388,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "סִיֵּם",
    "plain": "סים",
-   "en": "to finish, to complete",
+   "en": "to finish",
    "letters": [
     "samekh",
     "yod",
@@ -5219,12 +5219,12 @@
    "src": "vocab",
    "lesson": "r20",
    "rank": 394,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "מַצָּב",
    "plain": "מצב",
-   "en": "a shape, a situation, a state",
+   "en": "situation, condition",
    "letters": [
     "mem",
     "tsadi",
@@ -5235,12 +5235,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 397,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "אִוָּה",
    "plain": "אוה",
-   "en": "to greatly desire, want, long for, lust for",
+   "en": "to desire, to long for",
    "letters": [
     "alef",
     "vav",
@@ -5251,12 +5251,12 @@
    "src": "vocab",
    "lesson": "r07",
    "rank": 401,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "זִהָה",
    "plain": "זהה",
-   "en": "to identify",
+   "en": "to identify, to recognise",
    "letters": [
     "zayin",
     "he",
@@ -5267,7 +5267,7 @@
    "src": "vocab",
    "lesson": "r23",
    "rank": 407,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "יַחַד",
@@ -5283,12 +5283,12 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 417,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "שָׁכַב",
    "plain": "שכב",
-   "en": "to lie down, to be lying down, to recline",
+   "en": "to lie down",
    "letters": [
     "shin",
     "kaf",
@@ -5299,12 +5299,12 @@
    "src": "vocab",
    "lesson": "r10",
    "rank": 425,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "נִצֵּחַ",
    "plain": "נצח",
-   "en": "to win (in a game, an election, or the like)",
+   "en": "to win, to defeat",
    "letters": [
     "nun",
     "tsadi",
@@ -5315,7 +5315,7 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 426,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "שָׁכַח",
@@ -5331,7 +5331,7 @@
    "src": "vocab",
    "lesson": "r17",
    "rank": 432,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "לֵוִי",
@@ -5347,7 +5347,7 @@
    "src": "vocab",
    "lesson": "r08",
    "rank": 434,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "אָסַף",
@@ -5363,12 +5363,12 @@
    "src": "vocab",
    "lesson": "r20",
    "rank": 436,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "בָּנָה",
    "plain": "בנה",
-   "en": "to build, to construct, to raise, to erect",
+   "en": "to build",
    "letters": [
     "bet",
     "nun",
@@ -5379,7 +5379,7 @@
    "src": "vocab",
    "lesson": "r12",
    "rank": 439,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "לְאָן",
@@ -5395,7 +5395,7 @@
    "src": "vocab",
    "lesson": "r12",
    "rank": 445,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "שָׁתָה",
@@ -5411,7 +5411,7 @@
    "src": "vocab",
    "lesson": "r07",
    "rank": 464,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "מִיֵּן",
@@ -5427,7 +5427,7 @@
    "src": "vocab",
    "lesson": "r12",
    "rank": 465,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "בִּקֵּר",
@@ -5443,12 +5443,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 466,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "נִהֵל",
    "plain": "נהל",
-   "en": "to manage",
+   "en": "to manage, to run",
    "letters": [
     "nun",
     "he",
@@ -5459,7 +5459,7 @@
    "src": "vocab",
    "lesson": "r12",
    "rank": 472,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "אֹזֶן",
@@ -5475,12 +5475,12 @@
    "src": "vocab",
    "lesson": "r23",
    "rank": 482,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "גָּלַל",
    "plain": "גלל",
-   "en": "to roll (literally or figuratively)",
+   "en": "to roll",
    "letters": [
     "gimel",
     "lamed",
@@ -5491,12 +5491,12 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 483,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "טִהֵר",
    "plain": "טהר",
-   "en": "to purify",
+   "en": "to purify, to make clean",
    "letters": [
     "tet",
     "he",
@@ -5507,12 +5507,12 @@
    "src": "vocab",
    "lesson": "r23",
    "rank": 490,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "מַזָּל",
    "plain": "מזל",
-   "en": "astrological sign",
+   "en": "luck",
    "letters": [
     "mem",
     "zayin",
@@ -5523,7 +5523,7 @@
    "src": "vocab",
    "lesson": "r23",
    "rank": 491,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "לָמַד",
@@ -5539,7 +5539,7 @@
    "src": "vocab",
    "lesson": "r18",
    "rank": 497,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "חָצֵר",
@@ -5555,12 +5555,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 508,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "הִטָּה",
    "plain": "הטה",
-   "en": "to tilt, slant",
+   "en": "to tilt, to bend",
    "letters": [
     "he",
     "tet",
@@ -5571,7 +5571,7 @@
    "src": "vocab",
    "lesson": "r23",
    "rank": 510,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "שָׁפַט",
@@ -5587,12 +5587,12 @@
    "src": "vocab",
    "lesson": "r23",
    "rank": 514,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "תִּיק",
    "plain": "תיק",
-   "en": "bag, satchel",
+   "en": "bag",
    "letters": [
     "tav",
     "yod",
@@ -5603,12 +5603,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 521,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "כִּפֵּר",
    "plain": "כפר",
-   "en": "to cover",
+   "en": "to atone",
    "letters": [
     "kaf",
     "pe",
@@ -5619,12 +5619,12 @@
    "src": "vocab",
    "lesson": "r16",
    "rank": 524,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "צִלֵּם",
    "plain": "צלם",
-   "en": "to photograph, to take a photograph of",
+   "en": "to photograph",
    "letters": [
     "tsadi",
     "lamed",
@@ -5635,12 +5635,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 525,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "זָרַק",
    "plain": "זרק",
-   "en": "to throw, to toss",
+   "en": "to throw",
    "letters": [
     "zayin",
     "resh",
@@ -5651,12 +5651,12 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 528,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "שָׂפָה",
    "plain": "שפה",
-   "en": "lip",
+   "en": "language",
    "letters": [
     "shin",
     "pe",
@@ -5667,12 +5667,12 @@
    "src": "vocab",
    "lesson": "r20",
    "rank": 535,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "בִּצֵּעַ",
    "plain": "בצע",
-   "en": "to implement",
+   "en": "to carry out, to perform",
    "letters": [
     "bet",
     "tsadi",
@@ -5683,7 +5683,7 @@
    "src": "vocab",
    "lesson": "r24",
    "rank": 537,
-   "pointing": "wiktionary"
+   "pointing": "dictionary"
   },
   {
    "he": "אַבְרָהָם",
@@ -7052,7 +7052,7 @@
   {
    "he": "קָדוֹשׁ",
    "plain": "קדוש",
-   "en": "holy",
+   "en": "holy, sacred",
    "letters": [
     "qof",
     "dalet",
@@ -7086,7 +7086,7 @@
   {
    "he": "קוֹמָה",
    "plain": "קומה",
-   "en": "story, floor",
+   "en": "floor, storey; height",
    "letters": [
     "qof",
     "vav",
@@ -7134,7 +7134,7 @@
   {
    "he": "שָׁלוֹם",
    "plain": "שלום",
-   "en": "peace",
+   "en": "peace; hello, goodbye",
    "letters": [
     "shin",
     "lamed",

@@ -21,7 +21,7 @@
    "id": "hd2fac0d2",
    "he": "עֵץ",
    "translit": "etz",
-   "en": "tree",
+   "en": "tree; wood",
    "kind": "word",
    "audioId": "etz-chaim-w1",
    "source": "data/vocab/words.json"
@@ -30,7 +30,7 @@
    "id": "h72ac53a6",
    "he": "צֹאן",
    "translit": "tzon",
-   "en": "sheep, flock of sheep",
+   "en": "flock; sheep and goats",
    "kind": "word",
    "audioId": "h72ac53a6",
    "source": "data/vocab/words.json"
@@ -39,7 +39,7 @@
    "id": "h2f9c8fe9",
    "he": "זֶרַע",
    "translit": "zera",
-   "en": "seed",
+   "en": "seed; offspring",
    "kind": "word",
    "audioId": "h2f9c8fe9",
    "source": "data/vocab/words.json"
@@ -48,7 +48,7 @@
    "id": "he0fc258b",
    "he": "עֵז",
    "translit": "ez",
-   "en": "female goat, she-goat",
+   "en": "goat (female)",
    "kind": "word",
    "audioId": "he0fc258b",
    "source": "data/vocab/words.json"
@@ -57,7 +57,7 @@
    "id": "h6bd07f03",
    "he": "פִּטֵּר",
    "translit": "piter",
-   "en": "to fire, lay off, terminate, terminate the employment of",
+   "en": "to fire, to dismiss",
    "kind": "word",
    "audioId": "h6bd07f03",
    "source": "data/vocab/words.json"
@@ -66,7 +66,7 @@
    "id": "ha1bc7ce0",
    "he": "מַגְנִיב",
    "translit": "magniv",
-   "en": "cool",
+   "en": "cool (slang)",
    "kind": "word",
    "audioId": "ha1bc7ce0",
    "source": "data/vocab/words.json"
@@ -75,7 +75,7 @@
    "id": "h5c2548dc",
    "he": "חַם",
    "translit": "cham",
-   "en": "Hot",
+   "en": "hot, warm",
    "kind": "word",
    "audioId": "il15-w1",
    "source": "data/vocab/words.json"
@@ -84,7 +84,7 @@
    "id": "hc4aa23c8",
    "he": "עִדָּן",
    "translit": "idan",
-   "en": "eon, era",
+   "en": "era, age",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -93,7 +93,7 @@
    "id": "hc7ade926",
    "he": "גַּיְא",
    "translit": "gay",
-   "en": "valley, gorge, ravine",
+   "en": "valley",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"
@@ -111,7 +111,7 @@
    "id": "hf9ef73b9",
    "he": "נָעַר",
    "translit": "na'ar",
-   "en": "to bray (donkey)",
+   "en": "to shake (out)",
    "kind": "word",
    "audioId": null,
    "source": "data/vocab/words.json"

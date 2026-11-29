@@ -11,9 +11,15 @@
  */
 /** @type {RouteDef[]} Module paths are relative to src/shell/. */
 import { G4_ROUTES } from './g4-routes.js'; // lane 4 (g4)
+import { COMMUNITY_ROUTES } from './community-routes.js'; // prayer and community: My Prayer Book
 import { PLATFORM_ROUTES } from './platform-routes.js'; // lane platform
+import { TOGETHER_ROUTES } from './together-routes.js'; // together lane (R1 to R10)
+import { COLLECTION_ROUTES } from './collection-routes.js';
 import { GB_ROUTES } from './gb-routes.js';
+import { WRITING_ROUTES } from './writing-routes.js'; // writing lane: journal, typed answers, rewriting
+import { STUDY_ROUTES } from './study-routes.js'; // Torah and text study: Trope Melody, Word by Word, Cross-References
 import { COURSE_ROUTES } from './course-routes.js'; // course lane: course map, checkpoints, mixed review, rules
+import { TRIP_ROUTES } from './trip-routes.js'; // Israel trip lane: Trip Planner, restaurant scene
 export const ROUTES = [
   { name: 'home',     pattern: '/',               module: './home.view.js', tier: 'v0',                      nav: 'nav.home',     title: 'Home', owner: 'lane8' },
   { name: 'learn',    pattern: '/learn',          module: '../curriculum/learn.view.js', tier: 'v0',         nav: 'nav.learn',    title: 'Learn', owner: 'lane1' },
@@ -130,7 +136,7 @@ export const ROUTES = [
   ...G4_ROUTES.map(([id, title]) => ({ name: 'g4-' + id, pattern: '/g4-' + id, module: `../games/g4-${id}.view.js`, title, tier: 'preview', owner: 'games' })), // lane 4 (g4): Everyday Israel games
   // g5 (lane 5) games
   ...'simanim:Sweet Year Table|harvest:Seven Species|grogger:Grogger|fireworks:Independence Fireworks|table:Shabbat Table|greet:Holiday Greetings|shofar:Shofar Echo|kippur:Quiet Words|gifts:Mishloach Manot|plate:Seder Plate|questions:The Four Questions|omer:Count to Shavuot|sukkah:Sukkah Builder|species:Four Species|steps:Seder Steps|stars:Sundown to Stars|bless:Blessing Match|mend:Siddur Mend|readings:Holiday Readings|scroll:Roll the Scroll'.split('|').map((x) => { const [n, title] = x.split(':'); return { name: 'g5-' + n, pattern: '/g5-' + n, module: `../games/g5-${n}.view.js`, title, tier: 'preview', owner: 'games' }; }),
-  { name: 'wordfinder', pattern: '/wordfinder', module: '../games/wordfinder.view.js', title: 'Hebrew Word Finder: Level 1', tier: 'v0', owner: 'games' },
+  { name: 'wordfinder', pattern: '/wordfinder', module: '../games/wordfinder.view.js', title: 'Hebrew Word Finder: Level 2', tier: 'v0', owner: 'games' },
   { name: 'tugowar', pattern: '/tugowar', module: '../games/tugowar.view.js', title: 'Antonym Tug-of-War', tier: 'preview', owner: 'games' },
   { name: 'vowelcatcher', pattern: '/vowelcatcher', module: '../games/vowelcatcher.view.js', title: 'Vowel Catcher', tier: 'preview', owner: 'games' },
   { name: 'pinball', pattern: '/pinball', module: '../games/pinball.view.js', title: 'Hebrew Pinball', tier: 'preview', owner: 'games' },
@@ -244,6 +250,8 @@ export const ROUTES = [
   { name: 'vocab',    pattern: '/vocab',          module: '../vocab/vocab.view.js',              title: 'Vocabulary', owner: 'lane9', optional: true, quick: 'nav.vocab' },
   { name: 'nikkud-fade', pattern: '/nikkud-fade', module: '../nikkudfade/nikkudfade.view.js', tier: 'preview', title: 'Vowel marks, fading out', owner: 'builder', group: 'learn', quick: 'nav.route.nikkud-fade' },
   { name: 'roots', pattern: '/roots', module: '../roots/roots.view.js', tier: 'preview', title: 'Roots and verb families', owner: 'builder', group: 'learn', quick: 'nav.route.roots' },
+  // vocabulary systems (12 Nov): confusing pairs, a tell-them-apart drill; the view and its pair list load on first open
+  { name: 'pairs', pattern: '/pairs', module: '../pairs/pairs.view.js', tier: 'preview', title: 'Look-Alike Words', owner: 'vocab', group: 'learn', quick: 'nav.route.pairs' },
   { name: 'gender-drill', pattern: '/gender-drill', module: '../genderdrill/genderdrill.view.js', tier: 'preview', title: 'Gender drill', owner: 'builder', group: 'learn', quick: 'nav.route.gender-drill' },
   { name: 'record-compare', pattern: '/record-compare', module: '../recordcompare/recordcompare.view.js', tier: 'preview', title: 'Record and compare', owner: 'builder', group: 'learn', quick: 'nav.route.record-compare' },
   { name: 'scheduler', pattern: '/scheduler', module: '../fsrs/scheduler.view.js', tier: 'preview', title: 'How reviews could be spaced', owner: 'builder2', group: 'learn', quick: 'nav.route.scheduler' },
@@ -260,14 +268,22 @@ export const ROUTES = [
   { name: 'bridge-sec', pattern: '/bridge/:sec', module: '../bridge/bridge.view.js', title: 'Reading Without Vowels', owner: 'lane6', paramQuery: { sec: 'sec' } },
   { name: 'bridge-text', pattern: '/bridge/:sec/:id', module: '../bridge/bridge.view.js', title: 'Reading Without Vowels', owner: 'lane6', paramQuery: { sec: 'sec', id: 'id' } },
   // reading lane (12 Nov): Reading Tools hub and its five tools (src/readlab, loaded on first open)
+  // group Q (12 Nov): Q10 Read Your Own Text (src/importer, loaded on first open)
+  { name: 'import', pattern: '/import', module: '../importer/importer.view.js', title: 'Read Your Own Text', owner: 'group-q', group: 'learn', quick: 'nav.route.import' },
   { name: 'readlab', pattern: '/readlab', module: '../readlab/readlab.view.js', title: 'Reading Tools', owner: 'reading', group: 'learn', quick: 'nav.route.readlab' },
   { name: 'readlab-tool', pattern: '/readlab/:tool', module: '../readlab/readlab.view.js', title: 'Reading Tools', owner: 'reading', paramQuery: { tool: 'tool' } },
   { name: 'trope-families', pattern: '/trope/families', module: '../trope/practice.view.js', title: 'Trope Families', owner: 'lane6', group: 'learn', quick: 'nav.route.trope-families' },
   { name: 'trope-family', pattern: '/trope/families/:id', module: '../trope/practice.view.js', title: 'Trope Families', owner: 'lane6', paramQuery: { id: 'id' } },
   ...COURSE_ROUTES,
+  ...TRIP_ROUTES, // Israel trip lane (12 Nov): Israel Trip
+  ...COMMUNITY_ROUTES,
   { name: 'trope-aliyah', pattern: '/trope/aliyah', module: '../trope/practice.view.js', title: 'Trope Practice by Aliyah', owner: 'lane6', group: 'learn', quick: 'nav.route.trope-aliyah', query: { sec: 'aliyah' } },
+  ...TOGETHER_ROUTES, // together lane (12 Nov): Profiles, Study Hall, Challenge A Friend, Buddy Pairing, Gift A Lesson, My Ratings
+  ...COLLECTION_ROUTES,
   ...PLATFORM_ROUTES, // lane platform (12 Nov): What's New, My Data, Mastery Map, Cram, My Week, Keyboard Shortcuts
   ...GB_ROUTES, // lane games-books
+  ...WRITING_ROUTES, // writing lane (12 Nov): Writing
+  ...STUDY_ROUTES,
 ];
 
 /**

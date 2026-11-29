@@ -3,6 +3,7 @@
  * Everything shown is copied from data/roots/*.json (built from the vocabulary data). The app does not make up roots, patterns or forms;
  * where the data has none, the page says so. Drill answers are checked against the same data. Store key roots.v1 (drill counts only).
  * No root is confirmed by a Hebrew reader yet (data/roots/verified.json), so the page says "family letters", never "root", for a group.
+ * Family tree (word families explorer): browse every family by its first letter and open one as a tree; ?mode=tree&letters=<family letters>.
  * Deep links (lane 3, 12 Nov): ?letters=<family letters> opens that family, ?verb=<id> opens a verb's forms, ?mode=binyanim&b=<key>
  * opens a pattern page. ctx extras for tests: ctx.rootsData = {families, verbs}, ctx.clipLookup.
  */
@@ -16,11 +17,12 @@ import { loadFamilies, loadVerbs } from './loader.js';
 import { STORE_KEY, binyanName, BINYAN, verbTable, groupFamily, searchFamilies, searchVerbs, coverageText, buildQuiz, gradeAnswer, normalizeProgress, familyBadge, fullTable, FULL_TABLE_NOTE } from './model.js';
 import { SEVEN, binyanPage, binyanDrill, observationText, NO_SIGN, REVIEW_NOTE } from './binyanim.js';
 import { rootsCoverage } from '../lib/counts.js';
+import { TREE_NOTE, familyTree, treeSummary, wordCard, letterIndex, familiesByLetter, neighbours, firstLetter } from './tree.js';
 
 export const DRAFT_NOTE = 'Some links between words may be loose.';
 export const POS_LABEL = { verb: 'Verbs', noun: 'Nouns', adj: 'Adjectives', adv: 'Adverbs', prep: 'Prepositions', num: 'Numbers' };
 export const VERB_FORMS_NOTE = 'Each row is a form the word list holds for this verb, copied as it is. Nothing here is made by a pattern rule. A Listen button appears only where the app has a clip of that exact pointed form.';
-const MODES = [['families', 'Word families'], ['binyanim', 'Seven patterns'], ['verbs', 'Verb forms'], ['drill', 'Drill'], ['bdrill', 'Pattern drill']];
+const MODES = [['families', 'Word families'], ['tree', 'Family tree'], ['binyanim', 'Seven patterns'], ['verbs', 'Verb forms'], ['drill', 'Drill'], ['bdrill', 'Pattern drill']];
 
 /** @param {HTMLElement} root @param {any} ctx @returns {() => void} unmount */
 export function mount(root, ctx) {
@@ -34,6 +36,7 @@ export function mount(root, ctx) {
   const qy = ctx?.query || {};
   let alive = true, fam = null, verbs = null, prog = normalizeProgress(null), q = '', selRoot = null, selVerb = null, quiz = [], qi = 0, picked = null, round = 0;
   let mode = MODES.some(([m]) => m === qy.mode) ? qy.mode : qy.letters ? 'families' : qy.verb ? 'verbs' : qy.b ? 'binyanim' : 'families';
+  let treeLetter = null, treeWord = null;
   let selBinyan = SEVEN.includes(qy.b) ? qy.b : null, bquiz = [], bqi = 0, bpicked = null, bround = 0, missingLetters = null;
   const say = (t) => { status.textContent = t; };
   const btn = (label, onclick, extra = {}) => el('button', { class: 'btn', type: 'button', style: 'min-height:44px;min-width:44px', onclick, ...extra }, label);
@@ -114,7 +117,7 @@ export function mount(root, ctx) {
   }
 
   function renderTabs() {
-    tabs.replaceChildren(...MODES.map(([m, label]) => btn(label, () => { mode = m; selRoot = null; selVerb = null; selBinyan = null; missingLetters = null; q = ''; render(); say(`${label} opened.`); }, { class: 'btn secondary', 'aria-pressed': String(mode === m) })));
+    tabs.replaceChildren(...MODES.map(([m, label]) => btn(label, () => { mode = m; selRoot = null; selVerb = null; selBinyan = null; missingLetters = null; treeLetter = null; treeWord = null; q = ''; render(); say(`${label} opened.`); }, { class: 'btn secondary', 'aria-pressed': String(mode === m) })));
   }
   /** The verb conjugator (#15c): the forms the data holds, one row each, with a clip where the exact form has one. */
   function table(v) {
@@ -123,15 +126,28 @@ export function mount(root, ctx) {
     const missingItems = t.missing.length ? [el('li', {}, `Not in the data for this verb: ${t.missing.join(', ')}.`)] : [];
     const notes = el('ul', {}, ...t.notes.map((n) => el('li', {}, n)), ...missingItems);
     // once the every-person table is drawn, the two "the data has no other forms" notes no longer hold for this verb
-    const dropNotes = () => { notes.replaceChildren(...missingItems); };
+    // the rule-built Every Form button (src/grammar/conjugate.view.js) is for verbs with no written every-person table
+    const every = everyForm(v);
+    const dropNotes = () => { notes.replaceChildren(...missingItems); every.hidden = true; };
     return el('div', { class: 'rt-verb' },
       el('table', {}, el('caption', {}, ...mixed(`${v.translit}: ${v.en}. Pattern: ${binyanName(t.binyan)}${BINYAN[t.binyan] ? ` (${BINYAN[t.binyan].gist})` : ''}. Family letters: ${t.root || 'not listed in the data'}.`)),
         el('thead', {}, el('tr', {}, el('th', { scope: 'col' }, 'Form'), el('th', { scope: 'col' }, 'Hebrew'), el('th', { scope: 'col' }, 'Sound'))), el('tbody', {}, ...rows)),
       el('p', { class: 'muted' }, VERB_FORMS_NOTE),
       notes,
       fullTableNode(v, dropNotes),
+      every,
       t.root ? el('p', {}, el('a', { href: `#/roots?letters=${encodeURIComponent(t.root)}` }, 'Words listed under the same family letters')) : null,
       t.binyan && SEVEN.includes(t.binyan) ? el('p', {}, el('a', { href: `#/roots?mode=binyanim&b=${encodeURIComponent(t.binyan)}` }, `About the ${binyanName(t.binyan)} pattern`)) : null);
+  }
+  /** Every person, number and tense of a regular verb, built by rule (src/grammar/conjugate.js, loaded on the press). */
+  function everyForm(v) {
+    const box = el('div', { class: 'rt-every-form' });
+    const show = btn('Show Every Form', () => {
+      show.disabled = true;
+      import('../grammar/conjugate.view.js').then((m) => { if (!alive) return; box.replaceChildren(m.fullTable(el, ctx, v)); say('Every form is shown.'); }).catch(() => { show.disabled = false; box.textContent = 'The full table could not be loaded. Check your connection and press again.'; });
+    }, { class: 'btn secondary', 'aria-label': `Show every form of ${v.translit}` });
+    box.append(show);
+    return box;
   }
   function wordLine(w, loose) {
     return el('li', {}, heText(w.he), ` ${w.translit}: ${w.en}`, loose ? ' (loose match)' : '', w.forms && w.pos === 'verb' ? btn('Verb forms', () => { selVerb = selVerb === w.id ? null : w.id; renderFamilies(); }, { 'aria-expanded': String(selVerb === w.id), 'aria-label': `Verb forms for ${w.translit}` }) : null,
@@ -153,19 +169,59 @@ export function mount(root, ctx) {
       detail.replaceChildren(el('h2', { tabindex: '-1', id: 'rt-family' }, 'Words Listed Under the Letters ', heText(f.root), ` (${f.size} words)`), el('p', { class: 'rt-badge' }, familyBadge(f)),
         ...groupFamily(f).flatMap((g) => (g.byBinyan
           ? [el('h3', {}, `${POS_LABEL.verb}, by Pattern`), ...g.byBinyan.flatMap((b) => [el('h4', {}, b.binyan ? binyanName(b.binyan) : 'Pattern Not Listed'), el('ul', {}, ...b.words.map((w) => wordLine(w, loose(w))))])]
-          : [el('h3', {}, POS_LABEL[g.pos] || g.pos), el('ul', {}, ...g.words.map((w) => wordLine(w, loose(w))))])));
+          : [el('h3', {}, POS_LABEL[g.pos] || g.pos), el('ul', {}, ...g.words.map((w) => wordLine(w, loose(w))))])),
+        btn('See this family as a tree', () => { mode = 'tree'; treeLetter = null; treeWord = null; render(); }, { class: 'btn secondary' }));
     }
     nodes.push(list, detail); body.replaceChildren(...nodes); renderList();
   }
 
+  /** Family tree: every family by first letter, one family as a tree, each word opens its meaning and sound. */
+  function renderTree() {
+    const letters = el('div', { role: 'group', 'aria-label': 'First family letter', class: 'rt-letters' }), list = el('div', { class: 'rt-list' }), detail = el('div', { class: 'rt-detail' });
+    const index = letterIndex(fam.families);
+    if (!treeLetter) treeLetter = selRoot ? firstLetter(selRoot) : index.find((x) => x.count)?.letter || 'א';
+    const open = (root, announce) => { selRoot = root; treeWord = null; draw(); if (announce) say(announce); };
+    function draw() {
+      letters.replaceChildren(...index.map((x) => btn(heText(x.letter), () => { treeLetter = x.letter; selRoot = null; treeWord = null; draw(); say(`${x.count} word families start with this letter.`); },
+        { class: 'btn secondary', disabled: !x.count, 'aria-pressed': String(treeLetter === x.letter), 'aria-label': `Families starting with ${x.letter}, ${x.count}` })));
+      const fams = familiesByLetter(fam.families, treeLetter);
+      list.replaceChildren(el('p', {}, `${fams.length} word families start with `, heText(treeLetter), '.'),
+        el('ul', { class: 'rt-roots' }, ...fams.map((f) => el('li', {}, btn([heText(f.root), ` (${f.size} words)`], () => open(f.root, `Tree of ${f.size} words opened.`), { 'aria-pressed': String(selRoot === f.root), 'aria-label': `Open the tree for the letters ${f.root}, ${f.size} words` })))));
+      const f = fam.families.find((x) => x.root === selRoot);
+      if (!f) { detail.replaceChildren(...(missingLetters ? [el('p', { role: 'note' }, 'No other word in the word list is listed under the letters ', heText(missingLetters), ', so there is no tree to show.')] : [el('p', { class: 'muted' }, 'Pick family letters to see their tree.')])); return; }
+      const tree = familyTree(f), near = neighbours(fam.families, f.root), loose = (w) => f.ruleChecked && !(f.checkedIds || []).includes(w.id);
+      const node = (w) => {
+        const isOpen = treeWord === w.id, card = isOpen ? wordCard(w, loose(w)) : null;
+        return el('li', { 'data-word': w.id }, btn([heText(w.he), ` ${w.en}`], () => { treeWord = isOpen ? null : w.id; draw(); }, { class: 'btn secondary', 'aria-expanded': String(isOpen), 'aria-label': `${w.translit}: ${w.en}` }),
+          card ? el('div', { class: 'rt-card', style: 'margin:.25rem 0 .75rem;padding-inline-start:.75rem;border-inline-start:3px solid currentColor' },
+            el('p', {}, heText(card.he)), el('ul', {}, ...card.lines.map((l) => el('li', {}, l))), listen(w.he, w.translit) || '',
+            card.hasForms ? btn('Verb forms', () => { mode = 'verbs'; selVerb = w.id; q = ''; render(); }, { 'aria-label': `Verb forms for ${w.translit}` }) : null) : null);
+      };
+      detail.replaceChildren(
+        el('h2', { tabindex: '-1', id: 'rt-tree' }, 'Family Tree for the Letters ', heText(f.root)), el('p', { class: 'rt-badge' }, familyBadge(f)), el('p', {}, treeSummary(tree)),
+        el('ul', { class: 'rt-tree', style: 'list-style:none;padding-inline-start:0' }, ...tree.branches.map((b) => el('li', { 'data-branch': b.key, style: 'margin-block:.5rem;padding-inline-start:.75rem;border-inline-start:2px solid currentColor' },
+          el('h3', {}, b.label), b.gist ? el('p', { class: 'muted' }, `Usual meaning shift: ${b.gist}.`) : null, el('ul', { style: 'list-style:none;padding-inline-start:.75rem' }, ...b.words.map(node))))),
+        el('p', { class: 'muted' }, TREE_NOTE),
+        el('p', {}, `Family ${near.index + 1} of ${near.of} under this letter. `),
+        near.prev ? btn(['Previous: ', heText(near.prev.root)], () => open(near.prev.root, 'Previous family opened.')) : null,
+        near.next ? btn(['Next: ', heText(near.next.root)], () => open(near.next.root, 'Next family opened.')) : null,
+        btn('Same family as a plain list', () => { mode = 'families'; q = ''; render(); }, { class: 'btn secondary' }));
+    }
+    body.replaceChildren(el('h2', {}, 'Family Tree'), el('p', {}, `Browse all ${fam.families.length.toLocaleString('en-US')} word families by their first letter, then open one as a tree.`), letters, list, detail); draw();
+  }
+
   function renderVerbs() {
-    const list = el('div', {}), detail = el('div', {});
+    const list = el('div', {}), detail = el('div', {}), found = el('div', { 'aria-live': 'polite' });
     const draw = () => {
       const res = searchVerbs(verbs.verbs, q, 20);
       const v = verbs.verbs.find((x) => x.id === selVerb);
       const shown = v && !res.includes(v) ? [v, ...res] : res;
       list.replaceChildren(el('ul', {}, ...shown.map((x) => el('li', {}, btn(`${x.translit}: ${x.en}`, () => { selVerb = x.id; draw(); say(`${x.translit} opened.`); }, { 'aria-pressed': String(selVerb === x.id), 'aria-label': `Show forms of ${x.translit}, ${x.en}` })))));
       detail.replaceChildren(v ? table(v) : el('p', {}, qy.verb && selVerb === qy.verb ? 'That verb is not on this page.' : 'Pick a verb to see the forms the data has.'));
+      // Typed Hebrew letters can be any form of a verb (wrote, we will write): say which verb it is and open its table.
+      const typed = q;
+      if (/[א-ת]/.test(typed)) import('../grammar/conjugate.view.js').then((m) => { if (alive && q === typed) found.replaceChildren(m.finder(el, btn, verbs.verbs, typed, (id) => { selVerb = id; draw(); })); }).catch(() => {});
+      else found.replaceChildren();
     };
     // The core verbs with every person written out: a row of shortcuts, so a learner finds them without searching.
     const core = el('p', { class: 'rt-core', 'data-core-verbs': '1' });
@@ -176,7 +232,7 @@ export function mount(root, ctx) {
         return [btn([heText(x.he), el('span', { style: 'margin-inline-start:.45em' }, j.verbs[id].en)], () => { selVerb = id; draw(); say(`${x.translit} opened.`); }, { class: 'btn secondary', 'aria-label': `Open the full table for ${x.translit}, ${j.verbs[id].en}` }), ' ']; }));
     });
     body.replaceChildren(el('p', {}, `${rootsCoverage().explorer.toLocaleString('en-US')} of the word list's ${rootsCoverage().verbs.toLocaleString('en-US')} verbs can be opened here.`),
-      core, field('rt-vq', 'Find a verb (English, sounds-like, or Hebrew letters)', q, (x) => { q = x; draw(); }), list, detail); draw();
+      core, field('rt-vq', 'Find a verb (English, sounds-like, or Hebrew letters)', q, (x) => { q = x; draw(); }), found, list, detail); draw();
   }
 
   /** The seven patterns (#15b): a list, and one page per pattern. */
@@ -185,7 +241,7 @@ export function mount(root, ctx) {
     if (!selBinyan) {
       body.replaceChildren(el('h2', {}, 'The Seven Verb Patterns'), el('p', {}, 'Most Hebrew verbs set their family letters into one of seven patterns (binyanim). Each pattern has its own shape and often shifts the meaning in a usual way. Open a pattern to see its signs and verbs from the word list.'),
         el('p', { class: 'muted' }, REVIEW_NOTE),
-        el('ul', {}, ...SEVEN.map((b) => el('li', {}, btn(`${binyanName(b)}: ${BINYAN[b].gist} (${(c.byBinyan[b]?.verbs || 0).toLocaleString('en-US')} verbs)`, () => { selBinyan = b; renderBinyanim(); say(`${binyanName(b)} opened.`); }, { 'aria-label': `Open the ${binyanName(b)} pattern` })))),
+        el('ul', {}, ...SEVEN.map((b) => el('li', {}, btn(`${binyanName(b)}: ${BINYAN[b].gist} (${(c.byBinyan[b]?.verbs || 0).toLocaleString('en-US')} verbs)`, () => { selBinyan = b; renderBinyanim(); say(`${binyanName(b)} opened.`); })  /* the visible text is the name: an aria-label that starts differently fails label-in-name (WCAG 2.5.3) */))),
         btn('Practise: pick the pattern from a form', () => { mode = 'bdrill'; render(); }));
       return;
     }
@@ -240,7 +296,7 @@ export function mount(root, ctx) {
 
   function render() {
     renderTabs();
-    if (mode === 'families') renderFamilies(); else if (mode === 'verbs') renderVerbs(); else if (mode === 'binyanim') renderBinyanim(); else if (mode === 'bdrill') renderBinyanDrill(); else renderDrill();
+    if (mode === 'families') renderFamilies(); else if (mode === 'tree') renderTree(); else if (mode === 'verbs') renderVerbs(); else if (mode === 'binyanim') renderBinyanim(); else if (mode === 'bdrill') renderBinyanDrill(); else renderDrill();
   }
 
   (async () => {

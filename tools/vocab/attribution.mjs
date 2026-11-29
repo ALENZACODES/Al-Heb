@@ -4,9 +4,9 @@
 //   node tools/vocab/attribution.mjs --dry    prints counts only
 //
 // Every word id is traced to what it came from, using only fields that already exist in the repo:
-//   record.source.dictionary / .phrasebookId / .lesson   -> origin (wiktionary | phrasebook | lessons)
+//   record.source.dictionary / .phrasebookId / .lesson   -> origin (aleph | phrasebook | lessons)
 //   record.source.frequency                              -> which frequency list(s) shaped the rank
-//   record.phrasebook[] / record.lessonRefs[]            -> project text merged into a Wiktionary entry
+//   record.phrasebook[] / record.lessonRefs[]            -> project text merged into a dictionary entry
 //   record.example.source                                -> Tatoeba (per-sentence authors) or UXLC
 //   record.pack                                          -> pack file under data/vocab/packs
 // Licence wording is copied from docs/vocab/LICENSES.md and docs/corpus/LICENSES.md; nothing is
@@ -23,9 +23,10 @@ export const SA = 'CC BY-SA 4.0';
 export const DISTRIBUTION = 'CC BY-SA 4.0 (the vocabulary data is distributed as a whole under CC BY-SA 4.0: docs/vocab/LICENSES.md, "Share-alike consequence")';
 
 // Exact text of ATTRIBUTION in src/vocab/vocab.view.js (a test compares them).
-export const ATTRIBUTION_TEXT = 'Word ranking derived from the OpenSubtitles-based FrequencyWords lists by Hermit Dave (CC BY-SA 4.0); lemmas, glosses and vocalisation derived from Wiktionary contributors (CC BY-SA 4.0), via Wiktextract/kaikki.org. Changes were made (filtering, re-ranking, topic assignment, gloss shortening). This vocabulary data is shared under CC BY-SA 4.0.';
+export const ATTRIBUTION_TEXT = 'Word meanings were written for Aleph by John Khan. Word ranking derived from the OpenSubtitles-based FrequencyWords lists by Hermit Dave (CC BY-SA 4.0). Example sentences: Tatoeba contributors (CC BY 2.0 FR), credited with each sentence.';
 
 export const SOURCES = {
+  aleph: { name: 'Aleph (John Khan)', licence: 'project-owned (meanings written for Aleph; all rights reserved)', shareAlike: false, use: 'English meanings of every dictionary word', stated: 'Meanings rewritten for Aleph on 29 Nov 2026; no wording copied from another dictionary.' },
   wiktionary: { name: 'Wiktionary contributors, via Wiktextract / kaikki.org Hebrew extract', licence: SA, shareAlike: true, use: 'lemma, gloss, pointed headword, part of speech, forms', stated: 'docs/vocab/LICENSES.md row 2: "Wiktionary text is CC BY-SA 4.0 (and GFDL); kaikki.org states its extracts follow the same terms."', caveat: 'docs/vocab/LICENSES.md marks the licence page itself as not re-read: UNVERIFIED.' },
   frequencywords: { name: 'hermitdave/FrequencyWords 2018 he (OpenSubtitles2018)', licence: SA, shareAlike: true, use: 'spoken-frequency rank (opensubtitles-he-2018)', stated: 'docs/vocab/LICENSES.md row 1: repo README "CC-by-sa-4.0 for content"; rank order is a derivative.' },
   'uxlc-counts': { name: 'Tanakh (UXLC) and prayer registry word counts', licence: 'public domain / copy without restriction', shareAlike: false, use: 'readRank boost (counts only, no text)', stated: 'docs/vocab/LICENSES.md row 3 and docs/corpus/LICENSES.md: no obligation; only counts are used.' },
@@ -57,8 +58,8 @@ export function buildAttribution(root = ROOT) {
     const flags = [];
     const d = (w.source && w.source.dictionary) || '';
     let origin; let licence; const src = [];
-    if (/^wiktionary$/.test(d)) {
-      origin = 'wiktionary'; licence = SA; src.push('wiktionary');
+    if (/^(aleph|wiktionary)$/.test(d)) {
+      origin = 'aleph'; licence = SOURCES.aleph.licence; src.push('aleph');
       for (const f of (w.source.frequency || [])) { const k = FREQ_MAP[f]; if (k) src.push(k); else flags.push('unknown-frequency-source'); }
       if (!(w.source.frequency || []).length) flags.push('no-frequency-source');
     } else if (w.source && w.source.phrasebookId) {
@@ -75,8 +76,8 @@ export function buildAttribution(root = ROOT) {
       origin = 'unknown'; licence = null; flags.push('origin-untraceable');
     }
     const merged = {};
-    if (w.phrasebook && origin === 'wiktionary') { merged.phrasebook = w.phrasebook.filter((i) => phrasebook.has(i)); if (merged.phrasebook.length !== w.phrasebook.length) flags.push('merged-phrasebook-id-not-found'); if (merged.phrasebook.length) { src.push('phrasebook'); counts.mergedPhrasebook++; } }
-    if (w.lessonRefs && origin === 'wiktionary') { merged.lessons = w.lessonRefs.filter((i) => lessonIds.has(i)); if (merged.lessons.length !== w.lessonRefs.length) flags.push('merged-lesson-id-not-found'); if (merged.lessons.length) { src.push('lessons'); counts.mergedLessons++; } }
+    if (w.phrasebook && origin === 'aleph') { merged.phrasebook = w.phrasebook.filter((i) => phrasebook.has(i)); if (merged.phrasebook.length !== w.phrasebook.length) flags.push('merged-phrasebook-id-not-found'); if (merged.phrasebook.length) { src.push('phrasebook'); counts.mergedPhrasebook++; } }
+    if (w.lessonRefs && origin === 'aleph') { merged.lessons = w.lessonRefs.filter((i) => lessonIds.has(i)); if (merged.lessons.length !== w.lessonRefs.length) flags.push('merged-lesson-id-not-found'); if (merged.lessons.length) { src.push('lessons'); counts.mergedLessons++; } }
 
     let ex = null;
     if (w.example && w.example.source) {
@@ -96,11 +97,11 @@ export function buildAttribution(root = ROOT) {
     const set = packIds.get(pack);
     if (!set) flags.push('pack-file-not-found'); else if (!set.has(w.id)) flags.push('pack-lacks-record');
 
-    const shareAlike = src.includes('wiktionary') || src.includes('frequencywords');
+    const shareAlike = src.includes('frequencywords');
     shareAlike ? counts.shareAlike++ : counts.notShareAlike++;
     bump(counts.origin, origin);
     for (const f of new Set(flags)) bump(counts.flags, f);
-    records[w.id] = { origin, sources: [...new Set(src)], licence, shareAlike, distribution: SA, pack, ...(Object.keys(merged).length ? { merged } : {}), ...(ex ? { example: ex } : {}), flags: [...new Set(flags)] };
+    records[w.id] = { origin, sources: [...new Set(src)], licence, shareAlike, distribution: shareAlike ? SA : 'all rights reserved (John Khan)', pack, ...(Object.keys(merged).length ? { merged } : {}), ...(ex ? { example: ex } : {}), flags: [...new Set(flags)] };
   }
   return {
     schema: 'alef-vocab-attribution/1',

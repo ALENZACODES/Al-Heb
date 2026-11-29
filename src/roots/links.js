@@ -26,7 +26,7 @@ export function linkText(l) {
   if (!l || !l.letters) return '';
   return hasFamily(l)
     ? `Family letters ${l.letters}: ${l.size} words in the word list share them.`
-    : `Family letters ${l.letters}: no other word in the word list is listed under them.`;
+    : `Family letters: ${l.letters}.`;
 }
 
 /**

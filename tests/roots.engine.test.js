@@ -87,11 +87,11 @@ test('#15a: counts (counts.js) - Dictionary words with family letters, how many 
   assert.deepEqual({ withLetters: c.withLetters, inFamily: c.inFamily, alone: c.alone, verbs: c.verbs }, { withLetters: 1381, inFamily: 833, alone: 548, verbs: 1516 });
 });
 
-test('#15a: link lines say family letters, never root; a lone word says no other word shares the letters', () => {
+test('#15a: link lines say family letters, never root; a missing family page makes no claim about other words', () => {
   const m = L.indexLinks(LINKS);
   const fam = [...m.values()].find((l) => l.size >= 2), alone = [...m.values()].find((l) => l.letters && l.size < 2);
   assert.match(L.linkText(fam), new RegExp(`^Family letters ${fam.letters}: ${fam.size} words in the word list share them\\.$`));
-  assert.match(L.linkText(alone), /no other word in the word list is listed under them/);
+  assert.equal(L.linkText(alone), `Family letters: ${alone.letters}.`);
   assert.equal(L.linkText(null), '');
   for (const l of m.values()) assert.doesNotMatch(L.linkText(l), /\broot\b/i);
   assert.equal(L.familyHref('כ־ת־ב'), '#/roots?letters=' + encodeURIComponent('כ־ת־ב'));

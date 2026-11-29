@@ -54,7 +54,7 @@ export function mount(root, ctx) {
     const note = h('p', { class: 'alef-audio-note', role: 'status', 'aria-live': 'polite' });
 
     const intro = () => [
-      h('p', { class: 'draft-flag', role: 'note' }, contentHonesty(phrases[0]?.review) + ' A listed clip is the catalogue row for this exact line, this pronunciation style, and this voice. Tap Listen to hear it.'),
+      h('p', { class: 'draft-flag', role: 'note' }, contentHonesty(phrases[0]?.review) + ' A listed clip is the catalogue row for this exact line, this reading style, and this voice. Tap Listen to hear it.'),
       h('p', { class: 'muted' }, 'This is a first set from Aleph’s phrasebook, plus one role-play line. It is not every Hebrew phrase. If the catalogue has no row for this style and voice, the page offers another voice’s own clip, or the device voice — each labelled as what it is.'),
       h('p', { class: 'muted' }, 'Israel dialogues stay on their own page. They are not repeated here. The role-play line “Can I help you?” has its own clip for each of the four speaker and addressee pairs.'),
     ];
@@ -67,7 +67,7 @@ export function mount(root, ctx) {
         `Voice and style start from your Settings (${SETTING_VOICE[VOICES.includes(sVoice) ? sVoice : 'f']}, ${TRAD_LABEL[TRADITIONS.includes(sTrad) ? sTrad : 'israeli']} style). These buttons change this page only; change them in Settings to change everywhere.`);
       return h('div', { class: 'alef-phrases-choices' },
         fromSettings,
-        choiceRow('Pronunciation style', TRADITIONS.map((t) => [t, TRAD_LABEL[t]]), tradition, (id) => { tradition = id; note.textContent = ''; draw(); }),
+        choiceRow('Reading style', TRADITIONS.map((t) => [t, TRAD_LABEL[t]]), tradition, (id) => { tradition = id; note.textContent = ''; draw(); }),
         choiceRow('Narrator', VOICES.map((v) => [v, v === 'f' ? 'Woman' : 'Man']), voice, (id) => { voice = id; note.textContent = ''; draw(); }));
     }
 

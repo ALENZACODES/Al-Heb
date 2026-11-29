@@ -88,6 +88,7 @@ export function installNowBar({ audio, settings, doc = globalThis.document, win 
   const nameNow = () => cur?.what || win.__alefPlayState?.active?.what || '';
   function draw() {
     if (!cur) return;
+    if (cur.type === 'dom' && cur.el.isConnected === false) { hide(); return; }
     what.textContent = barLine(cur.phase, nameNow());
     const m = mediaNow();
     const p = m?.kind === 'file' ? progressOf(m.media) : null;
@@ -164,8 +165,11 @@ export function installNowBar({ audio, settings, doc = globalThis.document, win 
     audio.onPlay((ev) => {
       if (ev.phase === 'start') { show({ type: 'shell', token: ev.token, what: ev.what || '', phase: 'loading' }); return; }
       if (!cur || cur.type !== 'shell' || cur.token !== ev.token) return;
-      if (ev.phase === 'playing') { cur.phase = 'playing'; draw(); return; }
-      cur.phase = ev.phase; hideSoon();
+      if (ev.phase === 'playing') { cur.phase = 'playing'; if (ev.what) cur.what = ev.what; draw(); return; }
+      if (ev.phase === 'paused' || ev.phase === 'waiting') {
+        cur.phase = ev.phase === 'waiting' ? 'loading' : 'paused'; draw(); return;
+      }
+      hide();
     });
   }
   // 2) <audio> elements in the page (media events do not bubble, so listen in the capture phase)

@@ -155,7 +155,7 @@ export function mount(root, ctx = {}) {
       return { t, input, label: h('label', {}, input, ' ', TRADITION_LABELS[t]) };
     });
     const live = h('p', { 'aria-live': 'polite', class: 'trad-note' });
-    wrap.append(h('fieldset', {}, h('legend', {}, tr('sounds.tradition', 'Pronunciation style')), radios.map((r) => r.label)), live);
+    wrap.append(h('fieldset', {}, h('legend', {}, tr('sounds.tradition', 'Reading style')), radios.map((r) => r.label)), live);
     const NOTES = {
       israeli: 'Modern Israeli: five pure vowels, tav is always t, stress usually on the last syllable.',
       sephardi: 'Sephardi values, as used in most American synagogues: kamatz = a, cholam = o, tav = t, on an American English base.',

@@ -120,7 +120,7 @@ export async function mount(root, ctx) {
     if (sel.kind === 'belt') {
       options.replaceChildren(
         select('wb-belt', 'Belt', BELTS.map((b) => [b.id, b.label + (b.id === currentBelt(data.lessons, completed, b.track) ? ' (where you are)' : '')]), sel.belt, (v) => { sel.belt = v; draw(); }),
-        select('wb-style-pick', 'Pronunciation style for transliteration', Object.entries(STYLE_LABEL), sel.tradition, (v) => { sel.tradition = v; draw(); }),
+        select('wb-style-pick', 'Reading style for transliteration', Object.entries(STYLE_LABEL), sel.tradition, (v) => { sel.tradition = v; draw(); }),
         ...common, chapterBoxes(CHAPTERS),
         select('wb-books', 'Story-book companions', [['belt', 'Books for this belt'], ['all', 'All 63 books (a long workbook)'], ['none', 'No books']], sel.books, (v) => { sel.books = v; draw(); }));
     } else if (sel.kind === 'words' && extra) {

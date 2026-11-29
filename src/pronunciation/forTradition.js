@@ -20,7 +20,7 @@ export const normalize = (t, fallback = DEFAULT_TRADITION) => (TRADITIONS.includ
 /** Read the congregation from either settings shape (object with .congregation, or one with .get()). */
 export function congregationOf(settings, fallback = DEFAULT_TRADITION) {
   let v;
-  try { v = settings && (settings.congregation ?? (typeof settings.get === 'function' ? settings.get('congregation') : undefined)); } catch { v = undefined; }
+  try { v = (typeof settings?.get === 'function' ? settings.get('congregation') : undefined) ?? settings?.congregation; } catch { v = undefined; }
   return normalize(v, fallback);
 }
 

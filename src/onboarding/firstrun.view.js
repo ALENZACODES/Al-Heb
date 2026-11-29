@@ -239,7 +239,7 @@ export function mount(root, ctx) {
     const denomFs = fieldset('Which branch of Judaism are you part of? (optional)', 'Optional. It does not change your lessons.',
       ...DENOMINATIONS.map((d) => radio('denomination', d.id, d.label, d.changes, denom === d.id, onDenom)));
     const denomMore = h('details', { class: 'ob-more' }, h('summary', {}, 'Optional: your branch of Judaism'), denomFs); // kept out of the first screen so Continue and Skip stay visible
-    const pronFs = fieldset('Which pronunciation style do you want?', 'It changes the sounds you hear and read. Change it any time in Settings.',
+    const pronFs = fieldset('Which reading style do you want?', 'It changes the sounds you hear and read. Change it any time in Settings.',
       ...PRONUNCIATIONS.map((p) => { const l = radio('pron', p.id, p.label, p.changes, pron === p.id, (v) => { pron = v; pronPicked = true; refreshSound(); }); pronInputs[p.id] = l.querySelector(`#ob-pron-${p.id}`) || l.children?.[0]; return l; }));
     const note = soundNote(pron);
     const refreshSound = () => { const s2 = supportOf(pron); note.textContent = s2.line; note.setAttribute('data-audio-support', s2.supported); };
@@ -307,7 +307,7 @@ export function mount(root, ctx) {
       h('div', { class: 'ob-foot' }, h('div', { class: 'row' }, h('a', { class: 'btn ob-cta', id: 'ob-start', href: primaryHref }, primaryLabel))), // start button first: pinned to the bottom of the first screen
       weekCard,
       h('div', { class: 'row ob-changes' }, changeStart,
-        h('button', { type: 'button', class: 'btn secondary', id: 'ob-change-congregation', onclick: () => go('congregation') }, 'Change pronunciation style'),
+        h('button', { type: 'button', class: 'btn secondary', id: 'ob-change-congregation', onclick: () => go('congregation') }, 'Change reading style'),
         h('button', { type: 'button', class: 'btn secondary', id: 'ob-change-minutes', onclick: () => go('minutes') }, 'Change goal or minutes a day')),
       h('details', { class: 'ob-more', id: 'ob-sound-plan' }, h('summary', {}, 'Sound'), soundNote(settings.get(SETTINGS_KEY_PRONUNCIATION)), silentToggle()),
       h('p', { class: 'muted' }, 'Saved only on this device. ', h('a', { href: '#/privacy' }, 'Privacy'), ' · ', h('a', { href: '#/terms' }, 'Terms'), '. Settings has the full list of choices.'));

@@ -195,7 +195,7 @@ export function renderWorkbook(wb, opt = {}) {
     coverImg,
     h('p', { class: 'wb-big wb-he', lang: 'he' }, 'אָלֶף'),
     h('h2', {}, `Aleph workbook: ${wb.belt.label}`),
-    wb.lessons.length ? h('p', {}, `Pronunciation style: ${opt.styleLabel || wb.tradition}.`) : null,
+    wb.lessons.length ? h('p', {}, `Reading style: ${opt.styleLabel || wb.tradition}.`) : null,
     h('p', {}, 'Name: ______________________   Started: ____________'),
     wb.lessons.length ? h('p', {}, `Lessons: ${wb.lessons.map((l) => l.id).join(', ')}`) : wb.about ? h('p', {}, wb.about) : null,
     h('ol', { class: 'wb-note', style: 'text-align:start;display:inline-block' }, ...wb.chapters.map((c) => h('li', {}, c.title)), wb.key.length ? h('li', {}, 'Answers') : null),

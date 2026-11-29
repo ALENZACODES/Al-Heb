@@ -9,7 +9,7 @@
 // are never reported.
 const QUIET_SRC = /(^|\/)audio\/(music|sfx)\/|\/stings\/|\/israeli\/games\//; // music, UI sounds, and game voice lines (silent when absent by design)
 const CONTROL = 'button, [role="button"], a.btn, .btn';
-const STUCK_PLAYING_MS = 20000, STUCK_LOADING_MS = 12000; // the line never outlives these, even if the sound's end is never reported
+const STUCK_PLAYING_MS = 20000, STUCK_LOADING_MS = 5000; // the line never outlives these, even if the sound's end is never reported
 const FINISHED_MS = 1500; // "Finished" is a nod, not news: it sat for four seconds on top of the answer explanation under it
 const CLICK_WINDOW_MS = 2500; // a sound that starts this long after a tap on a control belongs to that control
 
@@ -20,6 +20,7 @@ export function playLine(phase, what = '', why = '') {
   if (phase === 'playing') return w ? `Playing: ${w}` : 'Playing…';
   if (phase === 'finished') return 'Finished. Tap again to hear it again.';
   if (phase === 'stopped') return 'Sound stopped.';
+  if (phase === 'paused') return 'Sound paused.';
   const r = String(why || '').trim().replace(/\.$/, '');
   return r ? `No sound: ${r}.` : 'No sound: this clip did not play. Check your volume, or read the English-letter spelling.';
 }
@@ -74,7 +75,7 @@ export function installPlayState({ audio, doc = globalThis.document, win = globa
   win.addEventListener?.('hashchange', () => { clearTimeout(hideTimer); line.hidden = true; if (active?.control) mark(active.control, 'stopped'); active = null; });
   const mark = (c, phase) => {
     if (!c || !c.dataset) return;
-    c.classList.toggle('is-playing', phase === 'playing' || phase === 'loading');
+    c.classList.toggle('is-playing', phase === 'playing');
     if (phase === 'stopped') { delete c.dataset.playState; return; }
     c.dataset.playState = phase;
     if (phase === 'finished') setTimeout(() => { if (c.dataset.playState === 'finished') delete c.dataset.playState; }, hideAfterMs);
@@ -94,7 +95,7 @@ export function installPlayState({ audio, doc = globalThis.document, win = globa
     if (!active || active.id !== id) return;
     mark(active.control, phase);
     if (!active.auto || phase === 'failed') show(playLine(phase, active.what, why), phase);
-    if (phase !== 'playing') active = null;
+    if (!['playing', 'loading', 'paused'].includes(phase)) active = null;
   }
   const api = { begin, end, line, get active() { return active; } };
   win.__alefPlayState = api;
@@ -106,9 +107,17 @@ export function installPlayState({ audio, doc = globalThis.document, win = globa
     audio.onPlay((ev) => {
       if (ev.phase === 'start') { shellBusy++; ids.set(ev.token, begin({ what: ev.what })); return; }
       const id = ids.get(ev.token);
-      if (ev.phase === 'playing') { end(id, 'playing'); return; }
+      if (ev.phase === 'waiting' || ev.phase === 'paused') {
+        end(id, ev.phase === 'waiting' ? 'loading' : 'paused'); return;
+      }
+      if (ev.phase === 'playing') {
+        if (active?.id === id && ev.what) active.what = ev.what;
+        end(id, 'playing'); return;
+      }
       shellBusy = Math.max(0, shellBusy - 1); ids.delete(ev.token);
-      end(id, ev.phase, ev.why);
+      if (ev.phase === 'unavailable' && active?.id === id) {
+        mark(active.control, 'failed'); active = null; line.hidden = true;
+      } else end(id, ev.phase, ev.why);
     });
   }
   // 2) views that play their own <audio> (books, the word builder, game voice lines)

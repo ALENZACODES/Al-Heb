@@ -46,7 +46,7 @@ export function mount(root, ctx) {
   function renderTop() {
     const cs = data ? contrastsFor(data, trad) : [];
     top.replaceChildren(
-      el('div', { role: 'group', 'aria-label': 'Pronunciation style' }, ...TRADS.map(([k, label]) => btn(label, () => { trad = k; contrast = 'all'; start(); say(`${label} reading style. Only pairs that sound different in it are offered.`); }, { class: 'btn secondary', 'aria-pressed': String(trad === k) }))),
+      el('div', { role: 'group', 'aria-label': 'Reading style' }, ...TRADS.map(([k, label]) => btn(label, () => { trad = k; contrast = 'all'; start(); say(`${label} reading style. Only pairs that sound different in it are offered.`); }, { class: 'btn secondary', 'aria-pressed': String(trad === k) }))),
       el('div', { role: 'group', 'aria-label': 'Sound contrast' }, ...[{ id: 'all', title: 'All', count: null }, ...cs].map((c) => btn(c.count ? `${c.title} (${c.count})` : c.title, () => { contrast = c.id; start(); }, { class: 'btn secondary', 'aria-pressed': String(contrast === c.id) }))));
   }
   function start() {
@@ -93,7 +93,7 @@ export function mount(root, ctx) {
       body.replaceChildren(el('p', { role: 'note' }, AUDIO_FREE_NOTE), el('p', {}, 'This page asks whether you could hear a difference between two words, so it is left out. The same pairs are written out, with the difference described in words, in the Sound-gap lab.'), el('a', { class: 'btn', href: '#/soundgap' }, 'Sound-gap lab (written)'));
       return;
     }
-    if (!queue.length) { body.replaceChildren(el('p', {}, 'No pairs for this pronunciation style and contrast. Try another.')); return; }
+    if (!queue.length) { body.replaceChildren(el('p', {}, 'No pairs for this reading style and contrast. Try another.')); return; }
     if (idx >= queue.length) {
       body.replaceChildren(el('p', {}, 'Round done. ' + summaryText(st)), btn('Another round', () => { round += 1; start(); }));
       return;

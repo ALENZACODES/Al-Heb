@@ -24,12 +24,19 @@ function fakeNode(url) {
 }
 
 test('Songs page: every original song is listed, its words match ORIGINAL-MANIFEST.json, and the route is not sacred', async () => {
-  const { SONG_WORDS, SONG_HEBREW } = await import('../src/listen/songs.view.js');
+  const { SONG_WORDS, SONG_HEBREW, TRADITIONAL_WORDS } = await import('../src/listen/songs.view.js');
   for (const song of ORIGINAL_SONG_TRACKS) {
     const row = manifest.tracks.find((t) => t.id === song.id);
     assert.ok(row, song.id);
+    if (TRADITIONAL_WORDS[song.id]) {
+      const lines = TRADITIONAL_WORDS[song.id];
+      assert.equal(lines.length, song.id === 'adon-olam' ? 10 : 3);
+      assert.ok(lines.every(([he, say, en]) => /[א-ת]/.test(he) && say && en));
+      continue;
+    }
     assert.equal(SONG_WORDS[song.id], row.lyrics, `${song.id}: words differ from the manifest`);
   }
+  assert.equal(ORIGINAL_SONG_TRACKS.filter((song) => song.title.startsWith('Gates of Morning')).length, 1);
   for (const w of SONG_HEBREW) for (const id of w.songs) assert.ok(new RegExp(w.word, 'i').test(SONG_WORDS[id]), `${w.word} is sung in ${id}`);
   const r = ROUTES.find((x) => x.name === 'songs');
   assert.ok(r && r.owner === 'listen' && r.pattern === '/songs');
@@ -49,6 +56,9 @@ test('song player: one song at a time, no loop, and a lesson voice pauses it', (
   assert.equal(player.snapshot().phase, 'paused');
   mediaPolicy.clearSpeech();
   assert.equal(made[0].paused, true, 'does not restart by itself');
+  player.toggle(ORIGINAL_SONG_TRACKS[0]);
+  assert.equal(made.length, 1, 'resume uses the same playhead');
+  assert.equal(player.snapshot().phase, 'playing');
   player.dispose();
 });
 

@@ -4,7 +4,7 @@ import { mediaPolicy } from '../audio/policy.js';
 import { playableFile } from './catalog.js';
 
 export function createShelfPlayer({ makeAudio = (url) => new globalThis.Audio(url), base = 'audio/listen/', pauseOnSpeech = false } = {}) {
-  let node = null;
+  let node = null, timeout;
   let currentId = null;
   let phase = 'idle';
   let error = '';
@@ -12,6 +12,7 @@ export function createShelfPlayer({ makeAudio = (url) => new globalThis.Audio(ur
   const snap = () => ({ id: currentId, phase, error });
   const emit = () => { for (const fn of subs) { try { fn(snap()); } catch { /* a view must not break playback */ } } };
   function clearNode() {
+    clearTimeout(timeout);
     if (!node) return;
     try { node.pause(); } catch { /* already gone */ }
     try { node.removeAttribute?.('src'); node.load?.(); node.remove?.(); } catch { /* ignore */ }
@@ -56,45 +57,54 @@ export function createShelfPlayer({ makeAudio = (url) => new globalThis.Audio(ur
     audio.preload = 'none';
     audio.loop = false;
     const still = () => currentId === item.id && node === audio;
-    audio.addEventListener?.('error', () => {
+    function failed() {
       if (!still()) return;
+      clearTimeout(timeout);
       if (!retry) { play(item, true); return; }
+      clearNode();
       phase = 'missing';
-      error = 'This recording did not load. The file is missing or the server refused it.';
-      emit();
-    });
-    audio.addEventListener?.('playing', () => { if (still()) { phase = 'playing'; error = ''; emit(); } });
-    audio.addEventListener?.('pause', () => { if (still() && phase === 'playing') { phase = 'paused'; emit(); } });
-    audio.addEventListener?.('ended', () => { if (still()) { phase = 'ended'; releaseLayer(); emit(); } });
-    phase = 'loading';
-    error = '';
-    mediaPolicy.setCantorial(true);
-    emit();
-    try {
-      const pending = audio.play?.();
-      if (pending && typeof pending.catch === 'function') {
-        pending.catch(() => {
-          if (!still()) return;
-          phase = 'rejected';
-          error = 'The browser refused playback. Tap the page, then press play again.';
-          emit();
-        });
-      }
-    } catch {
-      phase = 'rejected';
-      error = 'The browser refused playback. Tap the page, then press play again.';
+      error = 'This recording could not load. Press Play to try again.';
+      releaseLayer();
       emit();
     }
+    audio.addEventListener?.('error', failed);
+    audio.addEventListener?.('playing', () => { if (still()) { clearTimeout(timeout); phase = 'playing'; error = ''; emit(); } });
+    audio.addEventListener?.('pause', () => { if (still() && phase === 'playing') { phase = 'paused'; emit(); } });
+    audio.addEventListener?.('ended', () => { if (still()) { clearTimeout(timeout); phase = 'ended'; releaseLayer(); emit(); } });
+    audio.addEventListener?.('waiting', () => {
+      if (!still() || audio.paused) return;
+      phase = 'loading'; emit();
+      clearTimeout(timeout); timeout = setTimeout(failed, 2250);
+    });
+    begin();
+    function begin() {
+      phase = 'loading'; error = '';
+      clearTimeout(timeout); timeout = setTimeout(failed, 2250);
+      mediaPolicy.setCantorial(true); emit();
+      function rejected() {
+        if (!still()) return;
+        clearTimeout(timeout);
+        phase = 'rejected'; error = 'The browser refused playback. Press Play to try again.';
+        releaseLayer(); emit();
+      }
+      try { audio.play()?.catch?.(rejected); } catch { rejected(); }
+    }
+    resume = begin;
   }
+  let resume = null;
   function pause() {
     if (!node) return;
+    clearTimeout(timeout);
     try { node.pause(); } catch { /* ignore */ }
     releaseLayer();
     if (phase === 'playing' || phase === 'loading') { phase = 'paused'; emit(); }
   }
   function toggle(item) {
-    if (currentId === item.id && node && node.paused === false && phase === 'playing') pause();
-    else play(item);
+    if (currentId === item.id && node) {
+      if (phase === 'playing' || phase === 'loading') { pause(); return; }
+      if (phase === 'paused' && resume) { resume(); return; }
+    }
+    play(item);
   }
   // Songs page: a lesson voice or word clip that starts pauses the song (never music over learner speech). The learner presses play again.
   // pause() itself emits a policy change (releaseLayer), so the guard stops it re-entering.

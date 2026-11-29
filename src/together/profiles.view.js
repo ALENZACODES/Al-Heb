@@ -9,7 +9,7 @@ export const COPY = Object.freeze({
   lead: 'Each person who learns on this device can have a profile, with their own progress, streak and settings. There are no accounts and nothing leaves this device.',
   guestLead: 'A guest session lets someone try Aleph without touching anyone’s progress. Lessons, games and books work as usual. When the session ends, nothing is kept unless you choose to keep it.',
   guestOpen: 'A guest session is open. Nothing the guest does is kept unless you choose to keep it. A session left open is ended after 12 hours.',
-  notes: 'Back Up in Settings saves the profile in use. Delete All My Data in Settings deletes only the profile in use.',
+  notes: 'Back Up in Settings saves the profile in use. Delete All My Data in Settings clears every profile on this device. To remove one other profile, use its Delete button here.',
   none: 'This browser is not keeping saved data right now, so profiles cannot be used. Everything else in Aleph still works.',
 });
 const line = (s) => `${s.lessons} ${s.lessons === 1 ? 'lesson' : 'lessons'} finished${s.streak ? `, ${s.streak}-day streak` : ''}`;

@@ -87,7 +87,7 @@ export const ON_DEMAND_GROUPS = Object.freeze([
   { id: "od-traditions-code", label: "Traditions pages (preview-route code)", test: /^src\/traditions\//, approxMB: 0.04 },
   { id: "od-coursemap", label: "Syllabus, time budget, course map, checkpoints, mixed review, benchmarks, rules and grammar notes (page code)", test: /^src\/(coursemap\/|grammar\/(grammar\.view|model)\.js$)/, approxMB: 0.15 },
   { id: "od-vocab-code", label: "Vocabulary browser (preview-route code)", test: /^src\/vocab\//, approxMB: 0.06 },
-  { id: "od-talk", label: "Talk page and its stored lines", test: /^(src\/talk\/|data\/talk\/)/, approxMB: 0.12 },
+  { id: "od-talk", label: "Talk page and its stored lines", test: /^(src\/talk\/|data\/talk\/)/, approxMB: 0.25 },
   { id: "od-speak-code", label: "Say it page and speaking scores (preview-route code)", test: /^src\/speak\/(speak|score|check)\.js$/, approxMB: 0.08 },
   { id: "od-voice", label: "Speaking Studio (record and compare, shadowing, voice journal)", test: /^src\/voice\//, approxMB: 0.04 }, // siddur-speaking lane
   { id: "od-music", label: "Game music player, Songs page, English read-aloud and the playing state", test: /^src\/(audio\/(synth-music|sting)|shell\/(speak-english|play-state)|listen\/songs\.view)\.js$/, approxMB: 0.04 },

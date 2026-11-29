@@ -263,6 +263,35 @@ export function buildCrossword(words, rnd = Math.random, maxEntries = 6) {
   return { cells: shifted, entries, rows: maxR - minR + 1, cols: maxC - minC + 1 };
 }
 
+/** The open squares of a maze that can be reached from `start` without stepping on a blocked square. Keys are "r,c".
+ *  @param {number[][]} maze 1 = wall @param {[number, number]} start @param {Set<string>} [blocked] */
+export function reachable(maze, start, blocked = new Set()) {
+  const n = maze.length, seen = new Set([`${start[0]},${start[1]}`]), q = [start];
+  while (q.length) {
+    const [r, c] = q.shift();
+    for (const [dr, dc] of [[0, 1], [0, -1], [1, 0], [-1, 0]]) {
+      const a = r + dr, b = c + dc, k = `${a},${b}`;
+      if (a < 0 || b < 0 || a >= n || b >= (maze[a]?.length || 0) || maze[a][b] || seen.has(k) || blocked.has(k)) continue;
+      seen.add(k); q.push([a, b]);
+    }
+  }
+  return seen;
+}
+
+/** Squares for look-alike letters that never wall a target in: each one is accepted only if every target can still be reached
+ *  from the start without crossing a look-alike. Returns at most `count` of the candidates, in their given order.
+ *  @param {number[][]} maze @param {[number, number]} start @param {[number, number][]} targets @param {[number, number][]} candidates @param {number} count */
+export function safeDecoySpots(maze, start, targets, candidates, count) {
+  const out = [], blocked = new Set();
+  for (const [r, c] of candidates) {
+    if (out.length >= count) break;
+    const k = `${r},${c}`; blocked.add(k);
+    const seen = reachable(maze, start, blocked);
+    if (targets.every(([a, b]) => seen.has(`${a},${b}`))) out.push([r, c]); else blocked.delete(k);
+  }
+  return out;
+}
+
 /** Build a letter maze (odd size) with recursive backtracking; 1 = wall, 0 = open. Deterministic with rnd. */
 export function buildMaze(size, rnd = Math.random) {
   const n = size % 2 ? size : size + 1;

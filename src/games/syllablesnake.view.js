@@ -8,14 +8,14 @@ export const STORE_KEY = 'games.syllablesnake.v1';
 
 const spec = {
   id: 'syllablesnake', title: 'Syllable Snake', titleHe: 'נָחָשׁ',
-  blurb: 'Rimon leads a snake of syllables. Steer it to eat the word\'s syllables in order; every bite makes the tail longer. Hit a wall, your own tail, or the wrong syllable and the run ends.',
-  howTo: ['The target word is shown at the top, syllable by syllable.', 'Move with the keys, the pad, or by tapping the side of the board.', 'Eat the next syllable in the word. Others are decoys.', 'Each level has longer words and a faster snake.'],
+  blurb: 'Rimon leads a snake of syllables. Steer it to eat the word\'s syllables in order; every bite makes the snake longer. A wall, your own tail or the wrong syllable costs a life.',
+  howTo: ['The target word is shown at the top, syllable by syllable; the next one to eat is underlined.', 'The snake moves one square each time you press an arrow key, W A S D or the pad, or tap the side of the board. It waits for you.', 'Eat the next syllable in the word. Others are decoys.', 'Each level has longer words, more of them, and more decoys.'],
   levels: [
-    { name: '2 syllables, slow', size: 9, syl: 2, speed: 850, words: 4 },
-    { name: '2 syllables', size: 9, syl: 2, speed: 720, words: 5 },
-    { name: '3 syllables', size: 11, syl: 3, speed: 640, words: 5 },
-    { name: '3 syllables, fast', size: 11, syl: 3, speed: 560, words: 6 },
-    { name: '4 syllables', size: 13, syl: 4, speed: 480, words: 6 },
+    { name: '2 syllables, 4 words', size: 9, syl: 2, speed: 850, words: 4, decoys: 2 },
+    { name: '2 syllables, 5 words', size: 9, syl: 2, speed: 720, words: 5, decoys: 3 },
+    { name: '3 syllables', size: 11, syl: 3, speed: 640, words: 5, decoys: 3 },
+    { name: '3 syllables, more decoys', size: 11, syl: 3, speed: 560, words: 6, decoys: 5 },
+    { name: '4 syllables', size: 13, syl: 4, speed: 480, words: 6, decoys: 5 },
   ],
   par: (l, cfg) => cfg.words * cfg.syl * 10,
   seconds: (l, cfg) => 120,
@@ -27,7 +27,10 @@ function setup(A) {
   const cards = allSyllables();
   // The snake waits for the first press; it used to set off by itself and reach a wall before the learner had looked.
   const centre = [Math.floor(n / 2), Math.floor(n / 2)];
-  let snake = [centre], dir = null, pending = null;
+  // The snake starts three squares long, facing right, so there is a body to see from the first moment (review 5: with only a head
+  // on the board it read as "the body never renders"). The board is right to left: column +1 is one square to the left.
+  const fresh = () => [centre, [centre[0], centre[1] + 1], [centre[0], centre[1] + 2]];
+  let snake = fresh(), dir = 'right', pending = null, grown = 0;
   let word = [], idx = 0, wordsDone = 0, food = new Map();
   const prompt = A.h('p', { class: 'arc-prompt' });
   const { el, cells } = makeGrid(n, n, { label: 'Snake board', cellClass: 'arc-snake-cell' });
@@ -35,9 +38,11 @@ function setup(A) {
   const free = () => { const out = []; for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (!snake.some(([a, b]) => a === r && b === c) && !food.has(`${r},${c}`)) out.push([r, c]); return out; };
   const newWord = () => {
     word = pickSeeded(cards, cfg.syl, rnd); idx = 0; food.clear();
-    const spots = pickSeeded(free(), cfg.syl + 2, rnd);
+    const nDecoys = cfg.decoys || 2;
+    const spots = pickSeeded(free(), cfg.syl + nDecoys, rnd);
     word.forEach((s, i) => { const [r, c] = spots[i]; food.set(`${r},${c}`, { s, i }); });
-    const decoys = pickSeeded(cards.filter((c) => !word.includes(c)), 2, rnd);
+    // A decoy never looks like one of the word's own syllables: eating the right-looking square always counts.
+    const decoys = pickSeeded(cards.filter((c) => !word.some((w) => w === c || w.he === c.he)), nDecoys, rnd);
     decoys.forEach((s, i) => { const [r, c] = spots[cfg.syl + i]; if (spots[cfg.syl + i]) food.set(`${r},${c}`, { s, i: -1 }); });
     showPrompt();
   };
@@ -54,7 +59,7 @@ function setup(A) {
     const CORNER = { 'left|up': 0, 'right|up': 90, 'down|right': 180, 'down|left': 270 };
     snake.forEach(([r, c], i) => {
       const cell = cells[r][c]; cell.style?.removeProperty?.('--rot'); cell.style?.removeProperty?.('--flip');
-      if (i > 0 && word[i - 1] && i - 1 < idx) cell.textContent = word[i - 1].he;
+      if (i > 0 && i <= idx && word[idx - i]) cell.textContent = word[idx - i].he; // the syllables eaten so far ride behind the head, newest first
       if (i === 0) {
         cell.classList.add('is-head');
         const toward = snake[1] ? vis(snake[1], snake[0]) : (dir || 'right');
@@ -76,26 +81,32 @@ function setup(A) {
     const r = hr + dr, c = hc + dc;
     // A wall or the tail costs one life and the snake starts again from the middle (it used to end the run with lives left).
     if (r < 0 || c < 0 || r >= n || c >= n || snake.some(([a, b]) => a === r && b === c)) {
-      A.sfx('error'); snake = [centre]; dir = null; pending = null;
+      A.sfx('error'); snake = fresh(); dir = 'right'; pending = null;
+      // a syllable lying where the snake restarts moves to a free square, so it is neither hidden nor eaten by the restart
+      for (const [a, b] of snake) { const k = `${a},${b}`, f0 = food.get(k); if (!f0) continue; food.delete(k); const fr = free(); if (fr.length) { const [x, y] = fr[Math.floor(rnd() * fr.length)]; food.set(`${x},${y}`, f0); } }
       if (A.miss()) { draw(); return; }
-      A.announce('The snake hit something and lost a life. Press a direction to go again.'); draw(); return;
+      A.announce('The snake hit something and lost a life. It is back in the middle: press a direction to go again.'); draw(); return;
     }
     const f = food.get(`${r},${c}`);
     snake.unshift([r, c]);
     if (f) {
       food.delete(`${r},${c}`);
-      if (f.i === idx) { idx++; A.addScore(10); A.sfx('collect'); A.announce(`${f.s.tr}.`); if (idx >= word.length) { wordsDone++; A.addScore(15); A.announce(`Word done: ${word.map((s) => s.tr).join('')}.`); if (wordsDone >= cfg.words) { draw(); A.finish({ won: true }); return; } newWord(); } else showPrompt(); }
+      if (f.i === idx || f.s.he === word[idx]?.he) { idx++; A.addScore(10); A.sfx('collect'); A.announce(`${f.s.tr}.`); if (idx >= word.length) { wordsDone++; A.addScore(15); A.announce(`Word done: ${word.map((s) => s.tr).join('')}.`); if (wordsDone >= cfg.words) { draw(); A.finish({ won: true }); return; } newWord(); } else showPrompt(); }
       else { A.addScore(-5); A.sfx('miss'); snake.pop(); if (A.miss()) { draw(); return; } A.announce(`${f.s.tr} is not next. Next is ${word[idx]?.tr}.`); }
     } else snake.pop();
     draw();
   };
   const opposite = { up: 'down', down: 'up', left: 'right', right: 'left' };
-  A.dpad((d) => { if (!dir || opposite[d] !== dir || snake.length === 1) pending = d; if (A.quiet) step(); });
+  // One square per press, for everyone (review 5). On a clock the snake reached a wall while the learner was still reading the
+  // syllables, went back to the middle, and seemed to ignore the keys.
+  A.dpad((d) => {
+    if (Date.now() < A.readyAt) return; // not during the get-ready count
+    if (opposite[d] === dir) { A.announce('The snake cannot turn back on itself. Try another direction.'); return; }
+    pending = d; step(); pending = null;
+  });
   A.setLives(3);
   newWord(); draw();
-  if (!A.quiet) A.loop(step, cfg.speed);
-  else A.announce('Calm mode: the snake moves one square per press.');
-  if (!A.quiet) A.announce('Press a direction to start the snake.');
+  A.announce('The snake waits for you: it moves one square each time you press a direction.');
 }
 
 export const mount = mountArcade(spec, setup);

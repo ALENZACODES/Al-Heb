@@ -197,7 +197,7 @@ test('this week card without any history: zeros, no invented minutes, an all-zer
   const { root } = await showAt({});
   const sec = section(root, 'pg-h-week');
   assert.match(sec.querySelector('[data-w="minutes"]').textContent, /^At least 0 minutes engaged$/);
-  assert.match(sec.querySelector('[data-w="rest"]').textContent, /^No rest days in this week$/);
+  assert.match(sec.querySelector('[data-w="rest"]').textContent, /^1 rest day honored \(1 Shabbat\)$/); // a week with a Shabbat in it never says "no rest days" (review 5)
   assert.equal(sec.querySelector('.pg-spark-wrap').attrs['data-series'], '0,0,0,0,0,0,0,0');
 });
 

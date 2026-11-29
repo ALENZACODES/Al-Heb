@@ -91,7 +91,7 @@ test('real manifest: the priestly blessing line and the shalom lesson words play
     assert.equal(line.source, 'file');
     assert.equal(line.path, `audio/f/${setting}/line/bless-priestly-1.mp3`);
     assert.equal(line.fileTradition, undefined);
-    assert.equal(describeResult(line).text, `Sound: ${name} voice (woman, ${name}).`);
+    assert.equal(describeResult(line).text, `Sound: ${name} pronunciation, Israeli voice (woman, ${name}).`);
     assert.doesNotMatch(describeResult(line).text, /Recorded by a human|reading shown in English letters/);
     assert.match(playbackLine({ type: 'playing', rate: 1, ...line }).text, new RegExp(`\\(woman, ${name}\\)\\. Normal speed\\.`));
     for (const id of ['r03-w1', 'r04-w2', 'r04-w3']) {
@@ -124,9 +124,9 @@ test('fixture rows of the new provenance: the own file plays as itself under its
       assert.equal(line.source, 'file'); assert.equal(line.path, `audio/f/${setting}/line/bless-priestly-1.mp3`);
       assert.equal(line.tradition, setting); assert.equal(line.fileTradition, undefined); assert.equal(line.via, 'exact'); assert.equal(line.entrySource, source);
       const text = describeResult(line).text;
-      assert.equal(text, source === ACCENT_SOURCES.sameReading ? `Sound: ${name} voice, the same reading as Israeli (woman, ${name}).` : `Sound: ${name} voice (woman, ${name}).`);
+      assert.equal(text, source === ACCENT_SOURCES.sameReading ? `Sound: Israeli voice; the ${name} reading is the same here (woman, ${name}).` : `Sound: ${name} pronunciation, Israeli voice (woman, ${name}).`);
       assert.doesNotMatch(text, /Recorded by a human|Israeli only|reading shown in English letters/);
-      assert.match(playLine(line, setting, 'the line'), new RegExp(`^Playing the line: ${name} voice`));
+      assert.match(playLine(line, setting, 'the line'), source === ACCENT_SOURCES.sameReading ? new RegExp(`^Playing the line: Israeli voice; the ${name} reading is the same here`) : new RegExp(`^Playing the line: ${name} pronunciation, Israeli voice`));
       assert.doesNotMatch(playLine(line, setting, 'the line'), /stand-in|Israeli reading/);
       const prayer = f.status('prayer', 'bless-priestly-1');
       // the one-line prayer plays its line, or its own copy of that line (tools/audio/alias_copies.mjs)
@@ -141,7 +141,7 @@ test('fixture rows of the new provenance: the own file plays as itself under its
       const text0 = Object.keys(lookup.clips)[0];
       const own = lookupClip(lookup, text0, 'f', setting);
       assert.equal(own.path, `audio/f/${setting}/line/bless-priestly-1.mp3`); assert.equal(own.tradition, setting); assert.equal(own.setting, setting);
-      assert.match(clipCaption(own), new RegExp(`^${name} voice`)); assert.doesNotMatch(clipCaption(own), /reading shown in English letters/);
+      assert.match(clipCaption(own), source === ACCENT_SOURCES.sameReading ? new RegExp(`^Israeli voice; the ${name} reading is the same here`) : new RegExp(`^${name} pronunciation, Israeli voice`)); assert.doesNotMatch(clipCaption(own), /reading shown in English letters/);
       assert.equal(lookupClip(lookup, text0, 'f', other).path, `audio/f/${other}/line/bless-priestly-1.mp3`);
     }
   }

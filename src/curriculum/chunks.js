@@ -40,6 +40,7 @@ export function sanitizeResume(raw) {
     const results = {};
     if (r.results && typeof r.results === 'object') for (const [q, v] of Object.entries(r.results)) if (isId(q) && typeof v === 'boolean') results[q] = v;
     out[id] = { chunk: Number.isInteger(r.chunk) && r.chunk >= 0 ? r.chunk : 0, results, at: Number.isFinite(r.at) ? r.at : 0 };
+    if (isId(r.sec)) out[id].sec = r.sec; // the section of the full lesson page the learner was in (lesson-place.js)
   }
   return out;
 }
@@ -55,6 +56,7 @@ export function getResume(raw, lessonId, { questionIds = null, planLength = Infi
 export function setResume(raw, lessonId, patch, now = Date.now()) {
   const all = sanitizeResume(raw), cur = all[lessonId] || { chunk: 0, results: {}, at: 0 };
   all[lessonId] = { chunk: patch.chunk ?? cur.chunk, results: patch.replaceResults ? { ...(patch.results || {}) } : { ...cur.results, ...(patch.results || {}) }, at: now };
+  const sec = patch.sec ?? cur.sec; if (isId(sec)) all[lessonId].sec = sec;
   const ids = Object.keys(all);
   if (ids.length > MAX_KEPT) for (const id of ids.sort((a, b) => all[a].at - all[b].at).slice(0, ids.length - MAX_KEPT)) delete all[id];
   return all;

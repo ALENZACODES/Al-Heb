@@ -69,8 +69,8 @@ const ladderBadge = (days, name, art) => ({
   section: 'ladder',
   name,
   art,
-  requirement: `Your longest streak on this device reached ${days} days. Shabbat and festival days are frozen by the streak engine and do not break the chain.`,
-  lockedText: `Locked. Build a streak of ${days} counted days. Rest days the streak engine freezes do not break it.`,
+  requirement: `Your longest streak on this device reached ${days} days. Shabbat and festival days are rest days: they never break the chain and are not counted as study days.`,
+  lockedText: `Locked. Build a streak of ${days} counted days. Shabbat and festival days are rest days: they never break it and are not counted.`,
 });
 
 export const MILESTONE_BADGES = Object.freeze([

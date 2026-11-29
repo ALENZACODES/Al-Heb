@@ -260,7 +260,7 @@ async function show(match, ctxBase, { quiet = false } = {}) {
   try { statbar?.refresh(); } catch { /* the bar is decoration */ }
   document.title = route.name === 'home' ? 'Aleph' : `${titleCase(route.title)} - Aleph`;
   // The header's Help link opens on this page's own answer when Help has one (28 Nov 2026).
-  try { const hl = document.querySelector('.hdr-help'); if (hl) hl.setAttribute('href', helpHref(route.name, location.hash)); } catch { /* the link keeps #/help */ }
+  try { const hl = document.querySelector('.hdr-help'); if (hl) hl.setAttribute('href', helpHref(route.name, location.hash, route.module || '')); } catch { /* the link keeps #/help */ }
   const ctx = { ...ctxBase, params, query, path, routeName: route.name };
   // A page opened before the picture list has loaded draws without pictures. Note which page asked for one, so boot can
   // redraw it once (quietly, and only if the learner has not touched it) when the list arrives.
@@ -351,6 +351,8 @@ async function show(match, ctxBase, { quiet = false } = {}) {
     heldFocusId = '';
     if (!quiet) { announceTitle(live, document.title); if (scrollKeeper) scrollKeeper.arrive(location.hash); else window.scrollTo(0, 0); lastHashShown = location.hash; }
     document.body.dataset.route = route?.name ?? 'notfound';
+    // a game page (any view under src/games): the playback bar and other overlays keep off the board
+    if (/\/games\//.test(route?.module || '')) document.body.dataset.gameRoute = '1'; else delete document.body.dataset.gameRoute;
     if (!quiet) shownPath = route ? path : '';
     try { updateCompanions(route?.name, { R: ctxBase?.images, voice: ctxBase?.settings?.get?.('voice') }); } catch (e) { console.warn('companions band failed', e); } // Ari and Noa on every screen; a band fault must not break the view
     try { syncGameMusic(route, settings); } catch (e) { console.warn('game music bar failed', e); }

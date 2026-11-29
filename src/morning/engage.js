@@ -51,6 +51,7 @@ export function createEngagement(io, opt = {}) {
     const sec = seconds();
     let rec = io.load();
     const base = projectStreak(rec, t, extraRest());
+    if (base.restToday) return; // a rest day: no minutes are counted and the day is not completed (src/lib/restday.js)
     const have = base.todaySeconds;
     const next = Math.max(sec, have);
     // Reaching the goal is persisted at once (the 10 s gate must not hold it back: a goal reached just before local

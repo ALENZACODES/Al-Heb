@@ -110,7 +110,7 @@ A 66 means: the liturgical core would survive a rabbi's read with few correction
 
 ### 17. No binyanim introduction and no false-friends content (gap; confidence high)
 - `data/grammar/notes.json` has 5 topics: article, prefixes, construct, plurals, roots. "binyan" appears only as a label inside vocab and `data/roots/verbs.json` (1,655 verbs; binyan counts pa'al 618, pi'el 465, hif'il 306, hitpa'el 191, nif'al 115, pu'al 81, huf'al 39, hitpu'al 2). Lesson il16 says "five pa'al/pi'el verbs" in a goal line, no explanation of binyanim.
-- False friends: only `docs/drafts/SIX-LANES-2.md:59` (idea "50 false-friend pairs") and a note in `docs/festivals/FESTIVALS.md`; no data.
+- False friends: only an early idea for "50 false-friend pairs" and a note in `docs/festivals/FESTIVALS.md`; no data.
 - Roots: `data/roots/verified.json` is empty; `families.json` says 0 families verified (82 rule-checked). Only 501 of 1,820 verbs have a root. The app's own policy (say "share letters", not "share a root") is sound.
 
 ### 18. Grammar notes: accurate but thin, with small omissions (ok-but-unclear; confidence medium)

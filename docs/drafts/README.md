@@ -1,6 +1,6 @@
 # Drafts inbox: how to use it (10 steps)
 
-Outside drafts (see `SIX-LANES.md`) are never used by the app until a person promotes them. Nothing here is reviewed content.
+Outside drafts are never used by the app until a person promotes them. Nothing here is reviewed content.
 
 1. Save each reply as ONE file in `docs/drafts/inbox/lane<N>/`, named like `lane2-18-greetings.csv` (lower case, digits, hyphens; the lane number matches the folder; csv, json, md or png only).
 2. Do not fix a draft by hand to make it pass. Ask the drafter for a redo.

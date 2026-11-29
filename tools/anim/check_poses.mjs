@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Structural check of the draft animation pose folders against docs/drafts/SUPER-COMMAND-ANIMATIONS-6H.md.
+// Structural check of the draft animation pose folders against the pose rules summarised in docs/anim/README.md.
 // Usage: node tools/anim/check_poses.mjs [poseDir] [--report FILE] [--json] [--self-test]
 // Exit 0 = no errors, 1 = errors found, 2 = usage error. Zero dependencies. It checks structure only:
 // it cannot tell whether a letter outline looks right or whether a picture is clear (that needs a designer).

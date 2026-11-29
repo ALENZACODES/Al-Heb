@@ -93,7 +93,13 @@ test("C-01: a lesson answered 0% on the first try is NOT done: no 'Lesson comple
   assert.ok(firstSection < 0 || ruleAt < firstSection, "the rule comes before the lesson's sections");
   const go = by(root, (b) => b.attrs.id === "alef-go-check")[0]; assert.ok(go, "a way straight to the check");
   await go.click();
-  assert.equal(by(root, (b) => b.attrs.id === "alef-quick-start")[0].disabled, false, "the check is open after Go to the quick check");
+  const start = by(root, (b) => b.attrs.id === "alef-quick-start")[0];
+  assert.equal(start.disabled, true, "jumping to the check does not count as reviewing sections");
+  for (const mark of by(root, (b) => b.attrs["data-review-section"])) {
+    assert.equal(start.disabled, true);
+    await mark.click();
+  }
+  assert.equal(start.disabled, false, "the check opens once every named section was reviewed");
   await by(root, (b) => b.attrs.id === "alef-quick-start")[0].click();
   await play(root, qs, (q, retry) => retry); // every first try wrong
   await waitFor(() => /Not passed yet/.test(root.text));

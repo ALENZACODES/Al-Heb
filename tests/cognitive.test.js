@@ -261,6 +261,7 @@ test("quick check (normal mode): answers are saved as you go; reopening says Con
   let root = new Node_("div"); let off = mountLesson(root, ctx, "r01");
   await waitFor(() => btn(root, (b) => b.attrs.id === "alef-quick-start")[0]);
   assert.match(btn(root, (b) => b.attrs.id === "alef-quick-start")[0].text, /Start quick check/);
+  for (const mark of btn(root, (b) => b.attrs["data-review-section"])) await mark.click();
   await btn(root, (b) => b.attrs.id === "alef-quick-start")[0].click();
   const ex1 = root.find((n) => n.attrs["data-ex"])[0].attrs["data-ex"];
   await btn(root, (b) => b.attrs["data-n"] === "1")[0].click();

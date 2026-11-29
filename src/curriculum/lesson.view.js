@@ -64,7 +64,20 @@ export function mountLesson(root, ctx, lessonId) {
     const next = lessons.slice(idx + 1).find((l) => l.track === lesson.track);
     let resumeAll = await storeGet(ctx, RESUME_KEY, {}); // answers already given in an earlier visit, so a lesson can be paused and picked up again
 
-    const section = (id, title, ...kids) => el("section", { class: "card", "aria-labelledby": id }, el("h2", { id }, title), ...kids);
+    const reviewed = new Set(sanitizeResume(resumeAll)[lesson.id]?.reviewed || []);
+    const sections = [];
+    const section = (id, title, ...kids) => {
+      sections.push({ id, title });
+      const mark = el("button", { type: "button", class: "btn secondary", "data-review-section": id,
+        disabled: reviewed.has(id) ? "" : null, onclick: () => {
+          reviewed.add(id);
+          mark.textContent = `${title} reviewed`;
+          mark.disabled = true;
+          saveResume({ reviewed: [...reviewed] });
+          syncGate();
+        } }, reviewed.has(id) ? `${title} reviewed` : `Mark ${title.toLowerCase()} as reviewed`);
+      return el("section", { class: "card", "aria-labelledby": id }, el("h2", { id }, title), ...kids, isDone ? null : mark);
+    };
     const parts = [
       ctx.img?.(el, { kind: 'lesson', id: lesson.id, class: 'l-scene', width: 900 }),
       el("p", { class: "muted alef-meta" }, `${levelLabel(lesson.level, rankOf.get(lesson.id))} · about ${lesson.estMinutes} min · ${lesson.track === "read" ? "Read the prayer book" : "Speak in Israel"}`),
@@ -203,21 +216,15 @@ export function mountLesson(root, ctx, lessonId) {
     const more = el("div", { class: "row alef-actions" },
       el("a", { class: "btn secondary", href: `#/learn?lesson=${lesson.id}&review=1` }, "Review these cards"),
       el("a", { class: "btn secondary", href: "#/learn" }, "All lessons"));
-    // U-13 (completion without contact): the quick check IS the completion,
-    // so it asks for contact first — the learner must have scrolled the
-    // lesson's last content part into view before it opens. A lesson already
-    // finished, or one being resumed mid-check, is never re-gated; where
-    // scrolling cannot be observed, the check stays open (no traps).
-    const lastPart = [...parts].reverse().find((n) => n && typeof n === 'object' && (n.tagName === 'SECTION' || n.tagName === 'P'));
-    let visited = testOut || isDone || carried > 0 || typeof IntersectionObserver !== 'function' || !lastPart;
-    const gateNote = el("p", { class: "muted", id: "alef-check-gate", role: "note" },
-      visited ? "" : "Read to the end of the lesson to open the quick check. To jump there now, choose “Go to the quick check” at the top.");
+    const gateNote = el("p", { class: "muted", id: "alef-check-gate", role: "status", tabindex: "-1" });
     const syncGate = () => {
-      const gated = !visited && !unmet.length && !!questions.length;
-      startBtn.disabled = gated || !!unmet.length || !questions.length;
-      if (!gated && gateNote.textContent) gateNote.textContent = "";
+      const remaining = testOut || isDone || carried ? [] : sections.filter(({ id }) => !reviewed.has(id));
+      startBtn.disabled = !!remaining.length || !!unmet.length || !questions.length;
+      gateNote.textContent = remaining.length
+        ? `To open the quick check, mark these sections as reviewed: ${remaining.map(({ title }) => title).join(", ")}.`
+        : "";
     };
-    if (!visited) startBtn.disabled = true;
+    syncGate();
     parts.push(el("p", { class: "muted" }, questions.length ? (questions.length === 1 ? "Quick check: 1 question. Your place is saved." : `Quick check: ${questions.length} questions. Your place is saved.`) + (carried ? ` You have already answered ${carried}.` : "")
       : "No quick check is available for this lesson yet, so it cannot be marked complete."),
       questions.length ? el("p", { class: "alef-pass-rule", "data-pass-mark": String(passMark(questions.length)) }, `Pass mark: ${passMark(questions.length)} of ${questions.length} right on the first try (${passPercent(questions.length)}%).`) : null,
@@ -225,14 +232,13 @@ export function mountLesson(root, ctx, lessonId) {
     // S-13 and C-01: the rule is stated before the lesson starts, at the top, where it is seen without scrolling, with a way straight to the check.
     if (questions.length) {
       const goCheck = el("button", { type: "button", class: "btn secondary", id: "alef-go-check", onclick: () => {
-        visited = true; syncGate();
         try { actions.scrollIntoView?.({ block: "center" }); } catch { /* optional */ }
-        startBtn.focus?.({ preventScroll: true });
+        (startBtn.disabled ? gateNote : startBtn).focus?.({ preventScroll: true });
       } }, testOut ? "Go to the test" : "Go to the quick check");
       const intro = el("p", { class: "card alef-check-rule", id: "alef-check-rule", role: "note" },
         el("strong", {}, testOut ? `Test out: ${questions.length} question${questions.length === 1 ? "" : "s"}. ` : `Quick check at the end: ${questions.length} question${questions.length === 1 ? "" : "s"}. `),
         passRuleText(questions.length),
-        testOut ? " Pass to complete this lesson. Only your first answer to each question counts." : " Read the lesson first, or go straight to the check.",
+        testOut ? " Pass to complete this lesson. Only your first answer to each question counts." : isDone || carried ? "" : " Read each lesson section and mark it as reviewed to open the check.",
         " ", testOut || unmet.length ? null : goCheck);
       const at = parts.findIndex((n) => n && /\balef-meta\b/.test(n.className || ""));
       const objSlot = el("div", { class: "alef-objectives-slot" });
@@ -245,12 +251,6 @@ export function mountLesson(root, ctx, lessonId) {
     if (!isDone && !testOut) { try { offPlace(); offPlace = keepPlace(wrap, h1, { savedId: sanitizeResume(resumeAll)[lesson.id]?.sec || '', save: (sec) => saveResume({ sec }), make: el }); } catch { /* the lesson reads from the top */ } }
     // Word Notes (tap a Hebrew word): the code and this lesson's notes are fetched now, after the lesson is on screen (src/words/, lazy).
     if (teach) import("../words/lesson-notes.js").then((m) => m.mountWordNotes(wordSlot, wrap, ctx, lesson, el)).then((off) => { if (alive) offWords = off; else off(); }).catch(() => {});
-    if (!visited && lastPart && typeof IntersectionObserver === 'function') {
-      try {
-        const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { visited = true; try { io.disconnect(); } catch { /* ignore */ } syncGate(); } }, { rootMargin: '0px 0px -10% 0px' });
-        io.observe(lastPart);
-      } catch { visited = true; syncGate(); }
-    }
   })().catch((e) => { wrap.replaceChildren(h1, el("p", { role: "alert" }, "This lesson did not load. Please reload the page and try again.")); });
   return () => { alive = false; offQuiz(); offPlace(); offWords(); wrap.remove(); };
 }

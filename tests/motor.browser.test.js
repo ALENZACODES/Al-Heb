@@ -22,7 +22,7 @@ async function open(browser, base, route, settings = {}, vp = { width: 375, heig
   const page = await ctx.newPage(); const errors = []; page.on('pageerror', (e) => errors.push(e.message));
   await page.goto(base + '#' + route); await page.waitForSelector('body[data-ready="1"]'); await page.waitForTimeout(500);
   if (route.includes('lesson=')) {
-    // The learner reaches the end of the lesson before its quick check opens.
+    for (const mark of await page.locator("[data-review-section]:enabled").all()) await mark.click();
     await page.locator('#alef-check-gate').scrollIntoViewIfNeeded();
     await page.keyboard.press('Control+End'); await page.waitForTimeout(300);
   }

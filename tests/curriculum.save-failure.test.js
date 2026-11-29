@@ -124,6 +124,7 @@ test("lesson page: when the save is refused it does NOT say 'Lesson complete', s
   const s = mkStore(); s.failWhen((k) => k === "srs.cards");
   const root = new Node_("div"); const off = mountLesson(root, lessonCtx(s), "r01");
   await waitFor(() => by(root, (b) => b.attrs.id === "alef-quick-start")[0]);
+  for (const mark of by(root, (b) => b.attrs["data-review-section"])) await mark.click();
   await by(root, (b) => b.attrs.id === "alef-quick-start")[0].click();
   await playThrough(root);
   await waitFor(() => root.find((n) => n.attrs.id === "alef-save-failed")[0]);

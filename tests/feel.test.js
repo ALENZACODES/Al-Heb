@@ -223,6 +223,7 @@ test("a lesson without exercises cannot be completed by a tap; a quick check bel
   await waitFor(() => by(root, (b) => b.attrs.id === "alef-quick-start")[0]);
   assert.doesNotMatch(root.text, /Mark lesson complete/);
   assert.equal(store.m["curriculum.progress"], undefined);
+  for (const mark of by(root, (b) => b.attrs["data-review-section"])) await mark.click();
   await by(root, (b) => b.attrs.id === "alef-quick-start")[0].click();
   assert.equal(store.m["curriculum.progress"], undefined, "starting is not completing");
   // answer everything wrong on the first pass, right on the retry
@@ -265,6 +266,7 @@ test("beginner lesson: tapping Start brings the quiz card up and moves focus to 
   try {
     await waitFor(() => by(root, (b) => b.attrs.id === "alef-quick-start")[0]);
     scrolled.length = 0; focused.length = 0;
+    for (const mark of by(root, (b) => b.attrs["data-review-section"])) await mark.click();
     await by(root, (b) => b.attrs.id === "alef-quick-start")[0].click();
     assert.equal(scrolled.length, 1, "one scroll call");
     assert.match(scrolled[0].cls, /alef-ex-card/); assert.equal(scrolled[0].o.block, "start");

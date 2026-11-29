@@ -298,3 +298,53 @@
 {"id": "torah-exodus-11-9", "voice": "m", "syllables": 30, "takes": [5.68, 5.95, 5.95, 5.95], "kept": 5.68, "tempo": 0.85, "after": 4.82}
 {"id": "torah-exodus-12-5", "voice": "m", "syllables": 25, "takes": [4.86], "kept": 4.86, "tempo": 0.947, "after": 4.6}
 {"id": "torah-exodus-12-11", "voice": "m", "syllables": 45, "takes": [5.08, 5.74, 6.45, 6.45], "kept": 5.08, "tempo": 0.906, "after": 4.7}
+{"id": "torah-exodus-12-17", "voice": "m", "syllables": 46, "takes": [6.07, 5.5, 6.07, 5.91], "kept": 5.5, "tempo": 0.85, "after": 4.67}
+{"id": "torah-exodus-12-23", "voice": "m", "syllables": 55, "takes": [6.58, 6.31, 5.94, "HTTP Error 429: Too Many Requests"], "kept": 5.94, "tempo": 0.85, "after": 5.03}
+{"id": "torah-exodus-12-29", "voice": "m", "syllables": 53, "takes": [5.14, 5.13, 5.28, 4.85], "kept": 4.85, "tempo": 0.948, "after": 4.69}
+{"id": "torah-exodus-12-35", "voice": "m", "syllables": 30, "takes": [6.7, 5.62, 5.7, 5.56], "kept": 5.56, "tempo": 0.85, "after": 4.73}
+{"id": "torah-exodus-12-41", "voice": "m", "syllables": 40, "takes": [6.04, 5.57, 5.65, 6.04], "kept": 5.57, "tempo": 0.85, "after": 4.74}
+{"id": "torah-exodus-12-47", "voice": "m", "syllables": 11, "takes": [6.11, 4.95], "kept": 4.95, "tempo": 0.929, "after": 4.62}
+{"id": "torah-exodus-13-2", "voice": "m", "syllables": 26, "takes": [5.16, 4.69], "kept": 4.69, "tempo": 0.981, "after": 4.56}
+{"id": "torah-exodus-13-8", "voice": "m", "syllables": 30, "takes": ["HTTP Error 429: Too Many Requests", "HTTP Error 429: Too Many Requests", 4.89], "kept": 4.89, "tempo": 0.941, "after": 4.62}
+{"id": "torah-exodus-13-14", "voice": "m", "syllables": 41, "takes": [4.85], "kept": 4.85, "tempo": 0.948, "after": 4.59}
+{"id": "torah-exodus-13-20", "voice": "m", "syllables": 18, "takes": [4.86], "kept": 4.86, "tempo": 0.947, "after": 4.59}
+{"id": "torah-exodus-14-4", "voice": "m", "syllables": 43, "takes": [6.02, 6.01, 6.01, 6.01], "kept": 6.01, "tempo": 0.85, "after": 5.08}
+{"id": "torah-exodus-14-10", "voice": "m", "syllables": 48, "takes": [6.5, 6.72, 5.08, 6.72], "kept": 5.08, "tempo": 0.906, "after": 4.59}
+{"id": "torah-exodus-14-16", "voice": "m", "syllables": 38, "takes": [6.29, 5.56, 5.56, 5.54], "kept": 5.54, "tempo": 0.85, "after": 4.71}
+{"id": "torah-exodus-14-22", "voice": "m", "syllables": 33, "takes": ["HTTP Error 429: Too Many Requests", 4.82], "kept": 4.82, "tempo": 0.954, "after": 4.61}
+{"id": "torah-exodus-14-28", "voice": "m", "syllables": 42, "takes": [6.82, 6.82, 5.66, 5.66], "kept": 5.66, "tempo": 0.85, "after": 4.82}
+{"id": "torah-exodus-15-3", "voice": "m", "syllables": 12, "takes": [6.0, 6.38, 6.74, 6.38], "kept": 6.0, "tempo": 0.85, "after": 5.08}
+{"id": "torah-exodus-15-9", "voice": "m", "syllables": 29, "takes": [5.43, 5.41, 5.64, 5.64], "kept": 5.41, "tempo": 0.85, "after": 4.59}
+{"id": "torah-exodus-15-15", "voice": "m", "syllables": 28, "takes": [4.7], "kept": 4.7, "tempo": 0.979, "after": 4.62}
+{"id": "torah-exodus-15-21", "voice": "m", "syllables": 26, "takes": [4.56], "kept": 4.56, "tempo": 1.009, "after": 4.59}
+{"id": "torah-exodus-15-27", "voice": "m", "syllables": 32, "takes": [5.71, 5.73, 5.73, 5.73], "kept": 5.71, "tempo": 0.85, "after": 4.85}
+{"id": "torah-exodus-16-6", "voice": "m", "syllables": 35, "takes": [5.66, 4.81], "kept": 4.81, "tempo": 0.956, "after": 4.61}
+{"id": "torah-exodus-16-12", "voice": "m", "syllables": 50, "takes": [5.41, "HTTP Error 429: Too Many Requests", 5.33, 4.92], "kept": 4.92, "tempo": 0.935, "after": 4.63}
+{"id": "torah-exodus-16-18", "voice": "m", "syllables": 29, "takes": [5.09, 6.17, 5.09, 6.17], "kept": 5.09, "tempo": 0.904, "after": 4.6}
+{"id": "torah-exodus-16-24", "voice": "m", "syllables": 28, "takes": [5.36, 5.74, 5.58, 5.36], "kept": 5.36, "tempo": 0.858, "after": 4.59}
+{"id": "torah-exodus-16-30", "voice": "m", "syllables": 12, "takes": [6.19, 5.45, 6.38, 6.19], "kept": 5.45, "tempo": 0.85, "after": 4.62}
+{"id": "torah-exodus-16-36", "voice": "m", "syllables": 11, "takes": [5.85, 6.25, 5.5, 6.11], "kept": 5.5, "tempo": 0.85, "after": 4.74}
+{"id": "torah-exodus-17-6", "voice": "m", "syllables": 49, "takes": [6.06, 6.16, "HTTP Error 429: Too Many Requests", "HTTP Error 429: Too Many Requests"], "kept": 6.06, "tempo": 0.85, "after": 5.11}
+{"id": "torah-exodus-17-12", "voice": "m", "syllables": 57, "takes": [5.95, 5.61, 5.82, 5.86], "kept": 5.61, "tempo": 0.85, "after": 4.77}
+{"id": "torah-exodus-18-2", "voice": "m", "syllables": 23, "takes": [5.87, 5.25, 4.96], "kept": 4.96, "tempo": 0.927, "after": 4.66}
+{"id": "torah-exodus-18-8", "voice": "m", "syllables": 52, "takes": [5.34, 5.34, 6.05, 5.01], "kept": 5.01, "tempo": 0.918, "after": 4.7}
+{"id": "torah-exodus-18-14", "voice": "m", "syllables": 58, "takes": [6.53, 5.43, "HTTP Error 429: Too Many Requests", 5.84], "kept": 5.43, "tempo": 0.85, "after": 4.62}
+{"id": "torah-exodus-18-20", "voice": "m", "syllables": 39, "takes": [6.09, 5.39, 5.86, 5.86], "kept": 5.39, "tempo": 0.853, "after": 4.57}
+{"id": "torah-exodus-18-26", "voice": "m", "syllables": 34, "takes": [5.7, 5.38, 5.31, 5.38], "kept": 5.31, "tempo": 0.866, "after": 4.74}
+{"id": "torah-exodus-19-5", "voice": "m", "syllables": 38, "takes": [6.4, 6.69, 6.69, 6.03], "kept": 6.03, "tempo": 0.85, "after": 5.12}
+{"id": "torah-exodus-19-11", "voice": "m", "syllables": 34, "takes": [5.28, 6.03, 6.34, 6.34], "kept": 5.28, "tempo": 0.871, "after": 4.61}
+{"id": "torah-exodus-19-17", "voice": "m", "syllables": 29, "takes": ["HTTP Error 429: Too Many Requests", 6.47, 6.53, 5.75], "kept": 5.75, "tempo": 0.85, "after": 4.9}
+{"id": "torah-exodus-19-23", "voice": "m", "syllables": 41, "takes": [5.73, 5.5, 5.5, 5.47], "kept": 5.47, "tempo": 0.85, "after": 4.65}
+{"id": "torah-exodus-20-4", "voice": "m", "syllables": 44, "takes": [6.63, 6.63, 6.36, 5.33], "kept": 5.33, "tempo": 0.863, "after": 4.67}
+{"id": "torah-exodus-20-10", "voice": "m", "syllables": 54, "takes": [6.12, 7.05, 5.91, "HTTP Error 429: Too Many Requests"], "kept": 5.91, "tempo": 0.85, "after": 5.01}
+{"id": "torah-exodus-20-16", "voice": "m", "syllables": 31, "takes": [7.01, 5.42, 7.18, 7.18], "kept": 5.42, "tempo": 0.85, "after": 4.63}
+{"id": "torah-exodus-20-22", "voice": "m", "syllables": 34, "takes": [5.72, 6.64, 6.67, 6.77], "kept": 5.72, "tempo": 0.85, "after": 4.83}
+{"id": "torah-exodus-21-5", "voice": "m", "syllables": 28, "takes": [5.38, 5.45, 5.11, 5.45], "kept": 5.11, "tempo": 0.9, "after": 4.75}
+{"id": "torah-exodus-21-11", "voice": "m", "syllables": 19, "takes": [5.14, 5.76, 5.69, 5.76], "kept": 5.14, "tempo": 0.895, "after": 4.59}
+{"id": "torah-exodus-21-17", "voice": "m", "syllables": 11, "takes": [6.18, 6.04, 7.14, 7.14], "kept": 6.04, "tempo": 0.85, "after": 5.19}
+{"id": "torah-exodus-21-23", "voice": "m", "syllables": 16, "takes": [5.37, 5.37, "HTTP Error 429: Too Many Requests", "HTTP Error 429: Too Many Requests"], "kept": 5.37, "tempo": 0.857, "after": 4.65}
+{"id": "torah-exodus-21-29", "voice": "m", "syllables": 42, "takes": [5.63, 5.28, 5.88, 4.95], "kept": 4.95, "tempo": 0.929, "after": 4.62}
+{"id": "torah-exodus-21-35", "voice": "m", "syllables": 35, "takes": [5.26, 5.26, 5.26, 5.83], "kept": 5.26, "tempo": 0.875, "after": 4.62}
+{"id": "torah-exodus-22-4", "voice": "m", "syllables": 36, "takes": [5.54, 4.8], "kept": 4.8, "tempo": 0.958, "after": 4.58}
+{"id": "torah-exodus-22-10", "voice": "m", "syllables": 35, "takes": [5.59, 5.93, 5.18, 6.58], "kept": 5.18, "tempo": 0.888, "after": 4.59}
+{"id": "torah-exodus-22-16", "voice": "m", "syllables": 24, "takes": [5.36, 4.76], "kept": 4.76, "tempo": 0.966, "after": 4.78}

@@ -11,7 +11,7 @@ import { BOOKS, BOOK_PICTURED_PAGES, FIRST_WORDS, GAMES_ALL, fmt, dictionaryTitl
 export const TILES = [
   ['firstday', '#/firstday', 'Your First 10 Minutes', 'עֲשָׂרָה', 'Build your first word, letter by letter'],
   ['wordfinder', '#/wordfinder', 'Hebrew Word Finder · Level 2', 'מִלָּה', 'Hear, see and find your first real words. No Hebrew experience needed'],
-  ['letters', '#/letters', 'Letters', 'אָלֶף־בֵּית', 'All 27 letters — sounded, traced, remembered'],
+  ['letters', '#/letters', 'Letters', 'אָלֶף־בֵּית', 'Trace the 22 letters and learn their five final forms'],
   ['books', '#/books', 'Little Books', 'סְפָרִים', `${BOOKS} little books, ${fmt(BOOK_PICTURED_PAGES)} pictured pages`],
   ['games', '#/games', 'All the Games', 'מִשְׂחָקִים', 'Every game in one place — letters, words, roots and rhymes'],
   ['tugowar', '#/tugowar', 'Antonym Tug-of-War', 'מִשְׂחָק', 'Games — pull the rope with opposites'],
@@ -89,12 +89,12 @@ export function showcaseNode(ctx) {
     h('p', { class: 'show-sub' }, 'Read prayers, Torah and everyday Hebrew in your tradition. For now, listen with an Israeli voice.'),
     // One front door (27 Nov 2026 review: three competing starts). A first visit is told where to begin; the other two
     // buttons stay, as side doors. home.view.js hides the first button and this line once the first 10 minutes are done.
-    h('p', { class: 'show-start-here' }, 'New to Hebrew?'),
+    h('p', { class: 'show-start-here' }, 'New to Hebrew? Start here.'),
     h('p', { class: 'show-cta' },
       h('a', { class: 'btn show-btn', href: '#/firstday' }, 'Start your first 10 minutes'),
       ' ',
       h('a', { class: 'btn secondary show-btn2', href: '#/books' }, 'Choose a storybook'),
-      has('shabbat') ? h('a', { class: 'btn secondary show-btn3', href: '#/shabbat' }, 'Follow the Shabbat service') : null)), // lane 5: Shabbat Companion
+      has('shabbat') ? h('a', { class: 'btn secondary show-btn3', href: '#/shabbat' }, 'Find the Shema in the Shabbat service') : null)), // lane 5: Shabbat Companion
     mascotBox);
   return h('section', { class: 'showcase', 'aria-label': 'Explore Aleph' },
     h('div', { class: 'show-hero' },

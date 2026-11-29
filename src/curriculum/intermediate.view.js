@@ -349,7 +349,7 @@ function mountLesson(root, ctx, id) {
       const title = el("h2", { id: "alef-int-ex", tabindex: "-1" }, `${retry ? "Try again - " : ""}${TYPE_LABEL[ex.type] || ex.type}: ${where}`);
       const sec = el("section", { class: "card alef-ex-card", "aria-labelledby": "alef-int-ex", "data-type": ex.type, "data-ex": ex.id }, node, status, why, el("div", { class: "row alef-actionbar" }, lead, next, undo, skip));
       body.replaceChildren(bar.node, title, ...(skippedP ? [skippedP] : []), sec, note,
-        el("p", {}, el("a", { href: `#/intermediate/${lesson.id}` , onclick: (e) => { e?.preventDefault?.(); offKeys(); body.replaceChildren(...intro()); } }, "Back to the words")));
+        el("p", {}, el("a", { href: `#/intermediate/${lesson.id}` , onclick: (e) => { e?.preventDefault?.(); offKeys(); body.replaceChildren(...intro()); } }, "Review the lesson words")));
       title.focus?.();
       offKeys = onKeys((e) => {
         if (/^[1-9]$/.test(e.key)) { const b = body.querySelectorAll?.(".alef-int-opt")?.[Number(e.key) - 1]; if (b && !b.disabled) b.click(); }
@@ -366,7 +366,7 @@ function mountLesson(root, ctx, id) {
         await persist({ score: right, total: exs.length });
         try { await storeSet(ctx, CHECKS_KEY, withCheck(await storeGet(ctx, CHECKS_KEY, {}), lesson.id, right, exs.length, Date.now(), Date.now() - t0)); } catch { /* C8: the record is optional */ }
         if (!alive) return;
-        body.replaceChildren(summaryNode({ passed: false, ctx, title: "Not passed yet — try again", countText: `${right} of ${exs.length} right on the first try.`, stats: { ...st2, accuracy: st2.answered ? st2.right / st2.answered : null },
+        body.replaceChildren(summaryNode({ passed: false, ctx, title: "Practice these words and try again", countText: `${right} of ${exs.length} right on the first try.`, stats: { ...st2, accuracy: st2.answered ? st2.right / st2.answered : null },
           ms: Date.now() - t0, need: passMark(exs.length), of: exs.length, wasDone: !!mine.done, missedLabels: missed.map(exLabel), cardsUpdated,
           onRetry: () => { started = true; offKeys(); begin(); show(); }, retryLabel: "Try again",
           extraLinks: [el("a", { class: "btn secondary", href: "#/intermediate" }, "All intermediate lessons")] }));

@@ -17,7 +17,7 @@ export const passMarkText = (n) => (n > 0 ? `${passMark(n)} of ${n} (${passPerce
 export function passRuleText(n) {
   if (!n) return "";
   const need = passMark(n);
-  return `To pass: at least ${need} of ${n} right on the first try (${passPercent(n)}%). Below that the lesson is not marked done, and no lesson XP is given; your review cards are still updated, and you can try again.`;
+  return `To pass: at least ${need} of ${n} right on the first try (${passPercent(n)}%). If you miss the mark, you can try again. Your review cards still update. You earn lesson XP when you pass.`;
 }
 /** "1 retry so far" / "2 retries so far" (empty for none). */
 export const retryText = (n) => (n > 0 ? `${n} ${n === 1 ? "retry" : "retries"} so far` : "");

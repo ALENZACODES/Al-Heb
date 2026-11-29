@@ -164,7 +164,7 @@ function mountMap(root, ctx) {
     // A learner who has been through "Your First 10 Minutes" has met the first letters: lesson 1 is then the full lesson, not a first meeting.
     let metFirst = false; try { const fp = ctx?.store?.get?.("firstday.progress"); metFirst = !!(fp && (fp.done || (Array.isArray(fp.wins) && fp.wins.length))); } catch { /* no store */ }
     const say = !next ? "You finished every lesson in this track. Amazing!"
-      : doneCount === 0 && metFirst && next.id === "r01" ? "You’ve met Shin and Bet. Practice both letters in your first full lesson. Allow about " + next.estMinutes + " minutes, or do part of it today."
+      : doneCount === 0 && metFirst && next.id === "r01" ? "You have met Shin and Bet. Practice both letters in your first full lesson. Allow about " + next.estMinutes + " minutes, or do part of it today."
       : doneCount === 0 ? "Your daily goal is " + goalMinutes + " minutes. The first lesson takes about " + next.estMinutes + " minutes. You can pause and return."
       : streak > 1 && !st.streak.activeToday ? `${streak} days in a row! One lesson keeps it going.`
       : "Ready for the next one? You're doing great.";

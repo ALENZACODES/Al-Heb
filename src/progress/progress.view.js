@@ -136,7 +136,7 @@ export async function mount(root, ctx) {
     const HREF_ROUTE = { '#/learn': 'learn', '#/read': 'read', '#/vocab': 'vocab', '#/timedread': 'timedread', '#/service': 'service', '#/firstday': 'firstday', '#/firstday/ladder': 'firstday-ladder' };
     const nowRows = readNowSummary(s, d, c);
     sections.push(h('section', { class: 'card', 'aria-labelledby': 'pg-h-now' }, h('h2', { id: 'pg-h-now' }, 'What have I practiced?'),
-      h('p', { class: 'small muted' }, 'See what you’ve practiced in lessons and tracing. Your own reading notes are marked “self-reported.” These totals track practice, not fluency.'),
+      h('p', { class: 'small muted' }, 'See what you’ve practiced in lessons and tracing. Your own reading notes are marked “self-reported.” None of it is a fluency score.'),
       h('ul', { class: 'pg-now' }, ...nowRows.map((row) => h('li', { 'data-now': row.id },
         h('span', {}, row.label, row.measured === 'self' ? h('span', { class: 'pg-self' }, ' self-reported') : null),
         h('span', { class: 'pg-now-v' }, row.value),
@@ -254,7 +254,7 @@ export async function mount(root, ctx) {
       try { recordMilestones(store, evals, now()); } catch { /* the list still shows; the dates just are not kept this time */ }
       const rows = milestoneRows(evals, readSnapshot(store).milestonesStore);
       sections.push(h('section', { class: 'card', 'aria-labelledby': 'pg-h-ms' }, h('h2', { id: 'pg-h-ms' }, 'Milestones'),
-        h('p', { class: 'small muted' }, 'A word counts once you’ve reviewed its card. You time your own readings. A line counts toward coverage once you’ve studied all its letters and vowel marks.'),
+        h('p', { class: 'small muted' }, 'These milestones carry no certificate, badge or level. A word counts once you’ve reviewed its card. You time your own readings. A line counts toward coverage once you’ve studied all its letters and vowel marks.'),
         h('ul', { class: 'pg-ms' }, ...rows.map((m) => h('li', { 'data-ms': m.id, 'data-done': m.achieved ? '1' : '0' },
           h('span', { class: `pg-tag ${m.achieved ? 'done' : ''}` }, m.achieved ? 'Reached' : 'Not yet'), m.label,
           m.achieved ? h('span', { class: 'small muted' }, ` (${m.dateText})`) : h('span', { class: 'small muted' }, m.need > 1 ? ` (${m.have} of ${m.need})` : ''),

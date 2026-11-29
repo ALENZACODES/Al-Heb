@@ -158,6 +158,8 @@ test("motion audit: animations match the reviewed inventory, loops are slow, and
     // Arcade board reactions (assets/css/arcade.css, 2026-11-26): Rimon hops once (0.6 s) on a right answer and shakes once (0.45 s) on a
     // wrong one, never looping; reduced motion and calm mode (quiet) switch them off.
     'arc-cheer', 'arc-oops',
+    // One 200 ms card turn, limited to motion-enabled screens outside calm mode.
+    'reveal-letter',
     // First-minute pass (assets/css/polish.css, 2026-11-10), reviewed: the welcome page slides in once (0.22 s), Rimon's bubble pops in
     // once (0.42 s), the first letter grows in once, the streak flame pops once when the day lights; the current lesson on the path
     // rises 3 px every 2.4 s (transform only, no colour or brightness change). The global reduced-motion and calm rules switch all off.
@@ -467,7 +469,7 @@ test("plain-language pass: same strings, shorter sentences, fewer long words; ev
   assert.ok(r.after.grade <= r.before.grade, `grade ${r.before.grade} -> ${r.after.grade}`);
   for (const x of r.rows) assert.ok(x.after.avgSentence <= 13, `${x.id}: ${x.after.avgSentence} words per sentence`);
   const { PLAIN, plain } = await import("../src/shell/plain-copy.js");
-  assert.equal(plain("closingSolid", { n: 3 }), "Good work. 3 to look at again. They are in your review.");
+  assert.equal(plain("closingSolid", { n: 3 }), "In your next review: 3 to practice again.");
   assert.match(plain("wipeHelp", { word: "DELETE" }), /Type DELETE to turn on the button\.$/);
   for (const [k, v] of Object.entries(PLAIN)) assert.ok(!/\{(?!n\}|word\})/.test(v), k);
   const m = R.measure("It is a cat. It sat on a mat and looked at the sun today.");

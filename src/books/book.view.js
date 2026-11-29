@@ -47,7 +47,7 @@ export async function mount(root, ctx) {
     root.append(h("p", { class: "muted" }, "This book could not be loaded."));
     return;
   }
-  root.append(h("p", {}, h("a", { href: "#/books" }, "← All books")));
+  root.append(h("p", {}, h("a", { href: "#/books" }, "Back to all books")));
   root.append(h("h1", {}, book.titleEn));
   import('../bridge/chip.js').then((m) => m.attachChip(root, ctx)).catch(() => { /* the screen works without the stage line */ }); // your reading-ladder stage, on every reading screen
   const num = shelfNumber(id, shelfBooks);
@@ -179,8 +179,8 @@ export async function mount(root, ctx) {
     page++; render();
     const np = book.pages[page];
     if (np.audioHeld) { audioState.textContent = HELD_PAGE; return; }
-    if (!np.audio || !np.audio[v]) { audioState.textContent = "Read along stopped: this page's voice is not recorded yet."; return; }
-    startVoice(v, v === "m" ? "Listen (Ari)" : "Listen (Noa)");
+    if (!np.audio || !np.audio[v]) { audioState.textContent = "Read-along stopped here. This page has no clip for the selected reader."; return; }
+    startVoice(v);
   });
   audioEl.addEventListener("error", () => { if (wanted && audioEl.getAttribute("src")) audioState.textContent = "This page’s clip did not load."; });
 
@@ -194,18 +194,18 @@ export async function mount(root, ctx) {
     playingLabel = ""; audioState.textContent = "";
   };
   /** Play this page in one voice (Listen buttons, and read along turning to the next page). */
-  async function startVoice(voice, label) {
+  async function startVoice(voice) {
     const p = book.pages[page];
     if (p.audioHeld) { audioState.textContent = HELD_PAGE; return; }
-    if (!p.audio || !p.audio[voice]) { audioState.textContent = "This page's voice is not recorded yet."; return; }
+    if (!p.audio || !p.audio[voice]) { audioState.textContent = "This page has no clip for the selected reader."; return; }
     const tok = ++playToken, at = page;
     audioState.textContent = "Loading…";
-    playingLabel = String(label).replace(/^▶\s*/, "");
+    playingLabel = voice === "m" ? "Ari" : "Noa";
     wanted = true; voiceNow = voice;
     if (audioEl.getAttribute("src") !== p.audio[voice]) audioEl.setAttribute("src", p.audio[voice]); // already primed: keep what has loaded
     applyReaderRate(audioEl, readerSlow()); // normal pace unless the learner chose Slower (this session only)
     try { await audioEl.play(); if (tok !== playToken || at !== page) { try { audioEl.pause(); } catch { /* stopped */ } } }
-    catch { if (tok === playToken && at === page) audioState.textContent = "This page's voice is not recorded yet."; }
+    catch { if (tok === playToken && at === page) audioState.textContent = "The clip couldn’t play. Try the Listen button again."; }
   }
   const render = () => {
     if (page !== shownPage) { stopVoice(); shownPage = page; primeVoice(); }
@@ -234,7 +234,7 @@ export async function mount(root, ctx) {
 
     const listen = (voice, label) => h("button", {
       type: "button", class: "btn book-listen",
-      onclick: () => startVoice(voice, label),
+      onclick: () => startVoice(voice),
     }, label);
     const along = h("button", {
       type: "button", class: "btn secondary book-along", "aria-pressed": String(readAlong),
@@ -256,9 +256,9 @@ export async function mount(root, ctx) {
       : h("div", { class: "book-listen-row" }, listen("f", "▶ Listen (Noa)"), listen("m", "▶ Listen (Ari)"), slower, along, audioState));
     if (readAlong && !p.audioHeld) stage.append(h("p", { class: "muted al-est book-along-note" }, measured?.[String(p.n)]?.[voiceNow || prefVoice()] ? MEASURED_NOTE : ESTIMATED_NOTE));
 
-    const prev = h("button", { type: "button", class: "btn", onclick: () => { if (page > 0) { page--; render(); } } }, "← Previous");
+    const prev = h("button", { type: "button", class: "btn", onclick: () => { if (page > 0) { page--; render(); } } }, "Previous page");
     const next = h("button", { type: "button", class: "btn primary", onclick: () => { if (page < book.pages.length - 1) { page++; render(); } } },
-      page === book.pages.length - 1 ? "The end" : "Next →");
+      page === book.pages.length - 1 ? "The end" : "Next page");
     if (page === 0) prev.setAttribute("disabled", "");
     if (page === book.pages.length - 1) next.setAttribute("disabled", "");
     stage.append(h("div", { class: "book-nav" }, prev,

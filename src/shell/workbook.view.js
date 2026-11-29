@@ -50,7 +50,7 @@ export async function mount(root, ctx) {
           ['everyday-hebrew', 'Everyday Hebrew', '5 pages', 'Read short exchanges at a restaurant, on the street, in a shop and at a hotel.'],
           ['final-forms', 'Five Final Forms', '1 page', 'Match each letter to the form it takes at the end of a word.'],
           ['noun-gender', 'Learn the Noun With Its Gender', '1 page', 'Sort eight nouns, then fold back the answer key to check.'],
-        ].map(([file, title, pages, detail]) => h('li', {}, h('a', { href: 'assets/workbook/' + file + '.pdf' }, title + ' · ' + pages + ' (PDF)'), h('p', { class: 'muted' }, detail))))),
+        ].map(([file, title, pages, detail]) => h('li', {}, h('a', { href: 'assets/workbook/practice/' + file + '.pdf' }, title + ' · ' + pages + ' (PDF)'), h('p', { class: 'muted' }, detail))))),
     h('section', { class: 'card wb-noprint', 'aria-labelledby': 'wb-make' }, h('h2', { id: 'wb-make' }, 'Make a workbook'), status, builder),
     preview,
     h('section', { class: 'card wb-noprint', 'aria-labelledby': 'wb-files' }, h('h2', { id: 'wb-files' }, 'Letter-tracing PDFs'),

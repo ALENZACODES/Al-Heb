@@ -122,10 +122,10 @@ export function bookPage(h, heSpan, ctx, { id, book, shelfBooks, onChange }) {
     try { await ctx?.store?.set?.(MARKS_KEY, { on: marks }); } catch { /* the choice is for this visit only then */ }
     say.textContent = marks ? `New words are underlined: tap one for its meaning. ${KNOWN_RULE}` : 'New-word marks are off.';
     fire();
-  } }, 'Mark new words');
+  } }, 'Underline new words');
   const enAll = h('button', { type: 'button', class: 'btn secondary book-en-all', 'aria-pressed': 'false', onclick: () => {
     allEnglishHidden = !allEnglishHidden; enAll.setAttribute('aria-pressed', String(allEnglishHidden)); hiddenEn.clear(); fire();
-  } }, 'Hide English on every page');
+  } }, 'Hide English throughout this book');
   (async () => {
     try { const m = await ctx?.store?.get?.(MARKS_KEY); if (m?.on) { marks = true; marksBtn.setAttribute('aria-pressed', 'true'); } } catch { /* default off */ }
     places = obj(await readStore(ctx, 'books.v1'));
@@ -163,7 +163,7 @@ export function bookPage(h, heSpan, ctx, { id, book, shelfBooks, onChange }) {
     /** The page's English line, hideable for this page or for every page (E7). */
     en(p, page) {
       const hidden = allEnglishHidden ? !hiddenEn.has(page) : hiddenEn.has(page);
-      const btn = h('button', { type: 'button', class: 'btn secondary book-en-toggle', 'aria-pressed': String(hidden), onclick: () => { if (hiddenEn.has(page)) hiddenEn.delete(page); else hiddenEn.add(page); fire(); } }, hidden ? 'Show English' : 'Hide English');
+      const btn = h('button', { type: 'button', class: 'btn secondary book-en-toggle', 'aria-pressed': String(hidden), onclick: () => { if (hiddenEn.has(page)) hiddenEn.delete(page); else hiddenEn.add(page); fire(); } }, hidden ? 'Show English on this page' : 'Hide English on this page');
       return h('div', { class: 'book-en-row' }, hidden ? null : h('p', { class: 'muted book-en' }, p.en), btn);
     },
     /** After the book is finished: the completion card link (E8) and the next book in the same level (E10). */

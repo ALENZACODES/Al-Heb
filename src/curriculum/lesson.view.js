@@ -98,7 +98,7 @@ export function mountLesson(root, ctx, lessonId) {
         const open = isAudioFree(ctx);
         const nodes = [...lesson.letters.map((id) => soundTextNode(el, letterSoundText(id, sd, congregation))), ...lesson.vowels.map((id) => soundTextNode(el, vowelSoundText(id, sd, congregation)))].filter(Boolean);
         if (open) nodes.forEach((n) => n.setAttribute("open", ""));
-        soundBox.replaceChildren(...(nodes.length ? [el("h2", { class: "alef-draft-h" }, "How these sounds are said, in words"), ...nodes] : []));
+        soundBox.replaceChildren(...(nodes.length ? [el("h2", { class: "alef-draft-h" }, "Pronunciation guide"), ...nodes] : []));
       }).catch(() => {});
     }
     const hooks = !teach ? [] : lesson.letters.map((id) => c.mnemonics?.get(id)).filter(Boolean);
@@ -211,7 +211,7 @@ export function mountLesson(root, ctx, lessonId) {
     const lastPart = [...parts].reverse().find((n) => n && typeof n === 'object' && (n.tagName === 'SECTION' || n.tagName === 'P'));
     let visited = testOut || isDone || carried > 0 || typeof IntersectionObserver !== 'function' || !lastPart;
     const gateNote = el("p", { class: "muted", id: "alef-check-gate", role: "note" },
-      visited ? "" : "Look through the lesson first — the quick check opens when you reach the end of it, or press “Go to the quick check” at the top. (If you already know this lesson, “Test out” on the lesson list is a short test you can pass instead.)");
+      visited ? "" : "Read to the end of the lesson to open the quick check. To jump there now, choose “Go to the quick check” at the top.");
     const syncGate = () => {
       const gated = !visited && !unmet.length && !!questions.length;
       startBtn.disabled = gated || !!unmet.length || !questions.length;
@@ -232,7 +232,7 @@ export function mountLesson(root, ctx, lessonId) {
       const intro = el("p", { class: "card alef-check-rule", id: "alef-check-rule", role: "note" },
         el("strong", {}, testOut ? `Test out: ${questions.length} question${questions.length === 1 ? "" : "s"}. ` : `Quick check at the end: ${questions.length} question${questions.length === 1 ? "" : "s"}. `),
         passRuleText(questions.length),
-        testOut ? " Pass it and this lesson counts as done without studying it. Retries of a missed question do not count toward the pass." : " The check is at the end of the lesson; look through the lesson first, or go straight to it.",
+        testOut ? " Pass to complete this lesson. Only your first answer to each question counts." : " Read the lesson first, or go straight to the check.",
         " ", testOut || unmet.length ? null : goCheck);
       const at = parts.findIndex((n) => n && /\balef-meta\b/.test(n.className || ""));
       const objSlot = el("div", { class: "alef-objectives-slot" });

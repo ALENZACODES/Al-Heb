@@ -167,7 +167,7 @@
   },
   "v40aec0e4": {
    "asset": "VOC_home_04",
-   "gloss": "table, desk",
+   "gloss": "table",
    "he": "שֻׁלְחָן",
    "pos": "noun",
    "source": "vocab5k",
@@ -302,7 +302,7 @@
   },
   "v45d1d6f9": {
    "asset": "VOC_market_03",
-   "gloss": "grains of various plants that grow in bunches",
+   "gloss": "grape",
    "he": "עֵנָב",
    "pos": "noun",
    "source": "vocab5k",
@@ -383,7 +383,7 @@
   },
   "h6fc590a9": {
    "asset": "VOC_transport_01",
-   "gloss": "aeroplane",
+   "gloss": "plane (an airplane)",
    "he": "מָטוֹס",
    "pos": "noun",
    "source": "words.json",
@@ -410,7 +410,7 @@
   },
   "v8a51db0d": {
    "asset": "VOC_transport_02",
-   "gloss": "briefcase, a suitcase",
+   "gloss": "suitcase",
    "he": "מִזְוָדָה",
    "pos": "noun",
    "source": "vocab5k",

@@ -401,7 +401,8 @@ for (const g of G3_GAMES) {
       assert.ok(r.rec?.levels?.[level]?.plays === 1, 'best score saved for the level');
       assert.ok(r.next.includes('#/' + nextG3(g.id).id), 'the results card hands on to the next grammar game');
       assert.equal(findName(r.text).filter((w) => w.kind !== 'abbrev').length, 0, `${g.id} level ${level} never shows the written name`);
-      assert.doesNotMatch(r.text, /\broots?\b|undefined|NaN|\[object/i, `${g.id} level ${level}: no "root" claim and no broken text`);
+      assert.doesNotMatch(r.text, /\broots?\b|undefined|\[object/i, `${g.id} level ${level}: no "root" claim and no broken text`);
+      assert.doesNotMatch(r.text, /\bNaN\b/, `${g.id} level ${level}: no NaN (case-sensitive, so "financial" is fine)`);
     }
   });
 }

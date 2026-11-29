@@ -147,7 +147,7 @@ test('speak read aloud and shadowing: respelling line, setting line and Listen n
     assert.equal(/made by rules/.test(byId(root, `${tab}-setting`).textContent), t !== 'israeli');
     byId(root, `${tab}-listen`).click();
     const st = () => root.find((n) => n.attrs.role === 'status').map((n) => n.textContent).join(' ');
-    await waitFor(() => /Played the browser/.test(st()));
+    await waitFor(() => /device’s Hebrew voice/.test(st()));
     if (t === 'israeli') assert.doesNotMatch(st(), /recording yet/); else assert.ok(st().includes(audioNote(t)), st());
     (seen[tab] ??= {})[t] = rs; un();
   }

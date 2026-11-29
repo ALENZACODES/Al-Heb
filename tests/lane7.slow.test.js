@@ -28,11 +28,12 @@ test('D-30: the Slow button plays the same clip once at the slow speed; Listen k
   assert.equal(slow.attrs['aria-label'], 'Listen to he returned, slowly');
   assert.match(slow.textContent, /Slow$/);
   await slow.click();
-  assert.deepEqual(calls[0], { kind: 'word', id: 'r01-w1', o: { rate: 'slow', noEcho: true } });
+  assert.deepEqual([calls[0].kind, calls[0].id, calls[0].o.rate, calls[0].o.noEcho], ['word', 'r01-w1', 'slow', true]);
+  assert.equal(typeof calls[0].o.onMedia, 'function');
   assert.match(note.textContent, /^Slow speed\./);
   const listen = playButton({ audio }, 'word', 'r01-w1', 'Listen to he returned', note);
   await listen.click();
-  assert.deepEqual(calls[1].o, {}, 'Listen passes no rate: the learner\'s normal speed applies');
+  assert.equal(calls[1].o.rate, undefined, 'Listen passes no rate: the learner\'s normal speed applies');
 });
 
 test('D-30: no Slow button without a clip, or when the learner uses no audio', () => {

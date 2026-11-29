@@ -122,7 +122,7 @@ test('M-04: one shared playing / finished / failed line, and the shell audio rep
   assert.deepEqual(seen, ['start', 'playing', 'finished']);
   const b = mk({ source: 'none', reason: 'no-hebrew-browser-voice' }); const fails = []; b.onPlay((e) => fails.push(e));
   await b.play('word', 'x');
-  assert.equal(fails.at(-1).phase, 'failed');
+  assert.equal(fails.at(-1).phase, 'unavailable');
   assert.match(fails.at(-1).why, /Hebrew voice/);
   assert.match(src('src/app.js'), /installPlayState\(\{ audio \}\)/);
 });

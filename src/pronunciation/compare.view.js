@@ -11,8 +11,8 @@
  * Store key "compare.v1": { text, recent: [up to 8 texts] }.
  * ctx extras for tests: ctx.compareData {index, shards:{file:json}, reasons, picks}, ctx.speech, ctx.UtteranceCtor, ctx.compareSsml.
  */
-import { TRADITIONS, TRADITION_LABELS, STORE_KEY, NOTICE, tokenize, shardOf, shardFile, variantsOf, syllablesOf, describeDifferences, speechPlan, joinWords } from './compare.model.js';
-import { speechText } from '../shell/names.js';
+import { TRADITIONS, TRADITION_LABELS, STORE_KEY, NOTICE, tokenize, shardOf, shardFile, variantsOf, syllablesOf, describeDifferences, joinWords } from './compare.model.js';
+import { hearHebrew } from '../audio/hear.js';
 
 const DIR = new URL('../../data/pronunciation/runtime/', import.meta.url);
 const CSS = `
@@ -43,8 +43,6 @@ export function mount(root, ctx) {
   };
   const listen = (n, t, f) => n.addEventListener(t, f);
   let alive = true;
-  const synth = () => (ctx?.speech !== undefined ? ctx.speech : globalThis.speechSynthesis);
-  const UtteranceCtor = () => ctx?.UtteranceCtor || globalThis.SpeechSynthesisUtterance;
 
   const style = h('style', {}, CSS);
   const title = h('h1', { id: 'view-title', tabindex: '-1' }, 'Compare pronunciations');
@@ -105,35 +103,22 @@ export function mount(root, ctx) {
   }
 
   function play(trad) {
-    const words = current?.known ?? [];
-    const plan = speechPlan(trad, words, { ssml: !!ctx?.compareSsml });
-    const s = synth(); const U = UtteranceCtor();
-    if (!plan || !s || !U) { say('No speech voice is available here, so this is text only.'); return; }
-    try {
-      if (plan.kind !== 'respelling' && typeof s.getVoices === 'function') {
-        const v = s.getVoices();
-        if (Array.isArray(v) && v.length && !v.some((x) => /^he/i.test(x.lang || ''))) { say('No Hebrew voice was found on this device, so this is text only.'); return; }
-      }
-      s.cancel?.();
-      const u = new U(speechText(plan.text)); u.lang = plan.lang; u.rate = 0.85;
-      s.speak(u);
-      say(`Playing ${TRADITION_LABELS[trad]}: ${plan.note}.`);
-    } catch { say('The voice could not play this, so it is text only.'); }
+    const words = current?.known || [];
+    return hearHebrew(ctx, { text: words.map(w => w.he).join(' '), reading: joinWords(words, trad, 'simple'), tradition: trad }, status);
   }
 
   function render(tokens, known, unknown, diff) {
     const cards = TRADITIONS.map((t) => {
       const ipa = joinWords(known, t, 'ipa'); const simple = joinWords(known, t, 'simple');
-      const plan = speechPlan(t, known, { ssml: !!ctx?.compareSsml });
-      const canSpeak = !!(synth() && UtteranceCtor());
-      const btn = h('button', { type: 'button', class: 'btn', 'data-play': t, 'aria-label': `Listen to the ${TRADITION_LABELS[t]} reading (${plan?.kind === 'respelling' ? 'approximation by an English voice' : 'Hebrew voice'})`, disabled: canSpeak ? null : true }, canSpeak ? 'Listen' : 'Listen (no voice here)');
+      const canSpeak = !!ctx?.audio?.play;
+      const btn = h('button', { type: 'button', class: 'btn', 'data-play': t, 'aria-label': `Listen to the ${TRADITION_LABELS[t]} reading`, disabled: canSpeak ? null : true }, canSpeak ? 'Listen' : 'Listen (no voice here)');
       listen(btn, 'click', () => play(t));
       return h('section', { class: 'cmp-card', 'aria-labelledby': `cmp-h-${t}`, 'data-tradition': t },
         h('h2', { id: `cmp-h-${t}` }, TRADITION_LABELS[t]),
         h('p', { class: 'cmp-ipa', dir: 'ltr', lang: 'und-fonipa' }, stressed(ipa)),
         h('p', {}, h('span', { class: 'cmp-note' }, 'Respelling: '), h('span', { dir: 'ltr' }, simple)),
         btn,
-        plan ? h('p', { class: 'cmp-note' }, `Sound: ${plan.note}.`) : null);
+        h('p', { class: 'cmp-note' }, 'The clip plays when available. The English letters show this reading.'));
     });
     const why = h('section', { 'aria-labelledby': 'cmp-why' },
       h('h2', { id: 'cmp-why' }, 'What differs and why'),
@@ -183,5 +168,5 @@ export function mount(root, ctx) {
     if (start) { input.value = start; await compare(start); } else say('Type a Hebrew word or phrase with vowel points, or pick an example.');
   })();
 
-  return () => { alive = false; try { synth()?.cancel?.(); } catch { /* ignore */ } wrap.remove?.(); style.remove?.(); };
+  return () => { alive = false; try { ctx?.audio?.stop?.(); } catch { /* ignore */ } wrap.remove?.(); style.remove?.(); };
 }

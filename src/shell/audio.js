@@ -2,6 +2,8 @@
 // The wrapper keeps the player's interface (play, playSequence, has, status, stop) and publishes what is actually
 // being used for sound: a recorded file, the browser's text-to-speech voice, or nothing.
 // Status wording comes from ./audio-labels.js (one table for every screen and report).
+import { READ_INSTEAD, STARTUP_MS } from '../audio/hebrew-speech.js';
+import { respell } from '../pronunciation/forTradition.js';
 import { fileLabel, isSyntheticStatus, STATUS_LABELS, PLAYS_ISRAELI } from './audio-labels.js';
 import { spokenClips } from './audio-truth.js';
 import { gameMusic } from '../audio/music.js';
@@ -32,6 +34,7 @@ export function summarizeManifest(manifest) {
 /** Pure: status text for the indicator from a player plan/result. */
 export function describeResult(r, congregation = 'israeli') {
   if (!r) return { mode: 'none', text: '' };
+  if (r.readingHint) return { mode: 'none', text: r.readingHint };
   if (r.source === 'file') {
     return { mode: 'file', text: `Sound: ${fileLabel(r.entryStatus, r.fileTradition || r.tradition, r.entrySource)} · ${TRAD[r.tradition || congregation] || r.tradition || congregation} reading shown · ${r.voice === 'm' ? 'Man (Ari)' : 'Woman (Noa)'}` };
   }
@@ -46,7 +49,7 @@ export function describeResult(r, congregation = 'israeli') {
 
 /** Status from a real media event. Clicking Play does not produce this line. */
 export function playbackLine(ev, plan = ev || {}) {
-  const who = `${TRAD[plan.tradition] || plan.tradition || 'Israeli'} reading shown · ${plan.voice === 'm' ? 'Man (Ari)' : 'Woman (Noa)'}`;
+  const who = plan.voice === 'm' ? 'Man (Ari)' : 'Woman (Noa)';
   const speed = ev?.rate === 0.7 ? ' Slow, 0.7×.' : ev?.rate === 1 || !Number.isFinite(ev?.rate) ? ' Normal speed.' : ` ${ev.rate}× speed.`;
   if (ev?.type === 'playing' && (plan.source === 'file' || ev?.source === 'file')) {
     return { mode: 'file', text: `Playing: ${fileLabel(plan.entryStatus, plan.fileTradition || plan.tradition, plan.entrySource)} · ${who}.${speed}` };
@@ -58,6 +61,8 @@ export function playbackLine(ev, plan = ev || {}) {
   if (ev?.type === 'ended' && ev?.step === 'first') return { mode: 'idle', text: 'Now slowly.' };
   if (ev?.type === 'ended') return { mode: 'idle', text: 'Sound finished.' };
   if (ev?.type === 'error') return { mode: 'none', text: 'The clip did not load.' };
+  if (ev?.type === 'paused') return { mode: 'idle', text: 'Paused.' };
+  if (ev?.type === 'waiting') return { mode: 'idle', text: 'Waiting for the clip…' };
   if (ev?.type === 'stopped') return { mode: 'idle', text: 'Sound stopped.' };
   return { mode: 'none', text: 'No sound: unavailable.' };
 }
@@ -157,36 +162,55 @@ export function createShellAudio({ settings, manifest, loadManifest, loadSummary
     if (pending) return pending;
     if (typeof loadManifest !== 'function') return Promise.resolve(false);
     if (mstate !== 'checking') { setM('checking'); publish({ mode: 'idle', pending: true, text: 'Checking which clips are available…' }); }
-    pending = Promise.resolve().then(loadManifest).then(async (list) => {
-      inner.extend(list); summary = summarizeManifest(list);
-      // Held clips (S-11): loaded with the list; any failure means no holds, never a broken player.
-      try { if (typeof loadHolds === 'function' && typeof inner.setHeld === 'function') inner.setHeld(await loadHolds()); } catch { /* no holds */ }
-      let shipped = null;
-      try { if (typeof loadSummary === 'function') shipped = await loadSummary(); } catch { shipped = null; } // no count: the line still says what the clips are
+    let timeout;
+    const fetchList = async () => {
+      const [list, holds, shipped] = await Promise.all([
+        loadManifest(),
+        typeof loadHolds === 'function' ? loadHolds() : null,
+        typeof loadSummary === 'function' ? Promise.resolve().then(loadSummary).catch(() => null) : null,
+      ]);
+      return { list, holds, shipped };
+    };
+    pending = Promise.race([
+      Promise.resolve().then(fetchList),
+      new Promise((_, reject) => { timeout = setTimeout(() => reject(new Error('timeout')), 4200); }),
+    ]).then(({ list, holds, shipped }) => {
+      inner.setHeld?.(holds || []); inner.extend(list); summary = summarizeManifest(list);
       setM('ready'); publish(initialText(summary, shipped)); return true;
     }).catch(async () => {
       setM('offline');
-      // The big list is not here (offline, not cached). If the tiny shipped summary says no clip exists at all, there is nothing the
-      // list could add: stay with the honest idle line instead of an alarming "could not be loaded". Unknown summary: say it could not load.
-      let none = false;
-      try { if (typeof loadSummary === 'function') { const t = await loadSummary(); none = !!t && t.recorded === 0 && t.tts === 0; } } catch { none = false; }
-      publish(none ? initialText({ recorded: 0, tts: 0 }) : { mode: 'none', text: "The clip list could not load. This device can read Hebrew if it has a Hebrew voice." });
+      const summaryTask = typeof loadSummary === 'function' ? Promise.resolve().then(loadSummary).catch(() => null) : Promise.resolve(null);
+      let shipped = null;
+      await waitFor([summaryTask.then(value => { shipped = value; })], 200);
+      publish(shipped?.recorded === 0 && shipped?.tts === 0 ? initialText({ recorded: 0, tts: 0 }) : { mode: 'none', text: 'The clip list could not load. Press Listen to try again or follow the written reading.' });
       return false;
-    }).finally(() => { pending = null; });
+    }).finally(() => { clearTimeout(timeout); pending = null; });
     return pending;
   }
-  const settle = () => (mstate === 'checking' || mstate === 'idle' ? ensureManifest() : Promise.resolve());
+  const settle = () => mstate === 'ready' ? Promise.resolve(true) : ensureManifest();
   /** something asked about a clip: start the lazy load the first time, and tell the shell which kind (it may load a shard) */
-  const need = (kind) => {
+  const need = (kind, id) => {
     if (mstate === 'idle') ensureManifest();
     const waits = [];
-    for (const f of needSubs) { try { const r = f(kind); if (r && typeof r.then === 'function') waits.push(r); } catch { /* ignore */ } }
+    for (const f of needSubs) { try { const r = f(kind, id); if (r && typeof r.then === 'function') waits.push(r); } catch { /* ignore */ } }
     return waits;
   };
   // A listener may return a promise (the word-clip shard loading): play() waits for it, at most this long, so the FIRST word a
   // learner taps plays its recording instead of falling to the device voice (silent on a computer with no Hebrew voice).
-  const NEED_WAIT_MS = 8000;
-  const waitFor = (waits) => (waits.length ? Promise.race([Promise.allSettled(waits), new Promise((r) => setTimeout(r, NEED_WAIT_MS))]) : null);
+  function waitFor(waits, ms) {
+    if (!waits.length) return Promise.resolve(true);
+    let timer;
+    return Promise.race([
+      Promise.allSettled(waits).then(() => true),
+      new Promise(resolve => { timer = setTimeout(() => resolve(false), Math.max(0, ms)); }),
+    ]).finally(() => clearTimeout(timer));
+  }
+  function written(result, options) {
+    const text = options?.respelling || respell(result.text || options?.text, result.tradition || settings.get('congregation'));
+    const reason = ['no-hebrew-browser-voice', 'no-speech-synthesis', 'speech-error', 'speech-timeout'].includes(result.reason)
+      ? READ_INSTEAD : 'Sound is unavailable — read it as written here';
+    return { ...result, played: false, readingHint: text ? reason + ': ' + text : reason };
+  }
   const checking = (kind, id) => ({ source: 'none', reason: CHECKING, kind, id });
   const gate = (r, kind, id) => (mstate === 'checking' && r.source !== 'file' ? checking(kind, id) : r);
 
@@ -238,40 +262,49 @@ export function createShellAudio({ settings, manifest, loadManifest, loadSummary
     /** short extra note appended to the sound-status line (e.g. 'audio info unavailable offline'); '' clears it */
     setNote(n) { note = n || ''; publish(raw); },
     subscribe(fn) { subs.add(fn); fn(state); return () => subs.delete(fn); },
-    status: (kind, id, o) => { need(kind); return gate(inner.status(kind, id, opts(o)), kind, id); },
-    has: (kind, id, o) => { need(kind); return inner.has(kind, id, opts(o)); },
+    status: (kind, id, o) => { need(kind, id); return gate(inner.status(kind, id, opts(o)), kind, id); },
+    has: (kind, id, o) => { need(kind, id); return inner.has(kind, id, opts(o)); },
     async play(kind, id, o) {
       const queued = kind === 'torah-chapter' || kind === 'torah-chapter-en' ? { rate: o?.rate } : null;
       if (queued) queuedChapters.add(queued);
-      const waits = need(kind);
-      const epoch = playEpoch;
+      const waits = need(kind, id);
+      if (playsInFlight) inner.stop();
+      const epoch = ++playEpoch;
+      const deadline = Date.now() + STARTUP_MS;
       playsInFlight += 1;
       const token = ++playToken; let phase = 'failed', why = '';
       emitPlay({ phase: 'start', token, kind, id, what: typeof o?.label === 'string' ? o.label : '' });
       try {
-        await settle();
-        await waitFor(waits);
+        const ready = await waitFor([settle()], 3200);
+        const shardsReady = !ready || inner.has?.(kind, id, opts(o)) || await waitFor(waits, deadline - Date.now() - 900);
         if (queued) queuedChapters.delete(queued);
         if (epoch !== playEpoch) { phase = 'stopped'; return { source: 'none', stopped: true, reason: 'stopped' }; }
-        const o2 = opts(queued ? { ...o, rate: queued.rate } : o);
+        if (!ready || (!shardsReady && !inner.has?.(kind, id, opts(o)))) {
+          const r = written({ source: 'none', reason: 'manifest-timeout' }, o);
+          why = r.readingHint; phase = 'unavailable'; publish(describeResult(r)); return r;
+        }
+        const o2 = opts({ ...o, deadline, ...(queued ? { rate: queued.rate } : {}) });
         speechBegin();
         let fromMedia = false;
         try {
           let heldNow = false;
           try { heldNow = !!inner.status?.(kind, id, o2)?.held; } catch { heldNow = false; }
-          const r = await inner.play(kind, id, { ...o2, onMedia(ev) {
+          let r = await inner.play(kind, id, { ...o2, onMedia(ev) {
             // A word boundary from the device voice is for followers only: it is not a status change.
             if (ev?.type === 'boundary') { if (epoch === playEpoch && typeof o?.onMedia === 'function') { try { o.onMedia(ev); } catch { /* ignore */ } } return; }
             fromMedia = true;
-            if (ev?.type === 'playing') emitPlay({ phase: 'playing', token });
             if (epoch !== playEpoch) return;
+            if (ev?.type === 'playing') emitPlay({ phase: 'playing', token, what: playbackLine(ev).text.replace(/^Playing: /, '').replace(/\. (?:Normal speed|Slow, [\d.]+×|[\d.]+× speed)\.$/, '') });
+            if (ev?.type === 'paused' || ev?.type === 'waiting') emitPlay({ phase: ev.type, token });
             publish(playbackLine(heldNow ? { ...ev, held: true } : ev));
             // The caller's own listener (for example the Torah reader's word follower) hears the same events.
             if (typeof o?.onMedia === 'function') { try { o.onMedia(ev); } catch { /* a listener must not break playback */ } }
           } });
           if (epoch !== playEpoch || r?.stopped) { phase = 'stopped'; return { ...r, stopped: true }; }
+          if (r?.source === 'none' && !r.held) r = written(r, o);
           if (!fromMedia || r?.source === 'tts-fallback' || r?.source === 'none' || r?.fileError) publish(describeResult(r));
           if (r && r.source !== 'none' && r.ok !== false && !(r.fileError && r.source !== 'tts-fallback')) phase = 'finished';
+          else if (r?.readingHint) { phase = 'unavailable'; why = r.readingHint; }
           else why = whyNot(r);
           return r;
         } finally { speechEnd(); }
@@ -281,8 +314,10 @@ export function createShellAudio({ settings, manifest, loadManifest, loadSummary
       }
     },
     async playSequence(items, so) {
-      for (const it of items) need(Array.isArray(it) ? it[0] : it && it.kind);
-      await settle();
+      const waits = items.flatMap(it => Array.isArray(it) ? need(it[0], it[1]) : need(it?.kind, it?.id));
+      const ready = await waitFor([settle()], 1800);
+      if (!ready) { const r = written({ source: 'none', reason: 'manifest-timeout' }, items[0]); publish(describeResult(r)); return [r]; }
+      await waitFor(waits, 900);
       speechBegin();
       try {
         const res = await inner.playSequence(items.map((it) => ({ ...(Array.isArray(it) ? { kind: it[0], id: it[1] } : it), ...opts() })), so);

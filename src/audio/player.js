@@ -1,4 +1,5 @@
 // @ts-check
+import { createHebrewSpeech, hebrewVoice, STARTUP_MS } from './hebrew-speech.js';
 import { speechSafeText } from '../shell/names.js';
 // Aleph audio player. Resolution order for play(kind, id):
 //   0. the congregation setting picks which tradition's FILES play: the setting's own bank first (a present, non-missing
@@ -42,13 +43,7 @@ export function chapterPlaybackRate(value) {
 const isChapter = (kind) => kind === 'torah-chapter' || kind === 'torah-chapter-en';
 
 /** A speechSynthesis voice that is actually Hebrew, or null. An empty list is null, not "try the default voice". */
-export function hebrewSynthesisVoice(speech) {
-  if (!speech || typeof speech.getVoices !== 'function') return null;
-  let voices;
-  try { voices = speech.getVoices(); } catch { return null; }
-  if (!Array.isArray(voices)) return null;
-  return voices.find((v) => /^he([-_]|$)/i.test(String(v?.lang || ''))) || null;
-}
+export const hebrewSynthesisVoice = hebrewVoice;
 
 /** Must stay identical to normalizeId in tools/audio/hebrew_data.mjs (a test checks this). */
 export function normalizeId(s) {
@@ -127,6 +122,8 @@ export function createAudio(opts) {
   const wait = opts.wait || ((ms) => new Promise((r) => setTimeout(r, ms)));
   const allowMismatchedTts = !!opts.allowMismatchedTts;
 
+  const speaker = createHebrewSpeech(speech, UtteranceCtor);
+  const byText = new Map();
   const index = new Map();
   const textBy = new Map();
   // Items marked scope:'israeli-only' (survival phrasebook, mnemonic anchor words) exist only in the israeli tradition:
@@ -136,6 +133,11 @@ export function createAudio(opts) {
   // the three hold sets are explained in tools/audio/hold_sets.mjs.
   const chirpHeldPaths = new Set();
   const addEntries = (list) => { for (const e of list) {
+    if (e.text && ['word', 'phrase', 'line', 'syllable', 'letter-lecture'].includes(e.kind) && !noOwnFile(e)) {
+      const key = e.text.normalize('NFC').trim();
+      if (!byText.has(key)) byText.set(key, new Set());
+      byText.get(key).add(e.kind + '|' + e.id);
+    }
     if (e.scope === 'israeli-only') israeliOnly.add(`${e.kind}|${e.id}`);
     index.set(`${e.voice}|${e.tradition}|${e.kind}|${e.id}`, e);
     if (e.chirpHeld && e.path) chirpHeldPaths.add(e.path);
@@ -229,8 +231,17 @@ export function createAudio(opts) {
   let held = new Set(opts.held || []);
   /** Decide the source without playing. */
   function plan(kind, rawId, o = {}) {
-    const p = planCore(kind, rawId, o);
+    let p = planCore(kind, rawId, o);
+    if (p.source !== 'file' && !o.skipFiles && typeof o.text === 'string') {
+      for (const key of byText.get(o.text.normalize('NFC').trim()) || []) {
+        const [k, id] = key.split('|');
+        const match = planCore(k, id, o);
+        if (match.source === 'file' && !held.has(match.path)) { p = match; break; }
+      }
+    }
     if (p.source !== 'file') return p;
+    const start = o.startAtByPath?.[p.path];
+    if (Number.isFinite(start) && start > 0) p = { ...p, startAt: start };
     if (!held.has(p.path)) return chirpHeldPaths.has(p.path) ? { ...p, chirpHeld: true } : p; // M-06: plays as usual; the flag is information
     return { ...planCore(kind, rawId, { ...o, skipFiles: true }), held: true, heldPath: p.path };
   }
@@ -290,7 +301,7 @@ export function createAudio(opts) {
     if (stand) return stand;
     const text = (exact && exact.text) || textBy.get(`${kind}|${id}`) || (typeof o.text === 'string' && o.text.trim() ? o.text : '');
     if (!text) return { source: 'none', reason: 'unknown-item', kind, id, voice, tradition };
-    if (!speech || !UtteranceCtor) return { source: 'none', reason: 'no-speech-synthesis', kind, id, voice, tradition };
+    if (!speech || !UtteranceCtor) return { source: 'none', reason: 'no-speech-synthesis', kind, id, voice, tradition, text };
     if (!DEVICE_VOICE_OK[tradition] && !allowMismatchedTts && !o.allowMismatchedTts) {
       // Web Speech reads Modern Israeli Hebrew only; do not present it as Ashkenazi audio (its letter names and vowels differ
       // audibly). The Sephardi setting plays Israeli sound by rule, so the device voice is no mismatch for it.
@@ -306,9 +317,6 @@ export function createAudio(opts) {
     };
   }
 
-  /** A listed voice whose language tag is Hebrew, or null (used to pick the utterance voice when one is listed). */
-  function hebrewVoice() { return hebrewSynthesisVoice(speech); }
-
   /** True only when the browser lists voices and none is Hebrew (an empty list is unknown, so it is not a refusal). */
   function noHebrewVoice() {
     if (!speech || typeof speech.getVoices !== 'function') return false;
@@ -321,21 +329,35 @@ export function createAudio(opts) {
     try {
       p.onMedia?.({
         type, rate: p.rate, source: p.source, voice: p.voice,
-        tradition: p.fileTradition || p.tradition, fileTradition: p.fileTradition,
+        tradition: p.tradition, fileTradition: p.fileTradition,
         entryStatus: p.entryStatus, entrySource: p.entrySource,
         ...(extra || {}),
       });
     } catch { /* a listener must not break playback */ }
   }
 
-  function playFile(p) {
+  function playFile(p, timeoutMs) {
     return new Promise((resolve) => {
       let a;
-      try { a = new AudioCtor(p.url); } catch (e) { resolve({ ok: false, error: String(e) }); return; }
+      try { a = p.startAt ? new AudioCtor() : new AudioCtor(p.url); } catch (e) { resolve({ ok: false, error: String(e) }); return; }
       try { a.playbackRate = p.rate; } catch { /* a fake element may not allow the rate */ }
       try { a.preservesPitch = true; a.mozPreservesPitch = true; } catch { /* older engines */ }
       let settled = false;
-      const finish = (result) => { if (settled) return; settled = true; resolve(result); };
+      let timer, objectUrl;
+      const abort = p.startAt ? new AbortController() : null;
+      const finish = (result) => {
+        if (settled) return;
+        settled = true; clearTimeout(timer);
+        abort?.abort();
+        if (objectUrl) URL.revokeObjectURL(objectUrl);
+        a.onloadedmetadata = a.onseeked = null;
+        a.onplaying = a.onended = a.onerror = a.onwaiting = a.onpause = null;
+        if (current?.media === a) current = null;
+        if (!result.ok) { try { a.pause(); a.removeAttribute?.('src'); a.load?.(); } catch { /* ignore */ } }
+        resolve(result);
+      };
+      const watch = () => { clearTimeout(timer); timer = setTimeout(() => finish({ ok: false, error: 'file-timeout' }), timeoutMs); };
+      watch();
       current = { media: a, stop: () => { try { a.pause(); } catch { /* ignore */ } emitMedia(p, 'stopped'); finish({ ok: true, stopped: true }); } };
       // Any clip (not only chapters) can change pace while it plays: the playback bar's speed buttons.
       current.setClipRate = (value) => { const rate = clipPlaybackRate(value); try { a.playbackRate = rate; p.rate = rate; return rate; } catch { return null; } };
@@ -345,37 +367,37 @@ export function createAudio(opts) {
       };
       // clock(): { ms, durMs } read from the element itself, so a follower stays in step through pauses, rate changes and stalls.
       const clock = () => { const ms = Number(a.currentTime) * 1000, durMs = Number(a.duration) * 1000; return { ms: Number.isFinite(ms) ? ms : 0, durMs: Number.isFinite(durMs) && durMs > 0 ? durMs : null }; };
-      a.onplaying = () => emitMedia(p, 'playing', { clock });
+      a.onplaying = () => { clearTimeout(timer); emitMedia(p, 'playing', { clock }); };
+      a.onwaiting = () => { watch(); emitMedia(p, 'waiting'); };
+      a.onpause = () => { clearTimeout(timer); emitMedia(p, 'paused'); };
       a.onended = () => { emitMedia(p, 'ended'); finish({ ok: true, ended: true }); };
       a.onerror = () => { emitMedia(p, 'error'); finish({ ok: false, error: 'file-error' }); };
-      try {
-        const r = a.play();
-        if (r && typeof r.catch === 'function') r.catch(() => { emitMedia(p, 'error'); finish({ ok: false, error: 'play-rejected' }); });
-      } catch { emitMedia(p, 'error'); finish({ ok: false, error: 'play-threw' }); }
-    });
-  }
+      function begin() {
+        if (settled) return;
+        try { a.play()?.catch?.(() => finish({ ok: false, error: 'play-rejected' })); }
+        catch { finish({ ok: false, error: 'play-threw' }); }
+      }
+      if (p.startAt) {
+        // A complete in-memory copy of this short closing supports seeking even on servers without byte ranges.
+        a.onloadedmetadata = () => {
+          a.onseeked = () => { a.onseeked = null; begin(); };
+          try { a.currentTime = p.startAt; } catch { finish({ ok: false, error: 'file-error' }); }
+        };
+        fetch(p.url, { signal: abort.signal }).then(response => {
+          if (!response.ok) throw new Error('clip unavailable');
+          return response.blob();
+        }).then(blob => {
+          if (settled) return;
+          objectUrl = URL.createObjectURL(blob);
+          a.preload = 'auto'; a.src = objectUrl; a.load();
+        }).catch(() => finish({ ok: false, error: 'file-error' }));
+      } else begin();
 
-  function speak(p) {
-    return new Promise((resolve) => {
-      const safe = speechSafeText(p.text);
-      if (!safe.ok) { resolve({ ok: false, error: safe.reason || 'unresolved-liturgical-name' }); return; }
-      const voice = hebrewVoice();
-      const u = new UtteranceCtor(safe.text);
-      u.lang = voice && /^he([-_]|$)/i.test(voice.lang || '') ? voice.lang : 'he-IL';
-      if (voice) { try { u.voice = voice; } catch { /* a fake utterance may be frozen */ } }
-      u.rate = p.rate;
-      try { u.onstart = () => emitMedia(p, 'playing', { spoken: safe.text }); } catch { /* ignore */ }
-      // Word boundaries from the device voice (where the engine reports them): a follower can move word by word with no estimate.
-      try { u.onboundary = (ev) => { if (!ev || ev.name === 'sentence') return; emitMedia(p, 'boundary', { charIndex: ev.charIndex, spoken: safe.text }); }; } catch { /* ignore */ }
-      current = { speech: true, stop: () => { try { speech.cancel(); } catch { /* ignore */ } emitMedia(p, 'stopped'); resolve({ ok: true, stopped: true }); } };
-      u.onend = () => { emitMedia(p, 'ended'); resolve({ ok: true, ended: true }); };
-      u.onerror = () => { emitMedia(p, 'error'); resolve({ ok: false, error: 'speech-error' }); };
-      try { speech.speak(u); } catch { resolve({ ok: false, error: 'speech-threw' }); }
     });
   }
 
   function withRate(p, o) {
-    const rateOf = isChapter(p.kind) ? chapterPlaybackRate : clipPlaybackRate;
+    const rateOf = (isChapter(p.kind) || (p.kind === 'line' && [0.75, 1.25].includes(o.rate))) ? chapterPlaybackRate : clipPlaybackRate;
     return { ...p, rate: rateOf(o.rate ?? settings.clipRate ?? settings.ttsRate), onMedia: o.onMedia };
   }
 
@@ -384,6 +406,7 @@ export function createAudio(opts) {
   const echoOn = (kind, o) => !!(o.echo ?? settings.echoMode) && !o.noEcho && ECHO_KINDS.has(kind);
 
   async function play(kind, id, o = {}) {
+    stop();
     if (echoOn(kind, o)) return echo(kind, id, o);
     return playOnce(kind, id, o);
   }
@@ -421,28 +444,36 @@ export function createAudio(opts) {
   }
 
   async function playOnce(kind, id, o = {}) {
+    const generation = stopped;
+    const deadline = o.deadline ?? (Date.now() + STARTUP_MS);
     let p = withRate(plan(kind, id, o), o);
     if (p.source === 'file') {
       if (!AudioCtor) {
         p = { ...planWithoutFile(kind, id, o), reason: 'no-audio-support' };
       } else {
-        const r = await playFile(p);
-        current = null;
+        let r;
+        for (let attempt = 0; attempt < (p.tradition === 'english' ? 1 : 2); attempt++) {
+          r = await playFile(p, Math.max(1, Math.min(1750, (deadline - Date.now()) / (2 - attempt))));
+          if (generation !== stopped) return { ...p, stopped: true };
+          if (r.ok || Date.now() >= deadline) break;
+        }
         if (r.ok) return { ...p, ...(r.stopped ? { stopped: true } : {}), ...(r.ended ? { ended: true } : {}) };
         // file failed to load: fall through to TTS, and say so
         const alt = withRate(planWithoutFile(kind, id, o), o);
-        return { ...alt, reason: alt.reason || r.error, fileError: r.error, triedPath: p.path, ...(alt.source === 'tts-fallback' ? await speakResult(alt) : {}) };
+        return { ...alt, reason: alt.reason || r.error, fileError: r.error, triedPath: p.path, ...((alt.source === 'tts-fallback' || alt.reason === 'no-hebrew-browser-voice') ? await speakResult(alt, deadline) : {}) };
       }
     }
-    if (p.source === 'tts-fallback') { const r = await speakResult(p); return { ...p, ...r, ...(r.ended ? { ended: true } : {}) }; }
+    if (p.source === 'tts-fallback' || p.reason === 'no-hebrew-browser-voice') { const r = await speakResult(p, deadline); return { ...p, ...r, ...(r.ended ? { ended: true } : {}) }; }
     return p;
   }
 
-  async function speakResult(p) {
-    const r = await speak(p);
-    current = null;
-    if (!r.ok) return { source: 'none', reason: r.error, stopped: !!r.stopped };
-    return { ended: !!r.ended, stopped: !!r.stopped };
+  async function speakResult(p, deadline) {
+    const handle = { speech: true, stop: () => speaker.cancel() };
+    current = handle;
+    const r = await speaker.speak(p.text, { deadline, rate: p.rate, onMedia: ev => emitMedia({ ...p, source: 'tts-fallback' }, ev.type, ev) });
+    if (current === handle) current = null;
+    if (!r.ok) return { source: 'none', reason: r.error, stopped: false };
+    return { source: 'tts-fallback', ended: !!r.ended, stopped: !!r.stopped };
   }
 
   function planWithoutFile(kind, rawId, o) {
@@ -453,7 +484,7 @@ export function createAudio(opts) {
     const tradition = israeliOnly.has(`${kind}|${id}`) ? 'israeli' : c2.tradition;
     const text = textBy.get(`${kind}|${id}`) || (typeof o.text === 'string' && o.text.trim() ? o.text : '');
     if (!text) return { source: 'none', reason: 'unknown-item', kind, id, voice, tradition };
-    if (!speech || !UtteranceCtor) return { source: 'none', reason: 'no-speech-synthesis', kind, id, voice, tradition };
+    if (!speech || !UtteranceCtor) return { source: 'none', reason: 'no-speech-synthesis', kind, id, voice, tradition, text };
     if (!DEVICE_VOICE_OK[tradition] && !allowMismatchedTts && !o.allowMismatchedTts) return { source: 'none', reason: 'tts-pronunciation-mismatch', kind, id, voice, tradition, text };
     if (noHebrewVoice()) return { source: 'none', reason: 'no-hebrew-browser-voice', kind, id, voice, tradition, text };
     const safe = speechSafeText(text);
@@ -463,7 +494,8 @@ export function createAudio(opts) {
 
   /** @param {Array<{kind:string,id:string,voice?:string,tradition?:string}|[string,string]>} items */
   async function playSequence(items, { gapMs = 250 } = {}) {
-    const gen = ++stopped;
+    stop();
+    const gen = stopped;
     const results = [];
     for (let i = 0; i < items.length; i++) {
       if (gen !== stopped) break;

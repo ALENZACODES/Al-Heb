@@ -189,7 +189,7 @@ test('createRecorder: records, hands back an object URL, stops tracks, revokes o
 test('createSpeaker: he-IL utterance; unsupported without synthesis', async () => {
   const s = fakeSynth();
   const sp = R.createSpeaker({ synth: s.synth, UtteranceCtor: s.U });
-  assert.deepEqual(await sp.speak('שָׁלוֹם'), { ok: true }); assert.equal(s.spoken[0].lang, 'he-IL'); assert.equal(s.spoken[0].text, 'שָׁלוֹם');
+  assert.equal((await sp.speak('שָׁלוֹם')).ok, true); assert.equal(s.spoken[0].lang, 'he-IL'); assert.equal(s.spoken[0].text, 'שָׁלוֹם');
   assert.equal((await R.createSpeaker({ synth: null, UtteranceCtor: null }).speak('x')).ok, false);
 });
 
@@ -292,9 +292,9 @@ test('self mode: listen plays the browser voice (labelled as such), I said it / 
   assert.equal(he, set.items[0].he);
   assert.ok(root.text.includes(set.items[0].translit) && root.text.includes(set.items[0].en));
   byId(root, 'speak-listen').click();
-  await waitFor(() => /browser's voice/.test(statusText(root)));
+  await waitFor(() => /device’s Hebrew voice/.test(statusText(root)));
   assert.equal(synth.spoken[0].text, set.items[0].he); assert.equal(synth.spoken[0].lang, 'he-IL');
-  assert.match(statusText(root), /not a recording/);
+  assert.match(statusText(root), /Finished/);
   byId(root, 'speak-said').click();
   await waitFor(() => byId(root, 'speak-next'));
   assert.equal(byId(root, 'speak-said').attrs.disabled, '');
@@ -374,7 +374,7 @@ test('model audio prefers a real clip through ctx.audio when one exists', async 
   byId(root, 'speak-start').click();
   await waitFor(() => byId(root, 'speak-listen'));
   byId(root, 'speak-listen').click();
-  await waitFor(() => /recorded clip/.test(statusText(root)));
+  await waitFor(() => /Clip finished/.test(statusText(root)));
   assert.deepEqual(played, ['greetings-02']);
 });
 
@@ -392,7 +392,7 @@ test('drills: contrast select with note, ten questions, answers stored with cont
     const opts = root.find((n) => n.tag === 'button' && n.attrs['data-id']);
     assert.equal(opts.length, 2);
     byId(root, 'drill-listen').click();
-    await waitFor(() => /browser's voice/.test(statusText(root)));
+    await waitFor(() => /device’s Hebrew voice/.test(statusText(root)));
     const pick = opts[i % 2]; pick.click();
     await waitFor(() => byId(root, 'drill-next'));
     const a = store.m['speak.v1'].attempts.at(-1);
@@ -647,7 +647,7 @@ test('shadowing: listen (browser voice, slow option), rate 1-3, stored with rati
   const { root, store, synth } = await startRead({ tab: 'shadow' });
   assert.match(byId(root, 'shadow-howto').text, /rate how close/);
   byId(root, 'shadow-listen').click();
-  await waitFor(() => /browser's voice/.test(statusText(root)));
+  await waitFor(() => /device’s Hebrew voice/.test(statusText(root)));
   assert.equal(synth.spoken.length, 1);
   assert.equal(synth.spoken[0].text.trim(), M.spokenPointed(prayerData.prayers.find((p) => p.id === 'torah-barchu').lines[0]), 'the browser voice gets the spoken form of the divine name (Adonai), as the audio manifest does');
   byId(root, 'shadow-slow').click();

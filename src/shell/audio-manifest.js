@@ -26,6 +26,21 @@ export async function fetchFullManifest(fetchFn, coreUrl = MANIFEST_URL, wordUrl
   return [...core, ...words, ...torah, ...torahHe];
 }
 
+export function attachManifestShards(audio, fetchFn) {
+  const pending = new Map();
+  const loads = {
+    word: () => fetchCoreManifest(fetchFn, WORD_MANIFEST_URL),
+    'torah-chapter-en': () => fetchCoreManifest(fetchFn, TORAH_MANIFEST_URL),
+    'torah-verse': () => fetchTorahHebrew(fetchFn),
+  };
+  return audio.onNeed((kind, id) => {
+    const key = kind === 'line' && String(id).startsWith('torah-') ? 'torah-verse' : kind;
+    if (!loads[key]) return;
+    if (!pending.has(key)) pending.set(key, loads[key]().then(rows => audio.extend(rows)).catch(() => { pending.delete(key); }));
+    return pending.get(key);
+  });
+}
+
 /** The Hebrew Torah verse index, expanded to manifest entries; [] when it is missing or unreadable. */
 export async function fetchTorahHebrew(fetchFn, url = 'data/audio/manifest-torah-he.json') {
   try {

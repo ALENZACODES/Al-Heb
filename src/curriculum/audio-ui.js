@@ -11,6 +11,9 @@ export function reasonText(code) { return REASONS[code] || code || "unavailable"
 /** Describe a play() result for display, honestly (recorded file vs browser voice vs nothing). */
 export function describePlay(r) {
   if (!r) return "";
+  if (r.readingHint) return r.readingHint;
+  if (r.stopped) return "Sound stopped.";
+  if (r.ended) return "Clip finished.";
   if (r.source === "file") return isSyntheticStatus(r.entryStatus) ? `Playing a computer-made clip, not a recording: ${fileLabel(r.entryStatus, r.fileTradition || r.tradition, r.entrySource)}.` : "Playing a recorded file.";
   if (r.source === "tts-fallback" || r.played === true) return "Israeli voice.";
   return `No sound: ${reasonText(r.reason || r.error)}.`;
@@ -33,7 +36,7 @@ export function playButton(ctx, kind, id, label, note, extra = {}) {
         if (!ctx?.audio?.play) { if (note) note.textContent = "Audio is not available in this build."; return; }
         if (note) note.textContent = step.label;
         const r = await playWithState(ctx, btn, kind, id, playOpts);
-        if (note && (!r || r.source === 'none')) note.textContent = NO_AUDIO;
+        if (note && (!r || r.source === 'none')) note.textContent = r?.readingHint || NO_AUDIO;
       } }, el("span", { "aria-hidden": "true", "data-glyph": "" }, "▶"), " ", btnLabel);
     return el("span", { class: "audio-wrap" }, el("span", { class: "audio-none muted", "data-audio-state": "none" }, step.kind === 'voice' ? `No clip in ${voiceName(step.forVoice)} for this yet.` : 'No clip for this yet.'), " ", btn);
   }

@@ -456,9 +456,9 @@ export function mount(root, ctx = {}) {
         stopEnglish();
         if (!ctx.audio || typeof ctx.audio.play !== 'function') { if (asked) said.textContent = 'No Hebrew voice is available on this device.'; return; }
         const voice = ctx.settings?.get?.('voice');
-        const res = await ctx.audio.play('line', 'talk-device-voice', { text: stripNikkud(r.translation), tradition: 'israeli', voice, allowMismatchedTts: true });
+        const res = await ctx.audio.play('line', 'talk-device-voice', { text: r.translation, tradition: 'israeli', voice, allowMismatchedTts: true });
         if (!alive) return;
-        said.textContent = res && res.source === 'tts-fallback' ? DEVICE_VOICE : (asked ? 'No Hebrew voice is available on this device.' : '');
+        said.textContent = res?.source === 'file' ? 'Clip finished.' : res?.source === 'tts-fallback' ? DEVICE_VOICE : (asked ? res?.readingHint || 'No Hebrew voice is available on this device.' : '');
       } else {
         const ok = await speakEnglish(r.translation);
         if (!alive) return;

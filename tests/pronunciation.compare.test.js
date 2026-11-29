@@ -101,13 +101,15 @@ test('view: typing a word shows three labelled readings with stress, the notice,
   assert.deepEqual(mem[STORE_KEY], { text: 'שַׁבָּת', recent: ['שַׁבָּת'] });
 });
 
-test('view: Listen buttons speak Hebrew for Israeli and the respelling (en-US) for Ashkenazi', async () => {
-  const { root, spoken } = setup();
+test('view: each reading requests the shared Hebrew player with its written guide', async () => {
+  const requests = [];
+  const { root } = setup({ audio: { play: async (_kind, _id, opts) => {
+    requests.push([opts.text, opts.tradition, opts.respelling]); return { source: 'file' };
+  } } });
   await loaded(root); inputOf(root).value = 'שַׁבָּת'; submit(root); await waitFor(() => all(root, (x) => x.tagName === 'BUTTON' && x.getAttribute('data-play') === 'ashkenazi').length === 1, { message: "all(root, (x) => x.tagName === 'BUTTON' && x.getAttribute('data-play') === 'ashkenazi').length === 1" });
   const play = (t) => all(root, (x) => x.tagName === 'BUTTON' && x.getAttribute('data-play') === t)[0];
   click(play('israeli')); click(play('ashkenazi'));
-  assert.deepEqual(spoken.map((u) => [u.text, u.lang]), [['שַׁבָּת', 'he-IL'], ['shabos', 'en-US']]);
-  assert.match(textOf(root), /approximation/);
+  assert.deepEqual(requests, [['שַׁבָּת', 'israeli', 'shabat'], ['שַׁבָּת', 'ashkenazi', 'shabos']]);
 });
 
 test('view: no speech synthesis => Listen disabled, text still shown', async () => {
@@ -141,7 +143,8 @@ test('view: picking an example compares it; the saved text is restored on the ne
 });
 
 test('view: keyboard access (native form, input with a label, real buttons) and unmount cancels speech', async () => {
-  const { root, unmount, cancelled } = setup();
+  let stops = 0;
+  const { root, unmount } = setup({ audio: { play: async () => ({ source: 'file' }), stop() { stops++; } } });
   await loaded(root); inputOf(root).value = 'שַׁבָּת'; submit(root); await waitFor(() => all(root, (x) => x.tagName === 'SECTION' && x.getAttribute('data-tradition')).length === 3, { message: "all(root, (x) => x.tagName === 'SECTION' && x.getAttribute('data-tradition')).length === 3" });
   const inp = inputOf(root);
   assert.ok(all(root, (x) => x.tagName === 'LABEL' && x.getAttribute('for') === inp.getAttribute('id')).length === 1);
@@ -149,7 +152,7 @@ test('view: keyboard access (native form, input with a label, real buttons) and 
   assert.ok(all(root, (x) => x.getAttribute('tabindex') === '0').length === 0); // no fake focusable divs
   for (const b of buttons(root)) assert.ok(b.textContent.trim() || b.getAttribute('aria-label'));
   assert.equal(inp.getAttribute('lang'), 'he'); assert.equal(inp.getAttribute('dir'), 'rtl');
-  unmount(); assert.equal(cancelled(), 1);
+  unmount(); assert.equal(stops, 1);
 });
 
 test('view: lookup data that cannot load shows a calm message, not a crash', async () => {

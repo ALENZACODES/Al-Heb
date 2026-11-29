@@ -5,9 +5,9 @@
 // There is no server and no upload. Every photo is redrawn through a canvas first, which drops location and camera
 // details, so a saved translated photo carries none. Nothing is stored: the photo is gone when the screen closes.
 // The four-letter name is never drawn, shown as text or spoken: such a line is left as photographed.
-import { h, heSpan, deviceVoiceState, medal } from '../shell/ui.js';
+import { h, heSpan, medal } from '../shell/ui.js';
 import { rimonSays } from '../shell/rimon-inline.js';
-import { speechSafeText } from '../shell/names.js';
+import { hearHebrew } from '../audio/hear.js';
 import { isPointed } from '../photo/hebrew.js';
 import { createGlossary, createDictionary, wordBreakdown, percentBox, sourceLabel, MAX_PHOTO_SIDE, HELD_NOTE } from './camera-model.js';
 import { loadGlossaryData, loadPhrasebook, loadDictionaryIndex } from './camera-client.js';
@@ -124,19 +124,6 @@ export function mount(root, ctx = {}) {
     h('p', { class: 'muted camera-accuracy', role: 'note' }, ACCURACY_NOTICE));
   root.replaceChildren(wrap);
 
-  /** Speak Hebrew with the device voice. Returns 'yes' | 'unknown' (tried; the device may have no Hebrew voice) | 'no'. */
-  const speak = (text) => {
-    const synth = win?.speechSynthesis; const Utter = win?.SpeechSynthesisUtterance;
-    const state = deviceVoiceState(synth, Utter);
-    if (state === 'no') return 'no';
-    const safe = speechSafeText(text);
-    if (!safe.ok) return 'no';
-    const u = new Utter(safe.text); u.lang = 'he-IL'; synth.cancel(); synth.speak(u); return state;
-  };
-  const VOICE_NOTE = { yes: 'Playing with this device\u2019s own voice. It is not a recorded voice.',
-    unknown: 'Trying this device\u2019s own voice. If you hear nothing, this device has no Hebrew voice.',
-    no: 'This device has no Hebrew voice, so it cannot play this.' };
-
   let translitFn; // loaded on first need: the app's own transliteration for text that carries vowel points
   const sayIt = async (r) => {
     if (r.translit) return r.translit;
@@ -170,7 +157,7 @@ export function mount(root, ctx = {}) {
         h('span', {}, heSpan(first ? first.he : w.word)),
         first ? h('span', {}, first.translit ? h('strong', {}, `${first.translit}: `) : null, first.en) : null,
         h('span', { class: 'muted' }, [note, more].filter(Boolean).join(' ')),
-        h('span', {}, h('button', { type: 'button', class: 'btn secondary', onclick: (e) => { const s = speak(first ? first.he : w.word); e.currentTarget.nextSibling.textContent = ` ${VOICE_NOTE[s]}`; } }, 'Hear This Word'), h('span', { class: 'muted', role: 'status' })));
+        h('span', {}, h('button', { type: 'button', class: 'btn secondary', onclick: (e) => { return hearHebrew(ctx, { text: first?.he || w.word, reading: first?.translit }, e.currentTarget.nextSibling); } }, 'Hear This Word'), h('span', { class: 'muted', role: 'status' })));
     };
     box.replaceChildren(h('h3', {}, 'Word By Word'),
       words.length ? h('ul', { class: 'words' }, ...words.map(item)) : h('p', { class: 'muted' }, 'There are no words to look up on this line.'),
@@ -184,7 +171,7 @@ export function mount(root, ctx = {}) {
     for (const b of out.querySelectorAll('.hit, .camera-region-btn')) b.setAttribute('aria-pressed', String(b.dataset.region === r.id));
     if (r.held) { detail.replaceChildren(h('p', {}, HELD_NOTE)); return; }
     const audioNote = h('p', { class: 'muted', role: 'status' });
-    const hear = () => { audioNote.textContent = VOICE_NOTE[speak(r.pointed || r.he)]; };
+    const hear = () => hearHebrew(ctx, { text: r.pointed || r.he, kind: 'line', reading: say }, audioNote);
     const wordsBox = h('div', { class: 'camera-words', 'aria-live': 'polite' });
     const say = await sayIt(r);
     if (!alive || selected !== r.id) return;
@@ -308,7 +295,7 @@ export function mount(root, ctx = {}) {
     alive = false; offWords();
     try { live?.close(); } catch { /* ignore */ } live = null;
     takeInput.removeEventListener('change', onTake); chooseInput.removeEventListener('change', onChoose);
-    try { win?.speechSynthesis?.cancel(); } catch { /* ignore */ }
+    try { ctx?.audio?.stop?.(); } catch { /* ignore */ }
     try { engine?.terminate?.(); } catch { /* ignore */ }
     dropUrls(); photo = null; result = null; root.textContent = '';
   };

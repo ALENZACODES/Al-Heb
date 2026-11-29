@@ -86,12 +86,12 @@ export function buildDailyCard({ date, pool, attempts = [], n = DAILY_SIZE }) {
 export async function loadDailyCard({ date, state, data = null, n = DAILY_SIZE }) {
   try {
     const index = data?.sets || await loadSetsIndex();
-    const pool = [];
-    for (const i of setsForDay(date, index.length)) {
+    const groups = await Promise.all(setsForDay(date, index.length).map(async i => {
       const meta = index[i];
       const set = data?.setItems?.[meta.id] || await loadSet(meta.id);
-      for (const it of set.items || []) pool.push({ ...it, set: meta.id });
-    }
+      return (set.items || []).map(it => ({ ...it, set: meta.id }));
+    }));
+    const pool = groups.flat();
     return buildDailyCard({ date, pool, attempts: coerceState(state).attempts, n });
   } catch { return null; }
 }

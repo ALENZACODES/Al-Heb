@@ -23,16 +23,17 @@
  */
 import { el, heText, storeGet, storeSet } from '../curriculum/dom.js';
 import { count } from '../shell/plural.js';
+import { READ_INSTEAD } from '../audio/hebrew-speech.js';
 import { uiEnglish } from '../shell/names.js';
 import { sourcesLine } from '../shell/sources.js';
 import { loadSetsIndex, loadSet, loadPairs, loadPrayers, loadTraditionPairs } from './loader.js';
-import { STORE_KEY, MODES, capabilities, pickMode, usableItems, coerceState, recordAttempt, soundReport, historyRows, dailyTotals, spokenPointed, missedWordsReport } from './model.js';
+import { STORE_KEY, MODES, capabilities, pickMode, usableItems, coerceState, recordAttempt, soundReport, historyRows, dailyTotals, missedWordsReport } from './model.js';
 import { createListener, createRecorder, createSpeaker, DEVICE_NOTE, FALLBACK_NOTE, PACKS_ROUTE } from './recognizer.js';
 import { lettersSlot } from './check.js';
 import { scoreSpeech, scoreLine, plainWords, scoringStatus, isFatal, splitSummary, summaryText, SCORE_MEANS, SELF_CHECK_NOTE, STATUS_TEXT } from './score.js';
 import { contrastById, drillQueue, drillQuestion } from './pairs.js';
 import { loadDailyCard, dayKeyLocal, DAILY_PREFIX } from './daily.js';
-import { respell, congregationOf, audioNote, settingLine, LABELS as TRAD_NAMES } from '../pronunciation/forTradition.js';
+import { respell, congregationOf, audioNote, settingLine } from '../pronunciation/forTradition.js';
 import { isAudioFree, AUDIO_FREE_NOTE, SKIP_NOTE } from '../shell/audiofree.js';
 import { TRADITIONS, TRADITION_LABEL, tradition as normTradition, traditionSummary, pairLine, tradQueue, tradQuestion } from './tradition.js';
 
@@ -133,7 +134,6 @@ export function mount(root, ctx) {
   const scoreMeans = () => (onDevice() ? SCORE_MEANS_DEVICE : SCORE_MEANS);
   const recorder = createRecorder({ MediaRecorderCtor: inj.MediaRecorderCtor, getUserMedia: inj.getUserMedia, URL: inj.URL, BlobCtor: inj.BlobCtor, now: clock.now, setTimeout: inj.setTimeout, clearTimeout: inj.clearTimeout });
   const speaker = createSpeaker({ synth: inj.synth, UtteranceCtor: inj.UtteranceCtor });
-  const audioHas = (kind, id) => { try { return !!id && !!ctx?.audio?.has?.(kind, id); } catch { return false; } };
 
   const wrap = el('section', { class: 'alef-speak', 'aria-labelledby': 'view-title' });
   const h1 = el('h1', { id: 'view-title', tabindex: '-1' }, 'Say it');
@@ -167,22 +167,30 @@ export function mount(root, ctx) {
   }
 
   async function init() {
-    setBody(el('p', {}, 'Loading...'));
+    let slow = setTimeout(() => { if (alive && !index.length) setBody(el('p', {}, 'The practice sets are taking longer to load.'), el('button', { type: 'button', class: 'btn', onclick: init }, 'Retry')); }, 4400);
+    setBody(el('p', {}, 'Loading practice sets…'));
     try {
       // a listening pack downloaded or deleted since the last visit changes what this browser can score
-      try { if (await recognizer.ready) caps = readCaps(); } catch { /* keep what was read at the start */ }
+      recognizer.ready.then(changed => { if (changed) caps = readCaps(); }).catch(() => {});
       const d = inj.data;
       index = d?.sets || await loadSetsIndex();
       state = coerceState(await storeGet(ctx, STORE_KEY, null));
       mode = state.mode || 'auto';
-      daily = await loadDailyCard({ date: (inj.dayKey || dayKeyLocal)(clock.now()), state, data: inj.data });
-      if (ctx?.query?.daily && daily?.items.length) chosenSet = 'daily';
+      const dailyRequest = loadDailyCard({ date: (inj.dayKey || dayKeyLocal)(clock.now()), state, data: inj.data });
+      if (ctx?.query?.daily) {
+        daily = await dailyRequest;
+        if (daily?.items.length) chosenSet = 'daily';
+      } else dailyRequest.then(card => {
+        daily = card;
+        if (alive && tab === 'say' && body.querySelector?.('#speak-start')) renderStart();
+      }).catch(() => {});
       if (!chosenSet) chosenSet = state.lastSet && index.some((s) => s.id === state.lastSet) ? state.lastSet : (index[0]?.id || null);
     } catch {
+      clearTimeout(slow);
       if (alive) setBody(el('p', { role: 'alert' }, 'The practice sets could not be loaded. Check your connection and reload; nothing was lost.'));
       return;
     }
-    if (alive) go(tab, true);
+    clearTimeout(slow); if (alive) go(tab, true);
   }
 
   // ---- Say it ---------------------------------------------------------------------------------------------------------
@@ -190,7 +198,7 @@ export function mount(root, ctx) {
     const parts = [];
     parts.push(scoringStatus(caps).text);
     parts.push(caps.recording ? 'Recording: available.' : 'Recording: not available here.');
-    parts.push(caps.synthesis ? (caps.hebrewVoice === false ? 'Model voice: this browser lists no Hebrew voice, so "Listen" may stay silent or read with a wrong accent.' : 'Listen plays the word in Ari\'s or Noa\'s voice.') : 'Model voice: this browser has no speech synthesis; "Listen" will do nothing until clips are recorded.');
+    parts.push('Listen plays an available clip first. If this device has no Hebrew voice, you can follow the English-letter reading.');
     return parts.join(' ');
   }
   function renderStart() {
@@ -242,21 +250,22 @@ export function mount(root, ctx) {
   }
 
   async function playModel(he, audioId, btn, { kind = 'word', rate } = {}) {
-    if (busy) return; busy = true; if (btn) btn.setAttribute('disabled', '');
+    if (busy) return;
+    busy = true; btn?.setAttribute('disabled', '');
+    const reading = respell(he, congregationOf(ctx?.settings));
     try {
-      const trad = congregationOf(ctx?.settings), mism = trad === 'israeli' ? '' : ` ${audioNote(trad)}`;
-      if (audioId && rate == null && audioHas(kind, audioId)) { const r = await ctx.audio.play(kind, audioId); say(r?.source === 'file' ? `${/^(tts|synthetic-)/.test(r.entryStatus || '') ? 'Played a synthetic-voice clip (a computer voice, not a recording).' : 'Played a recorded clip.'}${r.fileTradition && r.fileTradition !== trad ? ` It is the ${TRAD_NAMES[r.fileTradition] || r.fileTradition} reading, used here as a stand-in for ${TRAD_NAMES[trad]}.` : ''}` : `Played the browser\'s voice, not a recording.${mism}`); }
-      else if (speaker.supported) {
-        const text = spokenPointed(he);
-        // A browser with no usable voice can accept speak() and never answer; without a limit "Listen" would stay disabled for good.
-        let timer = null; const limit = new Promise((res) => { timer = setTimeout(() => { speaker.cancel(); res({ ok: false, error: 'speech-timeout' }); }, 4000 + 700 * text.split(/\s+/).length); });
-        const r = await Promise.race([speaker.speak(text, { rate: rate ?? ctx?.settings?.get?.('ttsRate') }), limit]); clearTimeout(timer);
-        const noHe = r.ok && caps.hebrewVoice === false ? ' This browser lists no Hebrew voice, so it may have used a voice for another language.' : '';
-        say(r.ok ? `Played the browser\'s voice, not a recording; its Hebrew is unverified.${noHe}${mism}` : `No sound: ${errorText(r.error)}`);
+      const result = ctx?.audio?.play
+        ? await ctx.audio.play(kind, audioId || '', { text: he, rate, respelling: reading, allowMismatchedTts: true })
+        : await speaker.speak(he, { rate });
+      if (result?.stopped) say('');
+      else if (result?.source === 'file') say('Clip finished.');
+      else if (result?.source === 'tts-fallback' || result?.ok) {
+        const tradition = congregationOf(ctx?.settings);
+        say('Finished reading in the device’s Hebrew voice.' + (tradition === 'israeli' ? '' : ' ' + audioNote(tradition)));
       }
-      else say('No sound: this browser has no speech synthesis and no clip exists for this item yet.');
-    } catch { say('The audio could not play.'); }
-    busy = false; if (btn) btn.removeAttribute?.('disabled');
+      else say(result?.readingHint || READ_INSTEAD + ': ' + reading);
+    } catch { say(READ_INSTEAD + ': ' + reading); }
+    finally { busy = false; btn?.removeAttribute?.('disabled'); }
   }
 
   function question() {
@@ -482,7 +491,7 @@ export function mount(root, ctx) {
     const kids = [
       el('p', {}, 'Some look-alike pairs sound different in one tradition and identical in another. Pick a tradition to see which pairs are real minimal pairs there.'),
       el('p', { class: 'draft-flag', role: 'note' }, ''),
-      el('label', { for: 'speak-trad' }, 'Pronunciation style'), sel,
+      el('label', { for: 'speak-trad' }, 'Reading style'), sel,
     ];
     for (const s of sum) {
       const c = tdata.contrasts.find((x) => x.id === s.id);
@@ -596,7 +605,7 @@ export function mount(root, ctx) {
   }
   const lineClip = () => (prayer.lineAudio ? prayer.lineAudio : (prayer.lineClips && prayer.lineClips[ri]) || null);
   function listenButton(id, line, rate, text) {
-    const b = el('button', { type: 'button', class: rate ? 'btn secondary' : 'btn secondary', id, hidden: silent() ? '' : null, 'aria-label': rate ? 'Listen to this line slowly in the browser voice' : 'Listen to this line' }, text);
+    const b = el('button', { type: 'button', class: rate ? 'btn secondary' : 'btn secondary', id, hidden: silent() ? '' : null, 'aria-label': rate ? 'Listen to this line slowly' : 'Listen to this line' }, text);
     b.addEventListener('click', () => { const c = lineClip(); playModel(line.he, c ? c.id : null, b, { kind: c ? c.kind : 'line', rate }); });
     return b;
   }
@@ -652,7 +661,7 @@ export function mount(root, ctx) {
       } else if (m === 'record') controls.push(...recordControls(showVerdict, selfBtns));
       else controls.push(...selfBtns());
     } else {
-      if (speaker.supported) controls.push(listenButton('shadow-slow', line, 0.6, 'Listen slowly (browser voice)'));
+      if (ctx?.audio?.play || speaker.supported) controls.push(listenButton('shadow-slow', line, 0.6, 'Listen slowly'));
       let recorded = false;
       if (caps.recording) controls.push(...recordControls(showVerdict, () => [], () => { recorded = true; }));
       const rate = (r, text) => el('button', { type: 'button', class: 'btn secondary', id: `shadow-r${r}`, onclick: async () => {

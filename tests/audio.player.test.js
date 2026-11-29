@@ -10,7 +10,7 @@ class FakeAudio {
   play() { queueMicrotask(() => (FakeAudio.failUrls.has(this.url) ? this.onerror?.() : this.onended?.())); return Promise.resolve(); }
   pause() { this.paused = true; }
 }
-function fakeSpeech(voices = []) {
+function fakeSpeech(voices = [{ lang: 'he-IL' }]) {
   const s = { spoken: [], cancelled: 0, getVoices: () => voices,
     speak(u) { s.spoken.push({ text: u.text, lang: u.lang }); queueMicrotask(() => u.onend?.()); }, cancel() { s.cancelled++; } };
   return s;
@@ -280,5 +280,35 @@ test('TTS fails closed on Latin spellings of the divine name', async () => {
   const r = await audio.play('word', 'xname', { text: 'Yahweh' });
   assert.equal(r.source, 'none');
   assert.equal(r.reason, 'unresolved-liturgical-name');
+  assert.equal(speech.spoken.length, 0);
+});
+
+test('an asynchronous Hebrew voice is selected, a long reading is chunked, and an empty list never speaks', async () => {
+  const synth = new EventTarget();
+  let voices = [{ lang: 'en-US' }];
+  const utterances = [];
+  synth.getVoices = () => voices;
+  synth.cancel = () => {};
+  synth.speak = u => { utterances.push(u); queueMicrotask(() => { u.onstart?.(); u.onend?.(); }); };
+  const audio = createAudio({ settings: { voice: 'f' }, manifest: [], speech: synth, UtteranceCtor: FakeUtterance });
+  const pending = audio.play('line', '', { text: 'שָׁלוֹם '.repeat(40) });
+  assert.equal(utterances.length, 0);
+  voices = [{ lang: 'en-US' }, { lang: 'he-IL' }];
+  synth.dispatchEvent(new Event('voiceschanged'));
+  assert.equal((await pending).ended, true);
+  assert.ok(utterances.length > 1);
+  assert.ok(utterances.every(u => u.lang === 'he-IL' && u.voice === voices[1]));
+  voices = [];
+  const before = utterances.length;
+  const failed = await audio.play('line', '', { text: 'שָׁלוֹם', deadline: Date.now() + 40 });
+  assert.equal(failed.source, 'none');
+  assert.equal(utterances.length, before);
+});
+
+test('a Hebrew word from a sign uses its existing clip by exact pointed text', async () => {
+  const row = e('f', 'israeli', 'word', 'shop', 'tts', { text: 'חֲנוּת' });
+  const { audio, speech } = make([row], { voice: 'f' });
+  const result = await audio.play('line', '', { text: row.text });
+  assert.equal(result.path, row.path);
   assert.equal(speech.spoken.length, 0);
 });

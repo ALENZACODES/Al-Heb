@@ -4,7 +4,7 @@
 // send audio to the browser vendor's servers (Chromium does); it is used only as a fallback, and the screen says so.
 // Aleph has not measured how well any browser recognizer hears Hebrew: treat its text as a hint.
 
-import { speechText } from '../shell/names.js';
+import { createHebrewSpeech } from '../audio/hebrew-speech.js';
 const g = () => /** @type {any} */ (globalThis);
 
 /**
@@ -174,19 +174,6 @@ export function createRecorder(o = {}) {
  * device's. speak() resolves {ok} or {ok:false, error}.
  */
 export function createSpeaker(o = {}) {
-  const synth = o.synth !== undefined ? o.synth : g().speechSynthesis;
-  const U = o.UtteranceCtor !== undefined ? o.UtteranceCtor : g().SpeechSynthesisUtterance;
-  const supported = !!(synth && U);
-  function speak(text, { rate } = {}) {
-    if (!supported) return Promise.resolve({ ok: false, error: 'no-speech-synthesis' });
-    return new Promise((resolve) => {
-      let u;
-      try { u = new U(speechText(String(text))); } catch { return resolve({ ok: false, error: 'speech-threw' }); }
-      u.lang = 'he-IL'; if (typeof rate === 'number') u.rate = rate;
-      u.onend = () => resolve({ ok: true });
-      u.onerror = (ev) => resolve({ ok: false, error: ev?.error || 'speech-error' });
-      try { synth.cancel?.(); synth.speak(u); } catch { resolve({ ok: false, error: 'speech-threw' }); }
-    });
-  }
-  return { supported, speak, cancel: () => { try { synth?.cancel?.(); } catch { /* ignore */ } } };
+  return createHebrewSpeech(o.synth !== undefined ? o.synth : g().speechSynthesis,
+    o.UtteranceCtor !== undefined ? o.UtteranceCtor : g().SpeechSynthesisUtterance);
 }

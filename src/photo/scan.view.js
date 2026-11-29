@@ -9,7 +9,8 @@ import { runPipeline } from './pipeline.js';
 import { loadLane3Shva, CONFIDENCE_REASONS } from './syllabify.js';
 import { buildWordCards, loadTransliterator, loadLetterInfo, TRADITIONS } from './word-card.js';
 import { isLocalHelperUrl } from './engines/local-server.js';
-import { speechSafeText, findName, isNameWord, NAME_ABBREV } from '../shell/names.js';
+import { hearHebrew } from '../audio/hear.js';
+import { findName, isNameWord, NAME_ABBREV } from '../shell/names.js';
 
 /** Hebrew for the screen: the four-letter Name is written ה׳ (prefix letters stay). Text read from a photo is never shown with the Name spelled out. */
 export function shownHebrew(text) {
@@ -114,29 +115,12 @@ export function mount(root, ctx = {}) {
   }
   root.append(wrap);
 
-  const speak = (text) => {
-    const synth = root.ownerDocument.defaultView?.speechSynthesis;
-    if (!synth) return false;
-    const safe = speechSafeText(text);
-    if (!safe.ok) return false;
-    const Utter = root.ownerDocument.defaultView.SpeechSynthesisUtterance;
-    const u = new Utter(safe.text); u.lang = 'he-IL'; synth.speak(u); return true;
-  };
-  const playSyllable = (s, note) => {
-    if (typeof ctx.audio?.playSequence === 'function') { ctx.audio.playSequence([{ kind: 'syllable', id: s.he, text: s.he }]); return; }
-    note.textContent = speak(s.he) ? 'Playing with the browser voice (fallback, not a recorded voice).' : 'No audio available.';
-  };
+  const playSyllable = (s, note) => hearHebrew(ctx, { kind: 'syllable', text: s.he }, note);
   const playLetter = (l) => { try { ctx.audio?.play?.('letter', l.id); } catch { /* ignore */ } };
   const playVowel = (l) => { try { ctx.audio?.play?.('vowel', l.vowel); } catch { /* ignore */ } };
 
   let lastTranslit = null; let lastLetterInfo = null; let lastRegistry = null;
-  const hearWord = (card, note) => {
-    const a = card.audio;
-    if (a.id && ctx.audio?.has?.('word', a.id)) { ctx.audio.play('word', a.id); note.textContent = 'Playing the word clip (synthetic voice).'; return; }
-    note.textContent = speak(a.text)
-      ? `No recording for this word${a.id ? ` (${a.id})` : ''}. Playing the browser voice instead: modern Israeli pronunciation only, not a recorded voice.`
-      : 'No audio available for this word.';
-  };
+  const hearWord = (card, note) => hearHebrew(ctx, { id: card.audio.id, text: card.audio.text }, note);
   const render = (result) => {
     out.textContent = '';
     const skip = /^no translation engine$/;

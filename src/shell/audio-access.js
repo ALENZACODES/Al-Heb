@@ -92,17 +92,27 @@ export function ladderStep(audio, kind, id, o = {}, ctx) {
 export async function playWithState(ctx, btn, kind, id, opts) {
   const audio = ctx && ctx.audio;
   if (!audio || typeof audio.play !== 'function') return null;
-  if (btn && btn.dataset && btn.dataset.playing === '1') { try { audio.stop && audio.stop(); } catch { /* ignore */ } return null; }
-  const glyph = btn && typeof btn.querySelector === 'function' ? (btn.querySelector('[data-glyph]') || btn.querySelector('span')) : null;
-  const oldGlyph = glyph ? glyph.textContent : null;
-  if (btn && btn.dataset) { btn.dataset.playing = '1'; if (btn.classList) btn.classList.add('is-playing'); }
-  if (glyph) glyph.textContent = '■';
-  try { return await audio.play(kind, id, opts); }
-  catch { return null; }
-  finally {
-    if (btn && btn.dataset) { delete btn.dataset.playing; if (btn.classList) btn.classList.remove('is-playing'); }
-    if (glyph && oldGlyph !== null) glyph.textContent = oldGlyph;
-  }
+  if (btn?.dataset?.playPending || btn?.dataset?.playing) { audio.stop?.(); return null; }
+  const glyph = btn?.querySelector?.('[data-glyph]') || btn?.querySelector?.('span');
+  const oldGlyph = glyph?.textContent;
+  const mark = playing => {
+    if (btn?.dataset) {
+      if (playing) btn.dataset.playing = '1';
+      else delete btn.dataset.playing;
+      if (playing) btn.classList?.add('is-playing'); else btn.classList?.remove('is-playing');
+    }
+    if (glyph) glyph.textContent = playing ? '■' : oldGlyph;
+  };
+  if (btn?.dataset) btn.dataset.playPending = '1';
+  try {
+    return await audio.play(kind, id, { ...opts, onMedia(ev) {
+      if (ev.type === 'playing') mark(true);
+      else if (['ended', 'paused', 'stopped', 'waiting', 'error'].includes(ev.type)) mark(false);
+      opts?.onMedia?.(ev);
+    } });
+  } catch { return null; }
+  finally { if (btn?.dataset) delete btn.dataset.playPending; mark(false); }
+
 }
 
 /**
@@ -138,10 +148,9 @@ export function audioButton(h, ctx, o) {
       'aria-label': `${btnLabel}${o.name ? `: ${o.name}` : ''} (${step.label})`,
       onclick: async () => {
         try {
-          if (ctx.audio.ensureManifest) await ctx.audio.ensureManifest();
           note.textContent = step.label;
           const r = await playWithState(ctx, btn, kind, id, playOpts);
-          if (r && r.source === 'none') note.textContent = NO_AUDIO;
+          if (r && r.source === 'none') note.textContent = r.readingHint || NO_AUDIO;
         } catch { note.textContent = NO_AUDIO; }
       } }, h('span', { 'aria-hidden': 'true', 'data-glyph': '' }, '▶'), ' ', btnLabel);
     return h('span', { class: 'audio-wrap' }, h('span', { class: 'audio-none muted', 'data-audio-state': 'none' }, lead), ' ', btn, ' ', note);
@@ -152,13 +161,10 @@ export function audioButton(h, ctx, o) {
     'aria-label': `${label}${o.name ? `: ${o.name}` : ''} (${a.checking ? 'checking audio' : a.label})`,
     onclick: async () => {
       try {
-        if (ctx.audio.ensureManifest) await ctx.audio.ensureManifest();
         const now = audioAccess(ctx.audio, kind, id, opt);
-        const none = now.held ? HELD_NONE : NO_AUDIO;
-        if (now.level === 'none') { note.textContent = respelling ? `${none}. Say it as written: ${respelling}` : none; return; }
         note.textContent = now.label;
         const r = await playWithState(ctx, btn, kind, id, opt);
-        if (r && r.source === 'none') note.textContent = `${NO_AUDIO}${respelling ? `. Say it as written: ${respelling}` : ''}`;
+        if (r && r.source === 'none') note.textContent = r.readingHint || `${NO_AUDIO}${respelling ? `. Say it as written: ${respelling}` : ''}`;
       } catch { note.textContent = NO_AUDIO; }
     } }, h('span', { 'aria-hidden': 'true', 'data-glyph': '' }, '▶'), ' ', label);
   const wrap = h('span', { class: 'audio-wrap' }, btn, ' ', note);

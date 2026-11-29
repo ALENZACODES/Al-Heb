@@ -1,13 +1,18 @@
 {
  "status": "tts",
  "source": "paid-cloud",
- "engine": "google-cloud-tts",
+ "engine": "stitched-from-word-clips",
  "voiceId": "he-IL-Wavenet-A",
  "tradition": "israeli",
  "inputText": "לִשְׂדֵה הַתְּעוּפָה, בְּבַקָּשָׁה",
- "inputSha256": "71cabace8ef7e75e8aedc42c166b40dedb2d58ab8dd8a415ef446718634819d7",
  "ingestedAt": null,
  "licence": "customer-owned",
- "note": "Backfilled from the manifest (fix #21): paid-cloud library rendered on Google Cloud TTS with the Israeli WaveNet pair the owner passed for production 2026-11-05 (m he-IL-Wavenet-B, f he-IL-Wavenet-A; docs/audio/CASTING-REPORT.md). Slot-level provenance, not per-clip verified; render date not recorded.",
- "inputTextKind": "hebrew"
+ "note": "Joined from its word clips (round 13): every word heard by the Hebrew-trained sound check; naturalness score +0.08 against the recording it replaces.",
+ "inputTextKind": "hebrew",
+ "stitchedFromText": "לִשְׂדֵה הַתְּעוּפָה, בְּבַקָּשָׁה",
+ "stitchedFrom": [
+  "audio-takes/f/w2e8f55e12b-p.mp3",
+  "audio-takes/f/w1bfab63a51-p.mp3",
+  "tools/audio/stitch-src/f/w12-ebb9321025.mp3"
+ ]
 }

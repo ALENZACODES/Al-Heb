@@ -1,14 +1,13 @@
 {
  "status": "tts",
  "source": "tts:google",
- "engine": "google",
+ "engine": "stitched-from-word-clips",
  "voiceId": "he-IL-Chirp3-HD-Orus",
  "tradition": "israeli",
  "inputText": "לְכָה דוֹדִי לִקְרַאת כַּלָּה פְּנֵי שַׁבָּת נְקַבְּלָה׃",
- "inputSha256": "1fc50f798fbd2ee03599bcaf36f160ad0286546bcb043a8f6cc4e8c9c7f5de4b",
  "ingestedAt": "2026-11-12T02:31:56.767Z",
  "licence": "customer-owned",
- "note": "Synthetic voice; licence customer-owned under the vendor terms (docs/audio/CONTRACT.md); redistribution clearance still needs counsel",
+ "note": "Joined from its word clips (round 13): every word heard by the Hebrew-trained sound check; naturalness score +0.07 against the recording it replaces.",
  "renderedAt": "2026-11-12T02:31:56.767Z",
  "redistributionCleared": false,
  "spokenText": "לְכָה דוֹדִי לִקְרַאת כַּלָּה פְּנֵי שַׁבָּת נְקַבְּלָה",
@@ -29,5 +28,15 @@
   "voiceId": "he-IL-Wavenet-B",
   "engine": "stitched-from-word-clips",
   "renderedAt": null
- }
+ },
+ "stitchedFromText": "לְכָה דוֹדִי לִקְרַאת כַּלָּה פְּנֵי שַׁבָּת נְקַבְּלָה׃",
+ "stitchedFrom": [
+  "tools/audio/stitch-src/m/w12-3fa1dedc94.mp3",
+  "audio/m/israeli/word/lecha-dodi-1-w2.mp3",
+  "audio/m/israeli/word/lecha-dodi-1-w3.mp3",
+  "audio/m/israeli/word/lecha-dodi-1-w4.mp3",
+  "audio/m/israeli/word/lecha-dodi-1-w5.mp3",
+  "tools/audio/stitch-src/m/w12-649efd126f.mp3",
+  "audio/m/israeli/word/lecha-dodi-1-w7.mp3"
+ ]
 }

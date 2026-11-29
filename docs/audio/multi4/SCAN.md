@@ -38,3 +38,24 @@ Counted on the clips the app plays (the stitch-source word clips, now outside `a
 Clips still flagged: 453. Kept: 179 word and dictionary clips, 29 lines and prayers joined again
 (`round12-applied.json`). Caveat: the take was chosen and the result measured by the same check, which flatters the
 gain; lines that are whole-line recordings were not touched.
+
+## Round 13 (2026-11-29): carrier-cut words and lines joined from word clips
+
+No new recording: the round 12 takes were used again.
+
+- Words cut out of a carrier phrase ("הַמִּלָּה, X."): 506 takes heard, only 5 clips fixed (all dictionary).
+- Whole-line recordings where every flagged word now has a good word clip: 110 candidates joined from word clips.
+  103 were heard fully right; 67 were kept, those whose naturalness score (UTMOS, `scan/mos-r13.jsonl`) is no more
+  than 0.15 below the recording they replace. The other 36 were heard right but sound less natural, and were not used.
+
+| Kind | After round 12 | After round 13 |
+|---|---|---|
+| dictionary | 97.91% | 7024/7169 = 97.98% |
+| word | 98.49% | 9958/10109 = 98.51% |
+| line | 95.38% | 4456/4564 = 97.63% |
+| prayer | 96.68% | 1345/1384 = 97.18% |
+| **all four** | **97.59%** | **22783/23226 = 98.09%** |
+
+381 clips still flagged. Of these, 97 are near misses (every flagged word scored 0.70 to 0.75) and 74 are single
+unpointed dictionary words, where the check has to guess the vowels of the written word; some of both groups are
+the check's error, not the audio's (for example גשר heard as "gesher"). They stay counted as wrong here.

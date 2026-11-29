@@ -1,13 +1,17 @@
 {
  "status": "tts",
  "source": "paid-cloud",
- "engine": "google-cloud-tts",
+ "engine": "stitched-from-word-clips",
  "voiceId": "he-IL-Wavenet-B",
  "tradition": "israeli",
  "inputText": "לְכִי יָשָׁר",
- "inputSha256": "f04b3d5eb978a19d415d8dec5c59dbdde0029115b3ff486400323c03067543b5",
  "ingestedAt": null,
  "licence": "customer-owned",
- "note": "Backfilled from the manifest (fix #21): paid-cloud library rendered on Google Cloud TTS with the Israeli WaveNet pair the owner passed for production 2026-11-05 (m he-IL-Wavenet-B, f he-IL-Wavenet-A; docs/audio/CASTING-REPORT.md). Slot-level provenance, not per-clip verified; render date not recorded.",
- "inputTextKind": "hebrew"
+ "note": "Joined from its word clips (round 13): every word heard by the Hebrew-trained sound check; naturalness score -0.13 against the recording it replaces.",
+ "inputTextKind": "hebrew",
+ "stitchedFromText": "לְכִי יָשָׁר",
+ "stitchedFrom": [
+  "audio-takes/m/w7c7ff854ee-p.mp3",
+  "audio/m/israeli/word/directions-05.mp3"
+ ]
 }

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { N, memStore, tick } from './torahread.fakedom.js';
 import { matchRoute } from '../src/shell/router.js';
-import { GAMES, LEVEL_BY_GAME } from '../src/games/games.view.js';
+import { GAMES, LEVEL_BY_GAME, STARTER_ORDER } from '../src/games/games.view.js';
 import { TG_GAMES } from '../src/games/tg-catalog.js';
 import { assertWordBank, recordFound, nextRound, choiceWords, STORE_KEY } from '../src/games/wordfinder.model.js';
 import { mount } from '../src/games/wordfinder.view.js';
@@ -69,6 +69,10 @@ test('Word Finder: three distinct choices, only one target and no made-up altern
 test('Every existing game has a suggested skill level 1–9 without reclassifying as certified', () => {
   assert.equal(GAMES.length, 24);
   assert.equal(Object.keys(LEVEL_BY_GAME).length, 26 + 30 + TG_GAMES.length, 'the 26 originals, the 30 arcade games and the Torah and Hebrew games');
+  const beginnerIds = Object.keys(LEVEL_BY_GAME).filter((id) => LEVEL_BY_GAME[id] === 1);
+  assert.deepEqual([...STARTER_ORDER].sort(), beginnerIds.sort(), 'every first-level game appears once');
+  assert.deepEqual(STARTER_ORDER.slice(0, 3), ['archbuilder', 'lettertwins', 'lookalikes']);
+  assert.equal(STARTER_ORDER.at(-1), 'letterchomp', 'the moving maze follows the shape and matching games');
   assert.equal(LEVEL_BY_GAME.wordfinder, 2, 'whole words come after the single-letter games');
   for (const [id] of GAMES) assert.ok(LEVEL_BY_GAME[id] >= 1 && LEVEL_BY_GAME[id] <= 9);
   assert.deepEqual([...new Set(Object.values(LEVEL_BY_GAME))].sort((a, b) => a - b), [1,2,3,4,5,6,7,8,9]);

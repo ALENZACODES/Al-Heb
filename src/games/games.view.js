@@ -78,9 +78,16 @@ export const LEVEL_BY_GAME = Object.freeze({
   ...Object.fromEntries(ARCADE_GAMES.map((x) => [x.id, x.level])),
 });
 
+// Shape practice and matching come before games that ask for a quick response.
+export const STARTER_ORDER = Object.freeze([
+  'archbuilder', 'lettertwins', 'lookalikes', 'tg-tilepairs',
+  'soundsnap', 'alefbetrun', 'letterdrop', 'letterchomp',
+]);
+
 export function mount(root, ctx) {
   const original = new Map([...GAMES, ...ARCADE_GAMES.map((x) => [x.id, x.title, x.tag])].map(([id, title, hook]) => [id, { id, title, hook }]));
-  const items = [{ id: 'wordfinder', title: 'Hebrew Word Finder', hook: 'For people who do not know Hebrew yet. Hear a word, find it and learn it. There are 240 short words.' }, ...original.values()];
+  const displayOrder = new Set([...STARTER_ORDER, ...original.keys()]);
+  const items = [{ id: 'wordfinder', title: 'Hebrew Word Finder', hook: 'For people who do not know Hebrew yet. Hear a word, find it and learn it. There are 240 short words.' }, ...Array.from(displayOrder, (id) => original.get(id)).filter(Boolean)];
   const thumbs = [];
   const sections = LEVEL_DESCRIPTIONS.map((intro, i) => {
     const level = i + 1;

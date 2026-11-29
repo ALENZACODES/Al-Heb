@@ -26,6 +26,7 @@ The [before-and-after register](copy-changes.csv) records 135 revised copy locat
 | Books | “Hide English” and “Hide English on every page” | “Hide English on this page” and “Hide English throughout this book” |
 | Lesson worksheet | “Print” | “Print worksheet” and a direct link to the ready-to-print library |
 | Letter Twins | Eight indistinguishable “Face-down card” buttons on level 1 | Each card has a numbered label in both face-down and revealed states. Level 4 is correctly identified as sound matching. |
+| Games hub, Level 1 | A moving maze was the second game in the beginner shelf. | The eight starter games now open with Hebrew Arch-Builder, Letter Twins and Look-Alike Sorter. The moving maze comes last. |
 | Arcade start | A text-only start button | Rimon greets the learner on focus, hover and press. The sprite stays still with reduced motion or calm mode and respects the companion visibility setting. |
 | Arcade | The level number followed the title on locked buttons | A level button announces its level, name and lock or star status in that order. |
 | Israel lessons | Cash translated as “invited guest” in three shopping lessons. Help translated as “court (of the Temple)” in two everyday lessons. | “Cash” and “help” in the five lessons and corresponding practical activities. |

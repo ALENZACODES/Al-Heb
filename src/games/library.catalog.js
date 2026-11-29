@@ -19,7 +19,7 @@ import { MORE_GAMES } from './more-catalog.js';
 export const SKILLS = Object.freeze([
   ['reading', 'Reading'], ['vocabulary', 'Vocabulary'], ['listening', 'Listening'], ['grammar', 'Grammar'], ['culture', 'Jewish Year and Torah'],
 ]);
-export const SKILL_RULE = 'Each game\'s skills come from the section it sits in on the games page. Listening is added when the game\'s description says you hear the prompt.';
+export const SKILL_RULE = 'Games can teach more than one skill. Each game\'s skills come from the section it sits in on the games page. Listening is added when the game\'s description says you hear the prompt.';
 
 /** Hub sections, in the hub's order. ladder: the level scale the section uses on its cards. */
 export const SECTIONS = Object.freeze([

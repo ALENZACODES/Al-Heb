@@ -48,7 +48,7 @@ export const stateLabel = (st) => (st?.mastered ? 'Mastered' : st?.played ? 'Pla
 /** Filter the list. skill: '' or a skill id; state: 'all' | 'new' | 'played' | 'mastered'. */
 export function filterGames(games, states, { skill = '', state = 'all' } = {}) {
   return games.filter((g) => (!skill || g.skills.includes(skill)) && (state === 'all'
-    || (state === 'new' && !states[g.id]?.played) || (state === 'played' && states[g.id]?.played && !states[g.id]?.mastered) || (state === 'mastered' && states[g.id]?.mastered)));
+    || (state === 'new' && !states[g.id]?.played) || (state === 'played' && states[g.id]?.played) || (state === 'mastered' && states[g.id]?.mastered)));
 }
 
 /** One game card. */
@@ -92,7 +92,15 @@ function ladderCard(games, states) {
 export function mount(root, ctx) {
   injectStyles();
   const games = allGames();
-  const mine = gamesRecord(ctx?.store, games), states = mine.states; // src/lib/learner.js: the count Progress shows too
+  let mine = gamesRecord(ctx?.store, games);
+  const summary = h('p', { class: 'muted' });
+  const ladder = h('div');
+  const refresh = () => {
+    mine = gamesRecord(ctx?.store, games);
+    summary.textContent = `On this device: ${mine.played} played, ${mine.mastered} mastered. ${MASTERED_RULE}`;
+    ladder.replaceChildren(ladderCard(games, mine.states));
+    paint();
+  };
   let skill = '', state = 'all';
   const grid = h('ul', { class: 'gb-grid', 'aria-label': 'Games' });
   const shown = h('p', { class: 'muted', role: 'status', 'aria-live': 'polite' });
@@ -103,19 +111,18 @@ export function mount(root, ctx) {
     skillBar.replaceChildren(...[['', 'All skills'], ...SKILLS].map(([id, label]) => h('button', { type: 'button', class: 'btn secondary', 'aria-pressed': skill === id, onclick: () => { skill = id; paint(); } },
       id ? `${label} (${GAMES_ALL.bySkill?.[id] ?? 0})` : label)));
     stateBar.replaceChildren(...STATES.map(([id, label]) => h('button', { type: 'button', class: 'btn secondary', 'aria-pressed': state === id, onclick: () => { state = id; paint(); } }, label)));
-    const list = filterGames(games, states, { skill, state });
-    grid.replaceChildren(...list.map((g) => gameCard(g, states[g.id])));
+    const list = filterGames(games, mine.states, { skill, state });
+    grid.replaceChildren(...list.map((g) => gameCard(g, mine.states[g.id])));
     shown.textContent = `Showing ${list.length} of ${GAMES_ALL.total} games.`;
   }
   root.replaceChildren(h('article', { class: 'gb-lib' },
     h('h1', { id: 'view-title', tabindex: '-1' }, 'Games Library ', heSpan('מִשְׂחָקִים')),
     h('p', {}, `${GAMES_ALL.total} games, each counted once, from every section of the `, h('a', { href: '#/games' }, 'games page'), '.'),
-    h('p', { class: 'muted' }, `On this device: ${mine.played} played, ${mine.mastered} mastered. ${MASTERED_RULE}`),
-    dailyCard(ctx), ladderCard(games, states),
+    summary, dailyCard(ctx), ladder,
     h('section', { class: 'card gb-tourney-link' }, h('h2', {}, 'Tournament'), h('p', {}, 'Five arcade games in a row, one combined score, and a weekly board of your own runs on this device. ', h('a', { class: 'btn', href: '#/tournament' }, 'Open the tournament'))),
     h('h2', {}, 'All Games'), h('p', { class: 'muted' }, SKILL_RULE), skillBar, stateBar, shown, grid));
-  paint();
-  return () => {};
+  refresh();
+  return ctx?.store?.subscribe?.((key) => { if (!key || key.startsWith('games.')) refresh(); }) || (() => {});
 }
 
 /**
@@ -133,7 +140,7 @@ export function decorateHub(article, ctx) {
       const id = String(a.getAttribute('href') || '').replace(/^#\//, '').split('?')[0];
       const g = games.get(id); if (!g) continue;
       const st = readGameState(ctx?.store, id, led), line = scoreLine(st);
-      if (st.played) a.append(h('span', { class: 'gb-hub-score' }, h('span', { class: 'gb-state' }, stateLabel(st)), line ? ' ' + line : ''));
+      a.append(h('span', { class: 'gb-hub-score' }, h('span', { class: 'gb-state' }, stateLabel(st)), line ? ' ' + line : ''));
       if (g.practice && a.parentNode && !a.parentNode.querySelector?.('.gb-practice')) a.parentNode.append(h('a', { class: 'gb-practice', href: g.practice.href }, `Practises: ${g.practice.label} →`));
     }
   };

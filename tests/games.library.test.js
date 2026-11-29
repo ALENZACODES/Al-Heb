@@ -70,6 +70,8 @@ test('D1: played and mastered follow the stated rule', () => {
   const states = { [games[0].id]: { played: true, mastered: false } };
   assert.equal(filterGames(games, states, { state: 'played' }).length, 1);
   assert.equal(filterGames(games, states, { state: 'new' }).length, games.length - 1);
+  states[games[0].id].mastered = true;
+  assert.equal(filterGames(games, states, { state: 'played' })[0].id, games[0].id);
   assert.ok(filterGames(games, {}, { skill: 'listening' }).every((g) => g.skills.includes('listening')));
 });
 

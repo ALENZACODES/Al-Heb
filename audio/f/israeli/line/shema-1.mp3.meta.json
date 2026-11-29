@@ -1,14 +1,13 @@
 {
  "status": "tts",
  "source": "tts:google",
- "engine": "google",
+ "engine": "stitched-from-word-clips",
  "voiceId": "he-IL-Chirp3-HD-Aoede",
  "tradition": "israeli",
  "inputText": "שְׁמַע יִשְׂרָאֵל אֲדֹנָי אֱלֹהֵינוּ אֲדֹנָי אֶחָד׃",
- "inputSha256": "d3912f34831531974ca3ec1fc51f6fefe1eaa017dc44e11e320e0b5fceac8d71",
  "ingestedAt": "2026-11-12T02:22:11.905Z",
  "licence": "customer-owned",
- "note": "Synthetic voice; licence customer-owned under the vendor terms (docs/audio/CONTRACT.md); redistribution clearance still needs counsel",
+ "note": "Joined from its word clips (round 13): every word heard by the Hebrew-trained sound check; naturalness score +0.08 against the recording it replaces.",
  "renderedAt": "2026-11-12T02:22:11.905Z",
  "redistributionCleared": false,
  "spokenText": "שְׁמַע יִשְׂרָאֵל אֲדֹנָי אֱלֹהֵינוּ אֲדֹנָי אֶחָד",
@@ -29,5 +28,14 @@
   "voiceId": "he-IL-Wavenet-A",
   "engine": "stitched-from-word-clips",
   "renderedAt": null
- }
+ },
+ "stitchedFromText": "שְׁמַע יִשְׂרָאֵל אֲדֹנָי אֱלֹהֵינוּ אֲדֹנָי אֶחָד׃",
+ "stitchedFrom": [
+  "audio/f/israeli/word/i-01-w3.mp3",
+  "tools/audio/stitch-src/f/w12-b6fc0c13ba.mp3",
+  "tools/audio/stitch-src/f/w12-19af066bfd.mp3",
+  "audio/f/israeli/word/aleinu-1-w54.mp3",
+  "tools/audio/stitch-src/f/w12-19af066bfd.mp3",
+  "audio/f/israeli/word/adon-olam-1-w31.mp3"
+ ]
 }

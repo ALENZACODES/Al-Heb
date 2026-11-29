@@ -1,14 +1,13 @@
 {
  "status": "tts",
  "source": "tts:google",
- "engine": "google",
+ "engine": "stitched-from-word-clips",
  "voiceId": "he-IL-Chirp3-HD-Aoede",
  "tradition": "israeli",
  "inputText": "מוֹדֶה אֲנִי לְפָנֶיךָ מֶלֶךְ חַי וְקַיָּם שֶׁהֶחֱזַרְתָּ בִּי נִשְׁמָתִי בְּחֶמְלָה רַבָּה אֱמוּנָתֶךָ׃",
- "inputSha256": "d5fc1788e25c334d43c60f919c16f733d446a57d12073814260ada6acc2aa34f",
  "ingestedAt": "2026-11-12T02:20:07.622Z",
  "licence": "customer-owned",
- "note": "Synthetic voice; licence customer-owned under the vendor terms (docs/audio/CONTRACT.md); redistribution clearance still needs counsel",
+ "note": "Joined from its word clips (round 13): every word heard by the Hebrew-trained sound check; naturalness score +0.61 against the recording it replaces.",
  "renderedAt": "2026-11-12T02:20:07.622Z",
  "redistributionCleared": false,
  "spokenText": "מוֹדֶה אֲנִי לְפָנֶיךָ מֶלֶךְ חַי וְקַיָּם שֶׁהֶחֱזַרְתָּ בִּי נִשְׁמָתִי בְּחֶמְלָה רַבָּה אֱמוּנָתֶךָ",
@@ -31,5 +30,20 @@
   "voiceId": "he-IL-Wavenet-A",
   "engine": "stitched-from-word-clips",
   "renderedAt": null
- }
+ },
+ "stitchedFromText": "מוֹדֶה אֲנִי לְפָנֶיךָ מֶלֶךְ חַי וְקַיָּם שֶׁהֶחֱזַרְתָּ בִּי נִשְׁמָתִי בְּחֶמְלָה רַבָּה אֱמוּנָתֶךָ׃",
+ "stitchedFrom": [
+  "audio/f/israeli/word/modeh-ani-1-w1.mp3",
+  "tools/audio/stitch-src/f/w12-25089080fe.mp3",
+  "audio/f/israeli/word/amidah-elohai-netzor-w54.mp3",
+  "audio/f/israeli/word/adon-olam-1-w14.mp3",
+  "audio/f/israeli/word/h2d58afb3.mp3",
+  "audio/f/israeli/word/modeh-ani-1-w6.mp3",
+  "tools/audio/stitch-src/f/w12-d3513ff34a.mp3",
+  "audio/f/israeli/word/modeh-ani-1-w8.mp3",
+  "audio/f/israeli/word/modeh-ani-1-w9.mp3",
+  "audio/f/israeli/word/modeh-ani-1-w10.mp3",
+  "audio/f/israeli/word/modeh-ani-1-w11.mp3",
+  "tools/audio/stitch-src/f/w12-419ddbc836.mp3"
+ ]
 }

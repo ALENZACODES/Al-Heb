@@ -1,14 +1,13 @@
 {
  "status": "tts",
  "source": "tts:google",
- "engine": "google",
+ "engine": "stitched-from-word-clips",
  "voiceId": "he-IL-Chirp3-HD-Leda",
  "tradition": "israeli",
  "inputText": "וּקְשַׁרְתָּם לְאוֹת עַל־יָדֶךָ וְהָיוּ לְטֹטָפֹת בֵּין עֵינֶיךָ׃",
- "inputSha256": "c7d09aa9319771aba4bdaf3cfb477ce4be99b828bdc1578d93b9babd812a2648",
  "ingestedAt": "2026-11-12T02:17:17.553Z",
  "licence": "customer-owned",
- "note": "Synthetic voice; licence customer-owned under the vendor terms (docs/audio/CONTRACT.md); redistribution clearance still needs counsel",
+ "note": "Joined from its word clips (round 13): every word heard by the Hebrew-trained sound check; naturalness score +0.35 against the recording it replaces.",
  "renderedAt": "2026-11-12T02:17:17.553Z",
  "redistributionCleared": false,
  "spokenText": "וּקְשַׁרְתָּם לְאוֹת עַל יָדֶךָ וְהָיוּ לְטֹטָפֹת בֵּין עֵינֶיךָ",
@@ -28,5 +27,15 @@
   "voiceId": "he-IL-Wavenet-A",
   "engine": "google-cloud-tts",
   "renderedAt": null
- }
+ },
+ "stitchedFromText": "וּקְשַׁרְתָּם לְאוֹת עַל־יָדֶךָ וְהָיוּ לְטֹטָפֹת בֵּין עֵינֶיךָ׃",
+ "stitchedFrom": [
+  "audio/f/israeli/word/shema-vahavta-w32.mp3",
+  "audio/f/israeli/word/shema-vahavta-w33.mp3",
+  "audio/f/israeli/word/shema-vahavta-w34.mp3",
+  "audio/f/israeli/word/shema-vahavta-w14.mp3",
+  "audio/f/israeli/word/shema-vahavta-w36.mp3",
+  "audio/f/israeli/word/h412b4a37.mp3",
+  "audio/f/israeli/word/shema-vahavta-w38.mp3"
+ ]
 }

@@ -1,14 +1,13 @@
 {
  "status": "tts",
  "source": "tts:google",
- "engine": "google",
+ "engine": "stitched-from-word-clips",
  "voiceId": "he-IL-Chirp3-HD-Kore",
  "tradition": "israeli",
  "inputText": "מִי־כָמֹכָה בָּאֵלִם אֲדֹנָי מִי כָּמֹכָה נֶאְדָּר בַּקֹּדֶשׁ נוֹרָא תְהִלֹּת עֹשֵׂה פֶלֶא׃",
- "inputSha256": "bb7be538901732a0c1a4ebe4c2c3d405b37e271c6f1cd90d8947eb72edcc0cb5",
  "ingestedAt": "2026-11-12T02:16:01.182Z",
  "licence": "customer-owned",
- "note": "Synthetic voice; licence customer-owned under the vendor terms (docs/audio/CONTRACT.md); redistribution clearance still needs counsel",
+ "note": "Joined from its word clips (round 13): every word heard by the Hebrew-trained sound check; naturalness score +0.76 against the recording it replaces.",
  "renderedAt": "2026-11-12T02:16:01.182Z",
  "redistributionCleared": false,
  "spokenText": "מִי, כָמֹכָה, בָּאֵלִם, אֲדֹנָי, מִי, כָּמֹכָה, נֶאְדָּר, בַּקֹּדֶשׁ, נוֹרָא, תְהִלֹּת, עֹשֵׂה, פֶלֶא.",
@@ -29,5 +28,19 @@
   "voiceId": "he-IL-Wavenet-A",
   "engine": "stitched-from-word-clips",
   "renderedAt": null
- }
+ },
+ "stitchedFromText": "מִי־כָמֹכָה בָּאֵלִם אֲדֹנָי מִי כָּמֹכָה נֶאְדָּר בַּקֹּדֶשׁ נוֹרָא תְהִלֹּת עֹשֵׂה פֶלֶא׃",
+ "stitchedFrom": [
+  "audio/f/israeli/word/mi-chamocha-1-w1.mp3",
+  "tools/audio/stitch-src/f/w12-b50b043335.mp3",
+  "tools/audio/stitch-src/f/w12-19af066bfd.mp3",
+  "audio/f/israeli/word/h8913b4db.mp3",
+  "audio/f/israeli/word/mi-chamocha-1-w5.mp3",
+  "tools/audio/stitch-src/f/w12-371d880876.mp3",
+  "audio/f/israeli/word/mi-chamocha-1-w7.mp3",
+  "audio/f/israeli/word/adon-olam-1-w22.mp3",
+  "audio/f/israeli/word/mi-chamocha-1-w9.mp3",
+  "audio/f/israeli/word/mi-chamocha-1-w10.mp3",
+  "audio/f/israeli/word/mi-chamocha-1-w11.mp3"
+ ]
 }

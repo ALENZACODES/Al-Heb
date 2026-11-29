@@ -1,14 +1,13 @@
 {
  "status": "tts",
  "source": "tts:google",
- "engine": "google",
+ "engine": "stitched-from-word-clips",
  "voiceId": "he-IL-Chirp3-HD-Kore",
  "tradition": "israeli",
  "inputText": "מֶלֶךְ עוֹזֵר וּמוֹשִׁיעַ וּמָגֵן בָּרוּךְ אַתָּה אֲדֹנָי מָגֵן אַבְרָהָם׃",
- "inputSha256": "b35cd2cdf8244c92fe011524e4f15232ad9f3f651d52b6f466200a08ffd1f979",
  "ingestedAt": "2026-11-12T02:14:47.831Z",
  "licence": "customer-owned",
- "note": "Synthetic voice; licence customer-owned under the vendor terms (docs/audio/CONTRACT.md); redistribution clearance still needs counsel",
+ "note": "Joined from its word clips (round 13): every word heard by the Hebrew-trained sound check; naturalness score -0.1 against the recording it replaces.",
  "renderedAt": "2026-11-12T02:14:47.831Z",
  "redistributionCleared": false,
  "spokenText": "מֶלֶךְ עוֹזֵר וּמוֹשִׁיעַ וּמָגֵן בָּרוּךְ אַתָּה אֲדֹנָי מָגֵן אַבְרָהָם",
@@ -28,5 +27,17 @@
   "voiceId": "he-IL-Wavenet-A",
   "engine": "stitched-from-word-clips",
   "renderedAt": null
- }
+ },
+ "stitchedFromText": "מֶלֶךְ עוֹזֵר וּמוֹשִׁיעַ וּמָגֵן בָּרוּךְ אַתָּה אֲדֹנָי מָגֵן אַבְרָהָם׃",
+ "stitchedFrom": [
+  "audio/f/israeli/word/adon-olam-1-w14.mp3",
+  "audio/f/israeli/word/avot-1-w35.mp3",
+  "audio/f/israeli/word/avot-1-w36.mp3",
+  "audio/f/israeli/word/avot-1-w37.mp3",
+  "audio/f/israeli/word/aleinu-1-w38.mp3",
+  "audio/f/israeli/word/avot-1-w2.mp3",
+  "tools/audio/stitch-src/f/w12-19af066bfd.mp3",
+  "audio/f/israeli/word/avot-closing-w8.mp3",
+  "tools/audio/stitch-src/f/w12-b2dacd69fc.mp3"
+ ]
 }

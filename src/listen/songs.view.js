@@ -4,7 +4,7 @@
 import { h, heSpan } from '../shell/ui.js';
 import { reactRimon } from '../shell/rimon-events.js';
 import { MUSIC_BASE, ORIGINAL_SONG_TRACKS } from './catalog.js';
-import { displayHebrew } from '../shell/names.js';
+import { displayHebrew, uiEnglish } from '../shell/names.js';
 import { createShelfPlayer } from './player.js';
 
 /** Words as sung (audio/music/ORIGINAL-MANIFEST.json is the source; tests/listen.songs.test.js keeps the two the same). */
@@ -171,7 +171,7 @@ export function mount(root, ctx = {}) {
     return h('article', { 'data-song': song.id },
       h('h2', {}, song.title.replace(' (Niggun)', '')),
       TRADITIONAL_WORDS[song.id] ? h('div', {}, h('p', { class: 'muted' }, 'Lyrics complete; recording pending.'),
-        ...TRADITIONAL_WORDS[song.id].map(([he, say, en]) => h('p', {}, heSpan(displayHebrew(he, 'abbrev')), h('br'), say, h('br'), en))) : h('div', { class: 'row' }, button),
+        ...TRADITIONAL_WORDS[song.id].map(([he, say, en]) => h('p', {}, heSpan(displayHebrew(he, 'abbrev')), h('br'), say, h('br'), uiEnglish(ctx, en)))) : h('div', { class: 'row' }, button),
       SONG_WORDS[song.id] ? h('p', { class: 'words', lang: 'en' }, SONG_WORDS[song.id].split(' / ').join('\n')) : null,
       hebrew.length ? h('h3', {}, 'Hebrew in This Song') : null,
       hebrew.length ? h('dl', {}, ...hebrew.flatMap((w) => [

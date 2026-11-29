@@ -80,6 +80,16 @@ export function watchForUpdates(g = globalThis, opt = {}) {
     interval = si(() => { check(); }, opt.checkEveryMs ?? 3600000);
   }
 
+  // Look for a new version at the moments one is most likely to be waiting upstream: the device came back online, or the app came
+  // back into view (a phone that was in a pocket for a day). At most once a minute. Opt-in (startUpdateBanner turns it on).
+  let lastCheck = 0, offResume = () => {};
+  if (opt.checkOnResume) {
+    const soon = () => { const t = Date.now(); if (t - lastCheck < (opt.minCheckGapMs ?? 60000)) return; lastCheck = t; check(); };
+    const onVis = () => { try { if (g.document?.visibilityState === "visible") soon(); } catch { /* no document */ } };
+    try { g.addEventListener?.("online", soon); g.document?.addEventListener?.("visibilitychange", onVis); } catch { /* no events here */ }
+    offResume = () => { try { g.removeEventListener?.("online", soon); g.document?.removeEventListener?.("visibilitychange", onVis); } catch { /* gone */ } };
+  }
+
   const doApply = async (o = {}) => {
     for (const h of [...(opt.beforeReload || []), ...(o.beforeReload || [])]) { try { await h(); } catch { /* a hook must not block the reload */ } }
     // Ask the registration for its waiting worker now: the one noted earlier may have been discarded and replaced by a newer install
@@ -102,7 +112,7 @@ export function watchForUpdates(g = globalThis, opt = {}) {
     onChange(fn) { subs.add(fn); return () => subs.delete(fn); },
     check,
     apply: (o) => doApply(o),
-    stop() { swc.removeEventListener?.("controllerchange", onControllerChange); if (stallTimer != null) clrT(stallTimer); if (interval != null) (opt.clearInterval ?? ((h) => globalThis.clearInterval(h)))(interval); subs.clear(); },
+    stop() { offResume(); swc.removeEventListener?.("controllerchange", onControllerChange); if (stallTimer != null) clrT(stallTimer); if (interval != null) (opt.clearInterval ?? ((h) => globalThis.clearInterval(h)))(interval); subs.clear(); },
   };
 }
 
@@ -172,7 +182,9 @@ export function mountUpdateBanner(handle, opt = {}) {
   try { if (ss()?.getItem(LATER_KEY) === "1") declined = true; } catch { /* no session storage */ }
   const render = (s) => {
     if (s === "idle" || (declined && s !== "stalled" && !pending)) { bar.hidden = true; return; }
-    msg.textContent = s === "stalled" ? "The update could not be applied from here. Close all Aleph tabs and open it again." : "A new version of Aleph is ready. Reload to use it; your progress is already saved.";
+    msg.textContent = s === "stalled" ? "The update could not be applied from here. Close all Aleph tabs and open it again."
+      : opt.autoApply ? "A new version of Aleph is ready. It loads by itself at the next quiet moment, or you can reload now; your progress is already saved."
+      : "A new version of Aleph is ready. Reload to use it; your progress is already saved.";
     reload.hidden = s === "stalled"; bar.hidden = false;
   };
   reload.addEventListener("click", () => {
@@ -190,7 +202,25 @@ export function mountUpdateBanner(handle, opt = {}) {
     if (opt.applyOnNavigate !== false && !declined && handle.state() === "waiting" && !isBusy()) handle.apply({ beforeReload: opt.beforeReload });
   };
   try { doc.defaultView?.addEventListener?.("hashchange", onHash); } catch { /* ignore */ }
-  const off = () => { off0(); stopPoll(); try { doc.defaultView?.removeEventListener?.("hashchange", onHash); } catch { /* ignore */ } };
+  // Automatic update (opt.autoApply, on in the app): a waiting version also loads by itself when the app goes out of view (the
+  // learner switched away, so nothing on screen is interrupted) and after a few minutes with no tap, key or scroll. Never during an
+  // exercise (isBusy), and never after Later. With the page-change and start-up rules above, a device that is online is on the new
+  // version without the learner doing anything.
+  let offAuto = () => {};
+  if (opt.autoApply) {
+    const win = doc.defaultView, idleMs = opt.idleApplyMs ?? 180000; let lastTouch = Date.now(), idlePoll = null;
+    const quiet = () => !declined && !pending && handle.state() === "waiting" && !isBusy();
+    const touched = () => { lastTouch = Date.now(); };
+    const onVis = () => { try { if (doc.visibilityState === "hidden" && quiet()) handle.apply({ beforeReload: opt.beforeReload }); } catch { /* ignore */ } };
+    const tick = () => { if (quiet() && Date.now() - lastTouch >= idleMs) handle.apply({ beforeReload: opt.beforeReload }); };
+    try {
+      for (const ev of ["pointerdown", "keydown", "scroll", "touchstart"]) win?.addEventListener?.(ev, touched, { passive: true, capture: true });
+      doc.addEventListener?.("visibilitychange", onVis);
+      idlePoll = setT2(tick, opt.idlePollMs ?? 15000);
+    } catch { /* no events: the page-change and start-up rules still apply */ }
+    offAuto = () => { try { for (const ev of ["pointerdown", "keydown", "scroll", "touchstart"]) win?.removeEventListener?.(ev, touched, { capture: true }); doc.removeEventListener?.("visibilitychange", onVis); if (idlePoll != null) clrT2(idlePoll); } catch { /* gone */ } };
+  }
+  const off = () => { off0(); stopPoll(); offAuto(); try { doc.defaultView?.removeEventListener?.("hashchange", onHash); } catch { /* ignore */ } };
   (doc.body || doc.documentElement)?.append(bar);
   render(handle.state());
   return () => { off(); bar.remove?.(); };
@@ -219,7 +249,9 @@ export function mountStorageNotice(store, opt = {}) {
 export function startUpdateBanner(opt = {}) {
   try {
     const st = opt.store ?? globalThis.alef?.store; let rmN = () => {}; try { if (st) rmN = mountStorageNotice(st, opt); } catch { /* ignore */ }
-    const handle = watchForUpdates(globalThis, { applyWaitingAtBoot: true, ...opt }); const rmB = mountUpdateBanner(handle, opt);
+    // Automatic updates: checked at start, every 15 minutes, when the device comes back online and when the app comes back into
+    // view; applied at start, at a page change, when the app goes out of view, or after a few idle minutes (never mid-exercise).
+    const handle = watchForUpdates(globalThis, { applyWaitingAtBoot: true, checkOnResume: true, checkEveryMs: 15 * 60000, ...opt }); const rmB = mountUpdateBanner(handle, { autoApply: true, ...opt });
     return { handle, remove() { rmB(); rmN(); } };
   } catch { return { handle: null, remove() {} }; }
 }

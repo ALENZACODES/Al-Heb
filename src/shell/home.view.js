@@ -92,7 +92,7 @@ export function mount(root, ctx) {
       renderRest(today.firstRun);
       // Streak flame under the title (Duolingo-style), only when there is a streak and the learner has not hidden streaks.
       header.querySelector?.('.alef-streak-flame')?.remove?.();
-      if (streakVisible(ctx) && today.streak.count > 0) header.append(h('p', { class: 'alef-streak-flame', 'data-streak-slot': 'home' }, h('span', { class: 'alef-flame', 'aria-hidden': 'true' }, '🔥'), h('strong', {}, streakText(today.streak.count)), today.streak.activeToday ? ' · today counts' : ' · keep it lit today'));
+      if (streakVisible(ctx) && today.streak.count > 0) header.append(h('p', { class: 'alef-streak-flame', 'data-streak-slot': 'home' }, h('span', { class: 'alef-flame', 'aria-hidden': 'true' }, '🔥'), h('strong', {}, streakText(today.streak.count)), today.streak.activeToday ? ' · today counts' : today.streak.restToday ? ' · resting today' : ' · keep it lit today'));
       // Krav Maga style rank (earned only by finishing lessons, in course order), as text plus belt and patch; returning learners only.
       header.querySelector?.('.alef-rank-home')?.remove?.();
       if (!today.firstRun && cur.ranks?.length && cur.rankSummary && cur.rankBadge) {

@@ -13,7 +13,7 @@ import { isAudioFree } from '../shell/audiofree.js';
 import { readiness, readinessLine, compareState, TRADITION_NAMES, RATE_CHOICES, rateOf } from './core.js';
 
 const CSS = `
-.al-tools{display:grid;gap:.6rem}
+.al-tools{display:grid;gap:.6rem;grid-template-columns:minmax(0,1fr)}.al-tools select{inline-size:100%;max-inline-size:100%}
 .al-row{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
 .al-ready{margin:.25rem 0;font-size:.92rem}
 .al-cmp{border:1px solid var(--border,#bbb);border-radius:12px;padding:.6rem .8rem}

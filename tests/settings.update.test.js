@@ -114,3 +114,46 @@ test('quiet update: a waiting worker is applied at the next page change when idl
   const d3 = fakeDoc(); mountUpdateBanner(h3, { document: d3.doc, isBusy: () => false, applyOnNavigate: false });
   d3.fireHash(); assert.deepEqual(f3.posted, []);
 });
+
+// ---- automatic updates (28 Nov 2026): the app's own banner opts in with autoApply ----
+test('automatic update: a waiting version loads when the app goes out of view, never during an exercise and never after Later', async () => {
+  const mk = () => { const d = fakeDoc(); d.doc.visibilityState = 'visible'; d.doc.ls = {}; d.doc.addEventListener = (t, fn) => { (d.doc.ls[t] ||= []).push(fn); }; d.doc.removeEventListener = () => {}; return d; };
+  const hide = (d) => { d.doc.visibilityState = 'hidden'; (d.doc.ls.visibilitychange || []).forEach((fn) => fn()); };
+  // quiet page: going out of view applies it
+  { const f = fakeSW(); f.reg.waiting = f.waiting; const h = watchForUpdates(f.g, { checkEveryMs: 0 }); await tick();
+    const d = mk(); mountUpdateBanner(h, { document: d.doc, isBusy: () => false, autoApply: true, setInterval: () => 1, clearInterval: () => {} });
+    assert.match(d.bar().kids[0].textContent, /loads by itself at the next quiet moment/);
+    hide(d); await tick(); assert.equal(f.posted.filter((m) => m.type === 'SKIP_WAITING').length, 1, 'the waiting worker was told to take over'); }
+  // mid-exercise: nothing happens
+  { const f = fakeSW(); f.reg.waiting = f.waiting; const h = watchForUpdates(f.g, { checkEveryMs: 0 }); await tick();
+    const d = mk(); mountUpdateBanner(h, { document: d.doc, isBusy: () => true, autoApply: true, setInterval: () => 1, clearInterval: () => {} });
+    hide(d); await tick(); assert.equal(f.posted.length, 0, 'an exercise in progress is never reloaded'); }
+  // after Later: nothing happens
+  { const f = fakeSW(); f.reg.waiting = f.waiting; const h = watchForUpdates(f.g, { checkEveryMs: 0 }); await tick();
+    const d = mk(); mountUpdateBanner(h, { document: d.doc, isBusy: () => false, autoApply: true, setInterval: () => 1, clearInterval: () => {} });
+    d.bar().querySelector('#alef-update-later').click(); hide(d); await tick(); assert.equal(f.posted.length, 0, 'Later holds it until the next start'); }
+});
+
+test('automatic update: a few idle minutes apply it; a tap resets the wait', async () => {
+  const f = fakeSW(); f.reg.waiting = f.waiting; const h = watchForUpdates(f.g, { checkEveryMs: 0 }); await tick();
+  const d = fakeDoc(); d.doc.visibilityState = 'visible'; d.doc.addEventListener = () => {}; d.doc.removeEventListener = () => {};
+  let idleTick = null; const realNow = Date.now; let now = realNow();
+  Date.now = () => now;
+  try {
+    mountUpdateBanner(h, { document: d.doc, isBusy: () => false, autoApply: true, idleApplyMs: 180000, setInterval: (fn) => { idleTick = fn; return 3; }, clearInterval: () => {} });
+    now += 170000; idleTick(); await tick(); assert.equal(f.posted.length, 0, 'not yet idle long enough');
+    (d.win.ls.pointerdown || []).forEach((fn) => fn()); now += 170000; idleTick(); await tick(); assert.equal(f.posted.length, 0, 'a tap restarted the wait');
+    now += 20000; idleTick(); await tick(); assert.equal(f.posted.filter((m) => m.type === 'SKIP_WAITING').length, 1);
+  } finally { Date.now = realNow; }
+});
+
+test('automatic update: the app looks for a new version when the device comes back online or the app comes back into view', async () => {
+  const f = fakeSW(); let updates = 0; f.reg.update = async () => { updates++; };
+  const ls = {}; f.g.addEventListener = (t, fn) => { ls[t] = fn; }; f.g.removeEventListener = () => {};
+  const dls = {}; f.g.document = { visibilityState: 'visible', addEventListener: (t, fn) => { dls[t] = fn; }, removeEventListener: () => {} };
+  const h = watchForUpdates(f.g, { checkEveryMs: 0, checkOnResume: true, minCheckGapMs: 0 }); await tick();
+  ls.online(); await tick(); await tick(); assert.equal(updates, 1);
+  dls.visibilitychange(); await tick(); await tick(); assert.equal(updates, 2);
+  f.g.document.visibilityState = 'hidden'; dls.visibilitychange(); await tick(); assert.equal(updates, 2, 'going out of view does not check');
+  h.stop();
+});

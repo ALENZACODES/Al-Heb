@@ -251,3 +251,6 @@ main > section.card[aria-labelledby] .alef-item { row-gap: .1rem; }
 .alef-item > .alef-he.alef-big { font-size: 3.75rem; line-height: 1.2; }
 .alef-more-learn { margin-block: .5rem; }
 .alef-more-learn > summary { cursor: pointer; min-block-size: 44px; display: flex; align-items: center; }
+/* A lesson left partway: one line under the title offers the section the learner was in (lesson-place.js). */
+.alef-resume { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; margin: .25rem 0 .75rem; padding: .6rem .8rem; border: 1px solid var(--line, #8a8a8a66); border-radius: 14px; background: var(--card, transparent); }
+.alef-resume .btn { margin: 0; }

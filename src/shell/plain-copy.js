@@ -4,7 +4,7 @@
 // The numbers are a rough estimate from a word-counting script (sentence length, long words, a syllable guess), not a test with readers.
 
 export const PLAIN = Object.freeze({
-  streakRule: 'A day counts when you study for 5 minutes. The timer stops if you do not tap for a minute.',
+  streakRule: 'A day counts when you study for 5 minutes. The timer stops if you do not tap for a minute. Shabbat and festival days are rest days: they never break your streak, and nothing is counted on them.',
   settingsIntro: 'Choose whose voice you hear: Ari (man) or Noa (woman).',
   persistNo: 'This browser cannot protect your progress. It is saved on this device only. Download a backup now and then.',
   persistYes: 'Your progress is protected from automatic clean-up. Clearing site data in your browser still deletes it. Keep a backup file.',
@@ -24,7 +24,7 @@ export const PLAIN = Object.freeze({
   skippedNote: '{n} skipped. Skipped items do not count for or against you. Do the exercise again to answer them.',
   sprintNote: 'Only words from our list are counted for a destination, not every word in the line. A miss just brings the word back later.',
   progressNoStreak: 'No streak right now. A day counts after 5 minutes of study.',
-  progressRestNote: 'A rest day does not break your streak. A day counts after 5 minutes of study. The card goal below is a separate, gentle target.',
+  progressRestNote: 'Shabbat, festival days and any rest day you take never break your streak, and nothing is counted on them. Other days count after 5 minutes of study. The card goal below is a separate, gentle target.',
 });
 
 /** Fill {n} and {word} in a PLAIN string. @param {keyof typeof PLAIN} key @param {{n?:number|string, word?:string}} [vars] */

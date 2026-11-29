@@ -31,7 +31,8 @@ export function mount(root, ctx) {
     results.replaceChildren(hits.length
       ? h('section', { class: 'card', 'aria-label': 'Answers found' }, ...hits.map((x, i) => answerNode(x, i === 0)))
       : h('section', { class: 'card' }, h('p', {}, 'Try one plain word, such as “streak” or “sound”. Or look for a page or a Hebrew word instead:'),
-        h('p', {}, h('a', { class: 'btn', href: '#/search?q=' + encodeURIComponent(q) }, `Search Aleph for “${q}”`))));
+        h('p', {}, h('a', { class: 'btn', href: '#/search?q=' + encodeURIComponent(q) }, `Search Aleph for “${q}”`)),
+        h('p', { class: 'help-try' }, 'Often asked: ', ...[['streak', 'streak'], ['sound', 'no sound'], ['review', 'review'], ['next', 'what to do next']].flatMap(([id, label], i) => [i ? ', ' : '', h('a', { href: `#/help?a=${id}` }, label)]), '.')));
   };
   box.addEventListener('input', drawAnswers);
   // A link such as #/help?q=hearts opens on that answer (other pages can point a learner straight to it).

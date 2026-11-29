@@ -46,18 +46,25 @@ export function traditionCaption(tradition, fileTradition) {
  * pointed Hebrew and the other traditions mean made from a respelling (the only way the pipeline makes them).
  */
 export function syntheticLabel(status, tradition, source) {
-  // Plain caption for learners: the voice's style only. Status and source stay in the manifest for the review round.
+  // Plain caption for learners, and a true one (review 5: a button said "Ashkenazi voice" over a clip that the page note and About
+  // both call Israeli). Every Sephardi and Ashkenazi clip the app makes is the Israeli voice reading that tradition's pronunciation
+  // from a respelling, so the caption names the pronunciation and then the voice. Status and source stay in the manifest.
   void status;
+  const t = TRAD_STYLE[tradition];
+  if (!t || tradition === 'israeli') return 'Israeli voice';
+  if (tradition === 'english') return 'English voice';
   // A Sephardi row given the Israeli clip because the two readings are the same in this app says so.
-  if (source === ACCENT_SOURCES.sameReading) return `${TRAD_STYLE[tradition] || 'Israeli'} voice, the same reading as Israeli`;
-  return `${TRAD_STYLE[tradition] || 'Israeli'} voice`;
+  if (source === ACCENT_SOURCES.sameReading) return `Israeli voice; the ${t} reading is the same here`;
+  // A clip from an outside generator: the voice is not known, so only the pronunciation is named.
+  if (source === 'outside-synthetic' || source === 'outside-respelled') return `${t} pronunciation, computer voice`;
+  return `${t} pronunciation, Israeli voice`;
 }
 
 /** Label for a manifest status value; anything that is not 'recorded' or synthetic is 'missing'. */
 export function statusLabel(status, tradition, source) {
   if (status === 'recorded') return STATUS_LABELS.recorded;
   if (tradition === 'english' && isSyntheticStatus(status)) return syntheticLabel(status, tradition, source);
-  if (status === 'tts') return (tradition && tradition !== 'israeli' && TRAD_STYLE[tradition]) ? `${TRAD_STYLE[tradition]} voice` : STATUS_LABELS.tts;
+  if (status === 'tts') return (tradition && tradition !== 'israeli' && TRAD_STYLE[tradition]) ? syntheticLabel(status, tradition, source) : STATUS_LABELS.tts;
   if (status === 'synthetic-unreviewed' || status === 'synthetic-reviewed') return syntheticLabel(status, tradition, source);
   // A Sephardi or Ashkenazi row with no clip of its own plays the Israeli clip of the same voice by the owner's rule.
   if (status === PLAYS_ISRAELI) return traditionCaption(tradition, 'israeli');

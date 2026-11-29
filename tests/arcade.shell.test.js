@@ -30,7 +30,9 @@ test('on a phone the introduction is hidden during a round, and the top Start ne
   assert.match(css, /\.arcade\.is-playing \.arc-quick \{ display: none !important; \}/);
   const phone = css.slice(css.indexOf('@media (max-width: 760px)'));
   for (const part of ['.arc-env', '.arc-blurb', '.arc-howto', '.arc-levels', '.arc-daily']) assert.ok(phone.includes(`.arcade.is-playing > ${part}`) || phone.includes(`.arcade.is-playing ${part}`), part);
-  assert.match(css, /\.arc-hud \{ scroll-margin-top: 5\.5rem; \}/, 'the score is not hidden under the page header after the scroll');
+  // the page keeps 4.5rem clear for the sticky header itself (html scroll-padding), so the score needs only a small margin of its own
+  assert.match(css, /\.arc-hud \{ scroll-margin-top: 1rem; \}/, 'the score is not hidden under the page header after the scroll');
+  assert.match(readFileSync(new URL('../assets/css/polish.css', import.meta.url), 'utf8'), /html \{ scroll-padding-block-start: 4\.5rem; \}/);
 });
 
 test('Hanukkah party games offer one tap past the rules to Start', () => {

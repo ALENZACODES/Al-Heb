@@ -81,6 +81,7 @@ export function ensureStyle() {
 .g2-fuse{block-size:.5rem;border:1px solid currentColor;border-radius:.3rem;margin:.3rem auto;max-inline-size:20rem}
 .g2-fuse>span{display:block;block-size:100%;background:currentColor;opacity:.5}
 .g2-figure{position:relative;inline-size:min(18rem,80vw);aspect-ratio:3/5;margin:.5rem auto;border:2px dashed currentColor;border-radius:45% 45% 10% 10%}
+@media (max-width:480px) and (max-height:900px){.g2-figure{inline-size:min(17rem,80vw);aspect-ratio:3/4.1}.g2-big{margin-block:0}}
 .g2-face{position:relative;inline-size:min(12rem,60vw);aspect-ratio:1;margin:.5rem auto;border:2px dashed currentColor;border-radius:50%}
 .g2-dot{position:absolute;transform:translate(-50%,-50%);min-inline-size:2.4rem;min-block-size:2.4rem;border-radius:1.2rem;font-size:.8rem;padding:.1rem .3rem}
 .g2-dot.is-mark{outline:4px solid currentColor}

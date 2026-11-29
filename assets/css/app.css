@@ -49,6 +49,7 @@ h2 { font-size: 1.15rem; margin-block: 0 .5rem; }
 .tiles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr)); gap: .75rem; }
 .tile { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .15rem; min-block-size: 5rem; border: 1px solid var(--border); border-radius: var(--radius); text-decoration: none; color: var(--fg); font-weight: 600; background: var(--bg); }
 .field { border: 0; padding: 0; margin: 0 0 1.1rem; display: block; }
+label.field:has(> input:not([type=checkbox]):not([type=radio])), label.field:has(> select, > textarea) { display: grid; gap: .5rem; }
 .field legend { font-weight: 700; padding: 0; margin-block-end: .35rem; }
 .opt { display: flex; align-items: center; gap: .75rem; min-block-size: var(--tap); }
 .opt input { inline-size: 1.4rem; block-size: 1.4rem; flex: none; }
@@ -154,8 +155,8 @@ main .alef-trace .notice, main .alef-atlas .warn { color: #1b1b1f; }
   main .alef-trace > div:has(> .stage) { display: flex; flex-direction: column; }
   main .alef-trace > div:has(> .stage) > * { order: 20; margin-block: 0 .6rem; }
   main .alef-trace > div:has(> .stage) > .alef-letter-title { order: 0; }
-  main .alef-trace > div:has(> .stage) > .tabs { order: 1; }
-  main .alef-trace > div:has(> .stage) > .grid { order: 2; display: flex !important; flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: x proximity; gap: .4rem; padding-block-end: .35rem; -webkit-overflow-scrolling: touch; }
+  main .alef-trace > div:has(> .stage) > .tabs { order: 7; }
+  main .alef-trace > div:has(> .stage) > .grid { order: 7; display: flex !important; flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: x proximity; gap: .4rem; padding-block-end: .35rem; -webkit-overflow-scrolling: touch; }
   main .alef-trace > div:has(> .stage) > .grid > button { flex: 0 0 max(3rem, var(--tap, 48px)); min-block-size: var(--tap, 48px); scroll-snap-align: center; }
   main .alef-trace > div:has(> .stage) > .grid + .row { order: 8; }            /* print / cursive / strict / outline toggles */
   main .alef-trace > div:has(> .stage) > .row:has(> .big) { order: 3; }            /* the chosen letter and its name */
@@ -308,7 +309,7 @@ main :is(p, li, dd, td) > a:not(.btn):not(.skip-link) { padding-block: 10px; }
 .fine-print a { color: var(--muted); text-decoration: none; display: inline-flex; align-items: center; justify-content: center; min-block-size: 44px; min-inline-size: 44px; } /* small text, full-size tap area */
 .fine-print a:hover, .fine-print a:focus-visible { opacity: 1; text-decoration: underline; }
 /* Memory card (src/letters/memorycard.js): on phones it sits after the stage and its toggles, never above the tracing stage. */
-@media (max-width: 600px) { main .alef-trace > div:has(> .stage) > .mc { order: 8; } main .alef-trace > div:has(> .stage) > .mc[data-first] { order: 4; } main .alef-trace > div:has(> .stage) > .mc-fallback { order: 8; } }
+@media (max-width: 600px) { main .alef-trace > div:has(> .stage) > .mc { order: 8; } main .alef-trace > div:has(> .stage) > .mc[data-first] { order: 8; } main .alef-trace > div:has(> .stage) > .mc-fallback { order: 8; } }
 
 /* ==== Colour-blind and low-vision round (docs/a11y/colourblind.md; measured by tools/a11y/contrast.mjs) ==== */
 /* 1. Right / wrong line colours as tokens, so views can follow the theme. Colour is never the only cue: see the marks in section 3. */
@@ -622,3 +623,7 @@ main input[type="radio"], main input[type="checkbox"] { inline-size: 1.25rem; bl
   .site-nav .nav-he { display: none; }
 }
 .game-card:not(.arcade) .game-board { scroll-margin-top: 1rem; }
+
+@media (max-width: 719.98px) {
+  main:has(.alef-trace .stage) .alef-first-glyph { display: none; }
+}

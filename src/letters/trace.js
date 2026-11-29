@@ -379,7 +379,7 @@ export function createTracer(container, letter, script, opts = {}) {
     if (container.namespaceURI === SVGNS && container.tagName && container.tagName.toLowerCase() === 'svg') svg = container;
     else {
       svg = el('svg', { viewBox: '0 0 1000 1000', role: 'img', 'aria-label': `Tracing area for ${letter.name || letter.id}` });
-      svg.style.width = '100%'; svg.style.maxWidth = '480px'; svg.style.height = 'auto'; svg.style.aspectRatio = '1 / 1';
+      svg.style.width = '100%'; svg.style.maxWidth = 'var(--trace-size, 480px)'; svg.style.height = 'auto'; svg.style.aspectRatio = '1 / 1';
       container.appendChild(svg);
     }
     svg.style.touchAction = 'none'; svg.style.userSelect = 'none'; svg.style.cursor = 'crosshair';
@@ -442,7 +442,7 @@ export function createTracer(container, letter, script, opts = {}) {
   function onMove(ev) {
     if (!drawing || ev.pointerId !== drawing.id) return;
     // the button is already up (release happened where no listener saw it): finish the stroke now instead of trailing the pointer
-    if (ev.buttons === 0) { finishStroke(); return; }
+    if (ev.buttons === 0) { drawing.pts.push(toBox(ev)); finishStroke(); return; }
     const evs = typeof ev.getCoalescedEvents === 'function' ? ev.getCoalescedEvents() : null;
     for (const e of (evs && evs.length ? evs : [ev])) drawing.pts.push(toBox(e));
     updateUser();
@@ -450,6 +450,7 @@ export function createTracer(container, letter, script, opts = {}) {
   function updateUser() { if (drawing) drawing.path.setAttribute('d', 'M' + drawing.pts.map(p => p[0].toFixed(0) + ' ' + p[1].toFixed(0)).join('L')); }
   function onUp(ev) {
     if (!drawing || ev.pointerId !== drawing.id) return;
+    drawing.pts.push(toBox(ev));
     finishStroke();
   }
   /** Score the stroke in progress and return to idle. */
@@ -464,6 +465,7 @@ export function createTracer(container, letter, script, opts = {}) {
     // only the active pointer may cancel the stroke; a second finger's cancel (or its lostpointercapture) leaves it alone
     if (!drawing || (ev && ev.pointerId !== undefined && ev.pointerId !== drawing.id)) return;
     discardStroke();
+    options.onInputCancelled?.();
   }
 
   function handleResult(res, userPath) {

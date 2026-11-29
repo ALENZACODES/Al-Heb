@@ -16,15 +16,15 @@ body.fd-player #game-music,
 body.fd-player .rimon-corner,
 body.fd-player .rimon-bubble,
 body.fd-player .rimon-restore { display: none !important; }
-body.fd-player main { max-inline-size: 40rem; margin-inline: auto; padding: 0 1rem calc(12rem + env(safe-area-inset-bottom)); } /* room for Hear it / Trace it stacked above Continue in the footer */
+body.fd-player main { max-inline-size: 40rem; margin-inline: auto; padding: 0 1rem; }
 
-.alef-firstday { --fd-gold: #d9a441; --fd-gold-hi: #e8c97a; --fd-cream: #f6f1e7; --fd-sage: #b9c9a4; --fd-ok: #7fb069; --fd-bad: #e07a5f; color: var(--fd-cream); }
+.alef-firstday { display: flex; flex-direction: column; min-block-size: 100svh; --fd-gold: #d9a441; --fd-gold-hi: #e8c97a; --fd-cream: #f6f1e7; --fd-sage: #b9c9a4; --fd-ok: #7fb069; --fd-bad: #e07a5f; color: var(--fd-cream); }
 .alef-firstday a { color: var(--fd-gold-hi); }
 .alef-firstday .muted, .alef-firstday .small { color: var(--fd-sage); }
 
 .fd-top {
   position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: .9rem;
-  padding: max(.6rem, env(safe-area-inset-top)) 0 .6rem; background: transparent;
+  padding: max(.6rem, env(safe-area-inset-top)) 0 .6rem; background: #102514;
 }
 .fd-x {
   flex: none; display: inline-grid; place-items: center; inline-size: 48px; block-size: 48px; border-radius: 50%;
@@ -38,7 +38,7 @@ body.fd-player main { max-inline-size: 40rem; margin-inline: auto; padding: 0 1r
   transition: inline-size .45s cubic-bezier(.2, .8, .2, 1);
 }
 
-.fd-body { display: grid; gap: .8rem; padding-block: .5rem 11rem; } /* clear the three-row footer (instruction + tools + Continue) */
+.fd-body { display: grid; gap: .8rem; padding-block: .5rem; }
 .fd-steplabel { margin: 0; font-size: .8rem; color: var(--fd-sage); letter-spacing: .02em; }
 .fd-kicker { margin: .25rem 0 0; font-size: .82rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--fd-gold); }
 .alef-firstday .fd-q { text-transform: none; margin: 0; font-size: clamp(1.45rem, 5.2vw, 1.9rem); line-height: 1.25; color: var(--fd-cream); }
@@ -88,9 +88,9 @@ body.fd-player main { max-inline-size: 40rem; margin-inline: auto; padding: 0 1r
 .fd-tile[data-state="wrong"]::after { content: "✕"; color: var(--fd-bad); }
 
 .fd-foot {
-  position: fixed; inset-inline: 0; inset-block-end: 0; z-index: 30;
+  margin-block-start: auto; margin-inline: -1rem;
   display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; justify-content: center;
-  padding: 1rem max(1rem, calc((100vw - 40rem) / 2 + 1rem)) calc(1rem + env(safe-area-inset-bottom));
+  padding: 1rem 1rem calc(1rem + env(safe-area-inset-bottom));
   background: rgba(15, 36, 19, .96); border-block-start: 1px solid rgba(217, 164, 65, .25);
 }
 .fd-foot:empty { display: none; }
@@ -140,7 +140,7 @@ body.fd-player main { max-inline-size: 40rem; margin-inline: auto; padding: 0 1r
 .fd-confetti i { position: absolute; inset-block-start: -12px; inline-size: 8px; block-size: 14px; border-radius: 2px; animation: fd-fall 2.6s ease-in forwards; }
 @keyframes fd-fall { to { transform: translateY(105vh) rotate(540deg); opacity: .2; } }
 
-.fd-meta { margin-block-start: .5rem; }
+.fd-meta { margin-block: .5rem 1rem; }
 .fd-meta p { font-size: .78rem; margin: .2rem 0; }
 
 @media (prefers-reduced-motion: reduce) {

@@ -75,7 +75,9 @@ const CSS = `
 .alef-trace .notice{background:#fff4e0;border:1px solid #e0b060;border-radius:8px;padding:8px 10px;font-size:.9rem}
 .alef-trace .notice-high{background:#fde8e8;border-color:#c0392b;color:#5a1010;font-weight:bold}
 .alef-trace .feedback{min-height:2.2em;font-size:1.05rem;margin:6px 0}
-.alef-trace .stage{background:#fff;border:1px solid #ccd;border-radius:12px;padding:6px;min-height:min(70vw,22rem)}
+.alef-trace .stage{background:#fff;border:1px solid #ccd;border-radius:12px;padding:6px;display:grid;justify-items:center;scroll-margin-block-start:.5rem}
+.alef-trace .stage svg{display:block}
+@media(max-width:719.98px){.alef-trace .stage{--trace-size:42svh}.alef-trace .row .big{font-size:2.75rem}}
 .alef-trace .big{font-size:4rem;line-height:1.1}.alef-trace .letter-meta{min-height:0}
 .alef-trace .kb{direction:ltr;display:flex;flex-direction:column;gap:4px;margin:10px 0;user-select:none}
 .alef-trace .kb .r{display:flex;gap:4px;justify-content:center}
@@ -229,12 +231,13 @@ export function mount(root, ctx = {}) {
   function inVisualOrder(host) {
     if (typeof host.append !== 'function' || !host.children?.[0]?.matches) return; // a stripped-down DOM (unit tests) has no sibling/selector API
     const kids = [...host.children]; const last = kids[kids.length - 1];
-    const rank = (e) => e.classList.contains('tabs') ? 1 : e.classList.contains('grid') ? 2
+    const phone = typeof matchMedia === 'function' && matchMedia('(max-width: 719.98px)').matches;
+    const rank = (e) => e.classList.contains('tabs') ? (phone ? 7 : 1) : e.classList.contains('grid') ? (phone ? 7 : 2)
       : e.matches('.row') && e.querySelector(':scope > .big') ? 3 : e.classList.contains('stage') ? 5 : e.classList.contains('feedback') ? 6
       : e.matches('.row') && e.previousElementSibling && e.previousElementSibling.classList.contains('feedback') ? 7
       : e.matches('.row') && e.previousElementSibling && e.previousElementSibling.matches('.row') && e.previousElementSibling.previousElementSibling && e.previousElementSibling.previousElementSibling.classList.contains('feedback') ? 7
       : e.matches('.row') && e.previousElementSibling && e.previousElementSibling.classList.contains('grid') ? 8
-      : e.classList.contains('mc') ? (e.hasAttribute('data-first') ? 3.5 : 8.5)
+      : e.classList.contains('mc') ? (e.hasAttribute('data-first') && !phone ? 3.5 : 8.5)
       : e.matches('.notice') && e.previousElementSibling && e.previousElementSibling.classList.contains('tabs') ? 9
       : e.classList.contains('sw-wrap') ? 8.2
       : e.matches('details.remember') ? 10 : e.matches('.notice') && e === last ? 11 : 20;
@@ -321,8 +324,9 @@ export function mount(root, ctx = {}) {
         onStrokeResult: r => { if (!r.forced && attempt.length) good.push(attempt[attempt.length - 1]); if (r.forced) assistedRun = true; /* the correct stroke was shown for you: not independent drawing */ fb.textContent = r.forced ? t('trace.shown', 'Here is the correct stroke.') : t('trace.good', 'Good!'); setProgress(); },
         onUserStroke: pts => { attempt.push(pts); if (attempt.length > 6) attempt.shift(); },
         onInputWhileDone: () => { fb.textContent = t('trace.finishedTap', 'This letter is finished. Press Start over to trace it again.'); },
+        onInputCancelled: () => { fb.textContent = 'Stroke interrupted. Start at the numbered dot and draw the whole stroke before lifting.'; },
         onMistake: m => {
-          fb.textContent = t(m.feedback.key, m.feedback.text);
+          fb.textContent = `Stroke ${m.strokeNum + 1} did not count. ${t(m.feedback.key, m.feedback.text)}`;
           if (m.totalMistakes >= 2) { // fallback: does the overall shape look like this letter even though strokes are off?
             try {
               const r = matchLetter(attempt, state.letters, state.script, { targetId: letter.id, ignoreDirection: true });

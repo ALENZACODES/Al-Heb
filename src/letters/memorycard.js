@@ -382,6 +382,10 @@ export function buildMemoryCard(o) {
     sync();
   };
   if (typeof o.svg === 'string') apply(o.svg);
-  else if (pic.svg) loadMorphSvg(pic.svg, fetchFn).then(apply);
+  else if (pic.svg) loadMorphSvg(pic.svg, fetchFn).then((clean) => {
+    if (!alive) return;
+    if (clean) apply(clean);
+    else say(t('mc.pictureUnavailable', 'The picture could not load. Press the letter to read its picture clue.'));
+  });
   return { el: card, getStage: () => stage, isPressed: () => pressed, destroy() { alive = false; } };
 }

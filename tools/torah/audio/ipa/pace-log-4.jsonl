@@ -648,3 +648,53 @@
 {"id": "torah-numbers-7-68", "voice": "m", "syllables": 14, "takes": [6.31, 6.03, 6.31, 5.6], "kept": 5.6, "tempo": 0.85, "after": 4.76}
 {"id": "torah-numbers-7-74", "voice": "m", "syllables": 14, "takes": ["HTTP Error 429: Too Many Requests", 6.03, 6.6, 6.6], "kept": 6.03, "tempo": 0.85, "after": 5.15}
 {"id": "torah-numbers-7-80", "voice": "m", "syllables": 14, "takes": [7.61, 5.6, 5.6, 6.03], "kept": 5.6, "tempo": 0.85, "after": 4.76}
+{"id": "torah-numbers-7-86", "voice": "m", "syllables": 39, "takes": [6.0, 5.06, 5.06, 5.65], "kept": 5.06, "tempo": 0.909, "after": 4.62}
+{"id": "torah-numbers-8-3", "voice": "m", "syllables": 33, "takes": [6.18, 6.18, 5.19, 5.83], "kept": 5.19, "tempo": 0.886, "after": 4.73}
+{"id": "torah-numbers-8-9", "voice": "m", "syllables": 27, "takes": [6.62, 5.4, 6.62, 6.43], "kept": 5.4, "tempo": 0.852, "after": 4.59}
+{"id": "torah-numbers-8-15", "voice": "m", "syllables": 34, "takes": [5.31, 6.03, 5.48, 5.48], "kept": 5.31, "tempo": 0.866, "after": 4.68}
+{"id": "torah-numbers-8-21", "voice": "m", "syllables": 44, "takes": [5.82, "HTTP Error 429: Too Many Requests", 5.82, 5.34], "kept": 5.34, "tempo": 0.861, "after": 4.6}
+{"id": "torah-numbers-9-1", "voice": "m", "syllables": 37, "takes": [5.69, 5.73, 5.73, 5.69], "kept": 5.69, "tempo": 0.85, "after": 4.84}
+{"id": "torah-numbers-9-7", "voice": "m", "syllables": 50, "takes": [5.19, 5.19, 5.61, 5.61], "kept": 5.19, "tempo": 0.886, "after": 4.76}
+{"id": "torah-numbers-9-13", "voice": "m", "syllables": 57, "takes": [6.83, 6.66, 5.84, 5.84], "kept": 5.84, "tempo": 0.85, "after": 5.04}
+{"id": "torah-numbers-9-19", "voice": "m", "syllables": 35, "takes": [5.97, 5.32, 6.16, 6.03], "kept": 5.32, "tempo": 0.865, "after": 4.72}
+{"id": "torah-numbers-10-2", "voice": "m", "syllables": 37, "takes": [6.54, 6.7, 6.01, 6.7], "kept": 6.01, "tempo": 0.85, "after": 5.11}
+{"id": "torah-numbers-10-8", "voice": "m", "syllables": 31, "takes": [6.18, 6.49, 5.05, 6.49], "kept": 5.05, "tempo": 0.911, "after": 4.6}
+{"id": "torah-numbers-10-14", "voice": "m", "syllables": 33, "takes": [5.14, 5.14, 5.24, 5.14], "kept": 5.14, "tempo": 0.895, "after": 4.57}
+{"id": "torah-numbers-10-20", "voice": "m", "syllables": 16, "takes": [5.0, 5.0, 5.67, 5.48], "kept": 5.0, "tempo": 0.92, "after": 4.6}
+{"id": "torah-numbers-10-26", "voice": "m", "syllables": 16, "takes": [5.63, 4.97, 4.26], "kept": 4.26, "tempo": 1.08, "after": 4.6}
+{"id": "torah-numbers-10-32", "voice": "m", "syllables": 31, "takes": [6.01, 5.62, 5.94, 6.13], "kept": 5.62, "tempo": 0.85, "after": 4.89}
+{"id": "torah-numbers-11-2", "voice": "m", "syllables": 23, "takes": [5.81, 5.64, 5.64, 5.81], "kept": 5.64, "tempo": 0.85, "after": 4.79}
+{"id": "torah-numbers-11-8", "voice": "m", "syllables": 50, "takes": [5.98, 5.98, "HTTP Error 429: Too Many Requests", 7.14], "kept": 5.98, "tempo": 0.85, "after": 5.2}
+{"id": "torah-numbers-11-14", "voice": "m", "syllables": 23, "takes": [7.14, 6.42, 6.42, 5.75], "kept": 5.75, "tempo": 0.85, "after": 4.87}
+{"id": "torah-numbers-11-20", "voice": "m", "syllables": 56, "takes": [5.45, 5.45, 5.45, 5.12], "kept": 5.12, "tempo": 0.898, "after": 4.6}
+{"id": "torah-numbers-11-26", "voice": "m", "syllables": 60, "takes": [5.7, 4.98, 5.84, 5.41], "kept": 4.98, "tempo": 0.924, "after": 4.48}
+{"id": "torah-numbers-11-32", "voice": "m", "syllables": 57, "takes": [5.44, 6.33, 5.52, 5.52], "kept": 5.44, "tempo": 0.85, "after": 4.63}
+{"id": "torah-numbers-12-3", "voice": "m", "syllables": 23, "takes": [5.69, "HTTP Error 429: Too Many Requests", 5.28, 5.28], "kept": 5.28, "tempo": 0.871, "after": 4.58}
+{"id": "torah-numbers-12-9", "voice": "m", "syllables": 11, "takes": [6.63, 6.47, 5.67, 7.24], "kept": 5.67, "tempo": 0.85, "after": 4.78}
+{"id": "torah-numbers-12-15", "voice": "m", "syllables": 28, "takes": [5.67, 5.19, 5.67, 5.13], "kept": 5.13, "tempo": 0.897, "after": 4.61}
+{"id": "torah-numbers-13-5", "voice": "m", "syllables": 10, "takes": [5.32, 5.32, 5.32, 4.76], "kept": 4.76, "tempo": 0.966, "after": 4.63}
+{"id": "torah-numbers-13-11", "voice": "m", "syllables": 16, "takes": [5.41, 5.41, 5.84, 6.4], "kept": 5.41, "tempo": 0.85, "after": 4.6}
+{"id": "torah-numbers-13-17", "voice": "m", "syllables": 34, "takes": [5.94, 5.04, 5.94, 5.35], "kept": 5.04, "tempo": 0.913, "after": 4.63}
+{"id": "torah-numbers-13-23", "voice": "m", "syllables": 48, "takes": [5.22, 6.05, 5.84, 5.91], "kept": 5.22, "tempo": 0.881, "after": 4.58}
+{"id": "torah-numbers-13-29", "voice": "m", "syllables": 45, "takes": [5.07, "HTTP Error 429: Too Many Requests", 6.37, 5.43], "kept": 5.07, "tempo": 0.907, "after": 4.61}
+{"id": "torah-numbers-14-2", "voice": "m", "syllables": 47, "takes": [5.77, 5.15, 6.04, 6.33], "kept": 5.15, "tempo": 0.893, "after": 4.6}
+{"id": "torah-numbers-14-8", "voice": "m", "syllables": 36, "takes": [6.43, 6.69, 6.95, 5.66], "kept": 5.66, "tempo": 0.85, "after": 4.79}
+{"id": "torah-numbers-14-14", "voice": "m", "syllables": 72, "takes": [5.8, 5.94, 5.29, 5.94], "kept": 5.29, "tempo": 0.87, "after": 4.71}
+{"id": "torah-numbers-14-20", "voice": "m", "syllables": 13, "takes": [5.65, 6.25, 5.65, 5.65], "kept": 5.65, "tempo": 0.85, "after": 4.81}
+{"id": "torah-numbers-14-26", "voice": "m", "syllables": 16, "takes": [4.26], "kept": 4.26, "tempo": 1.08, "after": 4.6}
+{"id": "torah-numbers-14-32", "voice": "m", "syllables": 14, "takes": [5.69, 5.6, 4.7], "kept": 4.7, "tempo": 0.979, "after": 4.67}
+{"id": "torah-numbers-14-38", "voice": "m", "syllables": 31, "takes": [4.98, 4.98, 5.62, 5.98], "kept": 4.98, "tempo": 0.924, "after": 4.6}
+{"id": "torah-numbers-14-44", "voice": "m", "syllables": 32, "takes": [5.63, 5.63, 5.63, 5.61], "kept": 5.61, "tempo": 0.85, "after": 4.78}
+{"id": "torah-numbers-15-5", "voice": "m", "syllables": 28, "takes": [5.93, 5.83, 5.98, 5.43], "kept": 5.43, "tempo": 0.85, "after": 4.59}
+{"id": "torah-numbers-15-11", "voice": "m", "syllables": 28, "takes": [5.86, 5.62, 5.91, 6.76], "kept": 5.62, "tempo": 0.85, "after": 4.76}
+{"id": "torah-numbers-15-17", "voice": "m", "syllables": 11, "takes": [5.73, 4.87], "kept": 4.87, "tempo": 0.945, "after": 4.58}
+{"id": "torah-numbers-15-23", "voice": "m", "syllables": 34, "takes": [5.3, "HTTP Error 429: Too Many Requests", 5.3, 6.46], "kept": 5.3, "tempo": 0.868, "after": 4.59}
+{"id": "torah-numbers-15-29", "voice": "m", "syllables": 30, "takes": [6.15, 4.95], "kept": 4.95, "tempo": 0.929, "after": 4.62}
+{"id": "torah-numbers-15-35", "voice": "m", "syllables": 32, "takes": [5.97, 5.25, 5.97, 5.25], "kept": 5.25, "tempo": 0.876, "after": 4.61}
+{"id": "torah-numbers-15-41", "voice": "m", "syllables": 38, "takes": [4.87], "kept": 4.87, "tempo": 0.945, "after": 4.63}
+{"id": "torah-numbers-16-6", "voice": "m", "syllables": 16, "takes": [6.4, 6.56, 6.56, 6.06], "kept": 6.06, "tempo": 0.85, "after": 5.13}
+{"id": "torah-numbers-16-12", "voice": "m", "syllables": 27, "takes": [5.9, 5.9, 6.4, 5.51], "kept": 5.51, "tempo": 0.85, "after": 4.67}
+{"id": "torah-numbers-16-18", "voice": "m", "syllables": 42, "takes": [5.44, 6.48, 5.47, 5.44], "kept": 5.44, "tempo": 0.85, "after": 4.58}
+{"id": "torah-numbers-16-24", "voice": "m", "syllables": 25, "takes": [5.46, 5.51, 5.46, 5.71], "kept": 5.46, "tempo": 0.85, "after": 4.66}
+{"id": "torah-numbers-16-30", "voice": "m", "syllables": 58, "takes": [6.68, 6.43, 6.68, 6.13], "kept": 6.13, "tempo": 0.85, "after": 5.23}
+{"id": "torah-numbers-17-1", "voice": "m", "syllables": 11, "takes": [5.29, 4.87], "kept": 4.87, "tempo": 0.945, "after": 4.62}

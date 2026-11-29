@@ -13,7 +13,7 @@ const GROUPS = [
 const spec = {
   id: 'lookalikes', title: 'Look-Alike Sorter', titleHe: 'דּוֹמִים',
   blurb: 'Bet and kaf look similar. So do dalet and resh. Look closely at each letter, then choose its name.',
-  howTo: ['Look at the large Hebrew letter in the middle of the board.', 'Choose the bin with that name, or press the number shown on it.', 'A correct choice earns 10 points. A mistake costs 3 points and shows you how the two letters differ.', 'Level 1 has 16 letters. The counter shows how many you’ve sorted.'],
+  howTo: ['Look at the large Hebrew letter in the middle of the board.', 'Choose the bin with that name, or press the number shown on it.', 'A correct choice earns 10 points. A mistake costs 3 points and shows you how the two letters differ.', 'Level 1 has 16 letters. The counter shows which letter you’re on.'],
   levels: [
     { name: 'Bet, kaf · dalet, resh', groups: [0, 1], count: 16 },
     { name: 'He, chet, tav · vav, zayin', groups: [2, 3], count: 18 },

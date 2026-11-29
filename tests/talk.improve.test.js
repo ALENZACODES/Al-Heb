@@ -78,7 +78,8 @@ test('a stored line is still never sent to the pack', async () => {
 
 test('back test: the sentence list is fixed by its seed, has no repeats, and is made of short one-script lines', () => {
   const a = pairs({ seed: 7 }), b = pairs({ seed: 7 }), c = pairs({ seed: 8 });
-  assert.ok(a.length >= 4000, `${a.length} pairs`);
+  // 3,652 after the example sweep (#84) held 1,443 example sentences that illustrate a different word; it was about 4,700 before
+  assert.ok(a.length >= 3500, `${a.length} pairs`);
   assert.deepEqual(a.slice(0, 50), b.slice(0, 50), 'the same seed picks the same sentences');
   assert.notDeepEqual(a.slice(0, 50).map((p) => p.id), c.slice(0, 50).map((p) => p.id));
   assert.equal(new Set(a.map((p) => p.he + '|' + p.en)).size, a.length);

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Back test of Talk on sentence pairs written by people: the dictionary's example sentences (data/vocab/words.json, from
 // Tatoeba, CC BY 2.0 FR; credits in data/vocab/attribution.json). Each pair is asked both ways, so a run of 5,000 lines is
-// 2,500 sentences (about 4,700 pairs are short enough to use). Runs the shipped code and the shipped language pack; no network.
+// 2,500 sentences (about 3,650 pairs are short enough to use since the example sweep of 12 Nov held 1,443 examples). Runs the shipped code and the shipped language pack; no network.
 //
 //   node tools/talk/nmt/backtest.mjs [--n 5000] [--seed 20261111] [--mode hybrid|model|phrases] [--beams 2]
 //                                    [--out results.json] [--rows rows.jsonl] [--short] [--skip 3000]

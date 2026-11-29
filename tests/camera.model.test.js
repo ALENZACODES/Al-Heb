@@ -304,7 +304,9 @@ test('camera: route is registered, lazy, and kept out of the first-install preca
 
 test('camera: screen wording, privacy page and the way in from Scan', async () => {
   const view = read('src/camera/camera.view.js');
-  for (const s of ['Camera Translator', 'Take A Photo', 'Choose A Photo', 'Show The Original', 'Hear The Hebrew', 'Word By Word', 'ON_DEVICE_NOTICE', 'speechSafeText', "imageOrientation: 'from-image'"]) assert.ok(view.includes(s), s);
+  for (const s of ['Camera Translator', 'Take A Photo', 'Choose A Photo', 'Show The Original', 'Hear The Hebrew', 'Word By Word', 'ON_DEVICE_NOTICE', 'hearHebrew', "imageOrientation: 'from-image'"]) assert.ok(view.includes(s), s);
+  assert.match(read('src/audio/hebrew-speech.js'), /speechSafeText\(text\)/);
+  assert.doesNotMatch(view, /speechSynthesis\.speak/);
   assert.match(view, /nothing is sent anywhere/); assert.doesNotMatch(view, /Send Photo|translation service|Google/);
   const { FLOWS, LOCAL_ONLY } = await import('../src/shell/privacy.view.js');
   assert.ok(!FLOWS.some((f) => /camera/i.test(f.id)), 'the Camera Translator makes no request that carries anything of the learner\'s');

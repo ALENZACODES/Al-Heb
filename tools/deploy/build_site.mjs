@@ -19,10 +19,11 @@ export function missingPrecache(dist) {
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const { execFileSync } = await import('node:child_process');
+  execFileSync(process.execPath, ['tools/dev/build-data-health.mjs'], { stdio: 'inherit' });
   execFileSync(process.execPath, ['tools/build-precache.mjs'], { stdio: 'inherit' });
   const self = {};
   vm.runInNewContext(readFileSync('precache-manifest.js', 'utf8'), { self });
-  const generated = ['precache-manifest.js','data/offline/packs.json','src/lib/counts.generated.js','index.html'];
+  const generated = ['precache-manifest.js','data/offline/packs.json','src/lib/counts.generated.js','index.html','data/dev/health.json'];
   console.log('::notice title=Verified directory manifest::' + self.ALEF_VERSION + ' ' + generated.map(f => execFileSync('git', ['hash-object', f],{encoding:'utf8'}).trim()).join(' '));
   const args = process.argv.slice(2);
   const out = args.includes('--out') ? args[args.indexOf('--out') + 1] : 'dist';

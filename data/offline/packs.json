@@ -24,7 +24,7 @@
     ],
     [
      "data/corpus/registry.json",
-     193775,
+     193599,
      1
     ],
     [
@@ -108,13 +108,18 @@
      1
     ],
     [
+     "src/audio/hebrew-speech.js",
+     4074,
+     1
+    ],
+    [
      "src/audio/music.js",
      13487,
      1
     ],
     [
      "src/audio/player.js",
-     30890,
+     32359,
      1
     ],
     [
@@ -139,7 +144,7 @@
     ],
     [
      "src/curriculum/audio-ui.js",
-     4897,
+     5040,
      1
     ],
     [
@@ -164,7 +169,7 @@
     ],
     [
      "src/curriculum/chunks.js",
-     4648,
+     4885,
      1
     ],
     [
@@ -264,12 +269,12 @@
     ],
     [
      "src/curriculum/lesson.parts.js",
-     14325,
+     14369,
      1
     ],
     [
      "src/curriculum/lesson.view.js",
-     22887,
+     22568,
      1
     ],
     [
@@ -359,7 +364,7 @@
     ],
     [
      "src/home/today.js",
-     16174,
+     16465,
      1
     ],
     [
@@ -384,7 +389,7 @@
     ],
     [
      "src/letters/memorycard.js",
-     26834,
+     27014,
      1
     ],
     [
@@ -399,7 +404,7 @@
     ],
     [
      "src/lib/counts.js",
-     25797,
+     27491,
      1
     ],
     [
@@ -419,7 +424,7 @@
     ],
     [
      "src/pronunciation/forTradition.js",
-     9751,
+     9739,
      1
     ],
     [
@@ -474,7 +479,7 @@
     ],
     [
      "src/shell/audio-access.js",
-     14576,
+     14521,
      1
     ],
     [
@@ -484,12 +489,12 @@
     ],
     [
      "src/shell/audio-truth.js",
-     6026,
+     6095,
      1
     ],
     [
      "src/shell/audio.js",
-     19073,
+     21288,
      1
     ],
     [
@@ -554,7 +559,7 @@
     ],
     [
      "src/shell/plain-copy.js",
-     3368,
+     3379,
      1
     ],
     [
@@ -610,6 +615,11 @@
     [
      "src/shell/router.js",
      52150,
+     1
+    ],
+    [
+     "src/shell/speech-chunker.js",
+     2245,
      1
     ],
     [
@@ -696,7 +706,7 @@
     ],
     [
      "data/corpus/registry.json",
-     193775,
+     193599,
      1
     ],
     [
@@ -765,8 +775,13 @@
      1
     ],
     [
+     "src/audio/hebrew-speech.js",
+     4074,
+     1
+    ],
+    [
      "src/audio/player.js",
-     30890,
+     32359,
      1
     ],
     [
@@ -776,7 +791,7 @@
     ],
     [
      "src/audiolab/ui.js",
-     10974,
+     11149,
      0
     ],
     [
@@ -806,7 +821,7 @@
     ],
     [
      "src/corpus/read.view.js",
-     39111,
+     40348,
      1
     ],
     [
@@ -835,13 +850,33 @@
      1
     ],
     [
+     "src/curriculum/progress.js",
+     6314,
+     1
+    ],
+    [
      "src/curriculum/ranks.js",
      5499,
      1
     ],
     [
+     "src/curriculum/scaffold.js",
+     2513,
+     1
+    ],
+    [
      "src/curriculum/spotit.js",
      4377,
+     1
+    ],
+    [
+     "src/curriculum/srs.js",
+     8493,
+     1
+    ],
+    [
+     "src/curriculum/state.js",
+     1714,
      1
     ],
     [
@@ -851,7 +886,12 @@
     ],
     [
      "src/firstday/model.js",
-     5228,
+     5249,
+     1
+    ],
+    [
+     "src/letters/memory.core.js",
+     7768,
      1
     ],
     [
@@ -861,7 +901,7 @@
     ],
     [
      "src/lib/counts.js",
-     25797,
+     27491,
      1
     ],
     [
@@ -881,12 +921,12 @@
     ],
     [
      "src/progress/model.js",
-     30515,
+     30418,
      1
     ],
     [
      "src/pronunciation/forTradition.js",
-     9751,
+     9739,
      1
     ],
     [
@@ -910,18 +950,28 @@
      1
     ],
     [
+     "src/service/companion.model.js",
+     8720,
+     0
+    ],
+    [
      "src/service/model.js",
      8961,
      0
     ],
     [
+     "src/service/practice.model.js",
+     13561,
+     0
+    ],
+    [
      "src/service/service.view.js",
-     12590,
+     13840,
      0
     ],
     [
      "src/shell/audio-access.js",
-     14576,
+     14521,
      1
     ],
     [
@@ -998,7 +1048,7 @@
     ],
     [
      "data/corpus/registry.json",
-     193775,
+     193599,
      1
     ],
     [
@@ -1057,13 +1107,18 @@
      1
     ],
     [
+     "src/audio/hebrew-speech.js",
+     4074,
+     1
+    ],
+    [
      "src/audio/music.js",
      13487,
      1
     ],
     [
      "src/audio/player.js",
-     30890,
+     32359,
      1
     ],
     [
@@ -1088,7 +1143,7 @@
     ],
     [
      "src/curriculum/audio-ui.js",
-     4897,
+     5040,
      1
     ],
     [
@@ -1223,7 +1278,7 @@
     ],
     [
      "src/letters/memorycard.js",
-     26834,
+     27014,
      1
     ],
     [
@@ -1238,7 +1293,7 @@
     ],
     [
      "src/lib/counts.js",
-     25797,
+     27491,
      1
     ],
     [
@@ -1253,7 +1308,7 @@
     ],
     [
      "src/pronunciation/forTradition.js",
-     9751,
+     9739,
      1
     ],
     [
@@ -1283,7 +1338,7 @@
     ],
     [
      "src/shell/audio-access.js",
-     14576,
+     14521,
      1
     ],
     [
@@ -1293,12 +1348,12 @@
     ],
     [
      "src/shell/audio-truth.js",
-     6026,
+     6095,
      1
     ],
     [
      "src/shell/audio.js",
-     19073,
+     21288,
      1
     ],
     [
@@ -1323,7 +1378,7 @@
     ],
     [
      "src/shell/plain-copy.js",
-     3368,
+     3379,
      1
     ],
     [
@@ -1359,6 +1414,11 @@
     [
      "src/shell/rimon.js",
      16223,
+     1
+    ],
+    [
+     "src/shell/speech-chunker.js",
+     2245,
      1
     ],
     [

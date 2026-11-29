@@ -38,3 +38,21 @@ test('Hanukkah party games offer one tap past the rules to Start', () => {
   assert.match(js, /class: 'hk-skip'/);
   assert.match(js, /Skip the rules: go to Start/);
 });
+
+test('older games: a Start press brings the board up, and only when it is off screen', async () => {
+  const { boardFor, installBoardIntoView } = await import('../src/games/board-into-view.js');
+  const board = { scrolled: 0, top: 900, getBoundingClientRect() { return { top: this.top }; }, scrollIntoView() { this.scrolled += 1; } };
+  const card = (cls) => ({ classList: { contains: (c) => cls.includes(c) }, querySelector: (s) => (s === '.game-board' ? board : null) });
+  const btn = (text, c) => ({ textContent: text, closest: (s) => (s === '.game-card' ? c : s.startsWith('button') ? btn(text, c) : null) });
+  assert.equal(boardFor(btn('Start', card(['game-card']))), board);
+  assert.equal(boardFor(btn('Start level 1', card(['game-card', 'arcade']))), null, 'the arcade shell handles its own');
+  assert.equal(boardFor(btn('Listen', card(['game-card']))), null, 'only Start-like buttons');
+  let handler = null; const frames = [];
+  const doc = { addEventListener: (t, f) => { handler = f; }, removeEventListener() {} };
+  const win = { innerHeight: 800, requestAnimationFrame: (f) => frames.push(f) };
+  installBoardIntoView({ doc, win });
+  handler({ target: btn('Start', card(['game-card'])) }); frames.splice(0).forEach((f) => f());
+  assert.equal(board.scrolled, 1, 'off screen: brought up');
+  board.top = 200; handler({ target: btn('Start', card(['game-card'])) }); frames.splice(0).forEach((f) => f());
+  assert.equal(board.scrolled, 1, 'already on screen: the page stays where it is');
+});

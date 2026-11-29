@@ -588,3 +588,6 @@ details.draft-flag { background: none; border: 0; padding: 0; font-weight: inher
 /* Tick boxes and round options: big enough to see at a glance on a phone (they were the browser's 13px). The label is the tap area. */
 main input[type="radio"], main input[type="checkbox"] { inline-size: 1.25rem; block-size: 1.25rem; flex: none; }
 .help-a-here { outline: 2px solid var(--accent, #d4a647); outline-offset: 4px; border-radius: 8px; }
+
+/* An older game's board, brought up on Start (src/games/board-into-view.js), stops below the page header. */
+.game-card:not(.arcade) .game-board { scroll-margin-top: 5.5rem; }

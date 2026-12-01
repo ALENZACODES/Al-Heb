@@ -19,7 +19,7 @@ jobs:
     env:
       GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Record takes
         run: python3 tools/audio/render_word_takes.py
       - name: Push takes to john/word-takes (in batches, a single large push is refused)

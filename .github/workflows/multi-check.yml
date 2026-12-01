@@ -41,7 +41,7 @@ jobs:
           ct2-transformers-converter --model renikud/whisper-he-ipa --revision e709a907f8e0e6ebcb83340b8563818dd1bc3bee \
             --output_dir /tmp/phoneme-ct2 --quantization int8 --copy_files tokenizer.json preprocessor_config.json
       - run: python tools/audio/asr-check/scan_multi.py --model /tmp/phoneme-ct2 --shard ${{ matrix.shard }} --shards 8 --out /tmp/out
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: multi-${{ matrix.shard }}
           path: /tmp/out/traditions-multi-${{ matrix.shard }}.jsonl

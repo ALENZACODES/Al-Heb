@@ -33,7 +33,7 @@ jobs:
           pip install -q transformers ctranslate2==4.8.5
           ct2-transformers-converter --model renikud/whisper-he-ipa --revision e709a907f8e0e6ebcb83340b8563818dd1bc3bee \
             --output_dir phoneme-ct2 --quantization int8 --copy_files tokenizer.json preprocessor_config.json
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with: { name: phoneme-ct2-accent, path: phoneme-ct2, retention-days: 3 }
   fill:
     needs: model
